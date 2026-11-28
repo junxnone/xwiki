@@ -1,0 +1,318 @@
+---
+Title | Programing DevTools RoadMap
+-- | --
+Created @ | `2026-11-28T14:28:29Z`
+Updated @| `2026-11-28T14:28:29Z`
+Labels | ``
+Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
+
+---
+# 开发工具 RoadMap
+
+## 1 版本控制基础
+
+- 概念
+  - [x] [VCS 版本控制](/0275_X_VCS)
+  - [x] [版本号定义](/0146_X_Version)
+  - [x] [开源协议](/0147_X_OpenSourceLicense)
+  - [ ] 集中式与分布式
+- Git 入门
+  - [x] [Git 概览](/0111_Tools_Git)
+  - [x] [Git Bash](/0256_Tools_Git_Bash)
+  - [x] [Git 配置](/0112_Tools_Git_config)
+  - [x] [Git 代理](/0113_Tools_Git_config_proxy)
+  - [ ] 工作区 暂存区 仓库
+  - [ ] init clone add commit
+  - [ ] .gitignore
+  - [ ] git log
+- 查看与撤销
+  - [x] [git diff](/0277_Tools_Git_diff)
+  - [x] [移除暂存文件](/0119_Tools_Git_RMStageFile)
+  - [x] [行尾无换行](/0120_Tools_Git_NoNewline)
+  - [x] [CRLF 与 LF](/0145_X_CRLF)
+  - [ ] reset
+  - [ ] revert
+  - [ ] restore 与 switch
+  - [ ] reflog 找回提交
+
+## 2 Git 进阶
+
+- 分支
+  - [x] [branch](/0115_Tools_Git_branch)
+  - [x] [rebase](/0274_Tools_Git_Rebase)
+  - [x] [stash](/0331_Tools_Git_stash)
+  - [x] [tag](/0116_Tools_Git_tag)
+  - [ ] merge 与冲突解决
+  - [ ] cherry-pick
+  - [ ] 交互式 rebase 整理提交
+- 工作流
+  - [ ] Git Flow
+  - [ ] Trunk Based
+  - [ ] 提交信息规范 Conventional Commits
+- 高级功能
+  - [x] [submodule](/0114_Tools_Git_submodule)
+  - [x] [patch](/0226_Tools_Git_Patch)
+  - [x] [archive](/0118_Tools_Git_archive)
+  - [x] [pre-commit](/0117_Tools_Git_precommit)
+  - [ ] hooks
+  - [ ] bisect
+  - [ ] worktree
+  - [ ] Git LFS
+  - [ ] sparse-checkout
+- 原理
+  - [ ] 对象模型 blob tree commit
+  - [ ] refs 与 HEAD
+  - [ ] packfile
+
+## 3 协作平台与 CI/CD
+
+- GitHub
+  - [x] [GitHub 概览](/0259_Tools_Github)
+  - [x] [SSH Key](/0123_Tools_Github_SSHKey)
+  - [x] [Personal Access Token](/0307_Tools_Github_Token)
+  - [x] [多账号切换](/0329_Tools_Github_多账号切换)
+  - [x] [Pull Requests](/0301_Tools_Github_PullRequests)
+  - [x] [比较 branch 与 commit](/0236_Tools_Github_Compare)
+  - [x] [fork 别人的 fork](/0267_Tools_Github_forkfork)
+  - [x] [仓库备份](/0121_Tools_Github_backup)
+  - [ ] gh CLI
+  - [ ] Issues 与 Projects
+  - [ ] Code Review
+  - [ ] Releases
+- 浏览器扩展
+  - [x] [GitHub Chrome 扩展](/0124_Tools_Github_ChromeExtensions)
+  - [x] [Sourcegraph](/0125_Tools_Github_ChromeExtensions_Sourcegraph)
+- GitLab
+  - [x] [GitLab](/0133_Tools_Gitlab)
+  - [x] [GitLab CI/CD](/0134_Tools_Gitlab_CICD)
+  - [ ] GitLab Runner
+- CI/CD
+  - [x] [GitHub Actions](/0122_Tools_Github_actions)
+  - [ ] workflow 语法
+  - [ ] 矩阵构建
+  - [ ] 缓存依赖
+  - [ ] 构建产物与发布
+  - [ ] 自托管 Runner
+- 项目管理
+  - [x] [OpenProject](/0174_Tools_OpenProject)
+
+## 4 编辑器与 IDE
+
+- 编辑器
+  - [x] [VS Code](/0299_Windows_VSCode)
+  - [ ] VS Code 扩展与设置同步
+  - [ ] Remote SSH 与 Dev Containers
+  - [ ] Vim 基础
+  - [ ] Vim 配置与插件
+- IDE
+  - [x] [Visual Studio](/0144_Tools_VisualStudio)
+  - [ ] CLion
+  - [ ] PyCharm
+- 代码阅读
+  - [x] [OpenGrok](/0143_Tools_opengrok)
+  - [x] [Sourcegraph](/0125_Tools_Github_ChromeExtensions_Sourcegraph)
+  - [x] [ctags](https://junxnone.github.io/linux/#/0003_Tools_ctags)
+  - [ ] clangd 与 LSP
+- 交互式环境
+  - [x] [Jupyter](/0163_Tools_Jupyter)
+  - [x] [Compiler Explorer](/0253_Tools_CompilerExplorer)
+
+## 5 编译器
+
+- 原理
+  - [x] [编译器概览](/0012_Programing_Compiler)
+  - [x] [JIT 与 AOT](/0308_X_JITvsAOT)
+  - [ ] 预处理 编译 汇编 链接
+  - [ ] 前端 优化器 后端
+  - [ ] 交叉编译
+- GCC
+  - [x] [GCC](/0159_Programing_Compiler_GCC)
+  - [x] [GCC 安装](/0166_Programing_Compiler_GCC_UbuntuInstall)
+  - [x] [GCC 常用选项](/0155_Programing_Compiler_GCC_UseCase)
+  - [ ] 警告选项 -Wall -Wextra
+  - [ ] 优化选项 -O2 -march
+- 其他编译器
+  - [x] [LLVM](/0227_Programing_Compiler_LLVM)
+  - [x] [ICX](/0013_Programing_Compiler_ICX)
+  - [ ] Clang
+  - [ ] MSVC cl
+  - [ ] MinGW
+- 链接
+  - [x] [动态库与静态库](/0010_Programing_Library)
+  - [x] [库查看工具 nm objdump dumpbin](/0011_Programing_Library_Tools)
+  - [x] [ldd](https://junxnone.github.io/linux/#/0124_Tools_ldd)
+  - [x] [Windows 查看依赖库](/0279_Windows_CallLib)
+  - [ ] 链接器 ld lld
+  - [ ] 链接脚本
+
+## 6 构建系统
+
+- Make
+  - [x] [构建工具概览](/0190_Build)
+  - [x] [Make](/0063_Build_Make)
+  - [x] [pkg-config](/0064_Build_pkgconfig)
+  - [ ] Makefile 规则 目标 依赖
+  - [ ] 自动变量 $@ $<
+  - [ ] 模式规则
+  - [ ] Ninja
+- CMake 基础
+  - [x] [CMake 概览](/0053_Build_Cmake)
+  - [x] [安装 CMake](/0054_Build_Cmake_Install)
+  - [x] [语法](/0055_Build_Cmake_语法)
+  - [x] [变量](/0056_Build_Cmake_VAR)
+  - [x] [if](/0288_Build_Cmake_if)
+  - [x] [message 调试输出](/0057_Build_Cmake_Debug)
+  - [x] [命令行](/0151_Build_Cmake_CMD)
+  - [x] [option 编译选项](/0228_Build_Cmake_CMD_option)
+  - [x] [CMake UseCase](/0060_Build_Cmake_UseCase)
+- CMake 进阶
+  - [x] [Generators](/0156_Build_Cmake_Generators)
+  - [x] [Platforms](/0058_Build_Cmake_Platforms)
+  - [x] [CMake on Windows](/0061_Build_Cmake_Windows)
+  - [x] [install 规则](/0059_Build_Cmake_InstallFiles)
+  - [x] [CPack](/0062_Build_Cmake_cpack)
+  - [ ] target 与现代 CMake
+  - [ ] find_package 与 Config 文件
+  - [ ] FetchContent
+  - [ ] CMakePresets
+  - [ ] 工具链文件
+- 其他构建系统
+  - [ ] Meson
+  - [ ] Bazel
+  - [ ] MSBuild
+  - [ ] ccache 加速
+
+## 7 包管理器
+
+- C/C++
+  - [ ] vcpkg
+  - [ ] Conan
+  - [ ] 系统包管理 apt
+- Python
+  - [x] [pip](/0095_Programing_Python_pip)
+  - [x] [uv](/0315_Programing_Python_Tools_uv)
+  - [x] [pipx](/0330_Programing_Python_Tools_pipx)
+  - [x] [Conda](/0073_Tools_Conda)
+- JavaScript
+  - [x] [yarn](/0178_Tools_yarn)
+  - [ ] npm
+  - [ ] pnpm
+- Windows
+  - [ ] winget
+  - [ ] Scoop 与 Chocolatey
+
+## 8 调试
+
+- 基础
+  - [ ] 断点与单步
+  - [ ] 调试符号 -g 与 PDB
+  - [ ] 日志调试
+- GDB
+  - [ ] GDB 断点
+  - [ ] GDB backtrace
+  - [ ] 查看变量与内存
+  - [ ] 多线程调试
+  - [ ] core dump 分析
+  - [ ] gdbserver 远程调试
+- 其他调试器
+  - [ ] LLDB
+  - [ ] Visual Studio 调试器
+  - [ ] WinDbg
+  - [ ] VS Code 调试配置
+- Python
+  - [x] [Python Debug](/0321_Programing_Python_Debug)
+  - [x] [pdb 与 ipdb](/0303_Programing_Python_Tools_pdb)
+  - [x] [PySnooper](/0304_Programing_Python_Tools_PySnooper)
+- 运行时检查
+  - [ ] AddressSanitizer
+  - [ ] UndefinedBehaviorSanitizer
+  - [ ] ThreadSanitizer
+  - [ ] Valgrind
+- 构建调试
+  - [x] [CMake message](/0057_Build_Cmake_Debug)
+
+## 9 测试与代码质量
+
+- 测试
+  - [x] [测试概览](/0231_Programing_test)
+  - [x] [googletest](/0232_Programing_test_googletest)
+  - [ ] Catch2
+  - [ ] pytest
+  - [ ] mock
+  - [ ] 测试覆盖率 gcov lcov
+  - [ ] 集成测试与回归测试
+  - [ ] CTest
+- 静态分析
+  - [x] [pylint](/0092_Programing_Python_Tools_pylint)
+  - [x] [bandit](/0091_Programing_Python_Tools_bandit)
+  - [ ] clang-tidy
+  - [ ] cppcheck
+  - [ ] ruff
+- 格式化
+  - [x] [yapf](/0093_Programing_Python_Tools_yapf)
+  - [ ] clang-format
+  - [ ] EditorConfig
+- 规范
+  - [x] [变量命名](/0278_X_Var)
+  - [ ] 代码评审清单
+
+## 10 文档 Markdown
+
+- 总览
+  - [x] [文档概览](/0191_Doc)
+- Markdown
+  - [x] [Markdown 概览](/0135_Doc_Markdown)
+  - [x] [文本格式](/0136_Doc_Markdown_Text)
+  - [x] [列表](/0137_Doc_Markdown_List)
+  - [x] [表格](/0138_Doc_Markdown_Table)
+  - [x] [图像](/0139_Doc_Markdown_Image)
+  - [x] [GitHub Emoji](/0160_Doc_Markdown_GithubEmoji)
+  - [ ] 代码块与语法高亮
+  - [ ] 数学公式 LaTeX
+  - [ ] GFM 扩展语法
+  - [ ] markdownlint
+- 其他标记语言
+  - [x] [YAML](/0140_Doc_YAML)
+  - [x] [reStructuredText](/0246_Doc_reStructuredText)
+  - [ ] TOML
+  - [ ] AsciiDoc
+
+## 11 文档 图表与工具
+
+- 图表
+  - [x] [Mermaid](/0242_Doc_Mermaid)
+  - [x] [FlameGraph](/0285_Doc_FlameGraph)
+  - [ ] PlantUML
+  - [ ] Graphviz
+  - [ ] draw.io
+- Pandoc
+  - [x] [文档工具概览](/0271_Doc_Tools)
+  - [x] [Pandoc](/0268_Doc_Tools_pandoc)
+  - [x] [Markdown 转 PDF](/0269_Doc_Tools_pandoc_md2pdf)
+  - [x] [生成目录 TOC](/0273_Doc_Tools_pandoc_mdtoc)
+  - [x] [合并 Markdown](/0272_Doc_Tools_pandoc_mergemd)
+  - [x] [提取媒体文件](/0270_Doc_Tools_pandoc_extractmedia)
+- API 文档
+  - [ ] Doxygen
+  - [ ] Sphinx
+  - [ ] MkDocs
+
+## 12 文档 站点发布
+
+- GitHub Pages
+  - [x] [GitHub Pages](/0126_Tools_Github_Pages)
+  - [x] [Pages 调试](/0266_Tools_Github_Pages_Debug)
+  - [x] [Pages 镜像](/0128_Tools_Github_Pages_Mirror)
+  - [x] [README Stats](/0127_Tools_Github_Pages_ReadmeStats)
+  - [ ] 自定义域名
+- 静态站点生成
+  - [x] [docsify](/0130_Tools_Github_Pages_docsify)
+  - [x] [jekyll](/0129_Tools_Github_Pages_jekyll)
+  - [ ] Hugo
+  - [ ] VitePress
+- Pages 小应用
+  - [x] [百度地图](/0132_Tools_Github_Pages_BaiduMap)
+  - [x] [部署到 Gitee](/0172_Tools_Github_Pages_BaiduMap_Issues)
+  - [x] [Geojson 地图](/0177_Tools_Github_Pages_GeojsonMap)
+  - [x] [Markline 时间线](/0131_Tools_Github_Pages_Markline)
+
