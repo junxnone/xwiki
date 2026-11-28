@@ -14,6 +14,7 @@
       - [`@property` decorator](/0306_Programing_Python_Decorator_property)
     - [文件操作](/0297_Programing_Python_File)
     - [系统信息获取](/0310_Programing_Python_OSInfo)
+    - [Python RoadMap](/0333_Programing_Python_RoadMap)
     - [工具](/0090_Programing_Python_Tools)
       - [PySnooper](/0304_Programing_Python_Tools_PySnooper)
       - [Streamlit](/0294_Programing_Python_Tools_Streamlit)
@@ -46,6 +47,7 @@
     - [Boost](/0238_Programing_CPP_Boost)
       - [Boost Arch](/0239_Programing_CPP_Boost_Arch)
     - [Policy 策略设计模式](/0249_Programing_CPP_Policy)
+    - [C/C++ RoadMap](/0335_Programing_CPP_RoadMap)
     - [标准库](/0082_Programing_CPP_STD)
       - [GNU STD](/0251_Programing_CPP_STD_GNU)
       - [MSVC STL](/0250_Programing_CPP_STD_MSVC)
@@ -65,6 +67,7 @@
     - [读取文件](/0104_Programing_Shell_ReadFile)
     - [Shell Comment](/0105_Programing_Shell_comment)
     - [Shell UseCase](/0108_Programing_Shell_UseCase)
+    - [Shell RoadMap](/0334_Programing_Shell_RoadMap)
     - [Shell Tips](/0305_Programing_Shell_Tips)
   - [编译器](/0012_Programing_Compiler)
     - [GCC](/0159_Programing_Compiler_GCC)
@@ -73,6 +76,9 @@
     - [ICX Intel Compiler](/0013_Programing_Compiler_ICX)
     - [LLVM](/0227_Programing_Compiler_LLVM)
   - [数据结构](/0237_Programing_DS)
+    - [数据结构与算法 RoadMap](/0336_Programing_DS_RoadMap)
+  - DevTools
+    - [开发工具 RoadMap](/0337_Programing_DevTools_RoadMap)
   - [库 动态库 静态库](/0010_Programing_Library)
     - [Tools](/0011_Programing_Library_Tools)
   - [Socket](/0109_Programing_Socket)
@@ -121,6 +127,7 @@
   - [Pandas Issues](/0262_Pandas_Issues)
     - [SettingWithCopyWarning](/0185_Pandas_Issues_SettingWithCopyWarning)
     - [存储为 csv 再读入后, 单元格值 `list` 类型会变成 `str` 类型](/0213_Pandas_Issues_csvliststr)
+  - [数据处理 RoadMap](/0338_Pandas_RoadMap)
 - [Tools](/0257_Tools)
   - [Jupyter](/0163_Tools_Jupyter)
     - [Arch](/0069_Tools_Jupyter_Arch)
@@ -221,6 +228,7 @@
   - [PMUs](/0243_Hardware_PMUs)
   - [PTAT](/0328_Hardware_PTAT)
   - [Precision](/0281_Hardware_Precision)
+  - [硬件 RoadMap](/0339_Hardware_RoadMap)
   - [SIMD](/0007_Hardware_SIMD)
     - [AVX](/0009_Hardware_SIMD_AVX)
       - [CodeCompile](/0150_Hardware_SIMD_AVX_CodeCompile)
@@ -278,4 +286,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1526221127</sub></kbd>
+<kbd><sub>@2229071128</sub></kbd>
