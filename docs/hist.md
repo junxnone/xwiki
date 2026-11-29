@@ -405,6 +405,7 @@
 
 #### **Updated**
 
+- 2026-11-29 23:43&nbsp;&nbsp; [硬件 RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
 - 2026-11-29 23:41&nbsp;&nbsp; [板级互连](/0444_Hardware_Board_Interconnect)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Board :bookmark:Interconnect
 - 2026-11-29 23:41&nbsp;&nbsp; [Board 完整板子层级](/0323_Hardware_Board)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Board
 - 2026-11-29 23:41&nbsp;&nbsp; [VMD](/0319_X_BIOS_VMD)&nbsp;&nbsp; :bookmark:X :bookmark:BIOS :bookmark:VMD
@@ -462,7 +463,6 @@
 - 2026-11-29 21:20&nbsp;&nbsp; [原子操作与锁](/0409_Hardware_CPU_Atomics)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Atomics
 - 2026-11-29 21:20&nbsp;&nbsp; [内存模型与内存序](/0408_Hardware_CPU_MemoryModel)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:MemoryModel
 - 2026-11-29 20:16&nbsp;&nbsp; [硬件](/0001_Hardware)&nbsp;&nbsp; :bookmark:Hardware
-- 2026-11-29 20:16&nbsp;&nbsp; [硬件 RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
 - 2026-11-29 20:16&nbsp;&nbsp; [iso3dfd](/0209_X_iso3dfd)&nbsp;&nbsp; :bookmark:X :bookmark:iso3dfd
 - 2026-11-29 20:16&nbsp;&nbsp; [BLAS](/0179_X_BLAS)&nbsp;&nbsp; :bookmark:X :bookmark:BLAS
 - 2026-11-29 20:16&nbsp;&nbsp; [LAPACK](/0180_X_LAPACK)&nbsp;&nbsp; :bookmark:X :bookmark:LAPACK
