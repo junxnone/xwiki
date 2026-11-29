@@ -3,13 +3,13 @@
 | Title     | Hardware RoadMap                                     |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-28T14:28:34Z`                               |
-| Updated @ | `2026-11-29T16:08:27Z`                               |
+| Updated @ | `2026-11-29T16:18:31Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/339) |
 
 -----
 
-# 硬件 RoadMap
+# [硬件 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0339_Hardware_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)
 
 > 本 RoadMap 按**知识结构**组织（标有「待补充」的分组是已规划、尚未成文的扩展方向）；如果你带着明确目标来（性能优化、AI
 > 部署、运维排障、GPU 编程、选型），请先看 [硬件阅读路径](/0453_Hardware_Paths)。相关领域的
