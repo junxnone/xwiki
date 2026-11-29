@@ -296,6 +296,8 @@
 
 #### **Updated**
 
+- 2026-11-29 19:19&nbsp;&nbsp; [pipx](/0330_Programing_Python_Tools_pipx)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:pipx
+- 2026-11-29 19:19&nbsp;&nbsp; [uv Internals](/0320_Programing_Python_Tools_uv_Internals)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:uv :bookmark:Internals
 - 2026-11-29 19:15&nbsp;&nbsp; [硬件 RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
 - 2026-11-29 19:15&nbsp;&nbsp; [查看 BIOS 版本号](/0235_Windows_BIOSInfo)&nbsp;&nbsp; :bookmark:Windows :bookmark:BIOSInfo
 - 2026-11-29 19:15&nbsp;&nbsp; [硬件](/0001_Hardware)&nbsp;&nbsp; :bookmark:Hardware
@@ -348,8 +350,6 @@
 - 2026-11-10 14:06&nbsp;&nbsp; [Git Submodule](/0114_Tools_Git_submodule)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:submodule
 - 2026-11-10 14:06&nbsp;&nbsp; [Git Configs](/0112_Tools_Git_config)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:config
 - 2026-11-10 13:42&nbsp;&nbsp; [git stash](/0331_Tools_Git_stash)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:stash
-- 2026-11-10 11:31&nbsp;&nbsp; [pipx](/0330_Programing_Python_Tools_pipx)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:pipx
-- 2026-11-10 10:33&nbsp;&nbsp; [uv Internals](/0320_Programing_Python_Tools_uv_Internals)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:uv :bookmark:Internals
 - 2026-11-10 10:19&nbsp;&nbsp; [uv](/0315_Programing_Python_Tools_uv)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:uv
 - 2026-10-13 14:18&nbsp;&nbsp; [GitHub / Git CLI 多账号切换](/0329_Tools_Github_多账号切换)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:多账号切换
 - 2026-08-31 16:13&nbsp;&nbsp; [PTAT](/0328_Hardware_PTAT)&nbsp;&nbsp; :bookmark:Hardware :bookmark:PTAT
