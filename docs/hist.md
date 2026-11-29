@@ -319,6 +319,13 @@
 
 #### **Updated**
 
+- 2026-11-29 19:37&nbsp;&nbsp; [硬件](/0001_Hardware)&nbsp;&nbsp; :bookmark:Hardware
+- 2026-11-29 19:37&nbsp;&nbsp; [硬件 RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
+- 2026-11-29 19:37&nbsp;&nbsp; [P-Core & E-Core](/0215_Hardware_CPU_Intel_PECore)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Intel :bookmark:PECore
+- 2026-11-29 19:37&nbsp;&nbsp; [CPU History](/0289_Hardware_CPU_History)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:History
+- 2026-11-29 19:37&nbsp;&nbsp; [Hybrid](/0302_Hardware_CPU_Hybrid)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Hybrid
+- 2026-11-29 19:37&nbsp;&nbsp; [Hyper-Threading 超线程](/0295_Hardware_CPU_HT)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:HT
+- 2026-11-29 19:37&nbsp;&nbsp; [Branch Prediction](/0219_Hardware_CPU_BP)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:BP
 - 2026-11-29 19:36&nbsp;&nbsp; [NPU](/0367_Hardware_CPU_Intel_NPU)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Intel :bookmark:NPU
 - 2026-11-29 19:36&nbsp;&nbsp; [Xeon 与 Core 的区别](/0366_Hardware_CPU_Intel_XeonCore)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Intel :bookmark:XeonCore
 - 2026-11-29 19:36&nbsp;&nbsp; [Intel CPU 代号与产品线](/0365_Hardware_CPU_Intel_Codename)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Intel :bookmark:Codename
@@ -332,8 +339,6 @@
 - 2026-11-29 19:36&nbsp;&nbsp; [汇编入门](/0357_Hardware_CPU_Assembly)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Assembly
 - 2026-11-29 19:36&nbsp;&nbsp; [寄存器](/0356_Hardware_CPU_Registers)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Registers
 - 2026-11-29 19:36&nbsp;&nbsp; [指令集 x86 与 ARM](/0355_Hardware_CPU_ISA)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:ISA
-- 2026-11-29 19:24&nbsp;&nbsp; [硬件 RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
-- 2026-11-29 19:24&nbsp;&nbsp; [硬件](/0001_Hardware)&nbsp;&nbsp; :bookmark:Hardware
 - 2026-11-29 19:24&nbsp;&nbsp; [Precision](/0281_Hardware_Precision)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision
 - 2026-11-29 19:23&nbsp;&nbsp; [舍入误差与非规格化数](/0354_Hardware_Precision_Rounding)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision :bookmark:Rounding
 - 2026-11-29 19:23&nbsp;&nbsp; [INT8 与量化](/0353_Hardware_Precision_INT8)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision :bookmark:INT8
@@ -470,7 +475,6 @@
 - 2024-04-23 10:13&nbsp;&nbsp; [bandit 代码安全分析](/0091_Programing_Python_Tools_bandit)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:bandit
 - 2024-04-20 11:44&nbsp;&nbsp; [SIMD](/0007_Hardware_SIMD)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD
 - 2024-04-14 12:08&nbsp;&nbsp; [PMUs](/0243_Hardware_PMUs)&nbsp;&nbsp; :bookmark:Hardware :bookmark:PMUs
-- 2024-04-11 08:38&nbsp;&nbsp; [Hybrid](/0302_Hardware_CPU_Hybrid)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Hybrid
 - 2024-04-11 08:25&nbsp;&nbsp; [NUMA 架构](/0158_Hardware_NUMA)&nbsp;&nbsp; :bookmark:Hardware :bookmark:NUMA
 - 2024-04-07 11:08&nbsp;&nbsp; [intel-telemetry-tool](/0171_Hardware_GPU_iGPU_Tools_telemetry)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Tools :bookmark:telemetry
 - 2024-04-06 16:39&nbsp;&nbsp; [Intel CPU](/0003_Hardware_CPU_Intel)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Intel
@@ -480,7 +484,6 @@
 - 2024-01-30 23:04&nbsp;&nbsp; [Github Actions](/0122_Tools_Github_actions)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions
 - 2023-11-02 17:35&nbsp;&nbsp; [文件操作](/0297_Programing_Python_File)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:File
 - 2023-11-02 11:43&nbsp;&nbsp; [文件换行 Windows Linux CRLF LF](/0145_X_CRLF)&nbsp;&nbsp; :bookmark:X :bookmark:CRLF
-- 2023-10-30 16:28&nbsp;&nbsp; [Hyper-Threading 超线程](/0295_Hardware_CPU_HT)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:HT
 - 2023-10-12 10:14&nbsp;&nbsp; [命令行不能进入 D 盘](/0293_Windows_Issues_cmdCannotIntoD)&nbsp;&nbsp; :bookmark:Windows :bookmark:Issues :bookmark:cmdCannotIntoD
 - 2023-10-08 10:04&nbsp;&nbsp; [SIMD 原理](/0008_Hardware_SIMD_原理)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:原理
 - 2023-09-11 11:38&nbsp;&nbsp; [编译器](/0012_Programing_Compiler)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler
@@ -490,7 +493,6 @@
 - 2023-08-29 21:37&nbsp;&nbsp; [使用 option 添加编译选项](/0228_Build_Cmake_CMD_option)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:CMD :bookmark:option
 - 2023-08-29 21:25&nbsp;&nbsp; [CMake UseCase](/0060_Build_Cmake_UseCase)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:UseCase
 - 2023-08-29 21:23&nbsp;&nbsp; [CMake](/0053_Build_Cmake)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake
-- 2023-08-28 22:28&nbsp;&nbsp; [CPU History](/0289_Hardware_CPU_History)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:History
 - 2023-08-18 22:54&nbsp;&nbsp; [if](/0288_Build_Cmake_if)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:if
 - 2023-08-18 22:29&nbsp;&nbsp; [语法](/0055_Build_Cmake_语法)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:语法
 - 2023-07-30 13:18&nbsp;&nbsp; [Tools](/0257_Tools)&nbsp;&nbsp; :bookmark:Tools
@@ -552,8 +554,6 @@
 - 2023-03-17 17:02&nbsp;&nbsp; [Intel GPUs Table](/0224_Hardware_GPU_iGPU_table)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:table
 - 2023-03-17 17:00&nbsp;&nbsp; [Data Center GPUs](/0223_Hardware_GPU_iGPU_dGPU)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:dGPU
 - 2023-03-14 11:08&nbsp;&nbsp; [运算符重载](/0222_Programing_CPP_opoverloading)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:opoverloading
-- 2023-03-08 23:52&nbsp;&nbsp; [Branch Prediction](/0219_Hardware_CPU_BP)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:BP
-- 2023-03-02 11:41&nbsp;&nbsp; [P-Core & E-Core](/0215_Hardware_CPU_Intel_PECore)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Intel :bookmark:PECore
 - 2023-03-01 15:58&nbsp;&nbsp; [lambda](/0214_Programing_CPP_lambda)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:lambda
 - 2023-02-23 16:35&nbsp;&nbsp; [BaiduMap](/0132_Tools_Github_Pages_BaiduMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:BaiduMap
 - 2022-12-29 14:33&nbsp;&nbsp; [GithubEmoji](/0160_Doc_Markdown_GithubEmoji)&nbsp;&nbsp; :bookmark:Doc :bookmark:Markdown :bookmark:GithubEmoji
