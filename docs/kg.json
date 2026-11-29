@@ -838,6 +838,15 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Hardware Accelerator",
+      "group": 2,
+      "title": "专用加速器概览",
+      "url": "https://junxnone.github.io/xwiki/#/0441_Hardware_Accelerator",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Hardware CPU Intel",
       "group": 3,
       "title": "Intel CPU",
@@ -2800,6 +2809,69 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Hardware GPU MediaEngine",
+      "group": 3,
+      "title": "GPU 媒体引擎",
+      "url": "https://junxnone.github.io/xwiki/#/0440_Hardware_GPU_MediaEngine",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Network NIC",
+      "group": 3,
+      "title": "网卡 NIC",
+      "url": "https://junxnone.github.io/xwiki/#/0442_Hardware_Network_NIC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Network RDMA",
+      "group": 3,
+      "title": "RDMA 与 InfiniBand",
+      "url": "https://junxnone.github.io/xwiki/#/0443_Hardware_Network_RDMA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Board Interconnect",
+      "group": 3,
+      "title": "板级互连",
+      "url": "https://junxnone.github.io/xwiki/#/0444_Hardware_Board_Interconnect",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Management BMC",
+      "group": 3,
+      "title": "BMC 与带外管理",
+      "url": "https://junxnone.github.io/xwiki/#/0445_Hardware_Management_BMC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Lib GPU",
+      "group": 3,
+      "title": "GPU 计算库与编程模型",
+      "url": "https://junxnone.github.io/xwiki/#/0446_Hardware_Lib_GPU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Lib FFT",
+      "group": 3,
+      "title": "FFT 库",
+      "url": "https://junxnone.github.io/xwiki/#/0447_Hardware_Lib_FFT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -3659,6 +3731,13 @@
     {
       "source": "xwiki Hardware",
       "target": "xwiki Hardware Boot",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware",
+      "target": "xwiki Hardware Accelerator",
       "value": 2,
       "visible": true,
       "expand": true
@@ -5239,6 +5318,13 @@
       "expand": true
     },
     {
+      "source": "xwiki Hardware GPU",
+      "target": "xwiki Hardware GPU MediaEngine",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Windows batch",
       "target": "xwiki Windows batch for",
       "value": 3,
@@ -5619,6 +5705,13 @@
     {
       "source": "xwiki Hardware Board",
       "target": "xwiki Hardware Board Thermal",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Board",
+      "target": "xwiki Hardware Board Interconnect",
       "value": 3,
       "visible": true,
       "expand": true

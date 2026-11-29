@@ -4,6 +4,14 @@
 
 #### **Created**
 
+- 2026-11-29 23:32&nbsp;&nbsp; [FFT 库](/0447_Hardware_Lib_FFT)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lib :bookmark:FFT
+- 2026-11-29 23:32&nbsp;&nbsp; [GPU 计算库与编程模型](/0446_Hardware_Lib_GPU)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lib :bookmark:GPU
+- 2026-11-29 23:32&nbsp;&nbsp; [BMC 与带外管理](/0445_Hardware_Management_BMC)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Management :bookmark:BMC
+- 2026-11-29 23:32&nbsp;&nbsp; [板级互连](/0444_Hardware_Board_Interconnect)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Board :bookmark:Interconnect
+- 2026-11-29 23:32&nbsp;&nbsp; [RDMA 与 InfiniBand](/0443_Hardware_Network_RDMA)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Network :bookmark:RDMA
+- 2026-11-29 23:32&nbsp;&nbsp; [网卡 NIC](/0442_Hardware_Network_NIC)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Network :bookmark:NIC
+- 2026-11-29 23:32&nbsp;&nbsp; [专用加速器概览](/0441_Hardware_Accelerator)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Accelerator
+- 2026-11-29 23:32&nbsp;&nbsp; [GPU 媒体引擎](/0440_Hardware_GPU_MediaEngine)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:MediaEngine
 - 2026-11-29 21:47&nbsp;&nbsp; [GPU 虚拟化](/0439_Hardware_GPU_Virtualization)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Virtualization
 - 2026-11-29 21:47&nbsp;&nbsp; [Apple GPU](/0438_Hardware_GPU_Apple)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Apple
 - 2026-11-29 21:47&nbsp;&nbsp; [AMD GPU](/0437_Hardware_GPU_AMD)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:AMD
@@ -391,6 +399,14 @@
 
 #### **Updated**
 
+- 2026-11-29 23:32&nbsp;&nbsp; [FFT 库](/0447_Hardware_Lib_FFT)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lib :bookmark:FFT
+- 2026-11-29 23:32&nbsp;&nbsp; [GPU 计算库与编程模型](/0446_Hardware_Lib_GPU)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lib :bookmark:GPU
+- 2026-11-29 23:32&nbsp;&nbsp; [BMC 与带外管理](/0445_Hardware_Management_BMC)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Management :bookmark:BMC
+- 2026-11-29 23:32&nbsp;&nbsp; [板级互连](/0444_Hardware_Board_Interconnect)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Board :bookmark:Interconnect
+- 2026-11-29 23:32&nbsp;&nbsp; [RDMA 与 InfiniBand](/0443_Hardware_Network_RDMA)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Network :bookmark:RDMA
+- 2026-11-29 23:32&nbsp;&nbsp; [网卡 NIC](/0442_Hardware_Network_NIC)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Network :bookmark:NIC
+- 2026-11-29 23:32&nbsp;&nbsp; [专用加速器概览](/0441_Hardware_Accelerator)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Accelerator
+- 2026-11-29 23:32&nbsp;&nbsp; [GPU 媒体引擎](/0440_Hardware_GPU_MediaEngine)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:MediaEngine
 - 2026-11-29 21:47&nbsp;&nbsp; [GPU 虚拟化](/0439_Hardware_GPU_Virtualization)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Virtualization
 - 2026-11-29 21:47&nbsp;&nbsp; [Apple GPU](/0438_Hardware_GPU_Apple)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Apple
 - 2026-11-29 21:47&nbsp;&nbsp; [AMD GPU](/0437_Hardware_GPU_AMD)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:AMD

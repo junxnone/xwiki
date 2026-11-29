@@ -216,6 +216,7 @@
   - [冯诺依曼结构](/0340_Hardware_VonNeumann)
   - [Board 完整板子层级](/0323_Hardware_Board)
     - [主板 芯片组与总线](/0341_Hardware_Board_Chipset)
+    - [板级互连](/0444_Hardware_Board_Interconnect)
     - [电源与供电](/0425_Hardware_Board_Power)
     - [散热与热设计](/0426_Hardware_Board_Thermal)
   - [PCIe 基础](/0342_Hardware_PCIe)
@@ -329,6 +330,7 @@
     - [AMD GPU](/0437_Hardware_GPU_AMD)
     - [Apple GPU](/0438_Hardware_GPU_Apple)
     - [多 GPU 互联与通信](/0421_Hardware_GPU_Interconnect)
+    - [GPU 媒体引擎](/0440_Hardware_GPU_MediaEngine)
     - [GPU 优化实战](/0413_Hardware_GPU_Optimize)
     - [GPU 虚拟化](/0439_Hardware_GPU_Virtualization)
   - [PMUs](/0243_Hardware_PMUs)
@@ -342,7 +344,16 @@
   - [性能分析与基准](/0405_Hardware_Perf)
     - [Roofline 模型](/0406_Hardware_Perf_Roofline)
     - [STREAM 带宽测试](/0407_Hardware_Perf_STREAM)
+  - [专用加速器概览](/0441_Hardware_Accelerator)
   - [启动流程](/0424_Hardware_Boot)
+  - Lib
+    - [FFT 库](/0447_Hardware_Lib_FFT)
+    - [GPU 计算库与编程模型](/0446_Hardware_Lib_GPU)
+  - Management
+    - [BMC 与带外管理](/0445_Hardware_Management_BMC)
+  - Network
+    - [网卡 NIC](/0442_Hardware_Network_NIC)
+    - [RDMA 与 InfiniBand](/0443_Hardware_Network_RDMA)
   - [实战与选型](/0411_Hardware_Practice)
     - [GEMM 优化演进](/0412_Hardware_Practice_GEMM)
     - [性能问题排查清单](/0423_Hardware_Practice_Troubleshooting)
@@ -390,4 +401,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2148161129</sub></kbd>
+<kbd><sub>@2333321129</sub></kbd>
