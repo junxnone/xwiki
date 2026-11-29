@@ -2602,6 +2602,69 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Hardware SIMD ARM",
+      "group": 3,
+      "title": "Arm NEON SVE 与 RISC-V 向量",
+      "url": "https://junxnone.github.io/xwiki/#/0416_Hardware_SIMD_ARM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Virtualization",
+      "group": 3,
+      "title": "虚拟化硬件支持",
+      "url": "https://junxnone.github.io/xwiki/#/0417_Hardware_CPU_Virtualization",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Security",
+      "group": 3,
+      "title": "CPU 安全与侧信道",
+      "url": "https://junxnone.github.io/xwiki/#/0418_Hardware_CPU_Security",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Storage IOStack",
+      "group": 3,
+      "title": "I/O 栈",
+      "url": "https://junxnone.github.io/xwiki/#/O 栈](",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU Interconnect",
+      "group": 3,
+      "title": "多 GPU 互联与通信",
+      "url": "https://junxnone.github.io/xwiki/#/0421_Hardware_GPU_Interconnect",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Memory CXL",
+      "group": 3,
+      "title": "CXL 与内存扩展",
+      "url": "https://junxnone.github.io/xwiki/#/0422_Hardware_Memory_CXL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Practice Troubleshooting",
+      "group": 3,
+      "title": "性能问题排查清单",
+      "url": "https://junxnone.github.io/xwiki/#/0423_Hardware_Practice_Troubleshooting",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -3191,6 +3254,15 @@
       "group": 4,
       "title": "Level Zero",
       "url": "https://junxnone.github.io/xwiki/#/0395_Hardware_GPU_iGPU_LevelZero",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU NVIDIA TensorCore",
+      "group": 4,
+      "title": "Tensor Core 与矩阵单元",
+      "url": "https://junxnone.github.io/xwiki/#/0420_Hardware_GPU_NVIDIA_TensorCore",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -4015,6 +4087,20 @@
       "expand": true
     },
     {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU Virtualization",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU Security",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Hardware Memory",
       "target": "xwiki Hardware Memory DDR",
       "value": 3,
@@ -4052,6 +4138,13 @@
     {
       "source": "xwiki Hardware Memory",
       "target": "xwiki Hardware Memory ECC",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Memory",
+      "target": "xwiki Hardware Memory CXL",
       "value": 3,
       "visible": true,
       "expand": true
@@ -4108,6 +4201,13 @@
     {
       "source": "xwiki Hardware SIMD",
       "target": "xwiki Hardware SIMD CPUID",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware SIMD",
+      "target": "xwiki Hardware SIMD ARM",
       "value": 3,
       "visible": true,
       "expand": true
@@ -4932,6 +5032,13 @@
       "expand": true
     },
     {
+      "source": "xwiki Hardware GPU",
+      "target": "xwiki Hardware GPU Interconnect",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Windows batch",
       "target": "xwiki Windows batch for",
       "value": 3,
@@ -5247,6 +5354,13 @@
       "expand": true
     },
     {
+      "source": "xwiki Hardware Storage",
+      "target": "xwiki Hardware Storage IOStack",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki X BIOS",
       "target": "xwiki X BIOS VMD",
       "value": 3,
@@ -5333,6 +5447,13 @@
     {
       "source": "xwiki Hardware Practice",
       "target": "xwiki Hardware Practice GEMM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Practice",
+      "target": "xwiki Hardware Practice Troubleshooting",
       "value": 3,
       "visible": true,
       "expand": true
@@ -5445,6 +5566,13 @@
     {
       "source": "xwiki Hardware GPU NVIDIA",
       "target": "xwiki Hardware GPU NVIDIA SMI",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware GPU NVIDIA",
+      "target": "xwiki Hardware GPU NVIDIA TensorCore",
       "value": 4,
       "visible": true,
       "expand": true

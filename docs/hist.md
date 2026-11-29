@@ -4,6 +4,14 @@
 
 #### **Created**
 
+- 2026-11-29 21:32&nbsp;&nbsp; [性能问题排查清单](/0423_Hardware_Practice_Troubleshooting)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Practice :bookmark:Troubleshooting
+- 2026-11-29 21:32&nbsp;&nbsp; [CXL 与内存扩展](/0422_Hardware_Memory_CXL)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:CXL
+- 2026-11-29 21:32&nbsp;&nbsp; [多 GPU 互联与通信](/0421_Hardware_GPU_Interconnect)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Interconnect
+- 2026-11-29 21:32&nbsp;&nbsp; [Tensor Core 与矩阵单元](/0420_Hardware_GPU_NVIDIA_TensorCore)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:NVIDIA :bookmark:TensorCore
+- 2026-11-29 21:32&nbsp;&nbsp; [I/O 栈](/0419_Hardware_Storage_IOStack)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage :bookmark:IOStack
+- 2026-11-29 21:32&nbsp;&nbsp; [CPU 安全与侧信道](/0418_Hardware_CPU_Security)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Security
+- 2026-11-29 21:32&nbsp;&nbsp; [虚拟化硬件支持](/0417_Hardware_CPU_Virtualization)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Virtualization
+- 2026-11-29 21:32&nbsp;&nbsp; [Arm NEON SVE 与 RISC-V 向量](/0416_Hardware_SIMD_ARM)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:ARM
 - 2026-11-29 21:21&nbsp;&nbsp; [电源管理](/0415_Hardware_CPU_PowerMgmt)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:PowerMgmt
 - 2026-11-29 21:21&nbsp;&nbsp; [ECC 与 RAS](/0414_Hardware_Memory_ECC)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:ECC
 - 2026-11-29 21:20&nbsp;&nbsp; [GPU 优化实战](/0413_Hardware_GPU_Optimize)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Optimize
@@ -367,6 +375,14 @@
 
 #### **Updated**
 
+- 2026-11-29 21:32&nbsp;&nbsp; [性能问题排查清单](/0423_Hardware_Practice_Troubleshooting)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Practice :bookmark:Troubleshooting
+- 2026-11-29 21:32&nbsp;&nbsp; [CXL 与内存扩展](/0422_Hardware_Memory_CXL)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:CXL
+- 2026-11-29 21:32&nbsp;&nbsp; [多 GPU 互联与通信](/0421_Hardware_GPU_Interconnect)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Interconnect
+- 2026-11-29 21:32&nbsp;&nbsp; [Tensor Core 与矩阵单元](/0420_Hardware_GPU_NVIDIA_TensorCore)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:NVIDIA :bookmark:TensorCore
+- 2026-11-29 21:32&nbsp;&nbsp; [I/O 栈](/0419_Hardware_Storage_IOStack)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage :bookmark:IOStack
+- 2026-11-29 21:32&nbsp;&nbsp; [CPU 安全与侧信道](/0418_Hardware_CPU_Security)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Security
+- 2026-11-29 21:32&nbsp;&nbsp; [虚拟化硬件支持](/0417_Hardware_CPU_Virtualization)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Virtualization
+- 2026-11-29 21:32&nbsp;&nbsp; [Arm NEON SVE 与 RISC-V 向量](/0416_Hardware_SIMD_ARM)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:ARM
 - 2026-11-29 21:21&nbsp;&nbsp; [NUMA 架构](/0158_Hardware_NUMA)&nbsp;&nbsp; :bookmark:Hardware :bookmark:NUMA
 - 2026-11-29 21:21&nbsp;&nbsp; [电源管理](/0415_Hardware_CPU_PowerMgmt)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:PowerMgmt
 - 2026-11-29 21:21&nbsp;&nbsp; [ECC 与 RAS](/0414_Hardware_Memory_ECC)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:ECC
