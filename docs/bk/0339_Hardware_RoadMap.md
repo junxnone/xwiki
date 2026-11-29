@@ -3,7 +3,7 @@
 | Title     | Hardware RoadMap                                     |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-28T14:28:34Z`                               |
-| Updated @ | `2026-11-29T11:37:41Z`                               |
+| Updated @ | `2026-11-29T11:47:06Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/339) |
 
@@ -80,23 +80,23 @@
 
   - 缓存
       - [x] [Cache](/0016_Hardware_CPU_Cache)
-      - [ ] L1 L2 L3 层次
-      - [ ] Cache Line
-      - [ ] 缓存一致性 MESI
-      - [ ] 缓存替换策略
+      - [x] [L1 L2 L3 层次](/0368_Hardware_CPU_Cache_Hierarchy)
+      - [x] [Cache Line](/0369_Hardware_CPU_Cache_Line)
+      - [x] [缓存一致性 MESI](/0370_Hardware_CPU_Cache_Coherence)
+      - [x] [缓存替换策略](/0371_Hardware_CPU_Cache_Replacement)
   - 内存
       - [x] [Memory](/0004_Hardware_Memory)
       - [x] [NUMA](/0158_Hardware_NUMA)
-      - [ ] DDR 与通道
-      - [ ] 内存带宽与延迟
-      - [ ] 虚拟内存与 TLB
-      - [ ] 大页
-      - [ ] HBM
+      - [x] [DDR 与通道](/0372_Hardware_Memory_DDR)
+      - [x] [内存带宽与延迟](/0373_Hardware_Memory_Bandwidth)
+      - [x] [虚拟内存与 TLB](/0374_Hardware_Memory_VirtualMemory)
+      - [x] [大页](/0375_Hardware_Memory_HugePage)
+      - [x] [HBM](/0376_Hardware_Memory_HBM)
   - 存储
       - [x] [存储](/0312_Hardware_Storage)
-      - [ ] HDD 与 SSD
-      - [ ] NVMe
-      - [ ] RAID
+      - [x] [HDD 与 SSD](/0377_Hardware_Storage_HDDSSD)
+      - [x] [NVMe](/0378_Hardware_Storage_NVMe)
+      - [x] [RAID](/0379_Hardware_Storage_RAID)
 
 ## 5 SIMD
 
