@@ -3,7 +3,7 @@
 | Title     | Hardware RoadMap                                     |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-28T14:28:34Z`                               |
-| Updated @ | `2026-11-28T14:28:34Z`                               |
+| Updated @ | `2026-11-29T11:15:41Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/339) |
 
@@ -16,15 +16,15 @@
   - 总览
       - [x] [硬件概览](/0001_Hardware)
       - [x] [板卡层级](/0323_Hardware_Board)
-      - [ ] 冯诺依曼结构
-      - [ ] 主板 芯片组与总线
-      - [ ] PCIe 基础
+      - [x] [冯诺依曼结构](/0340_Hardware_VonNeumann)
+      - [x] [主板 芯片组与总线](/0341_Hardware_Board_Chipset)
+      - [x] [PCIe 基础](/0342_Hardware_PCIe)
   - 固件
       - [x] [BIOS](/0316_X_BIOS)
       - [x] [VMD](/0319_X_BIOS_VMD)
       - [x] [查看 BIOS 版本](/0235_Windows_BIOSInfo)
-      - [ ] UEFI
-      - [ ] BIOS 常用设置
+      - [x] [UEFI](/0343_X_BIOS_UEFI)
+      - [x] [BIOS 常用设置](/0344_X_BIOS_Settings)
 
 ## 2 数据表示
 
