@@ -3,7 +3,7 @@
 | Title     | Hardware SIMD                                      |
 | --------- | -------------------------------------------------- |
 | Created @ | `2019-12-19T09:05:21Z`                             |
-| Updated @ | `2024-04-20T03:44:31Z`                             |
+| Updated @ | `2026-11-29T11:54:46Z`                             |
 | Labels    | \`\`                                               |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/7) |
 
@@ -56,9 +56,9 @@
   - 2004 SSE3 Pentium 4EPrescott
   - 2006 SSSE3 Core Duo
   - 2007 SSE4 Core2 Duo Penryn
-  - 20008 AVX Sandy Bridge
+  - 2011 AVX Sandy Bridge
   - 2013 AVX2 Haswell
-  - 2013 AVX512 Knights Landing
+  - 2016 AVX512 Knights Landing（2013 年公布）
 
 ## Tips
 
@@ -108,3 +108,18 @@
     wikipedia](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions#AVX2)
   - [AVX512 - wikipedia](https://en.wikipedia.org/wiki/AVX-512)
   - [HPC - SIMD](https://en.algorithmica.org/hpc/simd/)
+
+## 深入阅读
+
+| 主题                      | 文章                                            |
+| ----------------------- | --------------------------------------------- |
+| 128 位 SIMD 的基础、SSE 家族演进 | [SSE](/0380_Hardware_SIMD_SSE)                |
+| 256 位向量与融合乘加            | [AVX2 与 FMA](/0381_Hardware_SIMD_AVX_AVX2FMA) |
+| 512 位向量、掩码、子集、降频        | [AVX-512](/0382_Hardware_SIMD_AVX_AVX512)     |
+| 版本化的统一向量指令集             | [AVX10](/0383_Hardware_SIMD_AVX_AVX10)        |
+| 矩阵乘加速                   | [AMX](/0384_Hardware_SIMD_AMX)                |
+| INT8 点积指令               | [VNNI](/0385_Hardware_SIMD_VNNI)              |
+| 手工编写 SIMD 代码            | [intrinsics](/0386_Hardware_SIMD_Intrinsics)  |
+| 让编译器自动向量化               | [自动向量化](/0387_Hardware_SIMD_AutoVec)          |
+| 运行时检测 CPU 支持的指令集        | [CPU 特性检测 cpuid](/0388_Hardware_SIMD_CPUID)   |
+| 编译选项                    | [AVX 编译](/0150_Hardware_SIMD_AVX_CodeCompile) |
