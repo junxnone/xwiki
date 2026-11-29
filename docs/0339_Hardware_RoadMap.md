@@ -2,7 +2,7 @@
 Title | Hardware RoadMap
 -- | --
 Created @ | `2026-11-28T14:28:34Z`
-Updated @| `2026-11-29T12:03:46Z`
+Updated @| `2026-11-29T12:10:48Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/339)
 
@@ -146,16 +146,17 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/339)
   - [x] [GPU 工具概览](/0153_Hardware_GPU_iGPU_Tools)
   - [x] [intel-gpu-tools](/0169_Hardware_GPU_iGPU_Tools_intelgputools)
   - [x] [intel-telemetry-tool](/0171_Hardware_GPU_iGPU_Tools_telemetry)
-  - [ ] XPU Manager
+  - [x] [XPU Manager](/0397_Hardware_GPU_iGPU_Tools_XPUManager)
 - 性能计数与功耗
   - [x] [PMU](/0243_Hardware_PMUs)
   - [x] [PTAT](/0328_Hardware_PTAT)
-  - [ ] RAPL 功耗
-  - [ ] turbostat
+  - [x] [RAPL 功耗](/0398_Hardware_PMUs_RAPL)
+  - [x] [turbostat](/0399_Hardware_PMUs_Turbostat)
 - 硬件信息
   - [x] [硬件信息](https://junxnone.github.io/linux/#/0068_Tools_OS_HardwareInfo)
-  - [ ] lscpu 与 lspci
-  - [ ] CPU-Z 与 HWiNFO
+  - [x] [硬件信息 总览](/0400_Hardware_Info)
+  - [x] [lscpu 与 lspci](/0401_Hardware_Info_Lscpu)
+  - [x] [CPU-Z 与 HWiNFO](/0402_Hardware_Info_CPUZ)
 - 性能分析
   - [x] [VTune](https://junxnone.github.io/opt/#/0006_Tools_Vtune)
   - [x] [TMA](https://junxnone.github.io/opt/#/0047_OPT_TMA)
@@ -171,6 +172,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/339)
   - [x] [iso3dfd](/0209_X_iso3dfd)
   - [ ] Roofline 模型
   - [ ] STREAM 带宽测试
+
 
 
 
