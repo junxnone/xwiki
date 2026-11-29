@@ -4,6 +4,14 @@
 
 #### **Created**
 
+- 2026-11-29 21:47&nbsp;&nbsp; [GPU 虚拟化](/0439_Hardware_GPU_Virtualization)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Virtualization
+- 2026-11-29 21:47&nbsp;&nbsp; [Apple GPU](/0438_Hardware_GPU_Apple)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Apple
+- 2026-11-29 21:47&nbsp;&nbsp; [AMD GPU](/0437_Hardware_GPU_AMD)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:AMD
+- 2026-11-29 21:47&nbsp;&nbsp; [SSD 内部：FTL 与垃圾回收](/0436_Hardware_Storage_FTL)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage :bookmark:FTL
+- 2026-11-29 21:47&nbsp;&nbsp; [文件系统与持久化](/0435_Hardware_Storage_Filesystem)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage :bookmark:Filesystem
+- 2026-11-29 21:47&nbsp;&nbsp; [微码与固件更新](/0434_Hardware_CPU_Microcode)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Microcode
+- 2026-11-29 21:47&nbsp;&nbsp; [预取器](/0433_Hardware_CPU_Cache_Prefetch)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Cache :bookmark:Prefetch
+- 2026-11-29 21:47&nbsp;&nbsp; [Arm 服务器与 Apple Silicon](/0432_Hardware_CPU_ARM)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:ARM
 - 2026-11-29 21:39&nbsp;&nbsp; [AMD Zen 架构](/0431_Hardware_CPU_AMD)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:AMD
 - 2026-11-29 21:39&nbsp;&nbsp; [定点数](/0430_Hardware_Data_FixedPoint)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Data :bookmark:FixedPoint
 - 2026-11-29 21:39&nbsp;&nbsp; [内存对齐与结构体布局](/0429_Hardware_Data_Alignment)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Data :bookmark:Alignment
@@ -383,6 +391,14 @@
 
 #### **Updated**
 
+- 2026-11-29 21:47&nbsp;&nbsp; [GPU 虚拟化](/0439_Hardware_GPU_Virtualization)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Virtualization
+- 2026-11-29 21:47&nbsp;&nbsp; [Apple GPU](/0438_Hardware_GPU_Apple)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Apple
+- 2026-11-29 21:47&nbsp;&nbsp; [AMD GPU](/0437_Hardware_GPU_AMD)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:AMD
+- 2026-11-29 21:47&nbsp;&nbsp; [SSD 内部：FTL 与垃圾回收](/0436_Hardware_Storage_FTL)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage :bookmark:FTL
+- 2026-11-29 21:47&nbsp;&nbsp; [文件系统与持久化](/0435_Hardware_Storage_Filesystem)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage :bookmark:Filesystem
+- 2026-11-29 21:47&nbsp;&nbsp; [微码与固件更新](/0434_Hardware_CPU_Microcode)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Microcode
+- 2026-11-29 21:47&nbsp;&nbsp; [预取器](/0433_Hardware_CPU_Cache_Prefetch)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Cache :bookmark:Prefetch
+- 2026-11-29 21:47&nbsp;&nbsp; [Arm 服务器与 Apple Silicon](/0432_Hardware_CPU_ARM)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:ARM
 - 2026-11-29 21:39&nbsp;&nbsp; [AMD Zen 架构](/0431_Hardware_CPU_AMD)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:AMD
 - 2026-11-29 21:39&nbsp;&nbsp; [定点数](/0430_Hardware_Data_FixedPoint)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Data :bookmark:FixedPoint
 - 2026-11-29 21:39&nbsp;&nbsp; [内存对齐与结构体布局](/0429_Hardware_Data_Alignment)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Data :bookmark:Alignment

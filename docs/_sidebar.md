@@ -258,8 +258,10 @@
       - [Xeon 与 Core 的区别](/0366_Hardware_CPU_Intel_XeonCore)
       - [NPU](/0367_Hardware_CPU_Intel_NPU)
     - [AMD Zen 架构](/0431_Hardware_CPU_AMD)
+    - [Arm 服务器与 Apple Silicon](/0432_Hardware_CPU_ARM)
     - [原子操作与锁](/0409_Hardware_CPU_Atomics)
     - [内存模型与内存序](/0408_Hardware_CPU_MemoryModel)
+    - [微码与固件更新](/0434_Hardware_CPU_Microcode)
     - [电源管理](/0415_Hardware_CPU_PowerMgmt)
     - [CPU 安全与侧信道](/0418_Hardware_CPU_Security)
     - [时钟与计时](/0427_Hardware_CPU_Timer)
@@ -270,6 +272,7 @@
       - [Cache Line](/0369_Hardware_CPU_Cache_Line)
       - [缓存一致性 MESI](/0370_Hardware_CPU_Cache_Coherence)
       - [缓存替换策略](/0371_Hardware_CPU_Cache_Replacement)
+      - [预取器](/0433_Hardware_CPU_Cache_Prefetch)
     - [DDR 与通道](/0372_Hardware_Memory_DDR)
     - [内存带宽与延迟](/0373_Hardware_Memory_Bandwidth)
     - [虚拟内存与 TLB](/0374_Hardware_Memory_VirtualMemory)
@@ -282,6 +285,8 @@
     - [HDD 与 SSD](/0377_Hardware_Storage_HDDSSD)
     - [NVMe](/0378_Hardware_Storage_NVMe)
     - [RAID](/0379_Hardware_Storage_RAID)
+    - [SSD 内部：FTL 与垃圾回收](/0436_Hardware_Storage_FTL)
+    - [文件系统与持久化](/0435_Hardware_Storage_Filesystem)
     - [I/O 栈](/0419_Hardware_Storage_IOStack)
   - [SIMD](/0007_Hardware_SIMD)
     - [SIMD 原理](/0008_Hardware_SIMD_原理)
@@ -321,8 +326,11 @@
         - [XPU Manager](/0397_Hardware_GPU_iGPU_Tools_XPUManager)
       - [Intel GPU 常见问题](/0154_Hardware_GPU_iGPU_Issues)
     - [Vulkan Compute](/0396_Hardware_GPU_Vulkan)
+    - [AMD GPU](/0437_Hardware_GPU_AMD)
+    - [Apple GPU](/0438_Hardware_GPU_Apple)
     - [多 GPU 互联与通信](/0421_Hardware_GPU_Interconnect)
     - [GPU 优化实战](/0413_Hardware_GPU_Optimize)
+    - [GPU 虚拟化](/0439_Hardware_GPU_Virtualization)
   - [PMUs](/0243_Hardware_PMUs)
     - [RAPL 功耗](/0398_Hardware_PMUs_RAPL)
     - [turbostat](/0399_Hardware_PMUs_Turbostat)
@@ -382,4 +390,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2140261129</sub></kbd>
+<kbd><sub>@2148161129</sub></kbd>

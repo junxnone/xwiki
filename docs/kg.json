@@ -2737,6 +2737,69 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Hardware CPU ARM",
+      "group": 3,
+      "title": "Arm 服务器与 Apple Silicon",
+      "url": "https://junxnone.github.io/xwiki/#/0432_Hardware_CPU_ARM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Microcode",
+      "group": 3,
+      "title": "微码与固件更新",
+      "url": "https://junxnone.github.io/xwiki/#/0434_Hardware_CPU_Microcode",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Storage Filesystem",
+      "group": 3,
+      "title": "文件系统与持久化",
+      "url": "https://junxnone.github.io/xwiki/#/0435_Hardware_Storage_Filesystem",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Storage FTL",
+      "group": 3,
+      "title": "SSD 内部：FTL 与垃圾回收",
+      "url": "https://junxnone.github.io/xwiki/#/0436_Hardware_Storage_FTL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU AMD",
+      "group": 3,
+      "title": "AMD GPU",
+      "url": "https://junxnone.github.io/xwiki/#/0437_Hardware_GPU_AMD",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU Apple",
+      "group": 3,
+      "title": "Apple GPU",
+      "url": "https://junxnone.github.io/xwiki/#/0438_Hardware_GPU_Apple",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU Virtualization",
+      "group": 3,
+      "title": "GPU 虚拟化",
+      "url": "https://junxnone.github.io/xwiki/#/0439_Hardware_GPU_Virtualization",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -3335,6 +3398,15 @@
       "group": 4,
       "title": "Tensor Core 与矩阵单元",
       "url": "https://junxnone.github.io/xwiki/#/0420_Hardware_GPU_NVIDIA_TensorCore",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Cache Prefetch",
+      "group": 4,
+      "title": "预取器",
+      "url": "https://junxnone.github.io/xwiki/#/0433_Hardware_CPU_Cache_Prefetch",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -4189,6 +4261,20 @@
     {
       "source": "xwiki Hardware CPU",
       "target": "xwiki Hardware CPU AMD",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU ARM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU Microcode",
       "value": 3,
       "visible": true,
       "expand": true
@@ -5132,6 +5218,27 @@
       "expand": true
     },
     {
+      "source": "xwiki Hardware GPU",
+      "target": "xwiki Hardware GPU AMD",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware GPU",
+      "target": "xwiki Hardware GPU Apple",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware GPU",
+      "target": "xwiki Hardware GPU Virtualization",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Windows batch",
       "target": "xwiki Windows batch for",
       "value": 3,
@@ -5461,6 +5568,20 @@
       "expand": true
     },
     {
+      "source": "xwiki Hardware Storage",
+      "target": "xwiki Hardware Storage Filesystem",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Storage",
+      "target": "xwiki Hardware Storage FTL",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki X BIOS",
       "target": "xwiki X BIOS VMD",
       "value": 3,
@@ -5757,6 +5878,13 @@
     {
       "source": "xwiki Hardware CPU Cache",
       "target": "xwiki Hardware CPU Cache Replacement",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU Cache",
+      "target": "xwiki Hardware CPU Cache Prefetch",
       "value": 4,
       "visible": true,
       "expand": true
