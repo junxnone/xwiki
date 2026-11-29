@@ -3,7 +3,7 @@
 | Title     | X iso3dfd                                            |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2021-11-08T08:44:04Z`                               |
-| Updated @ | `2024-12-31T01:51:57Z`                               |
+| Updated @ | `2026-11-29T12:16:36Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/209) |
 
@@ -131,3 +131,13 @@
   - [Optimize Memory Access Patterns using Loop Interchange and Cache
     Blocking
     Techniques](https://www.intel.com/content/www/us/en/develop/documentation/advisor-cookbook/top/optimize-memory-access-patterns.html)
+
+## 相关文章
+
+  - [Roofline 模型](/0406_Hardware_Perf_Roofline)：判断 iso3dfd
+    受带宽还是算力限制，以及缓存分块带来的算术强度变化
+  - [STREAM 带宽测试](/0407_Hardware_Perf_STREAM)：测量机器的带宽屋顶，对照 iso3dfd 的实测性能
+  - [性能分析与基准](/0405_Hardware_Perf)：整体分析流程
+  - [SIMD
+    概览](/0007_Hardware_SIMD)、[自动向量化](/0387_Hardware_SIMD_AutoVec)：向量化优化
+  - [L1 L2 L3 缓存层次](/0368_Hardware_CPU_Cache_Hierarchy)：缓存复用优化
