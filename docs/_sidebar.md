@@ -252,6 +252,9 @@
       - [P-Core & E-Core](/0215_Hardware_CPU_Intel_PECore)
       - [Xeon 与 Core 的区别](/0366_Hardware_CPU_Intel_XeonCore)
       - [NPU](/0367_Hardware_CPU_Intel_NPU)
+    - [原子操作与锁](/0409_Hardware_CPU_Atomics)
+    - [内存模型与内存序](/0408_Hardware_CPU_MemoryModel)
+    - [电源管理](/0415_Hardware_CPU_PowerMgmt)
   - [Memory](/0004_Hardware_Memory)
     - [Cache Memory](/0016_Hardware_CPU_Cache)
       - [L1 L2 L3 缓存层次](/0368_Hardware_CPU_Cache_Hierarchy)
@@ -263,6 +266,7 @@
     - [虚拟内存与 TLB](/0374_Hardware_Memory_VirtualMemory)
     - [大页](/0375_Hardware_Memory_HugePage)
     - [HBM](/0376_Hardware_Memory_HBM)
+    - [ECC 与 RAS](/0414_Hardware_Memory_ECC)
   - [NUMA 架构](/0158_Hardware_NUMA)
   - [存储](/0312_Hardware_Storage)
     - [HDD 与 SSD](/0377_Hardware_Storage_HDDSSD)
@@ -304,9 +308,11 @@
         - [XPU Manager](/0397_Hardware_GPU_iGPU_Tools_XPUManager)
       - [Intel GPU 常见问题](/0154_Hardware_GPU_iGPU_Issues)
     - [Vulkan Compute](/0396_Hardware_GPU_Vulkan)
+    - [GPU 优化实战](/0413_Hardware_GPU_Optimize)
   - [PMUs](/0243_Hardware_PMUs)
     - [RAPL 功耗](/0398_Hardware_PMUs_RAPL)
     - [turbostat](/0399_Hardware_PMUs_Turbostat)
+    - [perf 使用实战](/0410_Hardware_PMUs_Perf)
   - [PTAT](/0328_Hardware_PTAT)
   - [硬件信息](/0400_Hardware_Info)
     - [lscpu 与 lspci](/0401_Hardware_Info_Lscpu)
@@ -314,6 +320,8 @@
   - [性能分析与基准](/0405_Hardware_Perf)
     - [Roofline 模型](/0406_Hardware_Perf_Roofline)
     - [STREAM 带宽测试](/0407_Hardware_Perf_STREAM)
+  - [实战与选型](/0411_Hardware_Practice)
+    - [GEMM 优化演进](/0412_Hardware_Practice_GEMM)
 - [文档文本](/0191_Doc)
   - [Markdown](/0135_Doc_Markdown)
     - [Text Format](/0136_Doc_Markdown_Text)
@@ -358,4 +366,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2023491129</sub></kbd>
+<kbd><sub>@2121401129</sub></kbd>

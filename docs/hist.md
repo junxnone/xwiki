@@ -4,6 +4,14 @@
 
 #### **Created**
 
+- 2026-11-29 21:21&nbsp;&nbsp; [电源管理](/0415_Hardware_CPU_PowerMgmt)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:PowerMgmt
+- 2026-11-29 21:21&nbsp;&nbsp; [ECC 与 RAS](/0414_Hardware_Memory_ECC)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:ECC
+- 2026-11-29 21:20&nbsp;&nbsp; [GPU 优化实战](/0413_Hardware_GPU_Optimize)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Optimize
+- 2026-11-29 21:20&nbsp;&nbsp; [GEMM 优化演进](/0412_Hardware_Practice_GEMM)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Practice :bookmark:GEMM
+- 2026-11-29 21:20&nbsp;&nbsp; [实战与选型](/0411_Hardware_Practice)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Practice
+- 2026-11-29 21:20&nbsp;&nbsp; [perf 使用实战](/0410_Hardware_PMUs_Perf)&nbsp;&nbsp; :bookmark:Hardware :bookmark:PMUs :bookmark:Perf
+- 2026-11-29 21:20&nbsp;&nbsp; [原子操作与锁](/0409_Hardware_CPU_Atomics)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Atomics
+- 2026-11-29 21:20&nbsp;&nbsp; [内存模型与内存序](/0408_Hardware_CPU_MemoryModel)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:MemoryModel
 - 2026-11-29 20:16&nbsp;&nbsp; [STREAM 带宽测试](/0407_Hardware_Perf_STREAM)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Perf :bookmark:STREAM
 - 2026-11-29 20:16&nbsp;&nbsp; [Roofline 模型](/0406_Hardware_Perf_Roofline)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Perf :bookmark:Roofline
 - 2026-11-29 20:16&nbsp;&nbsp; [性能分析与基准](/0405_Hardware_Perf)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Perf
@@ -359,6 +367,15 @@
 
 #### **Updated**
 
+- 2026-11-29 21:21&nbsp;&nbsp; [NUMA 架构](/0158_Hardware_NUMA)&nbsp;&nbsp; :bookmark:Hardware :bookmark:NUMA
+- 2026-11-29 21:21&nbsp;&nbsp; [电源管理](/0415_Hardware_CPU_PowerMgmt)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:PowerMgmt
+- 2026-11-29 21:21&nbsp;&nbsp; [ECC 与 RAS](/0414_Hardware_Memory_ECC)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:ECC
+- 2026-11-29 21:20&nbsp;&nbsp; [GPU 优化实战](/0413_Hardware_GPU_Optimize)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Optimize
+- 2026-11-29 21:20&nbsp;&nbsp; [GEMM 优化演进](/0412_Hardware_Practice_GEMM)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Practice :bookmark:GEMM
+- 2026-11-29 21:20&nbsp;&nbsp; [实战与选型](/0411_Hardware_Practice)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Practice
+- 2026-11-29 21:20&nbsp;&nbsp; [perf 使用实战](/0410_Hardware_PMUs_Perf)&nbsp;&nbsp; :bookmark:Hardware :bookmark:PMUs :bookmark:Perf
+- 2026-11-29 21:20&nbsp;&nbsp; [原子操作与锁](/0409_Hardware_CPU_Atomics)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Atomics
+- 2026-11-29 21:20&nbsp;&nbsp; [内存模型与内存序](/0408_Hardware_CPU_MemoryModel)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:MemoryModel
 - 2026-11-29 20:16&nbsp;&nbsp; [硬件](/0001_Hardware)&nbsp;&nbsp; :bookmark:Hardware
 - 2026-11-29 20:16&nbsp;&nbsp; [硬件 RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
 - 2026-11-29 20:16&nbsp;&nbsp; [iso3dfd](/0209_X_iso3dfd)&nbsp;&nbsp; :bookmark:X :bookmark:iso3dfd
@@ -565,7 +582,6 @@
 - 2024-04-23 10:14&nbsp;&nbsp; [yapf 代码格式化工具](/0093_Programing_Python_Tools_yapf)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:yapf
 - 2024-04-23 10:13&nbsp;&nbsp; [pylint 代码分析工具](/0092_Programing_Python_Tools_pylint)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:pylint
 - 2024-04-23 10:13&nbsp;&nbsp; [bandit 代码安全分析](/0091_Programing_Python_Tools_bandit)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:bandit
-- 2024-04-11 08:25&nbsp;&nbsp; [NUMA 架构](/0158_Hardware_NUMA)&nbsp;&nbsp; :bookmark:Hardware :bookmark:NUMA
 - 2024-04-07 11:08&nbsp;&nbsp; [intel-telemetry-tool](/0171_Hardware_GPU_iGPU_Tools_telemetry)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Tools :bookmark:telemetry
 - 2024-04-06 16:39&nbsp;&nbsp; [Intel CPU](/0003_Hardware_CPU_Intel)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Intel
 - 2024-04-06 12:28&nbsp;&nbsp; [Github Pull Requests](/0301_Tools_Github_PullRequests)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:PullRequests
