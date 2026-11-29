@@ -3,7 +3,7 @@
 | Title     | Hardware Board Interconnect                          |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-29T15:32:44Z`                               |
-| Updated @ | `2026-11-29T15:32:44Z`                               |
+| Updated @ | `2026-11-29T15:41:57Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/444) |
 
@@ -45,6 +45,9 @@ flowchart TB
   - 低速总线（SMBus/I2C/SPI）用于读取传感器、内存 SPD、固件存储。
 
 ## PCIe
+
+PCIe
+的基础介绍见《[PCIe](/0342_Hardware_PCIe)》，芯片组与平台见《[芯片组](/0341_Hardware_Board_Chipset)》，本节侧重带宽计算与排查。
 
 ### 基本概念
 
