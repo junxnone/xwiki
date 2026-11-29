@@ -2,7 +2,7 @@
 Title | Hardware RoadMap
 -- | --
 Created @ | `2026-11-28T14:28:34Z`
-Updated @| `2026-11-29T11:24:39Z`
+Updated @| `2026-11-29T11:37:41Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/339)
 
@@ -48,27 +48,27 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/339)
 - 基础
   - [x] [CPU 概览](/0002_Hardware_CPU)
   - [x] [CPU 历史](/0289_Hardware_CPU_History)
-  - [ ] 指令集 x86 与 ARM
-  - [ ] 寄存器
-  - [ ] 汇编入门
-  - [ ] 主频 睿频与功耗
+  - [x] [指令集 x86 与 ARM](/0355_Hardware_CPU_ISA)
+  - [x] [寄存器](/0356_Hardware_CPU_Registers)
+  - [x] [汇编入门](/0357_Hardware_CPU_Assembly)
+  - [x] [主频 睿频与功耗](/0358_Hardware_CPU_Frequency)
 - 微架构
-  - [ ] 流水线
-  - [ ] 超标量与乱序执行
+  - [x] [流水线](/0359_Hardware_CPU_Pipeline)
+  - [x] [超标量与乱序执行](/0360_Hardware_CPU_Superscalar)
   - [x] [分支预测](/0219_Hardware_CPU_BP)
-  - [ ] 前端与后端
-  - [ ] 执行端口
+  - [x] [前端与后端](/0361_Hardware_CPU_FrontBack)
+  - [x] [执行端口](/0362_Hardware_CPU_Ports)
 - 多核与线程
   - [x] [超线程](/0295_Hardware_CPU_HT)
   - [x] [Hybrid 架构](/0302_Hardware_CPU_Hybrid)
-  - [ ] 多核与多路
-  - [ ] Thread Director
+  - [x] [多核与多路](/0363_Hardware_CPU_MultiCore)
+  - [x] [Thread Director](/0364_Hardware_CPU_Hybrid_ThreadDirector)
 - Intel CPU
   - [x] [Intel CPU](/0003_Hardware_CPU_Intel)
   - [x] [P-Core 与 E-Core](/0215_Hardware_CPU_Intel_PECore)
-  - [ ] Intel CPU 代号与产品线
-  - [ ] Xeon 与 Core 的区别
-  - [ ] NPU
+  - [x] [Intel CPU 代号与产品线](/0365_Hardware_CPU_Intel_Codename)
+  - [x] [Xeon 与 Core 的区别](/0366_Hardware_CPU_Intel_XeonCore)
+  - [x] [NPU](/0367_Hardware_CPU_Intel_NPU)
 
 ## 4 内存与存储
 
@@ -171,6 +171,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/339)
   - [x] [iso3dfd](/0209_X_iso3dfd)
   - [ ] Roofline 模型
   - [ ] STREAM 带宽测试
+
 
 
 
