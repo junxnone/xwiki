@@ -3,7 +3,7 @@
 | Title     | Hardware RoadMap                                     |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-28T14:28:34Z`                               |
-| Updated @ | `2026-11-29T12:10:48Z`                               |
+| Updated @ | `2026-11-29T12:16:40Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/339) |
 
@@ -176,9 +176,10 @@
   - 数学库
       - [x] [BLAS](/0179_X_BLAS)
       - [x] [LAPACK](/0180_X_LAPACK)
-      - [ ] oneMKL
-      - [ ] oneDNN
+      - [x] [oneMKL](/0403_X_BLAS_oneMKL)
+      - [x] [oneDNN](/0404_Programing_Library_oneDNN)
   - 示例负载
       - [x] [iso3dfd](/0209_X_iso3dfd)
-      - [ ] Roofline 模型
-      - [ ] STREAM 带宽测试
+      - [x] [性能分析与基准](/0405_Hardware_Perf)
+      - [x] [Roofline 模型](/0406_Hardware_Perf_Roofline)
+      - [x] [STREAM 带宽测试](/0407_Hardware_Perf_STREAM)
