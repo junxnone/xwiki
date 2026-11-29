@@ -2,7 +2,7 @@
 Title | Programing Python RoadMap
 -- | --
 Created @ | `2026-11-28T14:28:20Z`
-Updated @| `2026-11-29T15:46:30Z`
+Updated @| `2026-11-29T15:46:44Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/333)
 
@@ -52,8 +52,8 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/333)
   - [ ] 动态类型
   - [ ] 关键字与标识符
 - 基本类型
-  - [ ] int 与大整数
-  - [ ] float 与精度问题
+  - [x] [int 与大整数](/0347_Hardware_Data_Integer)
+  - [x] [float 与精度问题](/0350_Hardware_Precision_IEEE754)
   - [ ] bool 与真值测试
   - [ ] None
   - [ ] complex
@@ -514,7 +514,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/333)
 - 纯 Python 优化
   - [ ] 选择合适的数据结构
   - [ ] 内置函数与局部变量
-  - [ ] 向量化代替循环
+  - [x] [向量化代替循环](/0007_Hardware_SIMD)
   - [ ] 缓存 lru_cache
 - 编译加速
   - [x] [JIT 与 AOT](/0308_X_JITvsAOT)
