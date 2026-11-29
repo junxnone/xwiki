@@ -2,7 +2,7 @@
 Title | Hardware
 -- | --
 Created @ | `2021-11-10T15:27:17Z`
-Updated @| `2026-11-29T11:15:37Z`
+Updated @| `2026-11-29T11:24:15Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/1)
 
@@ -45,7 +45,7 @@ flowchart TB
 | 主题 | 内容 | 入口 |
 | -- | -- | -- |
 | 入门 | 计算机基本模型、主板与总线、PCIe、固件 | [冯诺依曼结构](/0340_Hardware_VonNeumann)、[板卡层级](/0323_Hardware_Board)、[主板 芯片组与总线](/0341_Hardware_Board_Chipset)、[PCIe 基础](/0342_Hardware_PCIe)、[BIOS](/0316_X_BIOS)、[UEFI](/0343_X_BIOS_UEFI)、[BIOS 常用设置](/0344_X_BIOS_Settings) |
-| 数据表示 | 数值精度、浮点格式 | [数值精度](/0281_Hardware_Precision)、[Base64](/0208_X_Base64) |
+| 数据表示 | 整数、字节序、字符编码、浮点格式与低精度 | [数据表示](/0345_Hardware_Data)、[二进制与十六进制](/0346_Hardware_Data_Binary)、[整数与补码](/0347_Hardware_Data_Integer)、[字节序](/0348_Hardware_Data_Endian)、[字符编码](/0349_Hardware_Data_Charset)、[数值精度](/0281_Hardware_Precision)、[IEEE 754](/0350_Hardware_Precision_IEEE754)、[FP16 与 BF16](/0351_Hardware_Precision_FP16BF16)、[FP8](/0352_Hardware_Precision_FP8)、[INT8 与量化](/0353_Hardware_Precision_INT8)、[舍入误差与非规格化数](/0354_Hardware_Precision_Rounding)、[Base64](/0208_X_Base64) |
 | CPU | 体系结构、微架构、多核、Intel CPU | [CPU 概览](/0002_Hardware_CPU)、[CPU 历史](/0289_Hardware_CPU_History)、[分支预测](/0219_Hardware_CPU_BP)、[超线程](/0295_Hardware_CPU_HT)、[Hybrid 架构](/0302_Hardware_CPU_Hybrid)、[Intel CPU](/0003_Hardware_CPU_Intel) |
 | 内存与存储 | 缓存、内存、NUMA、存储 | [Cache](/0016_Hardware_CPU_Cache)、[Memory](/0004_Hardware_Memory)、[NUMA](/0158_Hardware_NUMA)、[存储](/0312_Hardware_Storage) |
 | SIMD | 向量化指令 | [SIMD 概览](/0007_Hardware_SIMD)、[SIMD 原理](/0008_Hardware_SIMD_原理)、[AVX](/0009_Hardware_SIMD_AVX) |
@@ -74,4 +74,5 @@ flowchart TB
 - Hennessy & Patterson, *Computer Architecture: A Quantitative Approach*
 - Patterson & Hennessy, *Computer Organization and Design*
 - [What Every Programmer Should Know About Memory](https://www.akkadia.org/drepper/cpumemory.pdf)
+
 
