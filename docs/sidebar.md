@@ -12,7 +12,9 @@ mode: tree
     - @0011  # Tools
     - @0252  # API Vs ABI
     - @0179  # BLAS
+      - @0403  # oneMKL
     - @0180  # LAPACK
+    - @0404  # oneDNN
   - @0237  # 数据结构
     - @0336  # 数据结构与算法 RoadMap
   - @0109  # Socket
@@ -212,39 +214,107 @@ mode: tree
     - @0213  # 存储为 csv 再读入后, 单元格值 `list` 类型会变成 `str` 类型
 - @0001  # 硬件
   - @0339  # 硬件 RoadMap
+  - @0340  # 冯诺依曼结构
   - @0323  # Board 完整板子层级
+    - @0341  # 主板 芯片组与总线
+  - @0342  # PCIe 基础
+  - @0316  # BIOS
+    - @0343  # UEFI
+    - @0344  # BIOS 常用设置
+    - @0319  # VMD
+  - @0345  # 数据表示
+    - @0346  # 二进制与十六进制
+    - @0347  # 整数与补码
+    - @0348  # 字节序
+    - @0349  # 字符编码
+    - @0281  # Precision
+      - @0350  # IEEE 754 FP32 FP64
+      - @0351  # FP16 与 BF16
+      - @0352  # FP8
+      - @0353  # INT8 与量化
+      - @0354  # 舍入误差与非规格化数
   - @0002  # CPU
     - @0289  # CPU History
-    - @0003  # Intel CPU
-      - @0215  # P-Core & E-Core
-    - @0302  # Hybrid
-    - @0295  # Hyper-Threading 超线程
+    - @0355  # 指令集 x86 与 ARM
+    - @0356  # 寄存器
+    - @0357  # 汇编入门
+    - @0358  # 主频 睿频与功耗
+    - @0359  # 流水线
+    - @0360  # 超标量与乱序执行
+    - @0361  # 前端与后端
+    - @0362  # 执行端口
     - @0219  # Branch Prediction
-    - @0016  # Cache Memory
+    - @0295  # Hyper-Threading 超线程
+    - @0363  # 多核与多路
+    - @0302  # Hybrid
+      - @0364  # Thread Director
+    - @0003  # Intel CPU
+      - @0365  # Intel CPU 代号与产品线
+      - @0215  # P-Core & E-Core
+      - @0366  # Xeon 与 Core 的区别
+      - @0367  # NPU
   - @0004  # Memory
+    - @0016  # Cache Memory
+      - @0368  # L1 L2 L3 缓存层次
+      - @0369  # Cache Line
+      - @0370  # 缓存一致性 MESI
+      - @0371  # 缓存替换策略
+    - @0372  # DDR 与通道
+    - @0373  # 内存带宽与延迟
+    - @0374  # 虚拟内存与 TLB
+    - @0375  # 大页
+    - @0376  # HBM
+  - @0158  # NUMA 架构
   - @0312  # 存储
+    - @0377  # HDD 与 SSD
+    - @0378  # NVMe
+    - @0379  # RAID
+  - @0007  # SIMD
+    - @0008  # SIMD 原理
+    - @0380  # SSE
+    - @0009  # AVX
+      - @0381  # AVX2 与 FMA
+      - @0382  # AVX-512
+      - @0383  # AVX10
+      - @0150  # AVX 编译
+    - @0384  # AMX
+    - @0385  # VNNI
+    - @0386  # intrinsics
+    - @0387  # 自动向量化
+    - @0388  # CPU 特性检测 cpuid
   - @0218  # GPU
+    - @0389  # GPU 与 CPU 的区别
+    - @0390  # SIMT 执行模型
+    - @0391  # 显存与带宽
+    - @0280  # GPU Metrics
     - @0006  # NVIDIA GPU
+      - @0392  # CUDA 编程模型
+      - @0393  # nvidia-smi
     - @0005  # Intel GPUs - iGPU/dGPU
       - @0225  # Intel GPUs Arch
+      - @0394  # Xe 核与 XMX
+      - @0317  # Intel iGPU
+      - @0223  # Data Center GPUs
+      - @0224  # Intel GPUs Table
       - @0244  # iGPU Drivers
-      - @0154  # Issues
       - @0313  # Resizable BAR
+      - @0395  # Level Zero
       - @0153  # Intel iGPU Tools
         - @0169  # intel-gpu-tools
         - @0171  # intel-telemetry-tool
-      - @0223  # Data Center GPUs
-      - @0317  # Intel iGPU
-      - @0224  # Intel GPUs Table
-    - @0280  # GPU Metrics
-  - @0007  # SIMD
-    - @0008  # SIMD 原理
-    - @0009  # AVX
-      - @0150  # CodeCompile
-  - @0158  # NUMA 架构
+        - @0397  # XPU Manager
+      - @0154  # Intel GPU 常见问题
+    - @0396  # Vulkan Compute
   - @0243  # PMUs
+    - @0398  # RAPL 功耗
+    - @0399  # turbostat
   - @0328  # PTAT
-  - @0281  # Precision
+  - @0400  # 硬件信息
+    - @0401  # lscpu 与 lspci
+    - @0402  # CPU-Z 与 HWiNFO
+  - @0405  # 性能分析与基准
+    - @0406  # Roofline 模型
+    - @0407  # STREAM 带宽测试
 - @0191  # 文档文本
   - @0135  # Markdown
     - @0136  # Text Format
@@ -277,8 +347,6 @@ mode: tree
     - @0314  # python执行缓慢
     - @0326  # RDP 远程不能复制粘体文件文本
 - @0263  # 未分类
-  - @0316  # BIOS
-    - @0319  # VMD
   - @0208  # Base64
   - @0145  # 文件换行 Windows Linux CRLF LF
   - @0147  # Open Source License
