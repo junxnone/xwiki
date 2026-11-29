@@ -2,7 +2,7 @@
 Title | Hardware RoadMap
 -- | --
 Created @ | `2026-11-28T14:28:34Z`
-Updated @| `2026-11-29T11:54:58Z`
+Updated @| `2026-11-29T12:03:46Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/339)
 
@@ -117,13 +117,13 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/339)
 - 基础
   - [x] [GPU 概览](/0218_Hardware_GPU)
   - [x] [GPU 指标](/0280_Hardware_GPU_Metrics)
-  - [ ] GPU 与 CPU 的区别
-  - [ ] SIMT 执行模型
-  - [ ] 显存与带宽
+  - [x] [GPU 与 CPU 的区别](/0389_Hardware_GPU_VsCPU)
+  - [x] [SIMT 执行模型](/0390_Hardware_GPU_SIMT)
+  - [x] [显存与带宽](/0391_Hardware_GPU_Memory)
 - NVIDIA
   - [x] [NVIDIA GPU](/0006_Hardware_GPU_NVIDIA)
-  - [ ] CUDA 编程模型
-  - [ ] nvidia-smi
+  - [x] [CUDA 编程模型](/0392_Hardware_GPU_NVIDIA_CUDA)
+  - [x] [nvidia-smi](/0393_Hardware_GPU_NVIDIA_SMI)
 - Intel GPU
   - [x] [Intel GPU 概览](/0005_Hardware_GPU_iGPU)
   - [x] [Intel GPU 架构](/0225_Hardware_GPU_iGPU_Arch)
@@ -133,12 +133,12 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/339)
   - [x] [驱动](/0244_Hardware_GPU_iGPU_Drivers)
   - [x] [Resizable BAR](/0313_Hardware_GPU_iGPU_ResizableBAR)
   - [x] [Intel GPU 问题](/0154_Hardware_GPU_iGPU_Issues)
-  - [ ] Xe 核与 XMX
-  - [ ] Level Zero
+  - [x] [Xe 核与 XMX](/0394_Hardware_GPU_iGPU_Xe)
+  - [x] [Level Zero](/0395_Hardware_GPU_iGPU_LevelZero)
 - GPU 编程
   - [x] [SYCL](https://junxnone.github.io/opt/#/0031_PARA_SYCL)
   - [x] [OpenCL](https://junxnone.github.io/opt/#/0033_PARA_OpenCL)
-  - [ ] Vulkan Compute
+  - [x] [Vulkan Compute](/0396_Hardware_GPU_Vulkan)
 
 ## 7 平台工具与监测
 
@@ -171,6 +171,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/339)
   - [x] [iso3dfd](/0209_X_iso3dfd)
   - [ ] Roofline 模型
   - [ ] STREAM 带宽测试
+
 
 
 
