@@ -2,7 +2,7 @@
 Title | Hardware GPU iGPU Tools
 -- | --
 Created @ | `2021-12-13T11:35:31Z`
-Updated @| `2025-05-30T07:43:45Z`
+Updated @| `2026-11-29T12:10:31Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/153)
 
@@ -70,3 +70,15 @@ sudo sh -c 'echo 2 >/proc/sys/kernel/perf_event_paranoid'
 
 ## Reference
 - [intel-gpu-tools](https://cgit.freedesktop.org/xorg/app/intel-gpu-tools/)
+
+
+## 相关文章
+
+| 主题 | 文章 |
+| -- | -- |
+| 数据中心 GPU 的管理与监控 | [XPU Manager](/0397_Hardware_GPU_iGPU_Tools_XPUManager) |
+| NVIDIA GPU 的对应工具 | [nvidia-smi](/0393_Hardware_GPU_NVIDIA_SMI) |
+| 硬件信息的通用查看方法 | [硬件信息](/0400_Hardware_Info)、[lscpu 与 lspci](/0401_Hardware_Info_Lscpu) |
+| GPU 常见问题 | [Intel GPU 问题](/0154_Hardware_GPU_iGPU_Issues) |
+| GPU 性能指标 | [GPU Metrics](/0280_Hardware_GPU_Metrics) |
+
