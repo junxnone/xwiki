@@ -2197,6 +2197,87 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Hardware CPU ISA",
+      "group": 3,
+      "title": "指令集 x86 与 ARM",
+      "url": "https://junxnone.github.io/xwiki/#/0355_Hardware_CPU_ISA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Registers",
+      "group": 3,
+      "title": "寄存器",
+      "url": "https://junxnone.github.io/xwiki/#/0356_Hardware_CPU_Registers",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Assembly",
+      "group": 3,
+      "title": "汇编入门",
+      "url": "https://junxnone.github.io/xwiki/#/0357_Hardware_CPU_Assembly",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Frequency",
+      "group": 3,
+      "title": "主频 睿频与功耗",
+      "url": "https://junxnone.github.io/xwiki/#/0358_Hardware_CPU_Frequency",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Pipeline",
+      "group": 3,
+      "title": "流水线",
+      "url": "https://junxnone.github.io/xwiki/#/0359_Hardware_CPU_Pipeline",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Superscalar",
+      "group": 3,
+      "title": "超标量与乱序执行",
+      "url": "https://junxnone.github.io/xwiki/#/0360_Hardware_CPU_Superscalar",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU FrontBack",
+      "group": 3,
+      "title": "前端与后端",
+      "url": "https://junxnone.github.io/xwiki/#/0361_Hardware_CPU_FrontBack",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Ports",
+      "group": 3,
+      "title": "执行端口",
+      "url": "https://junxnone.github.io/xwiki/#/0362_Hardware_CPU_Ports",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU MultiCore",
+      "group": 3,
+      "title": "多核与多路",
+      "url": "https://junxnone.github.io/xwiki/#/0363_Hardware_CPU_MultiCore",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -2651,6 +2732,42 @@
       "group": 4,
       "title": "ruff",
       "url": "https://junxnone.github.io/xwiki/#/0332_Programing_Python_Tools_ruff",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Hybrid ThreadDirector",
+      "group": 4,
+      "title": "Thread Director",
+      "url": "https://junxnone.github.io/xwiki/#/0364_Hardware_CPU_Hybrid_ThreadDirector",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Intel Codename",
+      "group": 4,
+      "title": "Intel CPU 代号与产品线",
+      "url": "https://junxnone.github.io/xwiki/#/0365_Hardware_CPU_Intel_Codename",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Intel XeonCore",
+      "group": 4,
+      "title": "Xeon 与 Core 的区别",
+      "url": "https://junxnone.github.io/xwiki/#/0366_Hardware_CPU_Intel_XeonCore",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Intel NPU",
+      "group": 4,
+      "title": "NPU",
+      "url": "https://junxnone.github.io/xwiki/#/0367_Hardware_CPU_Intel_NPU",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -3356,6 +3473,69 @@
     {
       "source": "xwiki Hardware CPU",
       "target": "xwiki Hardware CPU Hybrid",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU ISA",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU Registers",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU Assembly",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU Frequency",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU Pipeline",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU Superscalar",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU FrontBack",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU Ports",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU MultiCore",
       "value": 3,
       "visible": true,
       "expand": true
@@ -4481,6 +4661,27 @@
       "expand": true
     },
     {
+      "source": "xwiki Hardware CPU Intel",
+      "target": "xwiki Hardware CPU Intel Codename",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU Intel",
+      "target": "xwiki Hardware CPU Intel XeonCore",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU Intel",
+      "target": "xwiki Hardware CPU Intel NPU",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Hardware GPU iGPU",
       "target": "xwiki Hardware GPU iGPU Tools",
       "value": 4,
@@ -4826,6 +5027,13 @@
     {
       "source": "xwiki Doc Tools pandoc",
       "target": "xwiki Doc Tools pandoc mdtoc",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU Hybrid",
+      "target": "xwiki Hardware CPU Hybrid ThreadDirector",
       "value": 4,
       "visible": true,
       "expand": true

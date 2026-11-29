@@ -217,10 +217,23 @@
     - [CPU History](/0289_Hardware_CPU_History)
     - [Intel CPU](/0003_Hardware_CPU_Intel)
       - [P-Core & E-Core](/0215_Hardware_CPU_Intel_PECore)
+      - [Intel CPU 代号与产品线](/0365_Hardware_CPU_Intel_Codename)
+      - [NPU](/0367_Hardware_CPU_Intel_NPU)
+      - [Xeon 与 Core 的区别](/0366_Hardware_CPU_Intel_XeonCore)
     - [Hybrid](/0302_Hardware_CPU_Hybrid)
+      - [Thread Director](/0364_Hardware_CPU_Hybrid_ThreadDirector)
     - [Hyper-Threading 超线程](/0295_Hardware_CPU_HT)
     - [Branch Prediction](/0219_Hardware_CPU_BP)
     - [Cache Memory](/0016_Hardware_CPU_Cache)
+    - [汇编入门](/0357_Hardware_CPU_Assembly)
+    - [主频 睿频与功耗](/0358_Hardware_CPU_Frequency)
+    - [前端与后端](/0361_Hardware_CPU_FrontBack)
+    - [指令集 x86 与 ARM](/0355_Hardware_CPU_ISA)
+    - [多核与多路](/0363_Hardware_CPU_MultiCore)
+    - [流水线](/0359_Hardware_CPU_Pipeline)
+    - [执行端口](/0362_Hardware_CPU_Ports)
+    - [寄存器](/0356_Hardware_CPU_Registers)
+    - [超标量与乱序执行](/0360_Hardware_CPU_Superscalar)
   - [Memory](/0004_Hardware_Memory)
   - [存储](/0312_Hardware_Storage)
   - [GPU](/0218_Hardware_GPU)
@@ -305,4 +318,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1925021129</sub></kbd>
+<kbd><sub>@1937341129</sub></kbd>

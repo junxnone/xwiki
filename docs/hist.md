@@ -4,6 +4,19 @@
 
 #### **Created**
 
+- 2026-11-29 19:36&nbsp;&nbsp; [NPU](/0367_Hardware_CPU_Intel_NPU)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Intel :bookmark:NPU
+- 2026-11-29 19:36&nbsp;&nbsp; [Xeon 与 Core 的区别](/0366_Hardware_CPU_Intel_XeonCore)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Intel :bookmark:XeonCore
+- 2026-11-29 19:36&nbsp;&nbsp; [Intel CPU 代号与产品线](/0365_Hardware_CPU_Intel_Codename)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Intel :bookmark:Codename
+- 2026-11-29 19:36&nbsp;&nbsp; [Thread Director](/0364_Hardware_CPU_Hybrid_ThreadDirector)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Hybrid :bookmark:ThreadDirector
+- 2026-11-29 19:36&nbsp;&nbsp; [多核与多路](/0363_Hardware_CPU_MultiCore)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:MultiCore
+- 2026-11-29 19:36&nbsp;&nbsp; [执行端口](/0362_Hardware_CPU_Ports)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Ports
+- 2026-11-29 19:36&nbsp;&nbsp; [前端与后端](/0361_Hardware_CPU_FrontBack)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:FrontBack
+- 2026-11-29 19:36&nbsp;&nbsp; [超标量与乱序执行](/0360_Hardware_CPU_Superscalar)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Superscalar
+- 2026-11-29 19:36&nbsp;&nbsp; [流水线](/0359_Hardware_CPU_Pipeline)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Pipeline
+- 2026-11-29 19:36&nbsp;&nbsp; [主频 睿频与功耗](/0358_Hardware_CPU_Frequency)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Frequency
+- 2026-11-29 19:36&nbsp;&nbsp; [汇编入门](/0357_Hardware_CPU_Assembly)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Assembly
+- 2026-11-29 19:36&nbsp;&nbsp; [寄存器](/0356_Hardware_CPU_Registers)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Registers
+- 2026-11-29 19:36&nbsp;&nbsp; [指令集 x86 与 ARM](/0355_Hardware_CPU_ISA)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:ISA
 - 2026-11-29 19:23&nbsp;&nbsp; [舍入误差与非规格化数](/0354_Hardware_Precision_Rounding)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision :bookmark:Rounding
 - 2026-11-29 19:23&nbsp;&nbsp; [INT8 与量化](/0353_Hardware_Precision_INT8)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision :bookmark:INT8
 - 2026-11-29 19:23&nbsp;&nbsp; [FP8](/0352_Hardware_Precision_FP8)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision :bookmark:FP8
@@ -306,6 +319,19 @@
 
 #### **Updated**
 
+- 2026-11-29 19:36&nbsp;&nbsp; [NPU](/0367_Hardware_CPU_Intel_NPU)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Intel :bookmark:NPU
+- 2026-11-29 19:36&nbsp;&nbsp; [Xeon 与 Core 的区别](/0366_Hardware_CPU_Intel_XeonCore)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Intel :bookmark:XeonCore
+- 2026-11-29 19:36&nbsp;&nbsp; [Intel CPU 代号与产品线](/0365_Hardware_CPU_Intel_Codename)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Intel :bookmark:Codename
+- 2026-11-29 19:36&nbsp;&nbsp; [Thread Director](/0364_Hardware_CPU_Hybrid_ThreadDirector)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Hybrid :bookmark:ThreadDirector
+- 2026-11-29 19:36&nbsp;&nbsp; [多核与多路](/0363_Hardware_CPU_MultiCore)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:MultiCore
+- 2026-11-29 19:36&nbsp;&nbsp; [执行端口](/0362_Hardware_CPU_Ports)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Ports
+- 2026-11-29 19:36&nbsp;&nbsp; [前端与后端](/0361_Hardware_CPU_FrontBack)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:FrontBack
+- 2026-11-29 19:36&nbsp;&nbsp; [超标量与乱序执行](/0360_Hardware_CPU_Superscalar)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Superscalar
+- 2026-11-29 19:36&nbsp;&nbsp; [流水线](/0359_Hardware_CPU_Pipeline)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Pipeline
+- 2026-11-29 19:36&nbsp;&nbsp; [主频 睿频与功耗](/0358_Hardware_CPU_Frequency)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Frequency
+- 2026-11-29 19:36&nbsp;&nbsp; [汇编入门](/0357_Hardware_CPU_Assembly)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Assembly
+- 2026-11-29 19:36&nbsp;&nbsp; [寄存器](/0356_Hardware_CPU_Registers)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Registers
+- 2026-11-29 19:36&nbsp;&nbsp; [指令集 x86 与 ARM](/0355_Hardware_CPU_ISA)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:ISA
 - 2026-11-29 19:24&nbsp;&nbsp; [硬件 RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
 - 2026-11-29 19:24&nbsp;&nbsp; [硬件](/0001_Hardware)&nbsp;&nbsp; :bookmark:Hardware
 - 2026-11-29 19:24&nbsp;&nbsp; [Precision](/0281_Hardware_Precision)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision
