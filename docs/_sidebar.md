@@ -260,6 +260,7 @@
       - [Intel iGPU Tools](/0153_Hardware_GPU_iGPU_Tools)
         - [intel-gpu-tools](/0169_Hardware_GPU_iGPU_Tools_intelgputools)
         - [intel-telemetry-tool](/0171_Hardware_GPU_iGPU_Tools_telemetry)
+        - [XPU Manager](/0397_Hardware_GPU_iGPU_Tools_XPUManager)
       - [Data Center GPUs](/0223_Hardware_GPU_iGPU_dGPU)
       - [Intel iGPU](/0317_Hardware_GPU_iGPU_iGPU)
       - [Intel GPUs Table](/0224_Hardware_GPU_iGPU_table)
@@ -285,6 +286,8 @@
     - [VNNI](/0385_Hardware_SIMD_VNNI)
   - [NUMA 架构](/0158_Hardware_NUMA)
   - [PMUs](/0243_Hardware_PMUs)
+    - [RAPL 功耗](/0398_Hardware_PMUs_RAPL)
+    - [turbostat](/0399_Hardware_PMUs_Turbostat)
   - [PTAT](/0328_Hardware_PTAT)
   - [Precision](/0281_Hardware_Precision)
     - [FP16 与 BF16](/0351_Hardware_Precision_FP16BF16)
@@ -297,6 +300,9 @@
     - [字符编码](/0349_Hardware_Data_Charset)
     - [字节序](/0348_Hardware_Data_Endian)
     - [整数与补码](/0347_Hardware_Data_Integer)
+  - [硬件信息](/0400_Hardware_Info)
+    - [CPU-Z 与 HWiNFO](/0402_Hardware_Info_CPUZ)
+    - [lscpu 与 lspci](/0401_Hardware_Info_Lscpu)
   - [PCIe 基础](/0342_Hardware_PCIe)
   - [冯诺依曼结构](/0340_Hardware_VonNeumann)
 - [文档文本](/0191_Doc)
@@ -347,4 +353,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2004151129</sub></kbd>
+<kbd><sub>@2011061129</sub></kbd>

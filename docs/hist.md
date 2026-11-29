@@ -4,6 +4,12 @@
 
 #### **Created**
 
+- 2026-11-29 20:10&nbsp;&nbsp; [CPU-Z 与 HWiNFO](/0402_Hardware_Info_CPUZ)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Info :bookmark:CPUZ
+- 2026-11-29 20:10&nbsp;&nbsp; [lscpu 与 lspci](/0401_Hardware_Info_Lscpu)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Info :bookmark:Lscpu
+- 2026-11-29 20:10&nbsp;&nbsp; [硬件信息](/0400_Hardware_Info)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Info
+- 2026-11-29 20:10&nbsp;&nbsp; [turbostat](/0399_Hardware_PMUs_Turbostat)&nbsp;&nbsp; :bookmark:Hardware :bookmark:PMUs :bookmark:Turbostat
+- 2026-11-29 20:10&nbsp;&nbsp; [RAPL 功耗](/0398_Hardware_PMUs_RAPL)&nbsp;&nbsp; :bookmark:Hardware :bookmark:PMUs :bookmark:RAPL
+- 2026-11-29 20:10&nbsp;&nbsp; [XPU Manager](/0397_Hardware_GPU_iGPU_Tools_XPUManager)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Tools :bookmark:XPUManager
 - 2026-11-29 20:03&nbsp;&nbsp; [Vulkan Compute](/0396_Hardware_GPU_Vulkan)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Vulkan
 - 2026-11-29 20:03&nbsp;&nbsp; [Level Zero](/0395_Hardware_GPU_iGPU_LevelZero)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:LevelZero
 - 2026-11-29 20:03&nbsp;&nbsp; [Xe 核与 XMX](/0394_Hardware_GPU_iGPU_Xe)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Xe
@@ -348,6 +354,15 @@
 
 #### **Updated**
 
+- 2026-11-29 20:10&nbsp;&nbsp; [PTAT](/0328_Hardware_PTAT)&nbsp;&nbsp; :bookmark:Hardware :bookmark:PTAT
+- 2026-11-29 20:10&nbsp;&nbsp; [Intel iGPU Tools](/0153_Hardware_GPU_iGPU_Tools)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Tools
+- 2026-11-29 20:10&nbsp;&nbsp; [PMUs](/0243_Hardware_PMUs)&nbsp;&nbsp; :bookmark:Hardware :bookmark:PMUs
+- 2026-11-29 20:10&nbsp;&nbsp; [CPU-Z 与 HWiNFO](/0402_Hardware_Info_CPUZ)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Info :bookmark:CPUZ
+- 2026-11-29 20:10&nbsp;&nbsp; [lscpu 与 lspci](/0401_Hardware_Info_Lscpu)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Info :bookmark:Lscpu
+- 2026-11-29 20:10&nbsp;&nbsp; [硬件信息](/0400_Hardware_Info)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Info
+- 2026-11-29 20:10&nbsp;&nbsp; [turbostat](/0399_Hardware_PMUs_Turbostat)&nbsp;&nbsp; :bookmark:Hardware :bookmark:PMUs :bookmark:Turbostat
+- 2026-11-29 20:10&nbsp;&nbsp; [RAPL 功耗](/0398_Hardware_PMUs_RAPL)&nbsp;&nbsp; :bookmark:Hardware :bookmark:PMUs :bookmark:RAPL
+- 2026-11-29 20:10&nbsp;&nbsp; [XPU Manager](/0397_Hardware_GPU_iGPU_Tools_XPUManager)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Tools :bookmark:XPUManager
 - 2026-11-29 20:03&nbsp;&nbsp; [硬件](/0001_Hardware)&nbsp;&nbsp; :bookmark:Hardware
 - 2026-11-29 20:03&nbsp;&nbsp; [硬件 RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
 - 2026-11-29 20:03&nbsp;&nbsp; [Intel GPU 常见问题](/0154_Hardware_GPU_iGPU_Issues)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Issues
@@ -472,7 +487,6 @@
 - 2026-11-10 13:42&nbsp;&nbsp; [git stash](/0331_Tools_Git_stash)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:stash
 - 2026-11-10 10:19&nbsp;&nbsp; [uv](/0315_Programing_Python_Tools_uv)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:uv
 - 2026-10-13 14:18&nbsp;&nbsp; [GitHub / Git CLI 多账号切换](/0329_Tools_Github_多账号切换)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:多账号切换
-- 2026-08-31 16:13&nbsp;&nbsp; [PTAT](/0328_Hardware_PTAT)&nbsp;&nbsp; :bookmark:Hardware :bookmark:PTAT
 - 2026-08-14 15:10&nbsp;&nbsp; [Windows  RDP](/0327_Windows_RDP)&nbsp;&nbsp; :bookmark:Windows :bookmark:RDP
 - 2026-07-29 13:28&nbsp;&nbsp; [RDP 远程不能复制粘体文件文本](/0326_Windows_Issues_rdp远程不能复制粘体文件文本)&nbsp;&nbsp; :bookmark:Windows :bookmark:Issues :bookmark:rdp远程不能复制粘体文件文本
 - 2026-05-19 13:52&nbsp;&nbsp; [Windows Tips](/0325_Windows_Tips)&nbsp;&nbsp; :bookmark:Windows :bookmark:Tips
@@ -496,7 +510,6 @@
 - 2025-06-06 11:12&nbsp;&nbsp; [python执行缓慢](/0314_Windows_Issues_python执行缓慢)&nbsp;&nbsp; :bookmark:Windows :bookmark:Issues :bookmark:python执行缓慢
 - 2025-06-06 10:31&nbsp;&nbsp; [Conda](/0073_Tools_Conda)&nbsp;&nbsp; :bookmark:Tools :bookmark:Conda
 - 2025-06-04 16:37&nbsp;&nbsp; [pip](/0095_Programing_Python_pip)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:pip
-- 2025-05-30 15:43&nbsp;&nbsp; [Intel iGPU Tools](/0153_Hardware_GPU_iGPU_Tools)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Tools
 - 2025-05-29 10:33&nbsp;&nbsp; [Resizable BAR](/0313_Hardware_GPU_iGPU_ResizableBAR)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:ResizableBAR
 - 2025-05-22 13:49&nbsp;&nbsp; [time](/0096_Programing_Python_time)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:time
 - 2025-05-21 16:09&nbsp;&nbsp; [Windows Batch 批处理](/0230_Windows_batch)&nbsp;&nbsp; :bookmark:Windows :bookmark:batch
@@ -540,7 +553,6 @@
 - 2024-04-23 10:14&nbsp;&nbsp; [yapf 代码格式化工具](/0093_Programing_Python_Tools_yapf)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:yapf
 - 2024-04-23 10:13&nbsp;&nbsp; [pylint 代码分析工具](/0092_Programing_Python_Tools_pylint)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:pylint
 - 2024-04-23 10:13&nbsp;&nbsp; [bandit 代码安全分析](/0091_Programing_Python_Tools_bandit)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:bandit
-- 2024-04-14 12:08&nbsp;&nbsp; [PMUs](/0243_Hardware_PMUs)&nbsp;&nbsp; :bookmark:Hardware :bookmark:PMUs
 - 2024-04-11 08:25&nbsp;&nbsp; [NUMA 架构](/0158_Hardware_NUMA)&nbsp;&nbsp; :bookmark:Hardware :bookmark:NUMA
 - 2024-04-07 11:08&nbsp;&nbsp; [intel-telemetry-tool](/0171_Hardware_GPU_iGPU_Tools_telemetry)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Tools :bookmark:telemetry
 - 2024-04-06 16:39&nbsp;&nbsp; [Intel CPU](/0003_Hardware_CPU_Intel)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Intel

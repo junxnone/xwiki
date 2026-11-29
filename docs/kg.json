@@ -802,6 +802,15 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Hardware Info",
+      "group": 2,
+      "title": "硬件信息",
+      "url": "https://junxnone.github.io/xwiki/#/0400_Hardware_Info",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Hardware CPU Intel",
       "group": 3,
       "title": "Intel CPU",
@@ -2440,6 +2449,42 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Hardware PMUs RAPL",
+      "group": 3,
+      "title": "RAPL 功耗",
+      "url": "https://junxnone.github.io/xwiki/#/0398_Hardware_PMUs_RAPL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware PMUs Turbostat",
+      "group": 3,
+      "title": "turbostat",
+      "url": "https://junxnone.github.io/xwiki/#/0399_Hardware_PMUs_Turbostat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Info Lscpu",
+      "group": 3,
+      "title": "lscpu 与 lspci",
+      "url": "https://junxnone.github.io/xwiki/#/0401_Hardware_Info_Lscpu",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Info CPUZ",
+      "group": 3,
+      "title": "CPU-Z 与 HWiNFO",
+      "url": "https://junxnone.github.io/xwiki/#/0402_Hardware_Info_CPUZ",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -3077,6 +3122,15 @@
       "visible": true,
       "expand": true,
       "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU iGPU Tools XPUManager",
+      "group": 5,
+      "title": "XPU Manager",
+      "url": "https://junxnone.github.io/xwiki/#/0397_Hardware_GPU_iGPU_Tools_XPUManager",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
     }
   ],
   "links": [
@@ -3244,6 +3298,13 @@
     {
       "source": "xwiki Hardware",
       "target": "xwiki Hardware Data",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware",
+      "target": "xwiki Hardware Info",
       "value": 2,
       "visible": true,
       "expand": true
@@ -4712,6 +4773,20 @@
       "expand": true
     },
     {
+      "source": "xwiki Hardware PMUs",
+      "target": "xwiki Hardware PMUs RAPL",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware PMUs",
+      "target": "xwiki Hardware PMUs Turbostat",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Programing database",
       "target": "xwiki Programing database InfluxDB",
       "value": 3,
@@ -5036,6 +5111,20 @@
     {
       "source": "xwiki Hardware Data",
       "target": "xwiki Hardware Data Charset",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Info",
+      "target": "xwiki Hardware Info Lscpu",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Info",
+      "target": "xwiki Hardware Info CPUZ",
       "value": 3,
       "visible": true,
       "expand": true
@@ -5526,6 +5615,13 @@
     {
       "source": "xwiki Hardware GPU iGPU Tools",
       "target": "xwiki Hardware GPU iGPU Tools telemetry",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware GPU iGPU Tools",
+      "target": "xwiki Hardware GPU iGPU Tools XPUManager",
       "value": 5,
       "visible": true,
       "expand": true
