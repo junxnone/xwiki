@@ -3,7 +3,7 @@
 | Title     | Hardware RoadMap                                     |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-28T14:28:34Z`                               |
-| Updated @ | `2026-11-29T11:47:06Z`                               |
+| Updated @ | `2026-11-29T11:54:58Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/339) |
 
@@ -103,19 +103,19 @@
   - 基础
       - [x] [SIMD 概览](/0007_Hardware_SIMD)
       - [x] [SIMD 原理](/0008_Hardware_SIMD_原理)
-      - [ ] SSE
+      - [x] [SSE](/0380_Hardware_SIMD_SSE)
   - AVX
       - [x] [AVX](/0009_Hardware_SIMD_AVX)
       - [x] [AVX 编译](/0150_Hardware_SIMD_AVX_CodeCompile)
-      - [ ] AVX2 与 FMA
-      - [ ] AVX-512
-      - [ ] AVX10
-      - [ ] AMX
-      - [ ] VNNI
+      - [x] [AVX2 与 FMA](/0381_Hardware_SIMD_AVX_AVX2FMA)
+      - [x] [AVX-512](/0382_Hardware_SIMD_AVX_AVX512)
+      - [x] [AVX10](/0383_Hardware_SIMD_AVX_AVX10)
+      - [x] [AMX](/0384_Hardware_SIMD_AMX)
+      - [x] [VNNI](/0385_Hardware_SIMD_VNNI)
   - 编程
-      - [ ] intrinsics
-      - [ ] 自动向量化
-      - [ ] CPU 特性检测 cpuid
+      - [x] [intrinsics](/0386_Hardware_SIMD_Intrinsics)
+      - [x] [自动向量化](/0387_Hardware_SIMD_AutoVec)
+      - [x] [CPU 特性检测 cpuid](/0388_Hardware_SIMD_CPUID)
       - [x] [OpenMP
         SIMD](https://junxnone.github.io/opt/#/0025_PARA_OpenMP_SIMD)
 
