@@ -4,6 +4,11 @@
 
 #### **Created**
 
+- 2026-11-29 20:16&nbsp;&nbsp; [STREAM 带宽测试](/0407_Hardware_Perf_STREAM)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Perf :bookmark:STREAM
+- 2026-11-29 20:16&nbsp;&nbsp; [Roofline 模型](/0406_Hardware_Perf_Roofline)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Perf :bookmark:Roofline
+- 2026-11-29 20:16&nbsp;&nbsp; [性能分析与基准](/0405_Hardware_Perf)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Perf
+- 2026-11-29 20:16&nbsp;&nbsp; [oneDNN](/0404_Programing_Library_oneDNN)&nbsp;&nbsp; :bookmark:Programing :bookmark:Library :bookmark:oneDNN
+- 2026-11-29 20:16&nbsp;&nbsp; [oneMKL](/0403_X_BLAS_oneMKL)&nbsp;&nbsp; :bookmark:X :bookmark:BLAS :bookmark:oneMKL
 - 2026-11-29 20:10&nbsp;&nbsp; [CPU-Z 与 HWiNFO](/0402_Hardware_Info_CPUZ)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Info :bookmark:CPUZ
 - 2026-11-29 20:10&nbsp;&nbsp; [lscpu 与 lspci](/0401_Hardware_Info_Lscpu)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Info :bookmark:Lscpu
 - 2026-11-29 20:10&nbsp;&nbsp; [硬件信息](/0400_Hardware_Info)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Info
@@ -354,8 +359,16 @@
 
 #### **Updated**
 
-- 2026-11-29 20:10&nbsp;&nbsp; [硬件](/0001_Hardware)&nbsp;&nbsp; :bookmark:Hardware
-- 2026-11-29 20:10&nbsp;&nbsp; [硬件 RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
+- 2026-11-29 20:16&nbsp;&nbsp; [硬件](/0001_Hardware)&nbsp;&nbsp; :bookmark:Hardware
+- 2026-11-29 20:16&nbsp;&nbsp; [硬件 RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
+- 2026-11-29 20:16&nbsp;&nbsp; [iso3dfd](/0209_X_iso3dfd)&nbsp;&nbsp; :bookmark:X :bookmark:iso3dfd
+- 2026-11-29 20:16&nbsp;&nbsp; [BLAS](/0179_X_BLAS)&nbsp;&nbsp; :bookmark:X :bookmark:BLAS
+- 2026-11-29 20:16&nbsp;&nbsp; [LAPACK](/0180_X_LAPACK)&nbsp;&nbsp; :bookmark:X :bookmark:LAPACK
+- 2026-11-29 20:16&nbsp;&nbsp; [STREAM 带宽测试](/0407_Hardware_Perf_STREAM)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Perf :bookmark:STREAM
+- 2026-11-29 20:16&nbsp;&nbsp; [Roofline 模型](/0406_Hardware_Perf_Roofline)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Perf :bookmark:Roofline
+- 2026-11-29 20:16&nbsp;&nbsp; [性能分析与基准](/0405_Hardware_Perf)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Perf
+- 2026-11-29 20:16&nbsp;&nbsp; [oneDNN](/0404_Programing_Library_oneDNN)&nbsp;&nbsp; :bookmark:Programing :bookmark:Library :bookmark:oneDNN
+- 2026-11-29 20:16&nbsp;&nbsp; [oneMKL](/0403_X_BLAS_oneMKL)&nbsp;&nbsp; :bookmark:X :bookmark:BLAS :bookmark:oneMKL
 - 2026-11-29 20:10&nbsp;&nbsp; [PTAT](/0328_Hardware_PTAT)&nbsp;&nbsp; :bookmark:Hardware :bookmark:PTAT
 - 2026-11-29 20:10&nbsp;&nbsp; [Intel iGPU Tools](/0153_Hardware_GPU_iGPU_Tools)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Tools
 - 2026-11-29 20:10&nbsp;&nbsp; [PMUs](/0243_Hardware_PMUs)&nbsp;&nbsp; :bookmark:Hardware :bookmark:PMUs
@@ -515,7 +528,6 @@
 - 2025-05-21 16:09&nbsp;&nbsp; [Windows Batch 批处理](/0230_Windows_batch)&nbsp;&nbsp; :bookmark:Windows :bookmark:batch
 - 2025-05-21 16:06&nbsp;&nbsp; [batch for 循环](/0229_Windows_batch_for)&nbsp;&nbsp; :bookmark:Windows :bookmark:batch :bookmark:for
 - 2025-01-10 15:43&nbsp;&nbsp; [CPU](/0002_Hardware_CPU)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU
-- 2024-12-31 09:51&nbsp;&nbsp; [iso3dfd](/0209_X_iso3dfd)&nbsp;&nbsp; :bookmark:X :bookmark:iso3dfd
 - 2024-11-19 14:23&nbsp;&nbsp; [PySnooper](/0304_Programing_Python_Tools_PySnooper)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:PySnooper
 - 2024-10-23 17:02&nbsp;&nbsp; [YAML](/0140_Doc_YAML)&nbsp;&nbsp; :bookmark:Doc :bookmark:YAML
 - 2024-10-17 16:20&nbsp;&nbsp; [os package](/0311_Programing_Python_os)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:os
@@ -658,8 +670,6 @@
 - 2021-09-22 18:05&nbsp;&nbsp; [列表](/0137_Doc_Markdown_List)&nbsp;&nbsp; :bookmark:Doc :bookmark:Markdown :bookmark:List
 - 2021-09-22 18:02&nbsp;&nbsp; [Text Format](/0136_Doc_Markdown_Text)&nbsp;&nbsp; :bookmark:Doc :bookmark:Markdown :bookmark:Text
 - 2021-08-05 14:17&nbsp;&nbsp; [Vector](/0080_Programing_CPP_Vector)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:Vector
-- 2021-08-03 13:26&nbsp;&nbsp; [LAPACK](/0180_X_LAPACK)&nbsp;&nbsp; :bookmark:X :bookmark:LAPACK
-- 2021-08-03 10:53&nbsp;&nbsp; [BLAS](/0179_X_BLAS)&nbsp;&nbsp; :bookmark:X :bookmark:BLAS
 - 2021-07-29 13:33&nbsp;&nbsp; [ICX Intel Compiler](/0013_Programing_Compiler_ICX)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:ICX
 - 2021-07-21 13:45&nbsp;&nbsp; [GCC](/0159_Programing_Compiler_GCC)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:GCC
 - 2021-02-13 11:29&nbsp;&nbsp; [部署到 Gitee](/0172_Tools_Github_Pages_BaiduMap_Issues)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:BaiduMap :bookmark:Issues
