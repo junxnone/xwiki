@@ -1,25 +1,85 @@
 -----
 
-| Title         | Hardware                                           |
-| ------------- | -------------------------------------------------- |
-| Created @     | `2021-11-10T15:27:17Z`                             |
-| Last Modify @ | `2022-12-22T03:19:44Z`                             |
-| Labels        | \`\`                                               |
-| Edit @        | [here](https://github.com/junxnone/xwiki/issues/1) |
+| Title     | Hardware                                           |
+| --------- | -------------------------------------------------- |
+| Created @ | `2021-11-10T15:27:17Z`                             |
+| Updated @ | `2026-11-29T11:15:37Z`                             |
+| Labels    | \`\`                                               |
+| Edit @    | [here](https://github.com/junxnone/xwiki/issues/1) |
 
 -----
 
 # 硬件
 
+本系列整理与软件性能、AI 推理相关的计算机硬件知识：**CPU 怎么执行指令、数据怎么在内存和缓存里流动、SIMD 和 GPU
+怎么并行加速、如何用工具观测这些行为**。学习顺序和完成进度见《[硬件
+RoadMap](/0339_Hardware_RoadMap)》。
+
 ## 计算机系统组成
 
-  - CPU
-  - Memory
-      - Cache
-  - GPU
-      - iGPU
-      - NVIDA GPU
-      - AMD GPU
-      - ...
-  - NUMA
-  - SIMD
+``` mermaid
+flowchart TB
+    subgraph SoC["CPU 封装 / SoC"]
+        CORE[CPU 核心<br/>流水线 · SIMD]
+        CACHE[Cache L1/L2/L3]
+        IGPU[iGPU]
+        MC[内存控制器]
+        PCIE[PCIe 控制器]
+    end
+    CORE --- CACHE
+    CACHE --- MC
+    MC <--> DRAM[(内存 DRAM)]
+    PCIE <--> GPU[独立 GPU]
+    PCIE <--> SSD[NVMe SSD]
+    SoC <-->|DMI| PCH[PCH 芯片组]
+    PCH <--> IO[SATA / USB / 网卡]
+    FW[固件 BIOS / UEFI] -.->|初始化| SoC
+```
+
+图中：
+
+  - **CPU 封装 / SoC**：现代处理器把计算核心、缓存、内存控制器、PCIe 控制器甚至集成显卡（iGPU）都集成在同一颗芯片里。
+  - **内存路径**：核心 → 缓存 → 内存控制器 → DRAM，是影响性能最关键的数据通路。
+  - **PCIe**：显卡、NVMe SSD 等高速设备直接连接 CPU 的 PCIe 控制器。
+  - **PCH**：通过 DMI 连接 CPU，提供 SATA、USB、网卡等低速外设接口。
+  - **固件**（虚线）：上电后首先运行，负责初始化整个平台，再把控制权交给操作系统。
+
+## 知识地图
+
+| 主题     | 内容                        | 入口                                                                                                                                                                                                                          |
+| ------ | ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 入门     | 计算机基本模型、主板与总线、PCIe、固件     | [冯诺依曼结构](/0340_Hardware_VonNeumann)、[板卡层级](/0323_Hardware_Board)、[主板 芯片组与总线](/0341_Hardware_Board_Chipset)、[PCIe 基础](/0342_Hardware_PCIe)、[BIOS](/0316_X_BIOS)、[UEFI](/0343_X_BIOS_UEFI)、[BIOS 常用设置](/0344_X_BIOS_Settings) |
+| 数据表示   | 数值精度、浮点格式                 | [数值精度](/0281_Hardware_Precision)、[Base64](/0208_X_Base64)                                                                                                                                                                   |
+| CPU    | 体系结构、微架构、多核、Intel CPU     | [CPU 概览](/0002_Hardware_CPU)、[CPU 历史](/0289_Hardware_CPU_History)、[分支预测](/0219_Hardware_CPU_BP)、[超线程](/0295_Hardware_CPU_HT)、[Hybrid 架构](/0302_Hardware_CPU_Hybrid)、[Intel CPU](/0003_Hardware_CPU_Intel)                   |
+| 内存与存储  | 缓存、内存、NUMA、存储             | [Cache](/0016_Hardware_CPU_Cache)、[Memory](/0004_Hardware_Memory)、[NUMA](/0158_Hardware_NUMA)、[存储](/0312_Hardware_Storage)                                                                                                  |
+| SIMD   | 向量化指令                     | [SIMD 概览](/0007_Hardware_SIMD)、[SIMD 原理](/0008_Hardware_SIMD_原理)、[AVX](/0009_Hardware_SIMD_AVX)                                                                                                                             |
+| GPU    | GPU 架构、NVIDIA 与 Intel GPU | [GPU 概览](/0218_Hardware_GPU)、[NVIDIA GPU](/0006_Hardware_GPU_NVIDIA)、[Intel GPU 概览](/0005_Hardware_GPU_iGPU)                                                                                                                |
+| 监测与工具  | 性能计数器、功耗、GPU 工具           | [PMU](/0243_Hardware_PMUs)、[PTAT](/0328_Hardware_PTAT)、[GPU 工具概览](/0153_Hardware_GPU_iGPU_Tools)                                                                                                                            |
+| 计算库与负载 | 数学库与基准负载                  | [BLAS](/0179_X_BLAS)、[LAPACK](/0180_X_LAPACK)、[iso3dfd](/0209_X_iso3dfd)                                                                                                                                                    |
+
+表中三列：「主题」对应路线图的章节，「内容」说明该主题关心的问题，「入口」列出已有的文章，可以从这里按顺序阅读。
+
+## 从软件视角看硬件
+
+写出高性能程序，关键是看清**瓶颈在哪里**。常见的瓶颈和对应的知识：
+
+| 瓶颈      | 表现            | 相关知识            |
+| ------- | ------------- | --------------- |
+| 计算受限    | 核心满载、IPC 高    | 流水线、SIMD、多核并行   |
+| 访存受限    | 核心在等数据、缓存未命中多 | Cache、内存带宽、NUMA |
+| 分支受限    | 分支预测失败多       | 分支预测            |
+| I/O 受限  | CPU 空闲但等磁盘/网络 | 存储、PCIe、DMA     |
+| 功耗/温度受限 | 频率下降          | 功耗、睿频、散热        |
+
+表中三列：「瓶颈」是类型，「表现」是现象，「相关知识」指向本系列相应主题。定位瓶颈需要借助 [PMU](/0243_Hardware_PMUs)
+等性能计数器和
+[VTune](https://junxnone.github.io/opt/#/0006_Tools_Vtune)、[TMA](https://junxnone.github.io/opt/#/0047_OPT_TMA)
+等工具。
+
+## Reference
+
+  - Hennessy & Patterson, *Computer Architecture: A Quantitative
+    Approach*
+  - Patterson & Hennessy, *Computer Organization and Design*
+  - [What Every Programmer Should Know About
+    Memory](https://www.akkadia.org/drepper/cpumemory.pdf)
