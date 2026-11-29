@@ -1,11 +1,11 @@
 -----
 
-| Title         | Hardware SIMD AVX                                  |
-| ------------- | -------------------------------------------------- |
-| Created @     | `2021-08-02T02:31:09Z`                             |
-| Last Modify @ | `2022-12-22T03:23:22Z`                             |
-| Labels        | \`\`                                               |
-| Edit @        | [here](https://github.com/junxnone/xwiki/issues/9) |
+| Title     | Hardware SIMD AVX                                  |
+| --------- | -------------------------------------------------- |
+| Created @ | `2021-08-02T02:31:09Z`                             |
+| Updated @ | `2026-11-29T11:54:49Z`                             |
+| Labels    | \`\`                                               |
+| Edit @    | [here](https://github.com/junxnone/xwiki/issues/9) |
 
 -----
 
@@ -169,3 +169,12 @@
 <img height=500 src="https://user-images.githubusercontent.com/2216970/162350293-92addcc3-496f-4cd1-b35c-69df4469084a.png">
 
 ## UseCase
+
+## 相关文章
+
+  - [AVX2 与 FMA](/0381_Hardware_SIMD_AVX_AVX2FMA)：256 位向量、FMA、gather
+  - [AVX-512](/0382_Hardware_SIMD_AVX_AVX512)：512 位向量、掩码、子集、频率
+  - [AVX10](/0383_Hardware_SIMD_AVX_AVX10)：统一的版本化指令集
+  - [intrinsics](/0386_Hardware_SIMD_Intrinsics)：使用指南、尾部处理、运行时分发
+  - [自动向量化](/0387_Hardware_SIMD_AutoVec)：让编译器完成向量化
+  - [AVX 编译](/0150_Hardware_SIMD_AVX_CodeCompile)：编译选项
