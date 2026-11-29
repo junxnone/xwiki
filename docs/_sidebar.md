@@ -250,10 +250,12 @@
     - [RAID](/0379_Hardware_Storage_RAID)
   - [GPU](/0218_Hardware_GPU)
     - [NVIDIA GPU](/0006_Hardware_GPU_NVIDIA)
+      - [CUDA 编程模型](/0392_Hardware_GPU_NVIDIA_CUDA)
+      - [nvidia-smi](/0393_Hardware_GPU_NVIDIA_SMI)
     - [Intel GPUs - iGPU/dGPU](/0005_Hardware_GPU_iGPU)
       - [Intel GPUs Arch](/0225_Hardware_GPU_iGPU_Arch)
       - [iGPU Drivers](/0244_Hardware_GPU_iGPU_Drivers)
-      - [Issues](/0154_Hardware_GPU_iGPU_Issues)
+      - [Intel GPU 常见问题](/0154_Hardware_GPU_iGPU_Issues)
       - [Resizable BAR](/0313_Hardware_GPU_iGPU_ResizableBAR)
       - [Intel iGPU Tools](/0153_Hardware_GPU_iGPU_Tools)
         - [intel-gpu-tools](/0169_Hardware_GPU_iGPU_Tools_intelgputools)
@@ -261,7 +263,13 @@
       - [Data Center GPUs](/0223_Hardware_GPU_iGPU_dGPU)
       - [Intel iGPU](/0317_Hardware_GPU_iGPU_iGPU)
       - [Intel GPUs Table](/0224_Hardware_GPU_iGPU_table)
+      - [Level Zero](/0395_Hardware_GPU_iGPU_LevelZero)
+      - [Xe 核与 XMX](/0394_Hardware_GPU_iGPU_Xe)
     - [GPU Metrics](/0280_Hardware_GPU_Metrics)
+    - [显存与带宽](/0391_Hardware_GPU_Memory)
+    - [SIMT 执行模型](/0390_Hardware_GPU_SIMT)
+    - [GPU 与 CPU 的区别](/0389_Hardware_GPU_VsCPU)
+    - [Vulkan Compute](/0396_Hardware_GPU_Vulkan)
   - [SIMD](/0007_Hardware_SIMD)
     - [SIMD 原理](/0008_Hardware_SIMD_原理)
     - [AVX](/0009_Hardware_SIMD_AVX)
@@ -339,4 +347,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1955351129</sub></kbd>
+<kbd><sub>@2004151129</sub></kbd>

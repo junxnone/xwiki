@@ -4,6 +4,14 @@
 
 #### **Created**
 
+- 2026-11-29 20:03&nbsp;&nbsp; [Vulkan Compute](/0396_Hardware_GPU_Vulkan)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Vulkan
+- 2026-11-29 20:03&nbsp;&nbsp; [Level Zero](/0395_Hardware_GPU_iGPU_LevelZero)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:LevelZero
+- 2026-11-29 20:03&nbsp;&nbsp; [Xe 核与 XMX](/0394_Hardware_GPU_iGPU_Xe)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Xe
+- 2026-11-29 20:03&nbsp;&nbsp; [nvidia-smi](/0393_Hardware_GPU_NVIDIA_SMI)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:NVIDIA :bookmark:SMI
+- 2026-11-29 20:03&nbsp;&nbsp; [CUDA 编程模型](/0392_Hardware_GPU_NVIDIA_CUDA)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:NVIDIA :bookmark:CUDA
+- 2026-11-29 20:03&nbsp;&nbsp; [显存与带宽](/0391_Hardware_GPU_Memory)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Memory
+- 2026-11-29 20:03&nbsp;&nbsp; [SIMT 执行模型](/0390_Hardware_GPU_SIMT)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:SIMT
+- 2026-11-29 20:03&nbsp;&nbsp; [GPU 与 CPU 的区别](/0389_Hardware_GPU_VsCPU)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:VsCPU
 - 2026-11-29 19:54&nbsp;&nbsp; [CPU 特性检测 cpuid](/0388_Hardware_SIMD_CPUID)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:CPUID
 - 2026-11-29 19:54&nbsp;&nbsp; [自动向量化](/0387_Hardware_SIMD_AutoVec)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:AutoVec
 - 2026-11-29 19:54&nbsp;&nbsp; [intrinsics](/0386_Hardware_SIMD_Intrinsics)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:Intrinsics
@@ -199,7 +207,7 @@
 - 2021-12-22 15:48&nbsp;&nbsp; [Tools](/0011_Programing_Library_Tools)&nbsp;&nbsp; :bookmark:Programing :bookmark:Library :bookmark:Tools
 - 2021-12-22 14:00&nbsp;&nbsp; [库 动态库 静态库](/0010_Programing_Library)&nbsp;&nbsp; :bookmark:Programing :bookmark:Library
 - 2021-12-13 19:35&nbsp;&nbsp; [Intel iGPU Tools](/0153_Hardware_GPU_iGPU_Tools)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Tools
-- 2021-12-13 19:35&nbsp;&nbsp; [Issues](/0154_Hardware_GPU_iGPU_Issues)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Issues
+- 2021-12-13 19:35&nbsp;&nbsp; [Intel GPU 常见问题](/0154_Hardware_GPU_iGPU_Issues)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Issues
 - 2021-11-27 13:02&nbsp;&nbsp; [Python](/0078_Programing_Python)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python
 - 2021-11-19 11:43&nbsp;&nbsp; [VisualStudio](/0144_Tools_VisualStudio)&nbsp;&nbsp; :bookmark:Tools :bookmark:VisualStudio
 - 2021-11-18 11:16&nbsp;&nbsp; [NVIDIA GPU](/0006_Hardware_GPU_NVIDIA)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:NVIDIA
@@ -340,8 +348,20 @@
 
 #### **Updated**
 
-- 2026-11-29 19:55&nbsp;&nbsp; [硬件](/0001_Hardware)&nbsp;&nbsp; :bookmark:Hardware
-- 2026-11-29 19:54&nbsp;&nbsp; [硬件 RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
+- 2026-11-29 20:03&nbsp;&nbsp; [硬件](/0001_Hardware)&nbsp;&nbsp; :bookmark:Hardware
+- 2026-11-29 20:03&nbsp;&nbsp; [硬件 RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
+- 2026-11-29 20:03&nbsp;&nbsp; [Intel GPU 常见问题](/0154_Hardware_GPU_iGPU_Issues)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Issues
+- 2026-11-29 20:03&nbsp;&nbsp; [GPU Metrics](/0280_Hardware_GPU_Metrics)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Metrics
+- 2026-11-29 20:03&nbsp;&nbsp; [NVIDIA GPU](/0006_Hardware_GPU_NVIDIA)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:NVIDIA
+- 2026-11-29 20:03&nbsp;&nbsp; [GPU](/0218_Hardware_GPU)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU
+- 2026-11-29 20:03&nbsp;&nbsp; [Vulkan Compute](/0396_Hardware_GPU_Vulkan)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Vulkan
+- 2026-11-29 20:03&nbsp;&nbsp; [Level Zero](/0395_Hardware_GPU_iGPU_LevelZero)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:LevelZero
+- 2026-11-29 20:03&nbsp;&nbsp; [Xe 核与 XMX](/0394_Hardware_GPU_iGPU_Xe)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Xe
+- 2026-11-29 20:03&nbsp;&nbsp; [nvidia-smi](/0393_Hardware_GPU_NVIDIA_SMI)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:NVIDIA :bookmark:SMI
+- 2026-11-29 20:03&nbsp;&nbsp; [CUDA 编程模型](/0392_Hardware_GPU_NVIDIA_CUDA)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:NVIDIA :bookmark:CUDA
+- 2026-11-29 20:03&nbsp;&nbsp; [显存与带宽](/0391_Hardware_GPU_Memory)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Memory
+- 2026-11-29 20:03&nbsp;&nbsp; [SIMT 执行模型](/0390_Hardware_GPU_SIMT)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:SIMT
+- 2026-11-29 20:03&nbsp;&nbsp; [GPU 与 CPU 的区别](/0389_Hardware_GPU_VsCPU)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:VsCPU
 - 2026-11-29 19:54&nbsp;&nbsp; [AVX 编译](/0150_Hardware_SIMD_AVX_CodeCompile)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:AVX :bookmark:CodeCompile
 - 2026-11-29 19:54&nbsp;&nbsp; [AVX](/0009_Hardware_SIMD_AVX)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:AVX
 - 2026-11-29 19:54&nbsp;&nbsp; [SIMD](/0007_Hardware_SIMD)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD
@@ -544,9 +564,6 @@
 - 2023-07-29 23:25&nbsp;&nbsp; [CPP Tools](/0287_Programing_CPP_Tools)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:Tools
 - 2023-07-25 23:16&nbsp;&nbsp; [FlameGraph](/0285_Doc_FlameGraph)&nbsp;&nbsp; :bookmark:Doc :bookmark:FlameGraph
 - 2023-07-18 16:24&nbsp;&nbsp; [Win11 关闭右键菜单折叠](/0282_Windows_W11collapse)&nbsp;&nbsp; :bookmark:Windows :bookmark:W11collapse
-- 2023-07-14 11:32&nbsp;&nbsp; [GPU Metrics](/0280_Hardware_GPU_Metrics)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Metrics
-- 2023-07-14 09:59&nbsp;&nbsp; [GPU](/0218_Hardware_GPU)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU
-- 2023-07-14 09:42&nbsp;&nbsp; [NVIDIA GPU](/0006_Hardware_GPU_NVIDIA)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:NVIDIA
 - 2023-07-12 15:32&nbsp;&nbsp; [Windows 查看调用的Lib](/0279_Windows_CallLib)&nbsp;&nbsp; :bookmark:Windows :bookmark:CallLib
 - 2023-07-10 22:43&nbsp;&nbsp; [Markdown](/0135_Doc_Markdown)&nbsp;&nbsp; :bookmark:Doc :bookmark:Markdown
 - 2023-07-09 22:37&nbsp;&nbsp; [变量命名法则](/0278_X_Var)&nbsp;&nbsp; :bookmark:X :bookmark:Var
@@ -620,7 +637,6 @@
 - 2021-12-30 14:57&nbsp;&nbsp; [变量](/0056_Build_Cmake_VAR)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:VAR
 - 2021-12-22 15:48&nbsp;&nbsp; [Tools](/0011_Programing_Library_Tools)&nbsp;&nbsp; :bookmark:Programing :bookmark:Library :bookmark:Tools
 - 2021-12-22 14:00&nbsp;&nbsp; [库 动态库 静态库](/0010_Programing_Library)&nbsp;&nbsp; :bookmark:Programing :bookmark:Library
-- 2021-12-13 19:35&nbsp;&nbsp; [Issues](/0154_Hardware_GPU_iGPU_Issues)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Issues
 - 2021-11-19 11:43&nbsp;&nbsp; [VisualStudio](/0144_Tools_VisualStudio)&nbsp;&nbsp; :bookmark:Tools :bookmark:VisualStudio
 - 2021-11-04 17:13&nbsp;&nbsp; [docsify](/0130_Tools_Github_Pages_docsify)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:docsify
 - 2021-10-26 10:34&nbsp;&nbsp; [cpack](/0062_Build_Cmake_cpack)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:cpack

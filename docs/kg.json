@@ -2404,6 +2404,42 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Hardware GPU VsCPU",
+      "group": 3,
+      "title": "GPU 与 CPU 的区别",
+      "url": "https://junxnone.github.io/xwiki/#/0389_Hardware_GPU_VsCPU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU SIMT",
+      "group": 3,
+      "title": "SIMT 执行模型",
+      "url": "https://junxnone.github.io/xwiki/#/0390_Hardware_GPU_SIMT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU Memory",
+      "group": 3,
+      "title": "显存与带宽",
+      "url": "https://junxnone.github.io/xwiki/#/0391_Hardware_GPU_Memory",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU Vulkan",
+      "group": 3,
+      "title": "Vulkan Compute",
+      "url": "https://junxnone.github.io/xwiki/#/0396_Hardware_GPU_Vulkan",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -2550,7 +2586,7 @@
     {
       "id": "xwiki Hardware GPU iGPU Issues",
       "group": 4,
-      "title": "Issues",
+      "title": "Intel GPU 常见问题",
       "url": "https://junxnone.github.io/xwiki/#/0154_Hardware_GPU_iGPU_Issues",
       "visible": true,
       "expand": true,
@@ -2957,6 +2993,42 @@
       "group": 4,
       "title": "AVX10",
       "url": "https://junxnone.github.io/xwiki/#/0383_Hardware_SIMD_AVX_AVX10",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU NVIDIA CUDA",
+      "group": 4,
+      "title": "CUDA 编程模型",
+      "url": "https://junxnone.github.io/xwiki/#/0392_Hardware_GPU_NVIDIA_CUDA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU NVIDIA SMI",
+      "group": 4,
+      "title": "nvidia-smi",
+      "url": "https://junxnone.github.io/xwiki/#/0393_Hardware_GPU_NVIDIA_SMI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU iGPU Xe",
+      "group": 4,
+      "title": "Xe 核与 XMX",
+      "url": "https://junxnone.github.io/xwiki/#/0394_Hardware_GPU_iGPU_Xe",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU iGPU LevelZero",
+      "group": 4,
+      "title": "Level Zero",
+      "url": "https://junxnone.github.io/xwiki/#/0395_Hardware_GPU_iGPU_LevelZero",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -4591,6 +4663,34 @@
       "expand": true
     },
     {
+      "source": "xwiki Hardware GPU",
+      "target": "xwiki Hardware GPU VsCPU",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware GPU",
+      "target": "xwiki Hardware GPU SIMT",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware GPU",
+      "target": "xwiki Hardware GPU Memory",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware GPU",
+      "target": "xwiki Hardware GPU Vulkan",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Windows batch",
       "target": "xwiki Windows batch for",
       "value": 3,
@@ -5020,6 +5120,34 @@
     {
       "source": "xwiki Hardware GPU iGPU",
       "target": "xwiki Hardware GPU iGPU iGPU",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware GPU iGPU",
+      "target": "xwiki Hardware GPU iGPU Xe",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware GPU iGPU",
+      "target": "xwiki Hardware GPU iGPU LevelZero",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware GPU NVIDIA",
+      "target": "xwiki Hardware GPU NVIDIA CUDA",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware GPU NVIDIA",
+      "target": "xwiki Hardware GPU NVIDIA SMI",
       "value": 4,
       "visible": true,
       "expand": true
