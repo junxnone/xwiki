@@ -19,7 +19,7 @@
 - 2026-11-29 19:15&nbsp;&nbsp; [PCIe 基础](/0342_Hardware_PCIe)&nbsp;&nbsp; :bookmark:Hardware :bookmark:PCIe
 - 2026-11-29 19:15&nbsp;&nbsp; [主板 芯片组与总线](/0341_Hardware_Board_Chipset)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Board :bookmark:Chipset
 - 2026-11-29 19:15&nbsp;&nbsp; [冯诺依曼结构](/0340_Hardware_VonNeumann)&nbsp;&nbsp; :bookmark:Hardware :bookmark:VonNeumann
-- 2026-11-28 22:28&nbsp;&nbsp; [硬件 RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
+- 2026-11-28 22:28&nbsp;&nbsp; [RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
 - 2026-11-28 22:28&nbsp;&nbsp; [数据处理 RoadMap](/0338_Pandas_RoadMap)&nbsp;&nbsp; :bookmark:Pandas :bookmark:RoadMap
 - 2026-11-28 22:28&nbsp;&nbsp; [开发工具 RoadMap](/0337_Programing_DevTools_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DevTools :bookmark:RoadMap
 - 2026-11-28 22:28&nbsp;&nbsp; [数据结构与算法 RoadMap](/0336_Programing_DS_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DS :bookmark:RoadMap
@@ -306,6 +306,9 @@
 
 #### **Updated**
 
+- 2026-11-29 19:24&nbsp;&nbsp; [硬件](/0001_Hardware)&nbsp;&nbsp; :bookmark:Hardware
+- 2026-11-29 19:24&nbsp;&nbsp; [RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
+- 2026-11-29 19:24&nbsp;&nbsp; [Precision](/0281_Hardware_Precision)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision
 - 2026-11-29 19:23&nbsp;&nbsp; [舍入误差与非规格化数](/0354_Hardware_Precision_Rounding)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision :bookmark:Rounding
 - 2026-11-29 19:23&nbsp;&nbsp; [INT8 与量化](/0353_Hardware_Precision_INT8)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision :bookmark:INT8
 - 2026-11-29 19:23&nbsp;&nbsp; [FP8](/0352_Hardware_Precision_FP8)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision :bookmark:FP8
@@ -318,9 +321,7 @@
 - 2026-11-29 19:23&nbsp;&nbsp; [数据表示](/0345_Hardware_Data)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Data
 - 2026-11-29 19:19&nbsp;&nbsp; [pipx](/0330_Programing_Python_Tools_pipx)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:pipx
 - 2026-11-29 19:19&nbsp;&nbsp; [uv Internals](/0320_Programing_Python_Tools_uv_Internals)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:uv :bookmark:Internals
-- 2026-11-29 19:15&nbsp;&nbsp; [硬件 RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
 - 2026-11-29 19:15&nbsp;&nbsp; [查看 BIOS 版本号](/0235_Windows_BIOSInfo)&nbsp;&nbsp; :bookmark:Windows :bookmark:BIOSInfo
-- 2026-11-29 19:15&nbsp;&nbsp; [硬件](/0001_Hardware)&nbsp;&nbsp; :bookmark:Hardware
 - 2026-11-29 19:15&nbsp;&nbsp; [BIOS 常用设置](/0344_X_BIOS_Settings)&nbsp;&nbsp; :bookmark:X :bookmark:BIOS :bookmark:Settings
 - 2026-11-29 19:15&nbsp;&nbsp; [UEFI](/0343_X_BIOS_UEFI)&nbsp;&nbsp; :bookmark:X :bookmark:BIOS :bookmark:UEFI
 - 2026-11-29 19:15&nbsp;&nbsp; [PCIe 基础](/0342_Hardware_PCIe)&nbsp;&nbsp; :bookmark:Hardware :bookmark:PCIe
@@ -470,7 +471,6 @@
 - 2023-07-29 23:25&nbsp;&nbsp; [CPP Tools](/0287_Programing_CPP_Tools)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:Tools
 - 2023-07-25 23:16&nbsp;&nbsp; [FlameGraph](/0285_Doc_FlameGraph)&nbsp;&nbsp; :bookmark:Doc :bookmark:FlameGraph
 - 2023-07-18 16:24&nbsp;&nbsp; [Win11 关闭右键菜单折叠](/0282_Windows_W11collapse)&nbsp;&nbsp; :bookmark:Windows :bookmark:W11collapse
-- 2023-07-14 16:45&nbsp;&nbsp; [Precision](/0281_Hardware_Precision)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision
 - 2023-07-14 11:32&nbsp;&nbsp; [GPU Metrics](/0280_Hardware_GPU_Metrics)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Metrics
 - 2023-07-14 09:59&nbsp;&nbsp; [GPU](/0218_Hardware_GPU)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU
 - 2023-07-14 09:42&nbsp;&nbsp; [NVIDIA GPU](/0006_Hardware_GPU_NVIDIA)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:NVIDIA
