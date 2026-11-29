@@ -2,7 +2,7 @@
 Title | Hardware Storage
 -- | --
 Created @ | `2025-01-09T06:14:46Z`
-Updated @| `2025-01-09T06:14:46Z`
+Updated @| `2026-11-29T11:46:57Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/312)
 
@@ -53,4 +53,16 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/312)
 - M.2 是一种物理接口规范，用于连接计算机内部的各种组件，主要是存储设备（如固态硬盘）和无线通信模块（如 Wi - Fi、蓝牙）等。它规定了设备的物理尺寸（如常见的 2230、2242、2260、2280 等尺寸）
 - 2280 即 22x80 mm
 
+
+
+
+## 深入阅读
+
+| 主题 | 文章 |
+| -- | -- |
+| 机械硬盘与固态硬盘的原理、性能指标、寿命 | [HDD 与 SSD](/0377_Hardware_Storage_HDDSSD) |
+| NVMe 协议、队列、PCIe 链路、常用命令 | [NVMe](/0378_Hardware_Storage_NVMe) |
+| 多块盘组合：RAID 级别、校验、重建 | [RAID](/0379_Hardware_Storage_RAID) |
+| NVMe 的物理链路 | [PCIe 基础](/0342_Hardware_PCIe) |
+| Intel VMD（NVMe 管理与 RAID） | [VMD](/0319_X_BIOS_VMD) |
 
