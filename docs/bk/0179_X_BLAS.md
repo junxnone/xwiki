@@ -1,11 +1,11 @@
 -----
 
-| Title         | X BLAS                                               |
-| ------------- | ---------------------------------------------------- |
-| Created @     | `2021-08-03T02:53:39Z`                               |
-| Last Modify @ | `2022-12-22T08:11:06Z`                               |
-| Labels        | \`\`                                                 |
-| Edit @        | [here](https://github.com/junxnone/xwiki/issues/179) |
+| Title     | X BLAS                                               |
+| --------- | ---------------------------------------------------- |
+| Created @ | `2021-08-03T02:53:39Z`                               |
+| Updated @ | `2026-11-29T12:16:33Z`                               |
+| Labels    | \`\`                                                 |
+| Edit @    | [here](https://github.com/junxnone/xwiki/issues/179) |
 
 -----
 
@@ -99,3 +99,11 @@
 | **r2k** | L3    |             |
 
 ## UseCase
+
+## 相关文章
+
+  - [oneMKL](/0403_X_BLAS_oneMKL)：Intel 的高性能 BLAS / LAPACK 实现与使用
+  - [LAPACK](/0180_X_LAPACK)：建立在 BLAS 之上的高层线性代数库
+  - [Roofline 模型](/0406_Hardware_Perf_Roofline)：为什么 Level 1/2
+    受带宽限制，Level 3 可以接近峰值算力
+  - [AVX2 与 FMA](/0381_Hardware_SIMD_AVX_AVX2FMA)：BLAS 内核用到的向量指令
