@@ -2,12 +2,12 @@
 Title | Programing Python RoadMap
 -- | --
 Created @ | `2026-11-28T14:28:20Z`
-Updated @| `2026-11-29T15:46:44Z`
+Updated @| `2026-11-29T16:05:56Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/333)
 
 ---
-# Python RoadMap
+# [Python RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0333_Programing_Python_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)
 
 ## 1 入门与环境
 
@@ -561,5 +561,6 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/333)
 - 导入系统
   - [ ] finder 与 loader
   - [ ] import hook
+
 
 
