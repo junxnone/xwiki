@@ -19,7 +19,7 @@
 - 2026-11-29 19:15&nbsp;&nbsp; [PCIe 基础](/0342_Hardware_PCIe)&nbsp;&nbsp; :bookmark:Hardware :bookmark:PCIe
 - 2026-11-29 19:15&nbsp;&nbsp; [主板 芯片组与总线](/0341_Hardware_Board_Chipset)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Board :bookmark:Chipset
 - 2026-11-29 19:15&nbsp;&nbsp; [冯诺依曼结构](/0340_Hardware_VonNeumann)&nbsp;&nbsp; :bookmark:Hardware :bookmark:VonNeumann
-- 2026-11-28 22:28&nbsp;&nbsp; [RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
+- 2026-11-28 22:28&nbsp;&nbsp; [硬件 RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
 - 2026-11-28 22:28&nbsp;&nbsp; [数据处理 RoadMap](/0338_Pandas_RoadMap)&nbsp;&nbsp; :bookmark:Pandas :bookmark:RoadMap
 - 2026-11-28 22:28&nbsp;&nbsp; [开发工具 RoadMap](/0337_Programing_DevTools_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DevTools :bookmark:RoadMap
 - 2026-11-28 22:28&nbsp;&nbsp; [数据结构与算法 RoadMap](/0336_Programing_DS_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DS :bookmark:RoadMap
@@ -306,8 +306,8 @@
 
 #### **Updated**
 
+- 2026-11-29 19:24&nbsp;&nbsp; [硬件 RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
 - 2026-11-29 19:24&nbsp;&nbsp; [硬件](/0001_Hardware)&nbsp;&nbsp; :bookmark:Hardware
-- 2026-11-29 19:24&nbsp;&nbsp; [RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
 - 2026-11-29 19:24&nbsp;&nbsp; [Precision](/0281_Hardware_Precision)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision
 - 2026-11-29 19:23&nbsp;&nbsp; [舍入误差与非规格化数](/0354_Hardware_Precision_Rounding)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision :bookmark:Rounding
 - 2026-11-29 19:23&nbsp;&nbsp; [INT8 与量化](/0353_Hardware_Precision_INT8)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision :bookmark:INT8
