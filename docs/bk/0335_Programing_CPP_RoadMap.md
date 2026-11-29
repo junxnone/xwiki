@@ -3,7 +3,7 @@
 | Title     | Programing CPP RoadMap                               |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-28T14:28:24Z`                               |
-| Updated @ | `2026-11-29T15:46:33Z`                               |
+| Updated @ | `2026-11-29T15:46:47Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/335) |
 
@@ -35,7 +35,7 @@
 
   - 类型与表达式
       - [ ] 基本类型与 sizeof
-      - [ ] 整数提升与类型转换
+      - [x] [整数提升与类型转换](/0347_Hardware_Data_Integer)
       - [ ] 运算符优先级
       - [ ] 未定义行为
   - 控制流
@@ -60,7 +60,7 @@
       - [ ] 栈与堆
       - [ ] malloc calloc realloc free
       - [ ] 内存泄漏与野指针
-      - [ ] 内存对齐
+      - [x] [内存对齐](/0429_Hardware_Data_Alignment)
   - 预处理
       - [ ] \#include 与头文件保护
       - [ ] 宏定义
@@ -212,10 +212,10 @@
       - [ ] 读写锁 shared\_mutex
       - [ ] 死锁与避免
   - 原子与内存模型
-      - [ ] std::atomic
-      - [ ] 内存序 memory\_order
-      - [ ] 无锁数据结构
-      - [ ] false sharing
+      - [x] [std::atomic](/0409_Hardware_CPU_Atomics)
+      - [x] [内存序 memory\_order](/0408_Hardware_CPU_MemoryModel)
+      - [x] [无锁数据结构](/0409_Hardware_CPU_Atomics)
+      - [x] [false sharing](/0369_Hardware_CPU_Cache_Line)
   - 异步
       - [ ] future 与 promise
       - [ ] std::async
@@ -266,16 +266,16 @@
       - [ ] PGO
       - [ ] 内联与 constexpr 计算
   - 内存与缓存
-      - [ ] 数据布局与缓存友好
+      - [x] [数据布局与缓存友好](/0369_Hardware_CPU_Cache_Line)
       - [ ] 小对象分配与内存池
       - [ ] 避免不必要的拷贝
       - [x] [Mem
         Allocator](https://junxnone.github.io/opt/#/0074_Mem_Allocator)
   - 向量化
       - [x] [AVX 编译](/0150_Hardware_SIMD_AVX_CodeCompile)
-      - [ ] 自动向量化
-      - [ ] intrinsics
-      - [ ] std::simd
+      - [x] [自动向量化](/0387_Hardware_SIMD_AutoVec)
+      - [x] [intrinsics](/0386_Hardware_SIMD_Intrinsics)
+      - [x] [std::simd](/0007_Hardware_SIMD)
   - 测量
       - [x] [计时 chrono](/0084_Programing_CPP_CountTime)
       - [ ] Google Benchmark
