@@ -266,6 +266,15 @@
     - [SIMD 原理](/0008_Hardware_SIMD_原理)
     - [AVX](/0009_Hardware_SIMD_AVX)
       - [CodeCompile](/0150_Hardware_SIMD_AVX_CodeCompile)
+      - [AVX10](/0383_Hardware_SIMD_AVX_AVX10)
+      - [AVX2 与 FMA](/0381_Hardware_SIMD_AVX_AVX2FMA)
+      - [AVX-512](/0382_Hardware_SIMD_AVX_AVX512)
+    - [AMX](/0384_Hardware_SIMD_AMX)
+    - [自动向量化](/0387_Hardware_SIMD_AutoVec)
+    - [CPU 特性检测 cpuid](/0388_Hardware_SIMD_CPUID)
+    - [intrinsics](/0386_Hardware_SIMD_Intrinsics)
+    - [SSE](/0380_Hardware_SIMD_SSE)
+    - [VNNI](/0385_Hardware_SIMD_VNNI)
   - [NUMA 架构](/0158_Hardware_NUMA)
   - [PMUs](/0243_Hardware_PMUs)
   - [PTAT](/0328_Hardware_PTAT)
@@ -330,4 +339,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1947441129</sub></kbd>
+<kbd><sub>@1954481129</sub></kbd>

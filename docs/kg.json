@@ -2350,6 +2350,60 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Hardware SIMD SSE",
+      "group": 3,
+      "title": "SSE",
+      "url": "https://junxnone.github.io/xwiki/#/0380_Hardware_SIMD_SSE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware SIMD AMX",
+      "group": 3,
+      "title": "AMX",
+      "url": "https://junxnone.github.io/xwiki/#/0384_Hardware_SIMD_AMX",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware SIMD VNNI",
+      "group": 3,
+      "title": "VNNI",
+      "url": "https://junxnone.github.io/xwiki/#/0385_Hardware_SIMD_VNNI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware SIMD Intrinsics",
+      "group": 3,
+      "title": "intrinsics",
+      "url": "https://junxnone.github.io/xwiki/#/0386_Hardware_SIMD_Intrinsics",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware SIMD AutoVec",
+      "group": 3,
+      "title": "自动向量化",
+      "url": "https://junxnone.github.io/xwiki/#/0387_Hardware_SIMD_AutoVec",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware SIMD CPUID",
+      "group": 3,
+      "title": "CPU 特性检测 cpuid",
+      "url": "https://junxnone.github.io/xwiki/#/0388_Hardware_SIMD_CPUID",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -2876,6 +2930,33 @@
       "group": 4,
       "title": "缓存替换策略",
       "url": "https://junxnone.github.io/xwiki/#/0371_Hardware_CPU_Cache_Replacement",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware SIMD AVX AVX2FMA",
+      "group": 4,
+      "title": "AVX2 与 FMA",
+      "url": "https://junxnone.github.io/xwiki/#/0381_Hardware_SIMD_AVX_AVX2FMA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware SIMD AVX AVX512",
+      "group": 4,
+      "title": "AVX-512",
+      "url": "https://junxnone.github.io/xwiki/#/0382_Hardware_SIMD_AVX_AVX512",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware SIMD AVX AVX10",
+      "group": 4,
+      "title": "AVX10",
+      "url": "https://junxnone.github.io/xwiki/#/0383_Hardware_SIMD_AVX_AVX10",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -3693,6 +3774,48 @@
     {
       "source": "xwiki Hardware SIMD",
       "target": "xwiki Hardware SIMD AVX",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware SIMD",
+      "target": "xwiki Hardware SIMD SSE",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware SIMD",
+      "target": "xwiki Hardware SIMD AMX",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware SIMD",
+      "target": "xwiki Hardware SIMD VNNI",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware SIMD",
+      "target": "xwiki Hardware SIMD Intrinsics",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware SIMD",
+      "target": "xwiki Hardware SIMD AutoVec",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware SIMD",
+      "target": "xwiki Hardware SIMD CPUID",
       "value": 3,
       "visible": true,
       "expand": true
@@ -4904,6 +5027,27 @@
     {
       "source": "xwiki Hardware SIMD AVX",
       "target": "xwiki Hardware SIMD AVX CodeCompile",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware SIMD AVX",
+      "target": "xwiki Hardware SIMD AVX AVX2FMA",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware SIMD AVX",
+      "target": "xwiki Hardware SIMD AVX AVX512",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware SIMD AVX",
+      "target": "xwiki Hardware SIMD AVX AVX10",
       "value": 4,
       "visible": true,
       "expand": true

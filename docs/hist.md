@@ -4,6 +4,15 @@
 
 #### **Created**
 
+- 2026-11-29 19:54&nbsp;&nbsp; [CPU 特性检测 cpuid](/0388_Hardware_SIMD_CPUID)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:CPUID
+- 2026-11-29 19:54&nbsp;&nbsp; [自动向量化](/0387_Hardware_SIMD_AutoVec)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:AutoVec
+- 2026-11-29 19:54&nbsp;&nbsp; [intrinsics](/0386_Hardware_SIMD_Intrinsics)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:Intrinsics
+- 2026-11-29 19:54&nbsp;&nbsp; [VNNI](/0385_Hardware_SIMD_VNNI)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:VNNI
+- 2026-11-29 19:54&nbsp;&nbsp; [AMX](/0384_Hardware_SIMD_AMX)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:AMX
+- 2026-11-29 19:54&nbsp;&nbsp; [AVX10](/0383_Hardware_SIMD_AVX_AVX10)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:AVX :bookmark:AVX10
+- 2026-11-29 19:54&nbsp;&nbsp; [AVX-512](/0382_Hardware_SIMD_AVX_AVX512)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:AVX :bookmark:AVX512
+- 2026-11-29 19:53&nbsp;&nbsp; [AVX2 与 FMA](/0381_Hardware_SIMD_AVX_AVX2FMA)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:AVX :bookmark:AVX2FMA
+- 2026-11-29 19:53&nbsp;&nbsp; [SSE](/0380_Hardware_SIMD_SSE)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:SSE
 - 2026-11-29 19:46&nbsp;&nbsp; [RAID](/0379_Hardware_Storage_RAID)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage :bookmark:RAID
 - 2026-11-29 19:46&nbsp;&nbsp; [NVMe](/0378_Hardware_Storage_NVMe)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage :bookmark:NVMe
 - 2026-11-29 19:46&nbsp;&nbsp; [HDD 与 SSD](/0377_Hardware_Storage_HDDSSD)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage :bookmark:HDDSSD
@@ -331,6 +340,15 @@
 
 #### **Updated**
 
+- 2026-11-29 19:54&nbsp;&nbsp; [CPU 特性检测 cpuid](/0388_Hardware_SIMD_CPUID)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:CPUID
+- 2026-11-29 19:54&nbsp;&nbsp; [自动向量化](/0387_Hardware_SIMD_AutoVec)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:AutoVec
+- 2026-11-29 19:54&nbsp;&nbsp; [intrinsics](/0386_Hardware_SIMD_Intrinsics)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:Intrinsics
+- 2026-11-29 19:54&nbsp;&nbsp; [VNNI](/0385_Hardware_SIMD_VNNI)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:VNNI
+- 2026-11-29 19:54&nbsp;&nbsp; [AMX](/0384_Hardware_SIMD_AMX)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:AMX
+- 2026-11-29 19:54&nbsp;&nbsp; [AVX10](/0383_Hardware_SIMD_AVX_AVX10)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:AVX :bookmark:AVX10
+- 2026-11-29 19:54&nbsp;&nbsp; [AVX-512](/0382_Hardware_SIMD_AVX_AVX512)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:AVX :bookmark:AVX512
+- 2026-11-29 19:53&nbsp;&nbsp; [AVX2 与 FMA](/0381_Hardware_SIMD_AVX_AVX2FMA)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:AVX :bookmark:AVX2FMA
+- 2026-11-29 19:53&nbsp;&nbsp; [SSE](/0380_Hardware_SIMD_SSE)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:SSE
 - 2026-11-29 19:47&nbsp;&nbsp; [硬件](/0001_Hardware)&nbsp;&nbsp; :bookmark:Hardware
 - 2026-11-29 19:47&nbsp;&nbsp; [硬件 RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
 - 2026-11-29 19:47&nbsp;&nbsp; [Cache Memory](/0016_Hardware_CPU_Cache)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Cache
