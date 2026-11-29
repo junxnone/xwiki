@@ -225,6 +225,10 @@
     - [Hyper-Threading 超线程](/0295_Hardware_CPU_HT)
     - [Branch Prediction](/0219_Hardware_CPU_BP)
     - [Cache Memory](/0016_Hardware_CPU_Cache)
+      - [缓存一致性 MESI](/0370_Hardware_CPU_Cache_Coherence)
+      - [L1 L2 L3 缓存层次](/0368_Hardware_CPU_Cache_Hierarchy)
+      - [Cache Line](/0369_Hardware_CPU_Cache_Line)
+      - [缓存替换策略](/0371_Hardware_CPU_Cache_Replacement)
     - [汇编入门](/0357_Hardware_CPU_Assembly)
     - [主频 睿频与功耗](/0358_Hardware_CPU_Frequency)
     - [前端与后端](/0361_Hardware_CPU_FrontBack)
@@ -235,7 +239,14 @@
     - [寄存器](/0356_Hardware_CPU_Registers)
     - [超标量与乱序执行](/0360_Hardware_CPU_Superscalar)
   - [Memory](/0004_Hardware_Memory)
+    - [内存带宽与延迟](/0373_Hardware_Memory_Bandwidth)
+    - [DDR 与通道](/0372_Hardware_Memory_DDR)
+    - [HBM](/0376_Hardware_Memory_HBM)
+    - [大页](/0375_Hardware_Memory_HugePage)
+    - [虚拟内存与 TLB](/0374_Hardware_Memory_VirtualMemory)
   - [存储](/0312_Hardware_Storage)
+    - [HDD 与 SSD](/0377_Hardware_Storage_HDDSSD)
+    - [NVMe](/0378_Hardware_Storage_NVMe)
   - [GPU](/0218_Hardware_GPU)
     - [NVIDIA GPU](/0006_Hardware_GPU_NVIDIA)
     - [Intel GPUs - iGPU/dGPU](/0005_Hardware_GPU_iGPU)
@@ -318,4 +329,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1938201129</sub></kbd>
+<kbd><sub>@1946391129</sub></kbd>

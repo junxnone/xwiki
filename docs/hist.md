@@ -4,6 +4,17 @@
 
 #### **Created**
 
+- 2026-11-29 19:46&nbsp;&nbsp; [NVMe](/0378_Hardware_Storage_NVMe)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage :bookmark:NVMe
+- 2026-11-29 19:46&nbsp;&nbsp; [HDD 与 SSD](/0377_Hardware_Storage_HDDSSD)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage :bookmark:HDDSSD
+- 2026-11-29 19:45&nbsp;&nbsp; [HBM](/0376_Hardware_Memory_HBM)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:HBM
+- 2026-11-29 19:45&nbsp;&nbsp; [大页](/0375_Hardware_Memory_HugePage)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:HugePage
+- 2026-11-29 19:45&nbsp;&nbsp; [虚拟内存与 TLB](/0374_Hardware_Memory_VirtualMemory)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:VirtualMemory
+- 2026-11-29 19:45&nbsp;&nbsp; [内存带宽与延迟](/0373_Hardware_Memory_Bandwidth)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:Bandwidth
+- 2026-11-29 19:45&nbsp;&nbsp; [DDR 与通道](/0372_Hardware_Memory_DDR)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:DDR
+- 2026-11-29 19:45&nbsp;&nbsp; [缓存替换策略](/0371_Hardware_CPU_Cache_Replacement)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Cache :bookmark:Replacement
+- 2026-11-29 19:45&nbsp;&nbsp; [缓存一致性 MESI](/0370_Hardware_CPU_Cache_Coherence)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Cache :bookmark:Coherence
+- 2026-11-29 19:45&nbsp;&nbsp; [Cache Line](/0369_Hardware_CPU_Cache_Line)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Cache :bookmark:Line
+- 2026-11-29 19:45&nbsp;&nbsp; [L1 L2 L3 缓存层次](/0368_Hardware_CPU_Cache_Hierarchy)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Cache :bookmark:Hierarchy
 - 2026-11-29 19:36&nbsp;&nbsp; [NPU](/0367_Hardware_CPU_Intel_NPU)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Intel :bookmark:NPU
 - 2026-11-29 19:36&nbsp;&nbsp; [Xeon 与 Core 的区别](/0366_Hardware_CPU_Intel_XeonCore)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Intel :bookmark:XeonCore
 - 2026-11-29 19:36&nbsp;&nbsp; [Intel CPU 代号与产品线](/0365_Hardware_CPU_Intel_Codename)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Intel :bookmark:Codename
@@ -319,6 +330,17 @@
 
 #### **Updated**
 
+- 2026-11-29 19:46&nbsp;&nbsp; [NVMe](/0378_Hardware_Storage_NVMe)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage :bookmark:NVMe
+- 2026-11-29 19:46&nbsp;&nbsp; [HDD 与 SSD](/0377_Hardware_Storage_HDDSSD)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage :bookmark:HDDSSD
+- 2026-11-29 19:45&nbsp;&nbsp; [HBM](/0376_Hardware_Memory_HBM)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:HBM
+- 2026-11-29 19:45&nbsp;&nbsp; [大页](/0375_Hardware_Memory_HugePage)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:HugePage
+- 2026-11-29 19:45&nbsp;&nbsp; [虚拟内存与 TLB](/0374_Hardware_Memory_VirtualMemory)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:VirtualMemory
+- 2026-11-29 19:45&nbsp;&nbsp; [内存带宽与延迟](/0373_Hardware_Memory_Bandwidth)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:Bandwidth
+- 2026-11-29 19:45&nbsp;&nbsp; [DDR 与通道](/0372_Hardware_Memory_DDR)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:DDR
+- 2026-11-29 19:45&nbsp;&nbsp; [缓存替换策略](/0371_Hardware_CPU_Cache_Replacement)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Cache :bookmark:Replacement
+- 2026-11-29 19:45&nbsp;&nbsp; [缓存一致性 MESI](/0370_Hardware_CPU_Cache_Coherence)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Cache :bookmark:Coherence
+- 2026-11-29 19:45&nbsp;&nbsp; [Cache Line](/0369_Hardware_CPU_Cache_Line)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Cache :bookmark:Line
+- 2026-11-29 19:45&nbsp;&nbsp; [L1 L2 L3 缓存层次](/0368_Hardware_CPU_Cache_Hierarchy)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Cache :bookmark:Hierarchy
 - 2026-11-29 19:37&nbsp;&nbsp; [硬件](/0001_Hardware)&nbsp;&nbsp; :bookmark:Hardware
 - 2026-11-29 19:37&nbsp;&nbsp; [硬件 RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
 - 2026-11-29 19:37&nbsp;&nbsp; [P-Core & E-Core](/0215_Hardware_CPU_Intel_PECore)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Intel :bookmark:PECore

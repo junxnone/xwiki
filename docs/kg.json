@@ -2278,6 +2278,69 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Hardware Memory DDR",
+      "group": 3,
+      "title": "DDR 与通道",
+      "url": "https://junxnone.github.io/xwiki/#/0372_Hardware_Memory_DDR",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Memory Bandwidth",
+      "group": 3,
+      "title": "内存带宽与延迟",
+      "url": "https://junxnone.github.io/xwiki/#/0373_Hardware_Memory_Bandwidth",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Memory VirtualMemory",
+      "group": 3,
+      "title": "虚拟内存与 TLB",
+      "url": "https://junxnone.github.io/xwiki/#/0374_Hardware_Memory_VirtualMemory",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Memory HugePage",
+      "group": 3,
+      "title": "大页",
+      "url": "https://junxnone.github.io/xwiki/#/0375_Hardware_Memory_HugePage",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Memory HBM",
+      "group": 3,
+      "title": "HBM",
+      "url": "https://junxnone.github.io/xwiki/#/0376_Hardware_Memory_HBM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Storage HDDSSD",
+      "group": 3,
+      "title": "HDD 与 SSD",
+      "url": "https://junxnone.github.io/xwiki/#/0377_Hardware_Storage_HDDSSD",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Storage NVMe",
+      "group": 3,
+      "title": "NVMe",
+      "url": "https://junxnone.github.io/xwiki/#/0378_Hardware_Storage_NVMe",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -2768,6 +2831,42 @@
       "group": 4,
       "title": "NPU",
       "url": "https://junxnone.github.io/xwiki/#/0367_Hardware_CPU_Intel_NPU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Cache Hierarchy",
+      "group": 4,
+      "title": "L1 L2 L3 缓存层次",
+      "url": "https://junxnone.github.io/xwiki/#/0368_Hardware_CPU_Cache_Hierarchy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Cache Line",
+      "group": 4,
+      "title": "Cache Line",
+      "url": "https://junxnone.github.io/xwiki/#/0369_Hardware_CPU_Cache_Line",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Cache Coherence",
+      "group": 4,
+      "title": "缓存一致性 MESI",
+      "url": "https://junxnone.github.io/xwiki/#/0370_Hardware_CPU_Cache_Coherence",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Cache Replacement",
+      "group": 4,
+      "title": "缓存替换策略",
+      "url": "https://junxnone.github.io/xwiki/#/0371_Hardware_CPU_Cache_Replacement",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -3536,6 +3635,41 @@
     {
       "source": "xwiki Hardware CPU",
       "target": "xwiki Hardware CPU MultiCore",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Memory",
+      "target": "xwiki Hardware Memory DDR",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Memory",
+      "target": "xwiki Hardware Memory Bandwidth",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Memory",
+      "target": "xwiki Hardware Memory VirtualMemory",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Memory",
+      "target": "xwiki Hardware Memory HugePage",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Memory",
+      "target": "xwiki Hardware Memory HBM",
       "value": 3,
       "visible": true,
       "expand": true
@@ -4598,6 +4732,20 @@
       "expand": true
     },
     {
+      "source": "xwiki Hardware Storage",
+      "target": "xwiki Hardware Storage HDDSSD",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Storage",
+      "target": "xwiki Hardware Storage NVMe",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki X BIOS",
       "target": "xwiki X BIOS VMD",
       "value": 3,
@@ -4740,6 +4888,34 @@
     {
       "source": "xwiki Hardware SIMD AVX",
       "target": "xwiki Hardware SIMD AVX CodeCompile",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU Cache",
+      "target": "xwiki Hardware CPU Cache Hierarchy",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU Cache",
+      "target": "xwiki Hardware CPU Cache Line",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU Cache",
+      "target": "xwiki Hardware CPU Cache Coherence",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU Cache",
+      "target": "xwiki Hardware CPU Cache Replacement",
       "value": 4,
       "visible": true,
       "expand": true
