@@ -2,7 +2,7 @@
 Title | Hardware
 -- | --
 Created @ | `2021-11-10T15:27:17Z`
-Updated @| `2026-11-29T11:55:03Z`
+Updated @| `2026-11-29T12:03:50Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/1)
 
@@ -49,7 +49,7 @@ flowchart TB
 | CPU | 指令集、寄存器、微架构、多核、Intel CPU | [CPU 概览](/0002_Hardware_CPU)、[CPU 历史](/0289_Hardware_CPU_History)、[指令集](/0355_Hardware_CPU_ISA)、[寄存器](/0356_Hardware_CPU_Registers)、[汇编入门](/0357_Hardware_CPU_Assembly)、[主频 睿频与功耗](/0358_Hardware_CPU_Frequency)、[流水线](/0359_Hardware_CPU_Pipeline)、[超标量与乱序执行](/0360_Hardware_CPU_Superscalar)、[前端与后端](/0361_Hardware_CPU_FrontBack)、[执行端口](/0362_Hardware_CPU_Ports)、[分支预测](/0219_Hardware_CPU_BP)、[超线程](/0295_Hardware_CPU_HT)、[多核与多路](/0363_Hardware_CPU_MultiCore)、[Hybrid 架构](/0302_Hardware_CPU_Hybrid)、[Thread Director](/0364_Hardware_CPU_Hybrid_ThreadDirector)、[Intel CPU](/0003_Hardware_CPU_Intel)、[代号与产品线](/0365_Hardware_CPU_Intel_Codename)、[Xeon 与 Core](/0366_Hardware_CPU_Intel_XeonCore)、[NPU](/0367_Hardware_CPU_Intel_NPU) |
 | 内存与存储 | 缓存、内存、虚拟内存、存储 | [Cache](/0016_Hardware_CPU_Cache)、[缓存层次](/0368_Hardware_CPU_Cache_Hierarchy)、[Cache Line](/0369_Hardware_CPU_Cache_Line)、[缓存一致性](/0370_Hardware_CPU_Cache_Coherence)、[缓存替换](/0371_Hardware_CPU_Cache_Replacement)、[Memory](/0004_Hardware_Memory)、[DDR 与通道](/0372_Hardware_Memory_DDR)、[内存带宽与延迟](/0373_Hardware_Memory_Bandwidth)、[虚拟内存与 TLB](/0374_Hardware_Memory_VirtualMemory)、[大页](/0375_Hardware_Memory_HugePage)、[HBM](/0376_Hardware_Memory_HBM)、[NUMA](/0158_Hardware_NUMA)、[存储](/0312_Hardware_Storage)、[HDD 与 SSD](/0377_Hardware_Storage_HDDSSD)、[NVMe](/0378_Hardware_Storage_NVMe)、[RAID](/0379_Hardware_Storage_RAID) |
 | SIMD | 向量化指令、各扩展、编程与检测 | [SIMD 概览](/0007_Hardware_SIMD)、[SIMD 原理](/0008_Hardware_SIMD_原理)、[SSE](/0380_Hardware_SIMD_SSE)、[AVX](/0009_Hardware_SIMD_AVX)、[AVX2 与 FMA](/0381_Hardware_SIMD_AVX_AVX2FMA)、[AVX-512](/0382_Hardware_SIMD_AVX_AVX512)、[AVX10](/0383_Hardware_SIMD_AVX_AVX10)、[AMX](/0384_Hardware_SIMD_AMX)、[VNNI](/0385_Hardware_SIMD_VNNI)、[intrinsics](/0386_Hardware_SIMD_Intrinsics)、[自动向量化](/0387_Hardware_SIMD_AutoVec)、[cpuid](/0388_Hardware_SIMD_CPUID)、[AVX 编译](/0150_Hardware_SIMD_AVX_CodeCompile) |
-| GPU | GPU 架构、NVIDIA 与 Intel GPU | [GPU 概览](/0218_Hardware_GPU)、[NVIDIA GPU](/0006_Hardware_GPU_NVIDIA)、[Intel GPU 概览](/0005_Hardware_GPU_iGPU) |
+| GPU | GPU 架构、执行模型、显存、NVIDIA 与 Intel GPU、GPU 编程 | [GPU 概览](/0218_Hardware_GPU)、[GPU 与 CPU 的区别](/0389_Hardware_GPU_VsCPU)、[SIMT 执行模型](/0390_Hardware_GPU_SIMT)、[显存与带宽](/0391_Hardware_GPU_Memory)、[GPU Metrics](/0280_Hardware_GPU_Metrics)、[NVIDIA GPU](/0006_Hardware_GPU_NVIDIA)、[CUDA](/0392_Hardware_GPU_NVIDIA_CUDA)、[nvidia-smi](/0393_Hardware_GPU_NVIDIA_SMI)、[Intel GPU 概览](/0005_Hardware_GPU_iGPU)、[Intel GPU 架构](/0225_Hardware_GPU_iGPU_Arch)、[Xe 核与 XMX](/0394_Hardware_GPU_iGPU_Xe)、[Level Zero](/0395_Hardware_GPU_iGPU_LevelZero)、[Vulkan Compute](/0396_Hardware_GPU_Vulkan) |
 | 监测与工具 | 性能计数器、功耗、GPU 工具 | [PMU](/0243_Hardware_PMUs)、[PTAT](/0328_Hardware_PTAT)、[GPU 工具概览](/0153_Hardware_GPU_iGPU_Tools) |
 | 计算库与负载 | 数学库与基准负载 | [BLAS](/0179_X_BLAS)、[LAPACK](/0180_X_LAPACK)、[iso3dfd](/0209_X_iso3dfd) |
 
@@ -74,6 +74,7 @@ flowchart TB
 - Hennessy & Patterson, *Computer Architecture: A Quantitative Approach*
 - Patterson & Hennessy, *Computer Organization and Design*
 - [What Every Programmer Should Know About Memory](https://www.akkadia.org/drepper/cpumemory.pdf)
+
 
 
 
