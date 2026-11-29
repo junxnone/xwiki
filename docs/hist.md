@@ -4,6 +4,11 @@
 
 #### **Created**
 
+- 2026-11-29 19:15&nbsp;&nbsp; [BIOS 常用设置](/0344_X_BIOS_Settings)&nbsp;&nbsp; :bookmark:X :bookmark:BIOS :bookmark:Settings
+- 2026-11-29 19:15&nbsp;&nbsp; [UEFI](/0343_X_BIOS_UEFI)&nbsp;&nbsp; :bookmark:X :bookmark:BIOS :bookmark:UEFI
+- 2026-11-29 19:15&nbsp;&nbsp; [PCIe 基础](/0342_Hardware_PCIe)&nbsp;&nbsp; :bookmark:Hardware :bookmark:PCIe
+- 2026-11-29 19:15&nbsp;&nbsp; [主板 芯片组与总线](/0341_Hardware_Board_Chipset)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Board :bookmark:Chipset
+- 2026-11-29 19:15&nbsp;&nbsp; [冯诺依曼结构](/0340_Hardware_VonNeumann)&nbsp;&nbsp; :bookmark:Hardware :bookmark:VonNeumann
 - 2026-11-28 22:28&nbsp;&nbsp; [硬件 RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
 - 2026-11-28 22:28&nbsp;&nbsp; [数据处理 RoadMap](/0338_Pandas_RoadMap)&nbsp;&nbsp; :bookmark:Pandas :bookmark:RoadMap
 - 2026-11-28 22:28&nbsp;&nbsp; [开发工具 RoadMap](/0337_Programing_DevTools_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DevTools :bookmark:RoadMap
@@ -291,7 +296,14 @@
 
 #### **Updated**
 
-- 2026-11-28 22:28&nbsp;&nbsp; [硬件 RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
+- 2026-11-29 19:15&nbsp;&nbsp; [硬件 RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
+- 2026-11-29 19:15&nbsp;&nbsp; [查看 BIOS 版本号](/0235_Windows_BIOSInfo)&nbsp;&nbsp; :bookmark:Windows :bookmark:BIOSInfo
+- 2026-11-29 19:15&nbsp;&nbsp; [硬件](/0001_Hardware)&nbsp;&nbsp; :bookmark:Hardware
+- 2026-11-29 19:15&nbsp;&nbsp; [BIOS 常用设置](/0344_X_BIOS_Settings)&nbsp;&nbsp; :bookmark:X :bookmark:BIOS :bookmark:Settings
+- 2026-11-29 19:15&nbsp;&nbsp; [UEFI](/0343_X_BIOS_UEFI)&nbsp;&nbsp; :bookmark:X :bookmark:BIOS :bookmark:UEFI
+- 2026-11-29 19:15&nbsp;&nbsp; [PCIe 基础](/0342_Hardware_PCIe)&nbsp;&nbsp; :bookmark:Hardware :bookmark:PCIe
+- 2026-11-29 19:15&nbsp;&nbsp; [主板 芯片组与总线](/0341_Hardware_Board_Chipset)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Board :bookmark:Chipset
+- 2026-11-29 19:15&nbsp;&nbsp; [冯诺依曼结构](/0340_Hardware_VonNeumann)&nbsp;&nbsp; :bookmark:Hardware :bookmark:VonNeumann
 - 2026-11-28 22:28&nbsp;&nbsp; [数据处理 RoadMap](/0338_Pandas_RoadMap)&nbsp;&nbsp; :bookmark:Pandas :bookmark:RoadMap
 - 2026-11-28 22:28&nbsp;&nbsp; [开发工具 RoadMap](/0337_Programing_DevTools_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DevTools :bookmark:RoadMap
 - 2026-11-28 22:28&nbsp;&nbsp; [数据结构与算法 RoadMap](/0336_Programing_DS_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DS :bookmark:RoadMap
@@ -459,7 +471,6 @@
 - 2023-06-17 23:23&nbsp;&nbsp; [API Vs ABI](/0252_X_APIvsABI)&nbsp;&nbsp; :bookmark:X :bookmark:APIvsABI
 - 2023-06-17 23:23&nbsp;&nbsp; [Windows Issues](/0265_Windows_Issues)&nbsp;&nbsp; :bookmark:Windows :bookmark:Issues
 - 2023-06-17 23:22&nbsp;&nbsp; [Windows](/0264_Windows)&nbsp;&nbsp; :bookmark:Windows
-- 2023-06-17 23:22&nbsp;&nbsp; [查看 BIOS 版本号](/0235_Windows_BIOSInfo)&nbsp;&nbsp; :bookmark:Windows :bookmark:BIOSInfo
 - 2023-06-17 23:19&nbsp;&nbsp; [未分类](/0263_X)&nbsp;&nbsp; :bookmark:X
 - 2023-06-17 23:10&nbsp;&nbsp; [Github](/0259_Tools_Github)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github
 - 2023-06-17 22:29&nbsp;&nbsp; [命令行](/0151_Build_Cmake_CMD)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:CMD
@@ -522,7 +533,6 @@
 - 2021-12-22 14:00&nbsp;&nbsp; [库 动态库 静态库](/0010_Programing_Library)&nbsp;&nbsp; :bookmark:Programing :bookmark:Library
 - 2021-12-13 19:35&nbsp;&nbsp; [Issues](/0154_Hardware_GPU_iGPU_Issues)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Issues
 - 2021-11-19 11:43&nbsp;&nbsp; [VisualStudio](/0144_Tools_VisualStudio)&nbsp;&nbsp; :bookmark:Tools :bookmark:VisualStudio
-- 2021-11-10 23:27&nbsp;&nbsp; [硬件](/0001_Hardware)&nbsp;&nbsp; :bookmark:Hardware
 - 2021-11-04 17:13&nbsp;&nbsp; [docsify](/0130_Tools_Github_Pages_docsify)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:docsify
 - 2021-10-26 10:34&nbsp;&nbsp; [cpack](/0062_Build_Cmake_cpack)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:cpack
 - 2021-10-25 10:11&nbsp;&nbsp; [CPP](/0067_Tools_Jupyter_CPP)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:CPP

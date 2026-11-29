@@ -775,6 +775,24 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Hardware VonNeumann",
+      "group": 2,
+      "title": "冯诺依曼结构",
+      "url": "https://junxnone.github.io/xwiki/#/0340_Hardware_VonNeumann",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware PCIe",
+      "group": 2,
+      "title": "PCIe 基础",
+      "url": "https://junxnone.github.io/xwiki/#/0342_Hardware_PCIe",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Hardware CPU Intel",
       "group": 3,
       "title": "Intel CPU",
@@ -2062,6 +2080,33 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Hardware Board Chipset",
+      "group": 3,
+      "title": "主板 芯片组与总线",
+      "url": "https://junxnone.github.io/xwiki/#/0341_Hardware_Board_Chipset",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki X BIOS UEFI",
+      "group": 3,
+      "title": "UEFI",
+      "url": "https://junxnone.github.io/xwiki/#/0343_X_BIOS_UEFI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki X BIOS Settings",
+      "group": 3,
+      "title": "BIOS 常用设置",
+      "url": "https://junxnone.github.io/xwiki/#/0344_X_BIOS_Settings",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -2710,6 +2755,20 @@
     {
       "source": "xwiki Hardware",
       "target": "xwiki Hardware RoadMap",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware",
+      "target": "xwiki Hardware VonNeumann",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware",
+      "target": "xwiki Hardware PCIe",
       "value": 2,
       "visible": true,
       "expand": true
@@ -4229,6 +4288,27 @@
     {
       "source": "xwiki X BIOS",
       "target": "xwiki X BIOS VMD",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki X BIOS",
+      "target": "xwiki X BIOS UEFI",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki X BIOS",
+      "target": "xwiki X BIOS Settings",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Board",
+      "target": "xwiki Hardware Board Chipset",
       "value": 3,
       "visible": true,
       "expand": true

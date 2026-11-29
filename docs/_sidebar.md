@@ -212,6 +212,7 @@
 - [硬件](/0001_Hardware)
   - [硬件 RoadMap](/0339_Hardware_RoadMap)
   - [Board 完整板子层级](/0323_Hardware_Board)
+    - [主板 芯片组与总线](/0341_Hardware_Board_Chipset)
   - [CPU](/0002_Hardware_CPU)
     - [CPU History](/0289_Hardware_CPU_History)
     - [Intel CPU](/0003_Hardware_CPU_Intel)
@@ -244,6 +245,8 @@
   - [PMUs](/0243_Hardware_PMUs)
   - [PTAT](/0328_Hardware_PTAT)
   - [Precision](/0281_Hardware_Precision)
+  - [PCIe 基础](/0342_Hardware_PCIe)
+  - [冯诺依曼结构](/0340_Hardware_VonNeumann)
 - [文档文本](/0191_Doc)
   - [Markdown](/0135_Doc_Markdown)
     - [Text Format](/0136_Doc_Markdown_Text)
@@ -278,6 +281,8 @@
 - [未分类](/0263_X)
   - [BIOS](/0316_X_BIOS)
     - [VMD](/0319_X_BIOS_VMD)
+    - [BIOS 常用设置](/0344_X_BIOS_Settings)
+    - [UEFI](/0343_X_BIOS_UEFI)
   - [Base64](/0208_X_Base64)
   - [文件换行 Windows Linux CRLF LF](/0145_X_CRLF)
   - [Open Source License](/0147_X_OpenSourceLicense)
@@ -290,4 +295,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1630171129</sub></kbd>
+<kbd><sub>@1916211129</sub></kbd>
