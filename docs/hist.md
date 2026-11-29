@@ -4,6 +4,12 @@
 
 #### **Created**
 
+- 2026-11-29 23:37&nbsp;&nbsp; [硬件阅读路径](/0453_Hardware_Paths)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Paths
+- 2026-11-29 23:37&nbsp;&nbsp; [功耗与散热实战](/0452_Hardware_Practice_PowerThermal)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Practice :bookmark:PowerThermal
+- 2026-11-29 23:37&nbsp;&nbsp; [系统配置清单](/0451_Hardware_Practice_Config)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Practice :bookmark:Config
+- 2026-11-29 23:36&nbsp;&nbsp; [硬件选型指南](/0450_Hardware_Practice_Selection)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Practice :bookmark:Selection
+- 2026-11-29 23:36&nbsp;&nbsp; [LLM 推理基准](/0449_Hardware_Perf_LLMBench)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Perf :bookmark:LLMBench
+- 2026-11-29 23:36&nbsp;&nbsp; [标准基准测试套件](/0448_Hardware_Perf_Suites)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Perf :bookmark:Suites
 - 2026-11-29 23:32&nbsp;&nbsp; [FFT 库](/0447_Hardware_Lib_FFT)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lib :bookmark:FFT
 - 2026-11-29 23:32&nbsp;&nbsp; [GPU 计算库与编程模型](/0446_Hardware_Lib_GPU)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lib :bookmark:GPU
 - 2026-11-29 23:32&nbsp;&nbsp; [BMC 与带外管理](/0445_Hardware_Management_BMC)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Management :bookmark:BMC
@@ -399,6 +405,12 @@
 
 #### **Updated**
 
+- 2026-11-29 23:37&nbsp;&nbsp; [硬件阅读路径](/0453_Hardware_Paths)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Paths
+- 2026-11-29 23:37&nbsp;&nbsp; [功耗与散热实战](/0452_Hardware_Practice_PowerThermal)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Practice :bookmark:PowerThermal
+- 2026-11-29 23:37&nbsp;&nbsp; [系统配置清单](/0451_Hardware_Practice_Config)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Practice :bookmark:Config
+- 2026-11-29 23:36&nbsp;&nbsp; [硬件选型指南](/0450_Hardware_Practice_Selection)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Practice :bookmark:Selection
+- 2026-11-29 23:36&nbsp;&nbsp; [LLM 推理基准](/0449_Hardware_Perf_LLMBench)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Perf :bookmark:LLMBench
+- 2026-11-29 23:36&nbsp;&nbsp; [标准基准测试套件](/0448_Hardware_Perf_Suites)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Perf :bookmark:Suites
 - 2026-11-29 23:32&nbsp;&nbsp; [FFT 库](/0447_Hardware_Lib_FFT)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lib :bookmark:FFT
 - 2026-11-29 23:32&nbsp;&nbsp; [GPU 计算库与编程模型](/0446_Hardware_Lib_GPU)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lib :bookmark:GPU
 - 2026-11-29 23:32&nbsp;&nbsp; [BMC 与带外管理](/0445_Hardware_Management_BMC)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Management :bookmark:BMC

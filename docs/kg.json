@@ -847,6 +847,15 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Hardware Paths",
+      "group": 2,
+      "title": "硬件阅读路径",
+      "url": "https://junxnone.github.io/xwiki/#/0453_Hardware_Paths",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Hardware CPU Intel",
       "group": 3,
       "title": "Intel CPU",
@@ -2872,6 +2881,51 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Hardware Perf Suites",
+      "group": 3,
+      "title": "标准基准测试套件",
+      "url": "https://junxnone.github.io/xwiki/#/0448_Hardware_Perf_Suites",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Perf LLMBench",
+      "group": 3,
+      "title": "LLM 推理基准",
+      "url": "https://junxnone.github.io/xwiki/#/0449_Hardware_Perf_LLMBench",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Practice Selection",
+      "group": 3,
+      "title": "硬件选型指南",
+      "url": "https://junxnone.github.io/xwiki/#/0450_Hardware_Practice_Selection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Practice Config",
+      "group": 3,
+      "title": "系统配置清单",
+      "url": "https://junxnone.github.io/xwiki/#/0451_Hardware_Practice_Config",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Practice PowerThermal",
+      "group": 3,
+      "title": "功耗与散热实战",
+      "url": "https://junxnone.github.io/xwiki/#/0452_Hardware_Practice_PowerThermal",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -3738,6 +3792,13 @@
     {
       "source": "xwiki Hardware",
       "target": "xwiki Hardware Accelerator",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware",
+      "target": "xwiki Hardware Paths",
       "value": 2,
       "visible": true,
       "expand": true
@@ -5787,6 +5848,20 @@
       "expand": true
     },
     {
+      "source": "xwiki Hardware Perf",
+      "target": "xwiki Hardware Perf Suites",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Perf",
+      "target": "xwiki Hardware Perf LLMBench",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Hardware Practice",
       "target": "xwiki Hardware Practice GEMM",
       "value": 3,
@@ -5796,6 +5871,27 @@
     {
       "source": "xwiki Hardware Practice",
       "target": "xwiki Hardware Practice Troubleshooting",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Practice",
+      "target": "xwiki Hardware Practice Selection",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Practice",
+      "target": "xwiki Hardware Practice Config",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Practice",
+      "target": "xwiki Hardware Practice PowerThermal",
       "value": 3,
       "visible": true,
       "expand": true

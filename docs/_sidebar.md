@@ -344,6 +344,8 @@
   - [性能分析与基准](/0405_Hardware_Perf)
     - [Roofline 模型](/0406_Hardware_Perf_Roofline)
     - [STREAM 带宽测试](/0407_Hardware_Perf_STREAM)
+    - [LLM 推理基准](/0449_Hardware_Perf_LLMBench)
+    - [标准基准测试套件](/0448_Hardware_Perf_Suites)
   - [专用加速器概览](/0441_Hardware_Accelerator)
   - [启动流程](/0424_Hardware_Boot)
   - Lib
@@ -354,8 +356,12 @@
   - Network
     - [网卡 NIC](/0442_Hardware_Network_NIC)
     - [RDMA 与 InfiniBand](/0443_Hardware_Network_RDMA)
+  - [硬件阅读路径](/0453_Hardware_Paths)
   - [实战与选型](/0411_Hardware_Practice)
+    - [系统配置清单](/0451_Hardware_Practice_Config)
     - [GEMM 优化演进](/0412_Hardware_Practice_GEMM)
+    - [功耗与散热实战](/0452_Hardware_Practice_PowerThermal)
+    - [硬件选型指南](/0450_Hardware_Practice_Selection)
     - [性能问题排查清单](/0423_Hardware_Practice_Troubleshooting)
 - [文档文本](/0191_Doc)
   - [Markdown](/0135_Doc_Markdown)
@@ -401,4 +407,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2333321129</sub></kbd>
+<kbd><sub>@2337441129</sub></kbd>
