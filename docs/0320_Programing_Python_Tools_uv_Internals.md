@@ -2,14 +2,14 @@
 Title | Programing Python Tools uv Internals
 -- | --
 Created @ | `2026-03-24T05:55:57Z`
-Updated @| `2026-11-10T02:33:08Z`
+Updated @| `2026-11-29T11:19:36Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/320)
 
 ---
 # uv Internals
 
-`uv` 是一个静态链接的 Rust 单二进制，不依赖 Python 解释器本身运行。它快不是靠某一个技巧，而是几件事叠加：**元数据尽量不下载整个包**、**依赖解析用 PubGrub 且并发预取**、**全局缓存 + 链接安装代替复制**、**一个进程内完成全流程**。本文按一次 `uv add` / `uv run` 的执行顺序，梳理这些机制。使用方法见 [#315](https://github.com/junxnone/xwiki/issues/315)。
+`uv` 是一个静态链接的 Rust 单二进制，不依赖 Python 解释器本身运行。它快不是靠某一个技巧，而是几件事叠加：**元数据尽量不下载整个包**、**依赖解析用 PubGrub 且并发预取**、**全局缓存 + 链接安装代替复制**、**一个进程内完成全流程**。本文按一次 `uv add` / `uv run` 的执行顺序，梳理这些机制。使用方法见 [#315](0315_Programing_Python_Tools_uv.md)。
 
 > 说明：uv 迭代很快，缓存目录名、默认值等细节会随版本变化，以下以机制为主，具体行为以 [官方文档](https://docs.astral.sh/uv/) 为准。
 
