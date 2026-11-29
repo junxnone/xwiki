@@ -405,6 +405,14 @@
 
 #### **Updated**
 
+- 2026-11-29 23:41&nbsp;&nbsp; [Board 完整板子层级](/0323_Hardware_Board)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Board
+- 2026-11-29 23:41&nbsp;&nbsp; [VMD](/0319_X_BIOS_VMD)&nbsp;&nbsp; :bookmark:X :bookmark:BIOS :bookmark:VMD
+- 2026-11-29 23:41&nbsp;&nbsp; [Intel iGPU](/0317_Hardware_GPU_iGPU_iGPU)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:iGPU
+- 2026-11-29 23:41&nbsp;&nbsp; [Resizable BAR](/0313_Hardware_GPU_iGPU_ResizableBAR)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:ResizableBAR
+- 2026-11-29 23:41&nbsp;&nbsp; [iGPU Drivers](/0244_Hardware_GPU_iGPU_Drivers)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Drivers
+- 2026-11-29 23:41&nbsp;&nbsp; [Data Center GPUs](/0223_Hardware_GPU_iGPU_dGPU)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:dGPU
+- 2026-11-29 23:41&nbsp;&nbsp; [intel-gpu-tools](/0169_Hardware_GPU_iGPU_Tools_intelgputools)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Tools :bookmark:intelgputools
+- 2026-11-29 23:41&nbsp;&nbsp; [intel-telemetry-tool](/0171_Hardware_GPU_iGPU_Tools_telemetry)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Tools :bookmark:telemetry
 - 2026-11-29 23:37&nbsp;&nbsp; [硬件阅读路径](/0453_Hardware_Paths)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Paths
 - 2026-11-29 23:37&nbsp;&nbsp; [功耗与散热实战](/0452_Hardware_Practice_PowerThermal)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Practice :bookmark:PowerThermal
 - 2026-11-29 23:37&nbsp;&nbsp; [系统配置清单](/0451_Hardware_Practice_Config)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Practice :bookmark:Config
@@ -598,16 +606,13 @@
 - 2026-05-19 13:52&nbsp;&nbsp; [Windows Tips](/0325_Windows_Tips)&nbsp;&nbsp; :bookmark:Windows :bookmark:Tips
 - 2026-05-19 09:47&nbsp;&nbsp; [Visual Studio Code](/0299_Windows_VSCode)&nbsp;&nbsp; :bookmark:Windows :bookmark:VSCode
 - 2026-05-08 13:49&nbsp;&nbsp; [Python user site 详解](/0324_Programing_Python_usersite)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:usersite
-- 2026-04-29 14:03&nbsp;&nbsp; [Board 完整板子层级](/0323_Hardware_Board)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Board
 - 2026-04-24 10:46&nbsp;&nbsp; [工具](/0090_Programing_Python_Tools)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools
 - 2026-04-24 10:44&nbsp;&nbsp; [py-spy](/0322_Programing_Python_Tools_pyspy)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:pyspy
 - 2026-04-10 11:06&nbsp;&nbsp; [参考资源](/0247_Reference)&nbsp;&nbsp; :bookmark:Reference
 - 2026-03-26 16:28&nbsp;&nbsp; [pdb/ipdb](/0303_Programing_Python_Tools_pdb)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:pdb
 - 2026-03-26 16:27&nbsp;&nbsp; [Python Debug](/0321_Programing_Python_Debug)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Debug
-- 2026-03-02 14:00&nbsp;&nbsp; [VMD](/0319_X_BIOS_VMD)&nbsp;&nbsp; :bookmark:X :bookmark:BIOS :bookmark:VMD
 - 2026-02-28 09:46&nbsp;&nbsp; [cProfile](/0318_Programing_Python_Tools_cProfile)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:cProfile
 - 2026-02-26 16:55&nbsp;&nbsp; [Intel GPUs - iGPU/dGPU](/0005_Hardware_GPU_iGPU)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU
-- 2026-02-26 16:54&nbsp;&nbsp; [Intel iGPU](/0317_Hardware_GPU_iGPU_iGPU)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:iGPU
 - 2026-02-26 16:45&nbsp;&nbsp; [BIOS](/0316_X_BIOS)&nbsp;&nbsp; :bookmark:X :bookmark:BIOS
 - 2025-09-19 11:12&nbsp;&nbsp; [编译可执行文件](/0089_Programing_Python_BuildExe)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:BuildExe
 - 2025-07-31 10:50&nbsp;&nbsp; [Python](/0078_Programing_Python)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python
@@ -616,7 +621,6 @@
 - 2025-06-06 11:12&nbsp;&nbsp; [python执行缓慢](/0314_Windows_Issues_python执行缓慢)&nbsp;&nbsp; :bookmark:Windows :bookmark:Issues :bookmark:python执行缓慢
 - 2025-06-06 10:31&nbsp;&nbsp; [Conda](/0073_Tools_Conda)&nbsp;&nbsp; :bookmark:Tools :bookmark:Conda
 - 2025-06-04 16:37&nbsp;&nbsp; [pip](/0095_Programing_Python_pip)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:pip
-- 2025-05-29 10:33&nbsp;&nbsp; [Resizable BAR](/0313_Hardware_GPU_iGPU_ResizableBAR)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:ResizableBAR
 - 2025-05-22 13:49&nbsp;&nbsp; [time](/0096_Programing_Python_time)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:time
 - 2025-05-21 16:09&nbsp;&nbsp; [Windows Batch 批处理](/0230_Windows_batch)&nbsp;&nbsp; :bookmark:Windows :bookmark:batch
 - 2025-05-21 16:06&nbsp;&nbsp; [batch for 循环](/0229_Windows_batch_for)&nbsp;&nbsp; :bookmark:Windows :bookmark:batch :bookmark:for
@@ -626,7 +630,6 @@
 - 2024-10-17 16:20&nbsp;&nbsp; [os package](/0311_Programing_Python_os)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:os
 - 2024-10-16 13:30&nbsp;&nbsp; [Logging](/0097_Programing_Python_logging)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:logging
 - 2024-10-16 13:28&nbsp;&nbsp; [系统信息获取](/0310_Programing_Python_OSInfo)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:OSInfo
-- 2024-09-03 10:09&nbsp;&nbsp; [intel-gpu-tools](/0169_Hardware_GPU_iGPU_Tools_intelgputools)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Tools :bookmark:intelgputools
 - 2024-07-15 15:16&nbsp;&nbsp; [re 正则表达式模块](/0207_Programing_Python_re)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:re
 - 2024-07-02 15:09&nbsp;&nbsp; [Develop with Github `personal access token`](/0307_Tools_Github_Token)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Token
 - 2024-06-27 08:55&nbsp;&nbsp; [Jupyter](/0163_Tools_Jupyter)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter
@@ -658,7 +661,6 @@
 - 2024-04-23 10:14&nbsp;&nbsp; [yapf 代码格式化工具](/0093_Programing_Python_Tools_yapf)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:yapf
 - 2024-04-23 10:13&nbsp;&nbsp; [pylint 代码分析工具](/0092_Programing_Python_Tools_pylint)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:pylint
 - 2024-04-23 10:13&nbsp;&nbsp; [bandit 代码安全分析](/0091_Programing_Python_Tools_bandit)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:bandit
-- 2024-04-07 11:08&nbsp;&nbsp; [intel-telemetry-tool](/0171_Hardware_GPU_iGPU_Tools_telemetry)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Tools :bookmark:telemetry
 - 2024-04-06 16:39&nbsp;&nbsp; [Intel CPU](/0003_Hardware_CPU_Intel)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Intel
 - 2024-04-06 12:28&nbsp;&nbsp; [Github Pull Requests](/0301_Tools_Github_PullRequests)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:PullRequests
 - 2024-02-28 09:50&nbsp;&nbsp; [Install CMake](/0054_Build_Cmake_Install)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Install
@@ -717,7 +719,6 @@
 - 2023-06-02 17:20&nbsp;&nbsp; [C++ 模板](/0248_Programing_CPP_Template)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:Template
 - 2023-05-31 00:34&nbsp;&nbsp; [Github Pages](/0126_Tools_Github_Pages)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages
 - 2023-05-25 22:16&nbsp;&nbsp; [Intel GPUs Arch](/0225_Hardware_GPU_iGPU_Arch)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Arch
-- 2023-05-25 21:11&nbsp;&nbsp; [iGPU Drivers](/0244_Hardware_GPU_iGPU_Drivers)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Drivers
 - 2023-05-08 23:00&nbsp;&nbsp; [Mermaid](/0242_Doc_Mermaid)&nbsp;&nbsp; :bookmark:Doc :bookmark:Mermaid
 - 2023-04-18 22:11&nbsp;&nbsp; [数据结构](/0237_Programing_DS)&nbsp;&nbsp; :bookmark:Programing :bookmark:DS
 - 2023-04-07 23:03&nbsp;&nbsp; [表格识别工具](/0240_X_SheetOCRTools)&nbsp;&nbsp; :bookmark:X :bookmark:SheetOCRTools
@@ -729,7 +730,6 @@
 - 2023-03-26 23:46&nbsp;&nbsp; [googletest](/0232_Programing_test_googletest)&nbsp;&nbsp; :bookmark:Programing :bookmark:test :bookmark:googletest
 - 2023-03-26 22:55&nbsp;&nbsp; [Test](/0231_Programing_test)&nbsp;&nbsp; :bookmark:Programing :bookmark:test
 - 2023-03-17 17:02&nbsp;&nbsp; [Intel GPUs Table](/0224_Hardware_GPU_iGPU_table)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:table
-- 2023-03-17 17:00&nbsp;&nbsp; [Data Center GPUs](/0223_Hardware_GPU_iGPU_dGPU)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:dGPU
 - 2023-03-14 11:08&nbsp;&nbsp; [运算符重载](/0222_Programing_CPP_opoverloading)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:opoverloading
 - 2023-03-01 15:58&nbsp;&nbsp; [lambda](/0214_Programing_CPP_lambda)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:lambda
 - 2023-02-23 16:35&nbsp;&nbsp; [BaiduMap](/0132_Tools_Github_Pages_BaiduMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:BaiduMap
