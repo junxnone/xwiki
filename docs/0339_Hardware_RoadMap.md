@@ -2,12 +2,12 @@
 Title | Hardware RoadMap
 -- | --
 Created @ | `2026-11-28T14:28:34Z`
-Updated @| `2026-11-29T15:46:21Z`
+Updated @| `2026-11-29T16:06:16Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/339)
 
 ---
-# 硬件 RoadMap
+# [硬件 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0339_Hardware_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)
 
 > 本 RoadMap 按**知识结构**组织；如果你带着明确目标来（性能优化、AI 部署、运维排障、GPU 编程、选型），请先看 [硬件阅读路径](/0453_Hardware_Paths)。相关领域的 RoadMap 见文末「相关 RoadMap」。
 
@@ -265,4 +265,5 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/339)
 | [AI Wiki RoadMap](https://junxnone.github.io/aiwiki/#/0855_RoadMap) | 模型压缩（量化）、部署与推理优化，依赖本系列的精度、矩阵单元与带宽知识 |
 | [C++ RoadMap](/0335_Programing_CPP_RoadMap) | 内存模型、原子操作、SIMD、对齐与缓存友好的数据结构 |
 | [Python RoadMap](/0333_Programing_Python_RoadMap) | NumPy 向量化、GIL 与多核、性能分析 |
+
 
