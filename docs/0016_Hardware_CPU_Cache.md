@@ -2,7 +2,7 @@
 Title | Hardware CPU Cache
 -- | --
 Created @ | `2022-04-25T03:29:21Z`
-Updated @| `2024-04-01T06:17:54Z`
+Updated @| `2026-11-29T11:47:01Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/16)
 
@@ -76,4 +76,15 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/16)
 - [计算机体系结构-Cache高速缓存](https://zhuanlan.zhihu.com/p/482651908)
 - [Cache地址映射与计算方式](https://www.cnblogs.com/AD-milk/p/13225494.html)
 - [一文搞懂cpu cache工作原理](https://zhuanlan.zhihu.com/p/593016449)
+
+
+
+## 深入阅读
+
+| 主题 | 文章 |
+| -- | -- |
+| 多级缓存的参数、AMAT、包含策略、写策略 | [L1 L2 L3 缓存层次](/0368_Hardware_CPU_Cache_Hierarchy) |
+| 缓存行大小、地址拆分（Tag / Index / Offset）、伪共享、预取 | [Cache Line](/0369_Hardware_CPU_Cache_Line) |
+| MESI 状态迁移、窥探与目录、一致性对性能的影响 | [缓存一致性 MESI](/0370_Hardware_CPU_Cache_Coherence) |
+| LRU、伪 LRU、RRIP、缓存分区 | [缓存替换策略](/0371_Hardware_CPU_Cache_Replacement) |
 
