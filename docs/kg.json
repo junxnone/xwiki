@@ -2532,7 +2532,7 @@
     {
       "id": "xwiki Hardware SIMD AVX CodeCompile",
       "group": 4,
-      "title": "CodeCompile",
+      "title": "AVX 编译",
       "url": "https://junxnone.github.io/xwiki/#/0150_Hardware_SIMD_AVX_CodeCompile",
       "visible": true,
       "expand": true,

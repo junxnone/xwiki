@@ -182,7 +182,7 @@
 - 2022-07-11 09:39&nbsp;&nbsp; [Base64](/0208_X_Base64)&nbsp;&nbsp; :bookmark:X :bookmark:Base64
 - 2022-06-16 10:45&nbsp;&nbsp; [Shell for](/0101_Programing_Shell_for)&nbsp;&nbsp; :bookmark:Programing :bookmark:Shell :bookmark:for
 - 2022-05-27 16:22&nbsp;&nbsp; [switch](/0081_Programing_CPP_switch)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:switch
-- 2022-05-26 17:24&nbsp;&nbsp; [CodeCompile](/0150_Hardware_SIMD_AVX_CodeCompile)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:AVX :bookmark:CodeCompile
+- 2022-05-26 17:24&nbsp;&nbsp; [AVX 编译](/0150_Hardware_SIMD_AVX_CodeCompile)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:AVX :bookmark:CodeCompile
 - 2022-04-27 15:14&nbsp;&nbsp; [CPU](/0002_Hardware_CPU)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU
 - 2022-04-25 11:29&nbsp;&nbsp; [Cache Memory](/0016_Hardware_CPU_Cache)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Cache
 - 2022-04-14 16:42&nbsp;&nbsp; [计时方法](/0084_Programing_CPP_CountTime)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:CountTime
@@ -340,6 +340,11 @@
 
 #### **Updated**
 
+- 2026-11-29 19:55&nbsp;&nbsp; [硬件](/0001_Hardware)&nbsp;&nbsp; :bookmark:Hardware
+- 2026-11-29 19:54&nbsp;&nbsp; [硬件 RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
+- 2026-11-29 19:54&nbsp;&nbsp; [AVX 编译](/0150_Hardware_SIMD_AVX_CodeCompile)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:AVX :bookmark:CodeCompile
+- 2026-11-29 19:54&nbsp;&nbsp; [AVX](/0009_Hardware_SIMD_AVX)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:AVX
+- 2026-11-29 19:54&nbsp;&nbsp; [SIMD](/0007_Hardware_SIMD)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD
 - 2026-11-29 19:54&nbsp;&nbsp; [CPU 特性检测 cpuid](/0388_Hardware_SIMD_CPUID)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:CPUID
 - 2026-11-29 19:54&nbsp;&nbsp; [自动向量化](/0387_Hardware_SIMD_AutoVec)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:AutoVec
 - 2026-11-29 19:54&nbsp;&nbsp; [intrinsics](/0386_Hardware_SIMD_Intrinsics)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:Intrinsics
@@ -349,8 +354,6 @@
 - 2026-11-29 19:54&nbsp;&nbsp; [AVX-512](/0382_Hardware_SIMD_AVX_AVX512)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:AVX :bookmark:AVX512
 - 2026-11-29 19:53&nbsp;&nbsp; [AVX2 与 FMA](/0381_Hardware_SIMD_AVX_AVX2FMA)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:AVX :bookmark:AVX2FMA
 - 2026-11-29 19:53&nbsp;&nbsp; [SSE](/0380_Hardware_SIMD_SSE)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:SSE
-- 2026-11-29 19:47&nbsp;&nbsp; [硬件](/0001_Hardware)&nbsp;&nbsp; :bookmark:Hardware
-- 2026-11-29 19:47&nbsp;&nbsp; [硬件 RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
 - 2026-11-29 19:47&nbsp;&nbsp; [Cache Memory](/0016_Hardware_CPU_Cache)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Cache
 - 2026-11-29 19:46&nbsp;&nbsp; [存储](/0312_Hardware_Storage)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage
 - 2026-11-29 19:46&nbsp;&nbsp; [Memory](/0004_Hardware_Memory)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory
@@ -517,7 +520,6 @@
 - 2024-04-23 10:14&nbsp;&nbsp; [yapf 代码格式化工具](/0093_Programing_Python_Tools_yapf)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:yapf
 - 2024-04-23 10:13&nbsp;&nbsp; [pylint 代码分析工具](/0092_Programing_Python_Tools_pylint)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:pylint
 - 2024-04-23 10:13&nbsp;&nbsp; [bandit 代码安全分析](/0091_Programing_Python_Tools_bandit)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:bandit
-- 2024-04-20 11:44&nbsp;&nbsp; [SIMD](/0007_Hardware_SIMD)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD
 - 2024-04-14 12:08&nbsp;&nbsp; [PMUs](/0243_Hardware_PMUs)&nbsp;&nbsp; :bookmark:Hardware :bookmark:PMUs
 - 2024-04-11 08:25&nbsp;&nbsp; [NUMA 架构](/0158_Hardware_NUMA)&nbsp;&nbsp; :bookmark:Hardware :bookmark:NUMA
 - 2024-04-07 11:08&nbsp;&nbsp; [intel-telemetry-tool](/0171_Hardware_GPU_iGPU_Tools_telemetry)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Tools :bookmark:telemetry
@@ -607,7 +609,6 @@
 - 2022-08-25 11:39&nbsp;&nbsp; [Issues](/0149_Hypervisor_Docker_Issues)&nbsp;&nbsp; :bookmark:Hypervisor :bookmark:Docker :bookmark:Issues
 - 2022-07-11 09:39&nbsp;&nbsp; [Base64](/0208_X_Base64)&nbsp;&nbsp; :bookmark:X :bookmark:Base64
 - 2022-05-27 16:22&nbsp;&nbsp; [switch](/0081_Programing_CPP_switch)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:switch
-- 2022-05-26 17:24&nbsp;&nbsp; [CodeCompile](/0150_Hardware_SIMD_AVX_CodeCompile)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:AVX :bookmark:CodeCompile
 - 2022-04-14 16:42&nbsp;&nbsp; [计时方法](/0084_Programing_CPP_CountTime)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:CountTime
 - 2022-01-06 11:18&nbsp;&nbsp; [PECOFF](/0152_X_PECOFF)&nbsp;&nbsp; :bookmark:X :bookmark:PECOFF
 - 2022-01-05 11:17&nbsp;&nbsp; [设置安装相关](/0059_Build_Cmake_InstallFiles)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:InstallFiles
@@ -631,7 +632,6 @@
 - 2021-08-05 14:17&nbsp;&nbsp; [Vector](/0080_Programing_CPP_Vector)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:Vector
 - 2021-08-03 13:26&nbsp;&nbsp; [LAPACK](/0180_X_LAPACK)&nbsp;&nbsp; :bookmark:X :bookmark:LAPACK
 - 2021-08-03 10:53&nbsp;&nbsp; [BLAS](/0179_X_BLAS)&nbsp;&nbsp; :bookmark:X :bookmark:BLAS
-- 2021-08-02 10:31&nbsp;&nbsp; [AVX](/0009_Hardware_SIMD_AVX)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:AVX
 - 2021-07-29 13:33&nbsp;&nbsp; [ICX Intel Compiler](/0013_Programing_Compiler_ICX)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:ICX
 - 2021-07-21 13:45&nbsp;&nbsp; [GCC](/0159_Programing_Compiler_GCC)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:GCC
 - 2021-02-13 11:29&nbsp;&nbsp; [部署到 Gitee](/0172_Tools_Github_Pages_BaiduMap_Issues)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:BaiduMap :bookmark:Issues

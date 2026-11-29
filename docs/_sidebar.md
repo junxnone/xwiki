@@ -265,7 +265,7 @@
   - [SIMD](/0007_Hardware_SIMD)
     - [SIMD 原理](/0008_Hardware_SIMD_原理)
     - [AVX](/0009_Hardware_SIMD_AVX)
-      - [CodeCompile](/0150_Hardware_SIMD_AVX_CodeCompile)
+      - [AVX 编译](/0150_Hardware_SIMD_AVX_CodeCompile)
       - [AVX10](/0383_Hardware_SIMD_AVX_AVX10)
       - [AVX2 与 FMA](/0381_Hardware_SIMD_AVX_AVX2FMA)
       - [AVX-512](/0382_Hardware_SIMD_AVX_AVX512)
@@ -339,4 +339,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1954481129</sub></kbd>
+<kbd><sub>@1955351129</sub></kbd>
