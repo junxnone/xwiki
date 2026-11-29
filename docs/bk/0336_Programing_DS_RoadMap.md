@@ -3,13 +3,13 @@
 | Title     | Programing DS RoadMap                                |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-28T14:28:26Z`                               |
-| Updated @ | `2026-11-28T14:28:26Z`                               |
+| Updated @ | `2026-11-29T16:06:05Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/336) |
 
 -----
 
-# 数据结构与算法 RoadMap
+# [数据结构与算法 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0336_Programing_DS_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)
 
 ## 1 基础
 
