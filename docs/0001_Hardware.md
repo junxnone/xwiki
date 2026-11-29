@@ -2,7 +2,7 @@
 Title | Hardware
 -- | --
 Created @ | `2021-11-10T15:27:17Z`
-Updated @| `2026-11-29T12:10:53Z`
+Updated @| `2026-11-29T12:16:45Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/1)
 
@@ -51,7 +51,7 @@ flowchart TB
 | SIMD | 向量化指令、各扩展、编程与检测 | [SIMD 概览](/0007_Hardware_SIMD)、[SIMD 原理](/0008_Hardware_SIMD_原理)、[SSE](/0380_Hardware_SIMD_SSE)、[AVX](/0009_Hardware_SIMD_AVX)、[AVX2 与 FMA](/0381_Hardware_SIMD_AVX_AVX2FMA)、[AVX-512](/0382_Hardware_SIMD_AVX_AVX512)、[AVX10](/0383_Hardware_SIMD_AVX_AVX10)、[AMX](/0384_Hardware_SIMD_AMX)、[VNNI](/0385_Hardware_SIMD_VNNI)、[intrinsics](/0386_Hardware_SIMD_Intrinsics)、[自动向量化](/0387_Hardware_SIMD_AutoVec)、[cpuid](/0388_Hardware_SIMD_CPUID)、[AVX 编译](/0150_Hardware_SIMD_AVX_CodeCompile) |
 | GPU | GPU 架构、执行模型、显存、NVIDIA 与 Intel GPU、GPU 编程 | [GPU 概览](/0218_Hardware_GPU)、[GPU 与 CPU 的区别](/0389_Hardware_GPU_VsCPU)、[SIMT 执行模型](/0390_Hardware_GPU_SIMT)、[显存与带宽](/0391_Hardware_GPU_Memory)、[GPU Metrics](/0280_Hardware_GPU_Metrics)、[NVIDIA GPU](/0006_Hardware_GPU_NVIDIA)、[CUDA](/0392_Hardware_GPU_NVIDIA_CUDA)、[nvidia-smi](/0393_Hardware_GPU_NVIDIA_SMI)、[Intel GPU 概览](/0005_Hardware_GPU_iGPU)、[Intel GPU 架构](/0225_Hardware_GPU_iGPU_Arch)、[Xe 核与 XMX](/0394_Hardware_GPU_iGPU_Xe)、[Level Zero](/0395_Hardware_GPU_iGPU_LevelZero)、[Vulkan Compute](/0396_Hardware_GPU_Vulkan) |
 | 监测与工具 | 性能计数器、功耗、GPU 工具、硬件信息 | [PMU](/0243_Hardware_PMUs)、[RAPL 功耗](/0398_Hardware_PMUs_RAPL)、[turbostat](/0399_Hardware_PMUs_Turbostat)、[PTAT](/0328_Hardware_PTAT)、[GPU 工具概览](/0153_Hardware_GPU_iGPU_Tools)、[XPU Manager](/0397_Hardware_GPU_iGPU_Tools_XPUManager)、[硬件信息](/0400_Hardware_Info)、[lscpu 与 lspci](/0401_Hardware_Info_Lscpu)、[CPU-Z 与 HWiNFO](/0402_Hardware_Info_CPUZ) |
-| 计算库与负载 | 数学库与基准负载 | [BLAS](/0179_X_BLAS)、[LAPACK](/0180_X_LAPACK)、[iso3dfd](/0209_X_iso3dfd) |
+| 计算库与负载 | 数学库、深度学习库、性能分析与基准 | [BLAS](/0179_X_BLAS)、[LAPACK](/0180_X_LAPACK)、[oneMKL](/0403_X_BLAS_oneMKL)、[oneDNN](/0404_Programing_Library_oneDNN)、[iso3dfd](/0209_X_iso3dfd)、[性能分析与基准](/0405_Hardware_Perf)、[Roofline 模型](/0406_Hardware_Perf_Roofline)、[STREAM 带宽测试](/0407_Hardware_Perf_STREAM) |
 
 表中三列：「主题」对应路线图的章节，「内容」说明该主题关心的问题，「入口」列出已有的文章，可以从这里按顺序阅读。
 
@@ -74,6 +74,7 @@ flowchart TB
 - Hennessy & Patterson, *Computer Architecture: A Quantitative Approach*
 - Patterson & Hennessy, *Computer Organization and Design*
 - [What Every Programmer Should Know About Memory](https://www.akkadia.org/drepper/cpumemory.pdf)
+
 
 
 
