@@ -413,6 +413,7 @@
 - 2026-11-29 23:41&nbsp;&nbsp; [Data Center GPUs](/0223_Hardware_GPU_iGPU_dGPU)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:dGPU
 - 2026-11-29 23:41&nbsp;&nbsp; [intel-gpu-tools](/0169_Hardware_GPU_iGPU_Tools_intelgputools)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Tools :bookmark:intelgputools
 - 2026-11-29 23:41&nbsp;&nbsp; [intel-telemetry-tool](/0171_Hardware_GPU_iGPU_Tools_telemetry)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Tools :bookmark:telemetry
+- 2026-11-29 23:41&nbsp;&nbsp; [SIMD 原理](/0008_Hardware_SIMD_原理)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:原理
 - 2026-11-29 23:37&nbsp;&nbsp; [硬件阅读路径](/0453_Hardware_Paths)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Paths
 - 2026-11-29 23:37&nbsp;&nbsp; [功耗与散热实战](/0452_Hardware_Practice_PowerThermal)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Practice :bookmark:PowerThermal
 - 2026-11-29 23:37&nbsp;&nbsp; [系统配置清单](/0451_Hardware_Practice_Config)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Practice :bookmark:Config
@@ -668,7 +669,6 @@
 - 2023-11-02 17:35&nbsp;&nbsp; [文件操作](/0297_Programing_Python_File)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:File
 - 2023-11-02 11:43&nbsp;&nbsp; [文件换行 Windows Linux CRLF LF](/0145_X_CRLF)&nbsp;&nbsp; :bookmark:X :bookmark:CRLF
 - 2023-10-12 10:14&nbsp;&nbsp; [命令行不能进入 D 盘](/0293_Windows_Issues_cmdCannotIntoD)&nbsp;&nbsp; :bookmark:Windows :bookmark:Issues :bookmark:cmdCannotIntoD
-- 2023-10-08 10:04&nbsp;&nbsp; [SIMD 原理](/0008_Hardware_SIMD_原理)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:原理
 - 2023-09-11 11:38&nbsp;&nbsp; [编译器](/0012_Programing_Compiler)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler
 - 2023-09-05 22:29&nbsp;&nbsp; [json](/0292_Programing_Python_json)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:json
 - 2023-09-03 15:43&nbsp;&nbsp; [LLVM](/0227_Programing_Compiler_LLVM)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:LLVM
