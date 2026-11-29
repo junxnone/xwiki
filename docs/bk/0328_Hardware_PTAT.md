@@ -3,7 +3,7 @@
 | Title     | Hardware PTAT                                        |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-08-31T08:01:34Z`                               |
-| Updated @ | `2026-08-31T08:13:56Z`                               |
+| Updated @ | `2026-11-29T12:10:33Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/328) |
 
@@ -49,3 +49,13 @@
 | CTDP2-PackageMinPower   | CTDP2 Package Min Power     | 档位 2 最小功耗   | 档位 2 的最小封装功耗设定                                            | 0 W      |
 | CTDP2-PackageMaxPower   | CTDP2 Package Max Power     | 档位 2 最大功耗   | 档位 2 的最大封装功耗设定                                            | 0 W      |
 | CTDP2-PackageTDP        | CTDP2 Package TDP           | 档位 2 TDP    | 档位 2 的额定 TDP                                              | 65 W     |
+
+## 相关文章
+
+| 主题                          | 文章                                         |
+| --------------------------- | ------------------------------------------ |
+| 处理器功耗的测量与限制（RAPL、PL1 / PL2） | [RAPL 功耗](/0398_Hardware_PMUs_RAPL)        |
+| Linux 下的频率、C-state、功耗监控     | [turbostat](/0399_Hardware_PMUs_Turbostat) |
+| Windows 下的传感器监控             | [CPU-Z 与 HWiNFO](/0402_Hardware_Info_CPUZ) |
+| 性能计数器基础                     | [PMUs](/0243_Hardware_PMUs)                |
+| 频率、睿频与功耗墙                   | [主频 睿频与功耗](/0358_Hardware_CPU_Frequency)   |
