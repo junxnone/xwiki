@@ -3,13 +3,13 @@
 | Title     | Programing Shell RoadMap                             |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-28T14:28:22Z`                               |
-| Updated @ | `2026-11-28T14:28:22Z`                               |
+| Updated @ | `2026-11-29T16:05:59Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/334) |
 
 -----
 
-# Shell RoadMap
+# [Shell RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0334_Programing_Shell_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)
 
 ## 1 入门
 
