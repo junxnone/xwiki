@@ -405,6 +405,7 @@
 
 #### **Updated**
 
+- 2026-11-29 23:41&nbsp;&nbsp; [板级互连](/0444_Hardware_Board_Interconnect)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Board :bookmark:Interconnect
 - 2026-11-29 23:41&nbsp;&nbsp; [Board 完整板子层级](/0323_Hardware_Board)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Board
 - 2026-11-29 23:41&nbsp;&nbsp; [VMD](/0319_X_BIOS_VMD)&nbsp;&nbsp; :bookmark:X :bookmark:BIOS :bookmark:VMD
 - 2026-11-29 23:41&nbsp;&nbsp; [Intel iGPU](/0317_Hardware_GPU_iGPU_iGPU)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:iGPU
@@ -423,7 +424,6 @@
 - 2026-11-29 23:32&nbsp;&nbsp; [FFT 库](/0447_Hardware_Lib_FFT)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lib :bookmark:FFT
 - 2026-11-29 23:32&nbsp;&nbsp; [GPU 计算库与编程模型](/0446_Hardware_Lib_GPU)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lib :bookmark:GPU
 - 2026-11-29 23:32&nbsp;&nbsp; [BMC 与带外管理](/0445_Hardware_Management_BMC)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Management :bookmark:BMC
-- 2026-11-29 23:32&nbsp;&nbsp; [板级互连](/0444_Hardware_Board_Interconnect)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Board :bookmark:Interconnect
 - 2026-11-29 23:32&nbsp;&nbsp; [RDMA 与 InfiniBand](/0443_Hardware_Network_RDMA)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Network :bookmark:RDMA
 - 2026-11-29 23:32&nbsp;&nbsp; [网卡 NIC](/0442_Hardware_Network_NIC)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Network :bookmark:NIC
 - 2026-11-29 23:32&nbsp;&nbsp; [专用加速器概览](/0441_Hardware_Accelerator)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Accelerator
