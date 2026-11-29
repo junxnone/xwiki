@@ -1,102 +1,290 @@
-- Programing  
-  - Python
-    - pip
-    - virtualenv
-    - virtualenvwrapper
-    - time
-    - List
-    - Slice
-    - FormatString
-    - re
-    - logging
-  - CPP
-    - Vector
-    - switch
-    - CountTime
-  - Shell
-    - if
-    - for
-    - case
-    - Function
-    - ARG
-    - ErrorCheck
-    - ReadFile
-    - comment
-    - UseCase
-  - Compiler
-- Build  
-  - Cmake
-    - Install
-    - CMD
-    - UseCase
-    - VAR
-    - Debug
-    - InstallFiles
-    - Windows
-    - Generators
-    - Platforms
-    - cpack
-- OPT  
-  - Loop
-  - Memory
-  - PARA
-    - OpenMP
-      - Task
-      - VAR
-      - SIMD
-      - UseCase
-      - BindCore
-      - Directives
-      - Offload
-    - DPCPP
-    - SYCL
-    - OpenCL
-  - BindSocketCore
-  - LIB
-  - Tools
-- Pandas  
-  - Series
-  - DataFrame
-  - UseCase
-    - IO
-    - columns
-    - row
-    - xy
-    - condition
-    - string
-    - sort
-    - SpecialValue
-    - sampling
-    - Merge
-  - Visualization
-  - Issues
-- Tools  
-  - Jupyter
-  - Git
-    - config
-    - branch
-    - tag
-    - submodule
-    - proxy
-    - RMStageFile
-  - Conda
-  - Github
-- Hypervisor  
-  - Docker
-    - Dockerfile
-    - Volume
-    - Network
-    - Tools
-    - UseCase
-    - Compose
-    - UI
-    - MoveData
-- Hardware  
-- Doc  
-  - mARKDOWN
-    - Text
-    - List
-    - Table
-    - Image
-- X  
-
+mode: tree
+- @0193  # 编程
+  - @0012  # 编译器
+    - @0159  # GCC
+      - @0166  # Ubuntu Install
+      - @0155  # UseCase
+    - @0227  # LLVM
+    - @0013  # ICX Intel Compiler
+    - @0308  # JIT vs AOT
+    - @0152  # PECOFF
+  - @0010  # 库 动态库 静态库
+    - @0011  # Tools
+    - @0252  # API Vs ABI
+    - @0179  # BLAS
+    - @0180  # LAPACK
+  - @0237  # 数据结构
+    - @0336  # 数据结构与算法 RoadMap
+  - @0109  # Socket
+    - @0110  # Function
+  - @0254  # 数据库 Database
+    - @0255  # InfluxDB
+  - @0206  # Regex 正则表达式
+  - @0231  # Test
+    - @0232  # googletest
+- @0078  # Python
+  - @0333  # Python RoadMap
+  - @0087  # 格式化字符串
+  - @0085  # 列表
+  - @0086  # Python slice 切片 操作
+  - @0088  # Decorator 装饰器
+    - @0306  # `@property` decorator
+  - @0094  # assert
+  - @0096  # time
+  - @0297  # 文件操作
+  - @0311  # os package
+  - @0310  # 系统信息获取
+  - @0292  # json
+  - @0207  # re 正则表达式模块
+  - @0097  # Logging
+  - @0258  # Argparse
+  - @0095  # pip
+  - @0324  # Python user site 详解
+  - @0089  # 编译可执行文件
+  - @0321  # Python Debug
+  - @0090  # 工具
+    - 环境与包管理
+      - @0176  # virtualenv
+      - @0175  # virtualenvwrapper
+      - @0330  # pipx
+      - @0315  # uv
+        - @0320  # uv Internals
+    - 代码质量
+      - @0092  # pylint 代码分析工具
+      - @0332  # ruff
+      - @0093  # yapf 代码格式化工具
+      - @0091  # bandit 代码安全分析
+    - 调试与性能
+      - @0303  # pdb/ipdb
+      - @0304  # PySnooper
+      - @0318  # cProfile
+      - @0322  # py-spy
+    - 配置管理
+      - @0298  # hydra
+      - @0296  # omegaconf
+    - 实用库
+      - @0099  # tqdm 进度条工具
+      - @0098  # psutil
+      - @0211  # calendar 日历
+      - @0212  # datetime
+      - @0294  # Streamlit
+- @0077  # C++
+  - @0335  # C/C++ RoadMap
+  - @0081  # switch
+  - @0214  # lambda
+  - @0222  # 运算符重载
+  - @0248  # C++ 模板
+  - @0249  # Policy 策略设计模式
+  - @0082  # 标准库
+    - @0083  # 标准模板库
+      - @0241  # STL 容器
+        - @0080  # Vector
+    - @0251  # GNU STD
+    - @0250  # MSVC STL
+  - @0238  # Boost
+    - @0239  # Boost Arch
+  - @0084  # 计时方法
+  - @0287  # CPP Tools
+- @0079  # Shell
+  - @0334  # Shell RoadMap
+  - @0105  # Shell Comment
+  - @0106  # 参数
+  - @0102  # if  判断
+  - @0103  # Shell case
+  - @0101  # Shell for
+  - @0100  # 函数
+  - @0104  # 读取文件
+  - @0107  # 错误检查
+  - @0108  # Shell UseCase
+  - @0305  # Shell Tips
+- @0276  # JavaScript
+- @0190  # 构建工具
+  - @0063  # Make
+  - @0053  # CMake
+    - @0054  # Install CMake
+    - @0055  # 语法
+    - @0056  # 变量
+    - @0288  # if
+    - @0151  # 命令行
+      - @0228  # 使用 option 添加编译选项
+    - @0156  # Generators
+    - @0058  # Platforms
+    - @0059  # 设置安装相关
+    - @0062  # cpack
+    - @0061  # Windows
+    - @0057  # Debug
+    - @0060  # CMake UseCase
+  - @0064  # pk-config
+- @0257  # Tools
+  - @0337  # 开发工具 RoadMap
+  - @0111  # Git
+    - @0275  # VCS 版本控制系统
+    - @0112  # Git Configs
+      - @0113  # Git Proxy Setup
+    - @0256  # git bash
+    - @0115  # Git Branch
+    - @0116  # Git tag
+    - @0331  # git stash
+    - @0277  # Git diff
+    - @0274  # Git Rebase
+    - @0226  # Git Patch
+    - @0114  # Git Submodule
+    - @0117  # Git pre-commit
+    - @0118  # Git archive
+    - @0119  # 移除 stage 文件
+    - @0120  # No newline at end of file
+  - @0259  # Github
+    - @0123  # Github Access with ssh key
+    - @0307  # Develop with Github `personal access token`
+    - @0329  # GitHub / Git CLI 多账号切换
+    - @0301  # Github Pull Requests
+    - @0267  # Github fork other fork
+    - @0236  # 比较 branch/commit
+    - @0122  # Github Actions
+    - @0126  # Github Pages
+      - @0130  # docsify
+      - @0129  # jekyll
+      - @0128  # Mirror
+      - @0127  # README Stats
+      - @0266  # Debug Github Pages
+      - @0132  # BaiduMap
+        - @0172  # 部署到 Gitee
+      - @0177  # Geojson Map
+      - @0131  # Markline Timeline
+    - @0121  # backup
+    - @0124  # ChromeExtensions
+      - @0125  # Sourcegraph
+  - @0133  # Gitlab
+    - @0134  # CICD
+  - @0073  # Conda
+    - @0309  # Anaconda -> Miniforge
+  - @0163  # Jupyter
+    - @0069  # Arch
+    - @0065  # JupyterLab
+    - @0066  # JupyterHub
+    - @0071  # Extensions
+    - @0067  # CPP
+    - @0068  # UseLocalPackage
+    - @0072  # 动态显示图片
+    - @0070  # Docker Image
+    - @0162  # Issues
+  - @0144  # VisualStudio
+  - @0299  # Visual Studio Code
+  - @0253  # Compiler Explorer
+  - @0174  # OpenProject 项目管理工具
+  - @0141  # manim
+  - @0142  # mosquitto
+  - @0143  # opengrok 代码浏览工具
+  - @0161  # putty
+  - @0178  # yarn
+- @0192  # 容器
+  - @0044  # Docker
+    - @0046  # 常用命令
+    - @0048  # Dockerfile
+    - @0049  # Volume
+    - @0045  # Network
+    - @0047  # Docker Compose
+    - @0051  # Host UI
+    - @0050  # Tools
+    - @0052  # 移动数据到新位置
+    - @0149  # Issues
+- @0181  # Pandas
+  - @0338  # 数据处理 RoadMap
+  - @0184  # Series
+  - @0182  # DataFrame
+  - @0260  # Pandas UseCase
+    - @0188  # Format Output 读写文件
+    - @0197  # 简单查看数据
+    - @0198  # 列操作
+    - @0199  # 行操作
+    - @0200  # 单元格操作
+    - @0202  # Index 操作
+    - @0201  # 条件操作
+    - @0204  # 字符串处理
+    - @0186  # 排序
+    - @0187  # 特殊值
+    - @0203  # 抽样
+    - @0205  # 合并
+    - @0183  # list 保存为 csv
+  - @0189  # 可视化
+  - @0262  # Pandas Issues
+    - @0185  # SettingWithCopyWarning
+    - @0213  # 存储为 csv 再读入后, 单元格值 `list` 类型会变成 `str` 类型
+- @0001  # 硬件
+  - @0339  # 硬件 RoadMap
+  - @0323  # Board 完整板子层级
+  - @0002  # CPU
+    - @0289  # CPU History
+    - @0003  # Intel CPU
+      - @0215  # P-Core & E-Core
+    - @0302  # Hybrid
+    - @0295  # Hyper-Threading 超线程
+    - @0219  # Branch Prediction
+    - @0016  # Cache Memory
+  - @0004  # Memory
+  - @0312  # 存储
+  - @0218  # GPU
+    - @0006  # NVIDIA GPU
+    - @0005  # Intel GPUs - iGPU/dGPU
+      - @0225  # Intel GPUs Arch
+      - @0244  # iGPU Drivers
+      - @0154  # Issues
+      - @0313  # Resizable BAR
+      - @0153  # Intel iGPU Tools
+        - @0169  # intel-gpu-tools
+        - @0171  # intel-telemetry-tool
+      - @0223  # Data Center GPUs
+      - @0317  # Intel iGPU
+      - @0224  # Intel GPUs Table
+    - @0280  # GPU Metrics
+  - @0007  # SIMD
+    - @0008  # SIMD 原理
+    - @0009  # AVX
+      - @0150  # CodeCompile
+  - @0158  # NUMA 架构
+  - @0243  # PMUs
+  - @0328  # PTAT
+  - @0281  # Precision
+- @0191  # 文档文本
+  - @0135  # Markdown
+    - @0136  # Text Format
+    - @0137  # 列表
+    - @0138  # 表格
+    - @0139  # 图像
+    - @0160  # GithubEmoji
+  - @0140  # YAML
+  - @0246  # reStructuredText
+  - @0242  # Mermaid
+  - @0271  # 文档工具
+    - @0268  # Pandoc
+      - @0270  # Pandoc: `提取媒体文件`
+      - @0269  # Pandoc:  `Markdown => Pdf`
+      - @0273  # Pandoc: 生成目录TOC
+      - @0272  # Pandoc: `合并 markdown`
+  - @0285  # FlameGraph
+- @0264  # Windows
+  - @0325  # Windows Tips
+  - @0327  # Windows  RDP
+  - @0282  # Win11 关闭右键菜单折叠
+  - @0235  # 查看 BIOS 版本号
+  - @0279  # Windows 查看调用的Lib
+  - @0230  # Windows Batch 批处理
+    - @0229  # batch for 循环
+  - @0173  # Windows SSH 工具
+  - @0265  # Windows Issues
+    - @0234  # Windows 命令行执行命令时卡住
+    - @0293  # 命令行不能进入 D 盘
+    - @0314  # python执行缓慢
+    - @0326  # RDP 远程不能复制粘体文件文本
+- @0263  # 未分类
+  - @0316  # BIOS
+    - @0319  # VMD
+  - @0208  # Base64
+  - @0145  # 文件换行 Windows Linux CRLF LF
+  - @0147  # Open Source License
+  - @0240  # 表格识别工具
+  - @0278  # 变量命名法则
+  - @0146  # 版本号定义
+  - @0233  # Word Cloud  - 词云生成
+  - @0209  # iso3dfd
+- @0247  # 参考资源
