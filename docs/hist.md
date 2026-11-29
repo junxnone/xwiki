@@ -331,6 +331,11 @@
 
 #### **Updated**
 
+- 2026-11-29 19:47&nbsp;&nbsp; [硬件](/0001_Hardware)&nbsp;&nbsp; :bookmark:Hardware
+- 2026-11-29 19:47&nbsp;&nbsp; [硬件 RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
+- 2026-11-29 19:47&nbsp;&nbsp; [Cache Memory](/0016_Hardware_CPU_Cache)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Cache
+- 2026-11-29 19:46&nbsp;&nbsp; [存储](/0312_Hardware_Storage)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage
+- 2026-11-29 19:46&nbsp;&nbsp; [Memory](/0004_Hardware_Memory)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory
 - 2026-11-29 19:46&nbsp;&nbsp; [RAID](/0379_Hardware_Storage_RAID)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage :bookmark:RAID
 - 2026-11-29 19:46&nbsp;&nbsp; [NVMe](/0378_Hardware_Storage_NVMe)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage :bookmark:NVMe
 - 2026-11-29 19:46&nbsp;&nbsp; [HDD 与 SSD](/0377_Hardware_Storage_HDDSSD)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage :bookmark:HDDSSD
@@ -343,8 +348,6 @@
 - 2026-11-29 19:45&nbsp;&nbsp; [缓存一致性 MESI](/0370_Hardware_CPU_Cache_Coherence)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Cache :bookmark:Coherence
 - 2026-11-29 19:45&nbsp;&nbsp; [Cache Line](/0369_Hardware_CPU_Cache_Line)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Cache :bookmark:Line
 - 2026-11-29 19:45&nbsp;&nbsp; [L1 L2 L3 缓存层次](/0368_Hardware_CPU_Cache_Hierarchy)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Cache :bookmark:Hierarchy
-- 2026-11-29 19:37&nbsp;&nbsp; [硬件](/0001_Hardware)&nbsp;&nbsp; :bookmark:Hardware
-- 2026-11-29 19:37&nbsp;&nbsp; [硬件 RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
 - 2026-11-29 19:37&nbsp;&nbsp; [P-Core & E-Core](/0215_Hardware_CPU_Intel_PECore)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Intel :bookmark:PECore
 - 2026-11-29 19:37&nbsp;&nbsp; [CPU History](/0289_Hardware_CPU_History)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:History
 - 2026-11-29 19:37&nbsp;&nbsp; [Hybrid](/0302_Hardware_CPU_Hybrid)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Hybrid
@@ -458,7 +461,6 @@
 - 2025-05-21 16:09&nbsp;&nbsp; [Windows Batch 批处理](/0230_Windows_batch)&nbsp;&nbsp; :bookmark:Windows :bookmark:batch
 - 2025-05-21 16:06&nbsp;&nbsp; [batch for 循环](/0229_Windows_batch_for)&nbsp;&nbsp; :bookmark:Windows :bookmark:batch :bookmark:for
 - 2025-01-10 15:43&nbsp;&nbsp; [CPU](/0002_Hardware_CPU)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU
-- 2025-01-09 14:14&nbsp;&nbsp; [存储](/0312_Hardware_Storage)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage
 - 2024-12-31 09:51&nbsp;&nbsp; [iso3dfd](/0209_X_iso3dfd)&nbsp;&nbsp; :bookmark:X :bookmark:iso3dfd
 - 2024-11-19 14:23&nbsp;&nbsp; [PySnooper](/0304_Programing_Python_Tools_PySnooper)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:PySnooper
 - 2024-10-23 17:02&nbsp;&nbsp; [YAML](/0140_Doc_YAML)&nbsp;&nbsp; :bookmark:Doc :bookmark:YAML
@@ -503,7 +505,6 @@
 - 2024-04-07 11:08&nbsp;&nbsp; [intel-telemetry-tool](/0171_Hardware_GPU_iGPU_Tools_telemetry)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Tools :bookmark:telemetry
 - 2024-04-06 16:39&nbsp;&nbsp; [Intel CPU](/0003_Hardware_CPU_Intel)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Intel
 - 2024-04-06 12:28&nbsp;&nbsp; [Github Pull Requests](/0301_Tools_Github_PullRequests)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:PullRequests
-- 2024-04-01 14:17&nbsp;&nbsp; [Cache Memory](/0016_Hardware_CPU_Cache)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Cache
 - 2024-02-28 09:50&nbsp;&nbsp; [Install CMake](/0054_Build_Cmake_Install)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Install
 - 2024-01-30 23:04&nbsp;&nbsp; [Github Actions](/0122_Tools_Github_actions)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions
 - 2023-11-02 17:35&nbsp;&nbsp; [文件操作](/0297_Programing_Python_File)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:File
@@ -562,7 +563,6 @@
 - 2023-06-02 17:20&nbsp;&nbsp; [Policy 策略设计模式](/0249_Programing_CPP_Policy)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:Policy
 - 2023-06-02 17:20&nbsp;&nbsp; [C++ 模板](/0248_Programing_CPP_Template)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:Template
 - 2023-05-31 00:34&nbsp;&nbsp; [Github Pages](/0126_Tools_Github_Pages)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages
-- 2023-05-27 13:30&nbsp;&nbsp; [Memory](/0004_Hardware_Memory)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory
 - 2023-05-25 22:16&nbsp;&nbsp; [Intel GPUs Arch](/0225_Hardware_GPU_iGPU_Arch)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Arch
 - 2023-05-25 21:11&nbsp;&nbsp; [iGPU Drivers](/0244_Hardware_GPU_iGPU_Drivers)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Drivers
 - 2023-05-08 23:00&nbsp;&nbsp; [Mermaid](/0242_Doc_Mermaid)&nbsp;&nbsp; :bookmark:Doc :bookmark:Mermaid
