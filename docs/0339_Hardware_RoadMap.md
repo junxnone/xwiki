@@ -2,7 +2,7 @@
 Title | Hardware RoadMap
 -- | --
 Created @ | `2026-11-28T14:28:34Z`
-Updated @| `2026-11-29T15:43:05Z`
+Updated @| `2026-11-29T15:46:21Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/339)
 
@@ -265,6 +265,4 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/339)
 | [AI Wiki RoadMap](https://junxnone.github.io/aiwiki/#/0855_RoadMap) | 模型压缩（量化）、部署与推理优化，依赖本系列的精度、矩阵单元与带宽知识 |
 | [C++ RoadMap](/0335_Programing_CPP_RoadMap) | 内存模型、原子操作、SIMD、对齐与缓存友好的数据结构 |
 | [Python RoadMap](/0333_Programing_Python_RoadMap) | NumPy 向量化、GIL 与多核、性能分析 |
-| [Shell RoadMap](/0334_Programing_Shell_RoadMap) | 系统命令与脚本化采集 |
-| [开发工具 RoadMap](/0337_Programing_DevTools_RoadMap) | 调试器、性能与反汇编工具 |
 
