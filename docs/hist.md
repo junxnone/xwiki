@@ -354,6 +354,8 @@
 
 #### **Updated**
 
+- 2026-11-29 20:10&nbsp;&nbsp; [硬件](/0001_Hardware)&nbsp;&nbsp; :bookmark:Hardware
+- 2026-11-29 20:10&nbsp;&nbsp; [硬件 RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
 - 2026-11-29 20:10&nbsp;&nbsp; [PTAT](/0328_Hardware_PTAT)&nbsp;&nbsp; :bookmark:Hardware :bookmark:PTAT
 - 2026-11-29 20:10&nbsp;&nbsp; [Intel iGPU Tools](/0153_Hardware_GPU_iGPU_Tools)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Tools
 - 2026-11-29 20:10&nbsp;&nbsp; [PMUs](/0243_Hardware_PMUs)&nbsp;&nbsp; :bookmark:Hardware :bookmark:PMUs
@@ -363,8 +365,6 @@
 - 2026-11-29 20:10&nbsp;&nbsp; [turbostat](/0399_Hardware_PMUs_Turbostat)&nbsp;&nbsp; :bookmark:Hardware :bookmark:PMUs :bookmark:Turbostat
 - 2026-11-29 20:10&nbsp;&nbsp; [RAPL 功耗](/0398_Hardware_PMUs_RAPL)&nbsp;&nbsp; :bookmark:Hardware :bookmark:PMUs :bookmark:RAPL
 - 2026-11-29 20:10&nbsp;&nbsp; [XPU Manager](/0397_Hardware_GPU_iGPU_Tools_XPUManager)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Tools :bookmark:XPUManager
-- 2026-11-29 20:03&nbsp;&nbsp; [硬件](/0001_Hardware)&nbsp;&nbsp; :bookmark:Hardware
-- 2026-11-29 20:03&nbsp;&nbsp; [硬件 RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
 - 2026-11-29 20:03&nbsp;&nbsp; [Intel GPU 常见问题](/0154_Hardware_GPU_iGPU_Issues)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Issues
 - 2026-11-29 20:03&nbsp;&nbsp; [GPU Metrics](/0280_Hardware_GPU_Metrics)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Metrics
 - 2026-11-29 20:03&nbsp;&nbsp; [NVIDIA GPU](/0006_Hardware_GPU_NVIDIA)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:NVIDIA
