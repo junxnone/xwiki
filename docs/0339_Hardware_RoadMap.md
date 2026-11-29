@@ -2,14 +2,14 @@
 Title | Hardware RoadMap
 -- | --
 Created @ | `2026-11-28T14:28:34Z`
-Updated @| `2026-11-29T16:06:16Z`
+Updated @| `2026-11-29T16:06:29Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/339)
 
 ---
-# [硬件 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0339_Hardware_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)
+# 硬件 RoadMap
 
-> 本 RoadMap 按**知识结构**组织；如果你带着明确目标来（性能优化、AI 部署、运维排障、GPU 编程、选型），请先看 [硬件阅读路径](/0453_Hardware_Paths)。相关领域的 RoadMap 见文末「相关 RoadMap」。
+> 本 RoadMap 按**知识结构**组织（标有「待补充」的分组是已规划、尚未成文的扩展方向）；如果你带着明确目标来（性能优化、AI 部署、运维排障、GPU 编程、选型），请先看 [硬件阅读路径](/0453_Hardware_Paths)。相关领域的 RoadMap 见文末「相关 RoadMap」。
 
 ## 1 入门
 
@@ -33,6 +33,15 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/339)
   - [x] [板级散热](/0426_Hardware_Board_Thermal)
   - [x] [BMC 与带外管理](/0445_Hardware_Management_BMC)
 
+- 系统与固件（待补充）
+  - [ ] 计算机系统层次与抽象
+  - [ ] 总线 中断与 DMA
+  - [ ] ACPI 与设备树
+  - [ ] Secure Boot 与固件签名
+  - [ ] coreboot 与开源固件
+  - [ ] 电源 PSU 与机箱风道
+  - [ ] 时钟 复位与上电时序
+
 ## 2 数据表示
 
 - 总览
@@ -54,6 +63,17 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/339)
   - [x] [MX 与低比特格式](/0428_Hardware_Precision_MX)
   - [x] [舍入误差与非规格化数](/0354_Hardware_Precision_Rounding)
   - [x] [定点数](/0430_Hardware_Data_FixedPoint)
+
+- 编码与数值（待补充）
+  - [ ] 多维数组内存布局 行主序与 stride
+  - [ ] 位运算技巧与 popcount
+  - [ ] 校验与纠错 CRC 与 Hamming
+  - [ ] 哈希与指纹
+  - [ ] 变长整数与压缩编码
+  - [ ] 十进制浮点与 BCD
+  - [ ] Posit 与块浮点
+  - [ ] 随机舍入与 Kahan 求和
+  - [ ] 浮点异常 FTZ 与 DAZ
 
 ## 3 CPU
 
@@ -93,6 +113,29 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/339)
   - [x] [AMD CPU Zen 与 Infinity Fabric](/0431_Hardware_CPU_AMD)
   - [x] [ARM CPU](/0432_Hardware_CPU_ARM)
 
+- 微架构进阶（待补充）
+  - [ ] 寄存器重命名与 ROB
+  - [ ] uop Cache 与循环流检测
+  - [ ] 分支预测器 TAGE 与 BTB
+  - [ ] 推测执行与恢复
+  - [ ] 访存单元 Load Store Buffer
+  - [ ] 中断 异常与特权级
+  - [ ] 系统调用与上下文切换开销
+  - [ ] MMU 与页表遍历硬件
+  - [ ] IOMMU
+- 其他指令集与厂商（待补充）
+  - [ ] RISC-V
+  - [ ] 国产 CPU 鲲鹏 龙芯 海光 飞腾
+  - [ ] Intel 微架构演进 Golden Cove 到 Lion Cove
+  - [ ] AMD Zen 微架构演进
+  - [ ] 专用指令 AES-NI CLMUL SHA BMI
+- 可靠性与调试（待补充）
+  - [ ] MCA 与 RAS
+  - [ ] CPU 勘误 Errata
+  - [ ] Intel PT 与 LBR
+  - [ ] 硬件调试 JTAG 与 DCI
+  - [ ] 机密计算 SGX TDX SEV
+
 ## 4 内存与存储
 
 - 缓存
@@ -121,6 +164,25 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/339)
   - [x] [文件系统](/0435_Hardware_Storage_Filesystem)
   - [x] [SSD FTL 与磨损均衡](/0436_Hardware_Storage_FTL)
 
+- DRAM 与内存系统（待补充）
+  - [ ] DRAM 原理 Bank Row 与刷新
+  - [ ] 内存控制器与调度
+  - [ ] 内存训练与 SPD XMP
+  - [ ] RowHammer
+  - [ ] LPDDR 与 GDDR
+  - [ ] 持久内存与 NVDIMM
+  - [ ] 3D V-Cache 与大容量缓存
+  - [ ] 缓存与带宽分配 RDT CAT MBA
+  - [ ] 非临时存储与写合并
+- 存储进阶（待补充）
+  - [ ] SPDK 与 io_uring
+  - [ ] NVMe-oF
+  - [ ] ZNS 与 KV SSD
+  - [ ] DAX 与直通访问
+  - [ ] SMART 与 nvme-cli 健康监测
+  - [ ] 分布式存储硬件选型
+  - [ ] 磁带与冷存储
+
 ## 5 SIMD
 
 - 基础
@@ -142,6 +204,15 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/339)
   - [x] [自动向量化](/0387_Hardware_SIMD_AutoVec)
   - [x] [CPU 特性检测 cpuid](/0388_Hardware_SIMD_CPUID)
   - [x] [OpenMP SIMD](https://junxnone.github.io/opt/#/0025_PARA_OpenMP_SIMD)
+
+- 向量扩展进阶（待补充）
+  - [ ] AVX-512 子集与降频
+  - [ ] Gather Scatter 与掩码性能
+  - [ ] SVE2 与 SME
+  - [ ] RISC-V Vector
+  - [ ] WebAssembly SIMD
+  - [ ] 可移植 SIMD 库 Highway xsimd
+  - [ ] 手写汇编 Kernel 案例
 
 ## 6 GPU 与加速器
 
@@ -181,6 +252,28 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/339)
 - 专用加速器
   - [x] [专用加速器概览 TPU NPU FPGA](/0441_Hardware_Accelerator)
 
+- GPU 微架构进阶（待补充）
+  - [ ] Warp 调度与寄存器文件
+  - [ ] 共享内存 Bank 与 L2 缓存
+  - [ ] Tensor Core 代际对比
+  - [ ] 光线追踪单元
+  - [ ] 统一内存与页迁移
+  - [ ] NVSwitch 与多 GPU 拓扑
+  - [ ] MIG 与 MPS
+- GPU 软件与优化（待补充）
+  - [ ] CUDA Stream 与 Graph
+  - [ ] FlashAttention 与硬件亲和算法
+  - [ ] Triton 与 CUTLASS 入门
+  - [ ] Metal 与 WebGPU
+  - [ ] Nsight 与 ROCm 剖析工具
+  - [ ] GPU 调试与错误排查
+- 加速器进阶（待补充）
+  - [ ] TPU 与 XLA
+  - [ ] 端侧 NPU 架构与编译
+  - [ ] FPGA 入门与 HLS
+  - [ ] 存算一体
+  - [ ] 晶圆级与数据流芯片
+
 ## 7 平台工具与监测
 
 - GPU 工具
@@ -203,6 +296,16 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/339)
   - [x] [VTune](https://junxnone.github.io/opt/#/0006_Tools_Vtune)
   - [x] [TMA](https://junxnone.github.io/opt/#/0047_OPT_TMA)
 
+- 观测进阶（待补充）
+  - [ ] pcm 与 Intel VTune 平台视图
+  - [ ] eBPF 与 bpftrace 观测硬件事件
+  - [ ] DCGM 与 GPU 集群监控
+  - [ ] Prometheus 采集硬件指标
+  - [ ] rasdaemon 与 MCE 日志
+  - [ ] 整机功率计与测量方法
+  - [ ] Windows 工具 perfmon WPA ETW
+  - [ ] 温度 红外与热成像
+
 ## 8 计算库与基准
 
 - 数学库
@@ -221,6 +324,19 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/339)
 - 示例负载
   - [x] [iso3dfd](/0209_X_iso3dfd)
 
+- 库与编译器进阶（待补充）
+  - [ ] BLAS 实现原理 GotoBLAS
+  - [ ] 稀疏计算库
+  - [ ] 随机数与压缩加密库的硬件加速
+  - [ ] 深度学习编译器 TVM XLA MLIR
+  - [ ] 推理引擎 TensorRT ONNX Runtime OpenVINO
+  - [ ] 编译选项与 -march
+- 基准进阶（待补充）
+  - [ ] NAS Parallel Benchmarks
+  - [ ] MLPerf 子项详解
+  - [ ] Geekbench 与消费级跑分解读
+  - [ ] 基准结果统计与可复现性
+
 ## 9 网络与互连
 
 - 网络
@@ -230,6 +346,16 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/339)
   - [x] [板级互连](/0444_Hardware_Board_Interconnect)
   - [x] [GPU 互连](/0421_Hardware_GPU_Interconnect)
   - [x] [CXL](/0422_Hardware_Memory_CXL)
+
+- 网络进阶（待补充）
+  - [ ] TCP 协议栈性能与拥塞控制
+  - [ ] DPDK 与 XDP
+  - [ ] 数据中心网络拓扑 Fat-Tree
+  - [ ] InfiniBand 子网与路由
+  - [ ] Ultra Ethernet
+  - [ ] PTP 时钟同步
+  - [ ] 光模块与线缆
+  - [ ] SmartNIC 与 DPU 编程
 
 ## 10 实战与选型
 
@@ -242,7 +368,49 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/339)
   - [x] [系统配置清单](/0451_Hardware_Practice_Config)
   - [x] [功耗与散热实战](/0452_Hardware_Practice_PowerThermal)
 
-## 11 按目标阅读
+- 运维与工程（待补充）
+  - [ ] 容量规划与性能预算
+  - [ ] 虚拟化性能调优 vCPU 绑定与大页
+  - [ ] 容器 cgroup 与硬件隔离
+  - [ ] 固件升级与回滚流程
+  - [ ] 故障案例库
+  - [ ] 嵌入式与边缘 Jetson 树莓派
+  - [ ] 云上实例类型与裸金属
+
+## 11 芯片与制造（待补充）
+
+- 芯片设计
+  - [ ] 数字电路基础 门 触发器 时序
+  - [ ] RTL 与 EDA 流程
+  - [ ] 流片 良率与 Binning
+  - [ ] SoC 与总线 AXI
+- 制造与封装
+  - [ ] 制程节点与晶体管 FinFET GAA
+  - [ ] Chiplet 与先进封装
+  - [ ] 摩尔定律与 Dennard 缩放
+  - [ ] 供电 背面供电
+- 前沿
+  - [ ] 光互连与硅光
+  - [ ] 量子计算基础
+  - [ ] 神经形态计算
+
+## 12 数据中心与可靠性（待补充）
+
+- 数据中心
+  - [ ] 机架与供电 PDU
+  - [ ] PUE 与制冷 风冷与液冷
+  - [ ] 服务器形态 1U 2U OAM
+  - [ ] 机队管理与固件合规
+- 可靠性
+  - [ ] MTBF 与故障率
+  - [ ] 静默数据错误
+  - [ ] 预测性维护
+  - [ ] 能效与碳排放
+- 成本
+  - [ ] TCO 计算案例
+  - [ ] 采购与生命周期
+
+## 13 按目标阅读
 
 | 目标 | 路径入口 |
 | -- | -- |
@@ -253,7 +421,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/339)
 | GPU 计算 | [路径 E](/0453_Hardware_Paths) |
 | 选型 | [路径 F](/0453_Hardware_Paths) |
 
-## 12 相关 RoadMap
+## 14 相关 RoadMap
 
 硬件知识与以下 RoadMap 互相补充（这些 RoadMap 中也已回链到本系列的对应文章）：
 
