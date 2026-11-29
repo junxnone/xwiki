@@ -405,8 +405,10 @@
 
 #### **Updated**
 
+- 2026-11-29 23:46&nbsp;&nbsp; [C/C++ RoadMap](/0335_Programing_CPP_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:RoadMap
+- 2026-11-29 23:46&nbsp;&nbsp; [Python RoadMap](/0333_Programing_Python_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:RoadMap
+- 2026-11-29 23:46&nbsp;&nbsp; [硬件 RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
 - 2026-11-29 23:43&nbsp;&nbsp; [硬件](/0001_Hardware)&nbsp;&nbsp; :bookmark:Hardware
-- 2026-11-29 23:43&nbsp;&nbsp; [硬件 RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
 - 2026-11-29 23:41&nbsp;&nbsp; [板级互连](/0444_Hardware_Board_Interconnect)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Board :bookmark:Interconnect
 - 2026-11-29 23:41&nbsp;&nbsp; [Board 完整板子层级](/0323_Hardware_Board)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Board
 - 2026-11-29 23:41&nbsp;&nbsp; [VMD](/0319_X_BIOS_VMD)&nbsp;&nbsp; :bookmark:X :bookmark:BIOS :bookmark:VMD
@@ -559,9 +561,7 @@
 - 2026-11-28 22:28&nbsp;&nbsp; [数据处理 RoadMap](/0338_Pandas_RoadMap)&nbsp;&nbsp; :bookmark:Pandas :bookmark:RoadMap
 - 2026-11-28 22:28&nbsp;&nbsp; [开发工具 RoadMap](/0337_Programing_DevTools_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DevTools :bookmark:RoadMap
 - 2026-11-28 22:28&nbsp;&nbsp; [数据结构与算法 RoadMap](/0336_Programing_DS_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DS :bookmark:RoadMap
-- 2026-11-28 22:28&nbsp;&nbsp; [C/C++ RoadMap](/0335_Programing_CPP_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:RoadMap
 - 2026-11-28 22:28&nbsp;&nbsp; [Shell RoadMap](/0334_Programing_Shell_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:Shell :bookmark:RoadMap
-- 2026-11-28 22:28&nbsp;&nbsp; [Python RoadMap](/0333_Programing_Python_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:RoadMap
 - 2026-11-27 15:25&nbsp;&nbsp; [Decorator 装饰器](/0088_Programing_Python_Decorator)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Decorator
 - 2026-11-23 10:36&nbsp;&nbsp; [ruff](/0332_Programing_Python_Tools_ruff)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:ruff
 - 2026-11-16 19:56&nbsp;&nbsp; [Series](/0184_Pandas_Series)&nbsp;&nbsp; :bookmark:Pandas :bookmark:Series
