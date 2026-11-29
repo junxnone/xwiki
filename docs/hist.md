@@ -4,6 +4,16 @@
 
 #### **Created**
 
+- 2026-11-29 19:23&nbsp;&nbsp; [舍入误差与非规格化数](/0354_Hardware_Precision_Rounding)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision :bookmark:Rounding
+- 2026-11-29 19:23&nbsp;&nbsp; [INT8 与量化](/0353_Hardware_Precision_INT8)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision :bookmark:INT8
+- 2026-11-29 19:23&nbsp;&nbsp; [FP8](/0352_Hardware_Precision_FP8)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision :bookmark:FP8
+- 2026-11-29 19:23&nbsp;&nbsp; [FP16 与 BF16](/0351_Hardware_Precision_FP16BF16)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision :bookmark:FP16BF16
+- 2026-11-29 19:23&nbsp;&nbsp; [IEEE 754 FP32 FP64](/0350_Hardware_Precision_IEEE754)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision :bookmark:IEEE754
+- 2026-11-29 19:23&nbsp;&nbsp; [字符编码](/0349_Hardware_Data_Charset)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Data :bookmark:Charset
+- 2026-11-29 19:23&nbsp;&nbsp; [字节序](/0348_Hardware_Data_Endian)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Data :bookmark:Endian
+- 2026-11-29 19:23&nbsp;&nbsp; [整数与补码](/0347_Hardware_Data_Integer)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Data :bookmark:Integer
+- 2026-11-29 19:23&nbsp;&nbsp; [二进制与十六进制](/0346_Hardware_Data_Binary)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Data :bookmark:Binary
+- 2026-11-29 19:23&nbsp;&nbsp; [数据表示](/0345_Hardware_Data)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Data
 - 2026-11-29 19:15&nbsp;&nbsp; [BIOS 常用设置](/0344_X_BIOS_Settings)&nbsp;&nbsp; :bookmark:X :bookmark:BIOS :bookmark:Settings
 - 2026-11-29 19:15&nbsp;&nbsp; [UEFI](/0343_X_BIOS_UEFI)&nbsp;&nbsp; :bookmark:X :bookmark:BIOS :bookmark:UEFI
 - 2026-11-29 19:15&nbsp;&nbsp; [PCIe 基础](/0342_Hardware_PCIe)&nbsp;&nbsp; :bookmark:Hardware :bookmark:PCIe
@@ -296,6 +306,16 @@
 
 #### **Updated**
 
+- 2026-11-29 19:23&nbsp;&nbsp; [舍入误差与非规格化数](/0354_Hardware_Precision_Rounding)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision :bookmark:Rounding
+- 2026-11-29 19:23&nbsp;&nbsp; [INT8 与量化](/0353_Hardware_Precision_INT8)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision :bookmark:INT8
+- 2026-11-29 19:23&nbsp;&nbsp; [FP8](/0352_Hardware_Precision_FP8)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision :bookmark:FP8
+- 2026-11-29 19:23&nbsp;&nbsp; [FP16 与 BF16](/0351_Hardware_Precision_FP16BF16)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision :bookmark:FP16BF16
+- 2026-11-29 19:23&nbsp;&nbsp; [IEEE 754 FP32 FP64](/0350_Hardware_Precision_IEEE754)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision :bookmark:IEEE754
+- 2026-11-29 19:23&nbsp;&nbsp; [字符编码](/0349_Hardware_Data_Charset)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Data :bookmark:Charset
+- 2026-11-29 19:23&nbsp;&nbsp; [字节序](/0348_Hardware_Data_Endian)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Data :bookmark:Endian
+- 2026-11-29 19:23&nbsp;&nbsp; [整数与补码](/0347_Hardware_Data_Integer)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Data :bookmark:Integer
+- 2026-11-29 19:23&nbsp;&nbsp; [二进制与十六进制](/0346_Hardware_Data_Binary)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Data :bookmark:Binary
+- 2026-11-29 19:23&nbsp;&nbsp; [数据表示](/0345_Hardware_Data)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Data
 - 2026-11-29 19:19&nbsp;&nbsp; [pipx](/0330_Programing_Python_Tools_pipx)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:pipx
 - 2026-11-29 19:19&nbsp;&nbsp; [uv Internals](/0320_Programing_Python_Tools_uv_Internals)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:uv :bookmark:Internals
 - 2026-11-29 19:15&nbsp;&nbsp; [硬件 RoadMap](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap

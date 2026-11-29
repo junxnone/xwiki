@@ -793,6 +793,15 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Hardware Data",
+      "group": 2,
+      "title": "数据表示",
+      "url": "https://junxnone.github.io/xwiki/#/0345_Hardware_Data",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Hardware CPU Intel",
       "group": 3,
       "title": "Intel CPU",
@@ -2107,6 +2116,87 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Hardware Data Binary",
+      "group": 3,
+      "title": "二进制与十六进制",
+      "url": "https://junxnone.github.io/xwiki/#/0346_Hardware_Data_Binary",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Data Integer",
+      "group": 3,
+      "title": "整数与补码",
+      "url": "https://junxnone.github.io/xwiki/#/0347_Hardware_Data_Integer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Data Endian",
+      "group": 3,
+      "title": "字节序",
+      "url": "https://junxnone.github.io/xwiki/#/0348_Hardware_Data_Endian",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Data Charset",
+      "group": 3,
+      "title": "字符编码",
+      "url": "https://junxnone.github.io/xwiki/#/0349_Hardware_Data_Charset",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Precision IEEE754",
+      "group": 3,
+      "title": "IEEE 754 FP32 FP64",
+      "url": "https://junxnone.github.io/xwiki/#/0350_Hardware_Precision_IEEE754",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Precision FP16BF16",
+      "group": 3,
+      "title": "FP16 与 BF16",
+      "url": "https://junxnone.github.io/xwiki/#/0351_Hardware_Precision_FP16BF16",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Precision FP8",
+      "group": 3,
+      "title": "FP8",
+      "url": "https://junxnone.github.io/xwiki/#/0352_Hardware_Precision_FP8",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Precision INT8",
+      "group": 3,
+      "title": "INT8 与量化",
+      "url": "https://junxnone.github.io/xwiki/#/0353_Hardware_Precision_INT8",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Precision Rounding",
+      "group": 3,
+      "title": "舍入误差与非规格化数",
+      "url": "https://junxnone.github.io/xwiki/#/0354_Hardware_Precision_Rounding",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -2769,6 +2859,13 @@
     {
       "source": "xwiki Hardware",
       "target": "xwiki Hardware PCIe",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware",
+      "target": "xwiki Hardware Data",
       "value": 2,
       "visible": true,
       "expand": true
@@ -4286,6 +4383,41 @@
       "expand": true
     },
     {
+      "source": "xwiki Hardware Precision",
+      "target": "xwiki Hardware Precision IEEE754",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Precision",
+      "target": "xwiki Hardware Precision FP16BF16",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Precision",
+      "target": "xwiki Hardware Precision FP8",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Precision",
+      "target": "xwiki Hardware Precision INT8",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Precision",
+      "target": "xwiki Hardware Precision Rounding",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki X BIOS",
       "target": "xwiki X BIOS VMD",
       "value": 3,
@@ -4309,6 +4441,34 @@
     {
       "source": "xwiki Hardware Board",
       "target": "xwiki Hardware Board Chipset",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Data",
+      "target": "xwiki Hardware Data Binary",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Data",
+      "target": "xwiki Hardware Data Integer",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Data",
+      "target": "xwiki Hardware Data Endian",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Data",
+      "target": "xwiki Hardware Data Charset",
       "value": 3,
       "visible": true,
       "expand": true

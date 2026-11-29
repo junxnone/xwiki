@@ -245,6 +245,16 @@
   - [PMUs](/0243_Hardware_PMUs)
   - [PTAT](/0328_Hardware_PTAT)
   - [Precision](/0281_Hardware_Precision)
+    - [FP16 与 BF16](/0351_Hardware_Precision_FP16BF16)
+    - [FP8](/0352_Hardware_Precision_FP8)
+    - [IEEE 754 FP32 FP64](/0350_Hardware_Precision_IEEE754)
+    - [INT8 与量化](/0353_Hardware_Precision_INT8)
+    - [舍入误差与非规格化数](/0354_Hardware_Precision_Rounding)
+  - [数据表示](/0345_Hardware_Data)
+    - [二进制与十六进制](/0346_Hardware_Data_Binary)
+    - [字符编码](/0349_Hardware_Data_Charset)
+    - [字节序](/0348_Hardware_Data_Endian)
+    - [整数与补码](/0347_Hardware_Data_Integer)
   - [PCIe 基础](/0342_Hardware_PCIe)
   - [冯诺依曼结构](/0340_Hardware_VonNeumann)
 - [文档文本](/0191_Doc)
@@ -295,4 +305,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1920241129</sub></kbd>
+<kbd><sub>@1924121129</sub></kbd>
