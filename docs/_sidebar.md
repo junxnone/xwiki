@@ -216,6 +216,8 @@
   - [冯诺依曼结构](/0340_Hardware_VonNeumann)
   - [Board 完整板子层级](/0323_Hardware_Board)
     - [主板 芯片组与总线](/0341_Hardware_Board_Chipset)
+    - [电源与供电](/0425_Hardware_Board_Power)
+    - [散热与热设计](/0426_Hardware_Board_Thermal)
   - [PCIe 基础](/0342_Hardware_PCIe)
   - [BIOS](/0316_X_BIOS)
     - [UEFI](/0343_X_BIOS_UEFI)
@@ -232,6 +234,9 @@
       - [FP8](/0352_Hardware_Precision_FP8)
       - [INT8 与量化](/0353_Hardware_Precision_INT8)
       - [舍入误差与非规格化数](/0354_Hardware_Precision_Rounding)
+      - [MX 微缩放格式与 FP4](/0428_Hardware_Precision_MX)
+    - [内存对齐与结构体布局](/0429_Hardware_Data_Alignment)
+    - [定点数](/0430_Hardware_Data_FixedPoint)
   - [CPU](/0002_Hardware_CPU)
     - [CPU History](/0289_Hardware_CPU_History)
     - [指令集 x86 与 ARM](/0355_Hardware_CPU_ISA)
@@ -252,10 +257,12 @@
       - [P-Core & E-Core](/0215_Hardware_CPU_Intel_PECore)
       - [Xeon 与 Core 的区别](/0366_Hardware_CPU_Intel_XeonCore)
       - [NPU](/0367_Hardware_CPU_Intel_NPU)
+    - [AMD Zen 架构](/0431_Hardware_CPU_AMD)
     - [原子操作与锁](/0409_Hardware_CPU_Atomics)
     - [内存模型与内存序](/0408_Hardware_CPU_MemoryModel)
     - [电源管理](/0415_Hardware_CPU_PowerMgmt)
     - [CPU 安全与侧信道](/0418_Hardware_CPU_Security)
+    - [时钟与计时](/0427_Hardware_CPU_Timer)
     - [虚拟化硬件支持](/0417_Hardware_CPU_Virtualization)
   - [Memory](/0004_Hardware_Memory)
     - [Cache Memory](/0016_Hardware_CPU_Cache)
@@ -327,6 +334,7 @@
   - [性能分析与基准](/0405_Hardware_Perf)
     - [Roofline 模型](/0406_Hardware_Perf_Roofline)
     - [STREAM 带宽测试](/0407_Hardware_Perf_STREAM)
+  - [启动流程](/0424_Hardware_Boot)
   - [实战与选型](/0411_Hardware_Practice)
     - [GEMM 优化演进](/0412_Hardware_Practice_GEMM)
     - [性能问题排查清单](/0423_Hardware_Practice_Troubleshooting)
@@ -374,4 +382,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2133131129</sub></kbd>
+<kbd><sub>@2140261129</sub></kbd>

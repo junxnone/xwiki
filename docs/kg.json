@@ -829,6 +829,15 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Hardware Boot",
+      "group": 2,
+      "title": "启动流程",
+      "url": "https://junxnone.github.io/xwiki/#/0424_Hardware_Boot",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Hardware CPU Intel",
       "group": 3,
       "title": "Intel CPU",
@@ -2665,6 +2674,69 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Hardware Board Power",
+      "group": 3,
+      "title": "电源与供电",
+      "url": "https://junxnone.github.io/xwiki/#/0425_Hardware_Board_Power",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Board Thermal",
+      "group": 3,
+      "title": "散热与热设计",
+      "url": "https://junxnone.github.io/xwiki/#/0426_Hardware_Board_Thermal",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Timer",
+      "group": 3,
+      "title": "时钟与计时",
+      "url": "https://junxnone.github.io/xwiki/#/0427_Hardware_CPU_Timer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Precision MX",
+      "group": 3,
+      "title": "MX 微缩放格式与 FP4",
+      "url": "https://junxnone.github.io/xwiki/#/0428_Hardware_Precision_MX",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Data Alignment",
+      "group": 3,
+      "title": "内存对齐与结构体布局",
+      "url": "https://junxnone.github.io/xwiki/#/0429_Hardware_Data_Alignment",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Data FixedPoint",
+      "group": 3,
+      "title": "定点数",
+      "url": "https://junxnone.github.io/xwiki/#/0430_Hardware_Data_FixedPoint",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU AMD",
+      "group": 3,
+      "title": "AMD Zen 架构",
+      "url": "https://junxnone.github.io/xwiki/#/0431_Hardware_CPU_AMD",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -3513,6 +3585,13 @@
       "expand": true
     },
     {
+      "source": "xwiki Hardware",
+      "target": "xwiki Hardware Boot",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Pandas",
       "target": "xwiki Pandas DataFrame",
       "value": 2,
@@ -4096,6 +4175,20 @@
     {
       "source": "xwiki Hardware CPU",
       "target": "xwiki Hardware CPU Security",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU Timer",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU AMD",
       "value": 3,
       "visible": true,
       "expand": true
@@ -5333,6 +5426,13 @@
       "expand": true
     },
     {
+      "source": "xwiki Hardware Precision",
+      "target": "xwiki Hardware Precision MX",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Hardware Storage",
       "target": "xwiki Hardware Storage HDDSSD",
       "value": 3,
@@ -5389,6 +5489,20 @@
       "expand": true
     },
     {
+      "source": "xwiki Hardware Board",
+      "target": "xwiki Hardware Board Power",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Board",
+      "target": "xwiki Hardware Board Thermal",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Hardware Data",
       "target": "xwiki Hardware Data Binary",
       "value": 3,
@@ -5412,6 +5526,20 @@
     {
       "source": "xwiki Hardware Data",
       "target": "xwiki Hardware Data Charset",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Data",
+      "target": "xwiki Hardware Data Alignment",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Data",
+      "target": "xwiki Hardware Data FixedPoint",
       "value": 3,
       "visible": true,
       "expand": true

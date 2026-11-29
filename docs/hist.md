@@ -4,6 +4,14 @@
 
 #### **Created**
 
+- 2026-11-29 21:39&nbsp;&nbsp; [AMD Zen 架构](/0431_Hardware_CPU_AMD)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:AMD
+- 2026-11-29 21:39&nbsp;&nbsp; [定点数](/0430_Hardware_Data_FixedPoint)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Data :bookmark:FixedPoint
+- 2026-11-29 21:39&nbsp;&nbsp; [内存对齐与结构体布局](/0429_Hardware_Data_Alignment)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Data :bookmark:Alignment
+- 2026-11-29 21:39&nbsp;&nbsp; [MX 微缩放格式与 FP4](/0428_Hardware_Precision_MX)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision :bookmark:MX
+- 2026-11-29 21:39&nbsp;&nbsp; [时钟与计时](/0427_Hardware_CPU_Timer)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Timer
+- 2026-11-29 21:39&nbsp;&nbsp; [散热与热设计](/0426_Hardware_Board_Thermal)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Board :bookmark:Thermal
+- 2026-11-29 21:39&nbsp;&nbsp; [电源与供电](/0425_Hardware_Board_Power)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Board :bookmark:Power
+- 2026-11-29 21:39&nbsp;&nbsp; [启动流程](/0424_Hardware_Boot)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Boot
 - 2026-11-29 21:32&nbsp;&nbsp; [性能问题排查清单](/0423_Hardware_Practice_Troubleshooting)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Practice :bookmark:Troubleshooting
 - 2026-11-29 21:32&nbsp;&nbsp; [CXL 与内存扩展](/0422_Hardware_Memory_CXL)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:CXL
 - 2026-11-29 21:32&nbsp;&nbsp; [多 GPU 互联与通信](/0421_Hardware_GPU_Interconnect)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Interconnect
@@ -375,6 +383,14 @@
 
 #### **Updated**
 
+- 2026-11-29 21:39&nbsp;&nbsp; [AMD Zen 架构](/0431_Hardware_CPU_AMD)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:AMD
+- 2026-11-29 21:39&nbsp;&nbsp; [定点数](/0430_Hardware_Data_FixedPoint)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Data :bookmark:FixedPoint
+- 2026-11-29 21:39&nbsp;&nbsp; [内存对齐与结构体布局](/0429_Hardware_Data_Alignment)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Data :bookmark:Alignment
+- 2026-11-29 21:39&nbsp;&nbsp; [MX 微缩放格式与 FP4](/0428_Hardware_Precision_MX)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision :bookmark:MX
+- 2026-11-29 21:39&nbsp;&nbsp; [时钟与计时](/0427_Hardware_CPU_Timer)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Timer
+- 2026-11-29 21:39&nbsp;&nbsp; [散热与热设计](/0426_Hardware_Board_Thermal)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Board :bookmark:Thermal
+- 2026-11-29 21:39&nbsp;&nbsp; [电源与供电](/0425_Hardware_Board_Power)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Board :bookmark:Power
+- 2026-11-29 21:39&nbsp;&nbsp; [启动流程](/0424_Hardware_Boot)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Boot
 - 2026-11-29 21:32&nbsp;&nbsp; [性能问题排查清单](/0423_Hardware_Practice_Troubleshooting)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Practice :bookmark:Troubleshooting
 - 2026-11-29 21:32&nbsp;&nbsp; [CXL 与内存扩展](/0422_Hardware_Memory_CXL)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:CXL
 - 2026-11-29 21:32&nbsp;&nbsp; [多 GPU 互联与通信](/0421_Hardware_GPU_Interconnect)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Interconnect
