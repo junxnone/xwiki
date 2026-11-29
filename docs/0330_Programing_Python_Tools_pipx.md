@@ -2,7 +2,7 @@
 Title | Programing Python Tools pipx
 -- | --
 Created @ | `2026-11-10T03:31:51Z`
-Updated @| `2026-11-10T03:31:51Z`
+Updated @| `2026-11-29T11:19:45Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/330)
 
@@ -104,7 +104,7 @@ pipx run script.py   # 读取脚本头部的内联依赖声明
 | 管理 Python 版本 | 不管，需自备 | `uv python install` |
 | 项目依赖管理 | 不涉及 | `uv add/sync/lock` |
 
-如果已经在用 uv，可直接用 `uv tool` / `uvx` 取代 pipx，参见 [#315](https://github.com/junxnone/xwiki/issues/315)、[#320](https://github.com/junxnone/xwiki/issues/320)；pipx 的优势是更成熟、各发行版仓库里普遍可直接安装。
+如果已经在用 uv，可直接用 `uv tool` / `uvx` 取代 pipx，参见 [#315](0315_Programing_Python_Tools_uv.md)、[#320](0320_Programing_Python_Tools_uv_Internals.md)；pipx 的优势是更成熟、各发行版仓库里普遍可直接安装。
 
 ## 常用工具
 
