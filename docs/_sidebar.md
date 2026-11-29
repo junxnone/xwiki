@@ -247,6 +247,7 @@
   - [存储](/0312_Hardware_Storage)
     - [HDD 与 SSD](/0377_Hardware_Storage_HDDSSD)
     - [NVMe](/0378_Hardware_Storage_NVMe)
+    - [RAID](/0379_Hardware_Storage_RAID)
   - [GPU](/0218_Hardware_GPU)
     - [NVIDIA GPU](/0006_Hardware_GPU_NVIDIA)
     - [Intel GPUs - iGPU/dGPU](/0005_Hardware_GPU_iGPU)
@@ -329,4 +330,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1946391129</sub></kbd>
+<kbd><sub>@1946501129</sub></kbd>

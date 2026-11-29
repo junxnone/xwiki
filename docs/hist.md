@@ -4,6 +4,7 @@
 
 #### **Created**
 
+- 2026-11-29 19:46&nbsp;&nbsp; [RAID](/0379_Hardware_Storage_RAID)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage :bookmark:RAID
 - 2026-11-29 19:46&nbsp;&nbsp; [NVMe](/0378_Hardware_Storage_NVMe)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage :bookmark:NVMe
 - 2026-11-29 19:46&nbsp;&nbsp; [HDD 与 SSD](/0377_Hardware_Storage_HDDSSD)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage :bookmark:HDDSSD
 - 2026-11-29 19:45&nbsp;&nbsp; [HBM](/0376_Hardware_Memory_HBM)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:HBM
@@ -330,6 +331,7 @@
 
 #### **Updated**
 
+- 2026-11-29 19:46&nbsp;&nbsp; [RAID](/0379_Hardware_Storage_RAID)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage :bookmark:RAID
 - 2026-11-29 19:46&nbsp;&nbsp; [NVMe](/0378_Hardware_Storage_NVMe)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage :bookmark:NVMe
 - 2026-11-29 19:46&nbsp;&nbsp; [HDD 与 SSD](/0377_Hardware_Storage_HDDSSD)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage :bookmark:HDDSSD
 - 2026-11-29 19:45&nbsp;&nbsp; [HBM](/0376_Hardware_Memory_HBM)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:HBM

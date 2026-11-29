@@ -2341,6 +2341,15 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Hardware Storage RAID",
+      "group": 3,
+      "title": "RAID",
+      "url": "https://junxnone.github.io/xwiki/#/0379_Hardware_Storage_RAID",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -4741,6 +4750,13 @@
     {
       "source": "xwiki Hardware Storage",
       "target": "xwiki Hardware Storage NVMe",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Storage",
+      "target": "xwiki Hardware Storage RAID",
       "value": 3,
       "visible": true,
       "expand": true
