@@ -2,7 +2,7 @@
 Title | Hardware RoadMap
 -- | --
 Created @ | `2026-11-28T14:28:34Z`
-Updated @| `2026-11-30T15:59:50Z`
+Updated @| `2026-11-30T16:12:39Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/339)
 
@@ -132,7 +132,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/339)
 - 其他指令集与厂商（待补充）
   - [ ] RISC-V
   - [ ] 国产 CPU 鲲鹏 龙芯 海光 飞腾
-  - [ ] Intel 微架构演进 Golden Cove 到 Lion Cove
+  - [ ] Intel 微架构演进
   - [ ] AMD Zen 微架构演进
   - [ ] 专用指令 AES-NI CLMUL SHA BMI
 - 可靠性与调试（待补充）
@@ -358,7 +358,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/339)
   - [ ] 稀疏计算库
   - [ ] 随机数与压缩加密库的硬件加速
   - [ ] 深度学习编译器 TVM XLA MLIR
-  - [ ] 推理引擎 TensorRT ONNX Runtime OpenVINO
+  - [ ] 推理引擎对比
   - [ ] 编译选项与 -march
 - 基准进阶（待补充）
   - [ ] NAS Parallel Benchmarks
@@ -524,12 +524,12 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/339)
 ## 18 按目标阅读
 
 - 阅读路径
-  - [x] [系统入门 → 硬件阅读路径 A](/0453_Hardware_Paths)
-  - [x] [CPU 性能优化 → 路径 B（Roofline → perf → 缓存 → SIMD → 并发 → GEMM）](/0453_Hardware_Paths)
-  - [x] [AI 推理与部署 → 路径 C（精度 → 矩阵单元 → 带宽 → LLM 基准 → 选型）](/0453_Hardware_Paths)
-  - [x] [运维与排障 → 路径 D（硬件信息 → 监测 → BMC → 排查）](/0453_Hardware_Paths)
-  - [x] [GPU 计算 → 路径 E](/0453_Hardware_Paths)
-  - [x] [选型 → 路径 F](/0453_Hardware_Paths)
+  - [x] [路径 A：系统入门](/0453_Hardware_Paths)
+  - [x] [路径 B：CPU 优化](/0453_Hardware_Paths)
+  - [x] [路径 C：AI 部署](/0453_Hardware_Paths)
+  - [x] [路径 D：运维排障](/0453_Hardware_Paths)
+  - [x] [路径 E：GPU 计算](/0453_Hardware_Paths)
+  - [x] [路径 F：选型](/0453_Hardware_Paths)
 
 ## 19 相关 RoadMap
 
@@ -542,6 +542,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/339)
   - [x] [AI Wiki RoadMap](https://junxnone.github.io/aiwiki/#/0855_RoadMap)
   - [x] [C++ RoadMap](/0335_Programing_CPP_RoadMap)
   - [x] [Python RoadMap](/0333_Programing_Python_RoadMap)
+
 
 
 
