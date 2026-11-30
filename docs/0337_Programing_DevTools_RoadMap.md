@@ -2,7 +2,7 @@
 Title | Programing DevTools RoadMap
 -- | --
 Created @ | `2026-11-28T14:28:29Z`
-Updated @| `2026-11-30T20:05:32Z`
+Updated @| `2026-11-30T20:13:24Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
 
@@ -201,21 +201,21 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [pnpm](/0522_Programing_Package_pnpm)
 - Windows
   - [x] [winget](/0523_Programing_Package_winget)
-  - [ ] Scoop 与 Chocolatey
+  - [x] [Scoop 与 Chocolatey](/0524_Programing_Package_Scoop)
 
 ## 8 调试
 
 - 基础
-  - [ ] 断点与单步
-  - [ ] 调试符号 -g 与 PDB
-  - [ ] 日志调试
+  - [x] [断点与单步](/0525_Programing_Debug_Breakpoint)
+  - [x] [调试符号 -g 与 PDB](/0526_Programing_Debug_Symbols)
+  - [x] [日志调试](/0527_Programing_Debug_Logging)
 - GDB
-  - [ ] GDB 断点
-  - [ ] GDB backtrace
-  - [ ] 查看变量与内存
-  - [ ] 多线程调试
-  - [ ] core dump 分析
-  - [ ] gdbserver 远程调试
+  - [x] [GDB 断点](/0528_Programing_Debug_GDB_Breakpoint)
+  - [x] [GDB backtrace](/0529_Programing_Debug_GDB_Backtrace)
+  - [x] [查看变量与内存](/0530_Programing_Debug_GDB_Inspect)
+  - [x] [多线程调试](/0531_Programing_Debug_GDB_Thread)
+  - [x] [core dump 分析](/0532_Programing_Debug_GDB_Core)
+  - [x] [gdbserver 远程调试](/0533_Programing_Debug_GDB_Server)
 - 其他调试器
   - [ ] LLDB
   - [ ] Visual Studio 调试器
@@ -317,6 +317,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [部署到 Gitee](/0172_Tools_Github_Pages_BaiduMap_Issues)
   - [x] [Geojson 地图](/0177_Tools_Github_Pages_GeojsonMap)
   - [x] [Markline 时间线](/0131_Tools_Github_Pages_Markline)
+
 
 
 
