@@ -475,6 +475,7 @@
 
 #### **Updated**
 
+- 2026-12-01 04:05&nbsp;&nbsp; [[开发工具 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0337_Programing_DevTools_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0337_Programing_DevTools_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DevTools :bookmark:RoadMap
 - 2026-12-01 04:05&nbsp;&nbsp; [winget](/0523_Programing_Package_winget)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:winget
 - 2026-12-01 04:05&nbsp;&nbsp; [pnpm](/0522_Programing_Package_pnpm)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:pnpm
 - 2026-12-01 04:05&nbsp;&nbsp; [npm](/0521_Programing_Package_npm)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:npm
@@ -485,7 +486,6 @@
 - 2026-12-01 04:04&nbsp;&nbsp; [MSBuild](/0516_Build_MSBuild)&nbsp;&nbsp; :bookmark:Build :bookmark:MSBuild
 - 2026-12-01 04:04&nbsp;&nbsp; [Bazel](/0515_Build_Bazel)&nbsp;&nbsp; :bookmark:Build :bookmark:Bazel
 - 2026-12-01 04:04&nbsp;&nbsp; [Meson](/0514_Build_Meson)&nbsp;&nbsp; :bookmark:Build :bookmark:Meson
-- 2026-12-01 03:58&nbsp;&nbsp; [[开发工具 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0337_Programing_DevTools_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0337_Programing_DevTools_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DevTools :bookmark:RoadMap
 - 2026-12-01 03:58&nbsp;&nbsp; [工具链文件](/0513_Build_Cmake_Toolchain)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Toolchain
 - 2026-12-01 03:58&nbsp;&nbsp; [CMakePresets](/0512_Build_Cmake_Presets)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Presets
 - 2026-12-01 03:58&nbsp;&nbsp; [FetchContent](/0511_Build_Cmake_FetchContent)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:FetchContent
