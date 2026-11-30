@@ -856,6 +856,15 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Tools clangd",
+      "group": 2,
+      "title": "clangd 与 LSP",
+      "url": "https://junxnone.github.io/xwiki/#/0494_Tools_clangd",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Hardware CPU Intel",
       "group": 3,
       "title": "Intel CPU",
@@ -3241,6 +3250,69 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Programing Compiler Stages",
+      "group": 3,
+      "title": "预处理 编译 汇编 链接",
+      "url": "https://junxnone.github.io/xwiki/#/0495_Programing_Compiler_Stages",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Compiler Architecture",
+      "group": 3,
+      "title": "前端 优化器 后端",
+      "url": "https://junxnone.github.io/xwiki/#/0496_Programing_Compiler_Architecture",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Compiler CrossCompile",
+      "group": 3,
+      "title": "交叉编译",
+      "url": "https://junxnone.github.io/xwiki/#/0497_Programing_Compiler_CrossCompile",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Compiler Clang",
+      "group": 3,
+      "title": "Clang",
+      "url": "https://junxnone.github.io/xwiki/#/0500_Programing_Compiler_Clang",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Compiler MSVC",
+      "group": 3,
+      "title": "MSVC cl",
+      "url": "https://junxnone.github.io/xwiki/#/0501_Programing_Compiler_MSVC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Compiler MinGW",
+      "group": 3,
+      "title": "MinGW",
+      "url": "https://junxnone.github.io/xwiki/#/0502_Programing_Compiler_MinGW",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Compiler Linker",
+      "group": 3,
+      "title": "链接器 ld lld",
+      "url": "https://junxnone.github.io/xwiki/#/0503_Programing_Compiler_Linker",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -3898,6 +3970,24 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Programing Compiler GCC Warnings",
+      "group": 4,
+      "title": "警告选项 -Wall -Wextra",
+      "url": "https://junxnone.github.io/xwiki/#/0498_Programing_Compiler_GCC_Warnings",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Compiler GCC Optimize",
+      "group": 4,
+      "title": "优化选项 -O2 -march",
+      "url": "https://junxnone.github.io/xwiki/#/0499_Programing_Compiler_GCC_Optimize",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Hardware GPU iGPU Tools intelgputools",
       "group": 5,
       "title": "intel-gpu-tools",
@@ -4451,6 +4541,13 @@
       "expand": true
     },
     {
+      "source": "xwiki Tools",
+      "target": "xwiki Tools clangd",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki X",
       "target": "xwiki X CRLF",
       "value": 2,
@@ -4922,6 +5019,55 @@
     {
       "source": "xwiki Programing Compiler",
       "target": "xwiki Programing Compiler LLVM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing Compiler",
+      "target": "xwiki Programing Compiler Stages",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing Compiler",
+      "target": "xwiki Programing Compiler Architecture",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing Compiler",
+      "target": "xwiki Programing Compiler CrossCompile",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing Compiler",
+      "target": "xwiki Programing Compiler Clang",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing Compiler",
+      "target": "xwiki Programing Compiler MSVC",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing Compiler",
+      "target": "xwiki Programing Compiler MinGW",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing Compiler",
+      "target": "xwiki Programing Compiler Linker",
       "value": 3,
       "visible": true,
       "expand": true
@@ -6959,6 +7105,20 @@
     {
       "source": "xwiki Programing Compiler GCC",
       "target": "xwiki Programing Compiler GCC UbuntuInstall",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing Compiler GCC",
+      "target": "xwiki Programing Compiler GCC Warnings",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing Compiler GCC",
+      "target": "xwiki Programing Compiler GCC Optimize",
       "value": 4,
       "visible": true,
       "expand": true

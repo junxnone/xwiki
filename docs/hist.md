@@ -4,6 +4,16 @@
 
 #### **Created**
 
+- 2026-12-01 03:51&nbsp;&nbsp; [链接器 ld lld](/0503_Programing_Compiler_Linker)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:Linker
+- 2026-12-01 03:51&nbsp;&nbsp; [MinGW](/0502_Programing_Compiler_MinGW)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:MinGW
+- 2026-12-01 03:51&nbsp;&nbsp; [MSVC cl](/0501_Programing_Compiler_MSVC)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:MSVC
+- 2026-12-01 03:50&nbsp;&nbsp; [Clang](/0500_Programing_Compiler_Clang)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:Clang
+- 2026-12-01 03:50&nbsp;&nbsp; [优化选项 -O2 -march](/0499_Programing_Compiler_GCC_Optimize)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:GCC :bookmark:Optimize
+- 2026-12-01 03:50&nbsp;&nbsp; [警告选项 -Wall -Wextra](/0498_Programing_Compiler_GCC_Warnings)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:GCC :bookmark:Warnings
+- 2026-12-01 03:50&nbsp;&nbsp; [交叉编译](/0497_Programing_Compiler_CrossCompile)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:CrossCompile
+- 2026-12-01 03:50&nbsp;&nbsp; [前端 优化器 后端](/0496_Programing_Compiler_Architecture)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:Architecture
+- 2026-12-01 03:50&nbsp;&nbsp; [预处理 编译 汇编 链接](/0495_Programing_Compiler_Stages)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:Stages
+- 2026-12-01 03:50&nbsp;&nbsp; [clangd 与 LSP](/0494_Tools_clangd)&nbsp;&nbsp; :bookmark:Tools :bookmark:clangd
 - 2026-12-01 03:38&nbsp;&nbsp; [PyCharm](/0493_Tools_IDE_PyCharm)&nbsp;&nbsp; :bookmark:Tools :bookmark:IDE :bookmark:PyCharm
 - 2026-12-01 03:38&nbsp;&nbsp; [CLion](/0492_Tools_IDE_CLion)&nbsp;&nbsp; :bookmark:Tools :bookmark:IDE :bookmark:CLion
 - 2026-12-01 03:38&nbsp;&nbsp; [Vim 配置与插件](/0491_Tools_Vim_Config)&nbsp;&nbsp; :bookmark:Tools :bookmark:Vim :bookmark:Config
@@ -445,6 +455,16 @@
 
 #### **Updated**
 
+- 2026-12-01 03:51&nbsp;&nbsp; [链接器 ld lld](/0503_Programing_Compiler_Linker)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:Linker
+- 2026-12-01 03:51&nbsp;&nbsp; [MinGW](/0502_Programing_Compiler_MinGW)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:MinGW
+- 2026-12-01 03:51&nbsp;&nbsp; [MSVC cl](/0501_Programing_Compiler_MSVC)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:MSVC
+- 2026-12-01 03:50&nbsp;&nbsp; [Clang](/0500_Programing_Compiler_Clang)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:Clang
+- 2026-12-01 03:50&nbsp;&nbsp; [优化选项 -O2 -march](/0499_Programing_Compiler_GCC_Optimize)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:GCC :bookmark:Optimize
+- 2026-12-01 03:50&nbsp;&nbsp; [警告选项 -Wall -Wextra](/0498_Programing_Compiler_GCC_Warnings)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:GCC :bookmark:Warnings
+- 2026-12-01 03:50&nbsp;&nbsp; [交叉编译](/0497_Programing_Compiler_CrossCompile)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:CrossCompile
+- 2026-12-01 03:50&nbsp;&nbsp; [前端 优化器 后端](/0496_Programing_Compiler_Architecture)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:Architecture
+- 2026-12-01 03:50&nbsp;&nbsp; [预处理 编译 汇编 链接](/0495_Programing_Compiler_Stages)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:Stages
+- 2026-12-01 03:50&nbsp;&nbsp; [clangd 与 LSP](/0494_Tools_clangd)&nbsp;&nbsp; :bookmark:Tools :bookmark:clangd
 - 2026-12-01 03:39&nbsp;&nbsp; [[开发工具 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0337_Programing_DevTools_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0337_Programing_DevTools_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DevTools :bookmark:RoadMap
 - 2026-12-01 03:38&nbsp;&nbsp; [PyCharm](/0493_Tools_IDE_PyCharm)&nbsp;&nbsp; :bookmark:Tools :bookmark:IDE :bookmark:PyCharm
 - 2026-12-01 03:38&nbsp;&nbsp; [CLion](/0492_Tools_IDE_CLion)&nbsp;&nbsp; :bookmark:Tools :bookmark:IDE :bookmark:CLion

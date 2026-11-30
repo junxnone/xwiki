@@ -3,10 +3,19 @@
     - [GCC](/0159_Programing_Compiler_GCC)
       - [Ubuntu Install](/0166_Programing_Compiler_GCC_UbuntuInstall)
       - [UseCase](/0155_Programing_Compiler_GCC_UseCase)
+      - [优化选项 -O2 -march](/0499_Programing_Compiler_GCC_Optimize)
+      - [警告选项 -Wall -Wextra](/0498_Programing_Compiler_GCC_Warnings)
     - [LLVM](/0227_Programing_Compiler_LLVM)
     - [ICX Intel Compiler](/0013_Programing_Compiler_ICX)
     - [JIT vs AOT](/0308_X_JITvsAOT)
     - [PECOFF](/0152_X_PECOFF)
+    - [前端 优化器 后端](/0496_Programing_Compiler_Architecture)
+    - [Clang](/0500_Programing_Compiler_Clang)
+    - [交叉编译](/0497_Programing_Compiler_CrossCompile)
+    - [链接器 ld lld](/0503_Programing_Compiler_Linker)
+    - [MSVC cl](/0501_Programing_Compiler_MSVC)
+    - [MinGW](/0502_Programing_Compiler_MinGW)
+    - [预处理 编译 汇编 链接](/0495_Programing_Compiler_Stages)
   - [库 动态库 静态库](/0010_Programing_Library)
     - [Tools](/0011_Programing_Library_Tools)
     - [API Vs ABI](/0252_X_APIvsABI)
@@ -221,6 +230,7 @@
   - Vim
     - [Vim 基础](/0490_Tools_Vim_Basic)
     - [Vim 配置与插件](/0491_Tools_Vim_Config)
+  - [clangd 与 LSP](/0494_Tools_clangd)
 - [容器](/0192_Hypervisor)
   - [Docker](/0044_Hypervisor_Docker)
     - [常用命令](/0046_Hypervisor_Docker_UseCase)
@@ -449,4 +459,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0339381201</sub></kbd>
+<kbd><sub>@0351451201</sub></kbd>
