@@ -2,7 +2,7 @@
 Title | Tools Git RoadMap
 -- | --
 Created @ | `2026-11-30T15:49:58Z`
-Updated @| `2026-11-30T15:59:45Z`
+Updated @| `2026-11-30T16:12:43Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/454)
 
@@ -202,7 +202,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/454)
   - [x] [仓库备份](/0121_Tools_Github_backup)
   - [x] [GitHub Chrome 扩展](/0124_Tools_Github_ChromeExtensions)
   - [x] [Sourcegraph](/0125_Tools_Github_ChromeExtensions_Sourcegraph)
-  - [ ] 仓库安全 Dependabot 与 Secret Scanning
+  - [ ] Dependabot 与密钥扫描
   - [ ] Codespaces
   - [ ] GitHub Packages
 
@@ -278,5 +278,6 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/454)
   - [x] [开发工具 RoadMap](/0337_Programing_DevTools_RoadMap)
   - [x] [Shell RoadMap](/0334_Programing_Shell_RoadMap)
   - [x] [Linux RoadMap](https://junxnone.github.io/linux/#/0130_Linux_RoadMap)
+
 
 

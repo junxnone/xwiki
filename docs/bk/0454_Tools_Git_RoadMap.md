@@ -3,7 +3,7 @@
 | Title     | Tools Git RoadMap                                    |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-30T15:49:58Z`                               |
-| Updated @ | `2026-11-30T15:59:45Z`                               |
+| Updated @ | `2026-11-30T16:12:43Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/454) |
 
@@ -207,7 +207,7 @@
       - [x] [GitHub Chrome 扩展](/0124_Tools_Github_ChromeExtensions)
       - [x]
         [Sourcegraph](/0125_Tools_Github_ChromeExtensions_Sourcegraph)
-      - [ ] 仓库安全 Dependabot 与 Secret Scanning
+      - [ ] Dependabot 与密钥扫描
       - [ ] Codespaces
       - [ ] GitHub Packages
 
