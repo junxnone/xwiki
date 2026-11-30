@@ -2,7 +2,7 @@
 Title | Programing DevTools RoadMap
 -- | --
 Created @ | `2026-11-28T14:28:29Z`
-Updated @| `2026-11-30T19:32:06Z`
+Updated @| `2026-11-30T19:39:06Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
 
@@ -91,10 +91,10 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
 - CI/CD
   - [x] [GitHub Actions](/0122_Tools_Github_actions)
   - [x] [workflow 语法](/0483_Tools_Github_actions_Syntax)
-  - [ ] 矩阵构建
-  - [ ] 缓存依赖
-  - [ ] 构建产物与发布
-  - [ ] 自托管 Runner
+  - [x] [矩阵构建](/0484_Tools_Github_actions_Matrix)
+  - [x] [缓存依赖](/0485_Tools_Github_actions_Cache)
+  - [x] [构建产物与发布](/0486_Tools_Github_actions_Artifacts)
+  - [x] [自托管 Runner](/0487_Tools_Github_actions_SelfHosted)
 - 项目管理
   - [x] [OpenProject](/0174_Tools_OpenProject)
 
@@ -102,14 +102,14 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
 
 - 编辑器
   - [x] [VS Code](/0299_Windows_VSCode)
-  - [ ] VS Code 扩展与设置同步
-  - [ ] Remote SSH 与 Dev Containers
-  - [ ] Vim 基础
-  - [ ] Vim 配置与插件
+  - [x] [VS Code 扩展与设置同步](/0488_Tools_VSCode_Extensions)
+  - [x] [Remote SSH 与 Dev Containers](/0489_Tools_VSCode_Remote)
+  - [x] [Vim 基础](/0490_Tools_Vim_Basic)
+  - [x] [Vim 配置与插件](/0491_Tools_Vim_Config)
 - IDE
   - [x] [Visual Studio](/0144_Tools_VisualStudio)
-  - [ ] CLion
-  - [ ] PyCharm
+  - [x] [CLion](/0492_Tools_IDE_CLion)
+  - [x] [PyCharm](/0493_Tools_IDE_PyCharm)
 - 代码阅读
   - [x] [OpenGrok](/0143_Tools_opengrok)
   - [x] [Sourcegraph](/0125_Tools_Github_ChromeExtensions_Sourcegraph)
@@ -317,6 +317,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [部署到 Gitee](/0172_Tools_Github_Pages_BaiduMap_Issues)
   - [x] [Geojson 地图](/0177_Tools_Github_Pages_GeojsonMap)
   - [x] [Markline 时间线](/0131_Tools_Github_Pages_Markline)
+
 
 
 
