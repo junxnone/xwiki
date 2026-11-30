@@ -2935,6 +2935,87 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Tools Git Distributed",
+      "group": 3,
+      "title": "集中式与分布式",
+      "url": "https://junxnone.github.io/xwiki/#/0455_Tools_Git_Distributed",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git Areas",
+      "group": 3,
+      "title": "工作区 暂存区 仓库",
+      "url": "https://junxnone.github.io/xwiki/#/0456_Tools_Git_Areas",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git Basic",
+      "group": 3,
+      "title": "init clone add commit",
+      "url": "https://junxnone.github.io/xwiki/#/0457_Tools_Git_Basic",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git ignore",
+      "group": 3,
+      "title": ".gitignore",
+      "url": "https://junxnone.github.io/xwiki/#/0458_Tools_Git_ignore",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git log",
+      "group": 3,
+      "title": "git log",
+      "url": "https://junxnone.github.io/xwiki/#/0459_Tools_Git_log",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git reset",
+      "group": 3,
+      "title": "git reset",
+      "url": "https://junxnone.github.io/xwiki/#/0460_Tools_Git_reset",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git revert",
+      "group": 3,
+      "title": "git revert",
+      "url": "https://junxnone.github.io/xwiki/#/0461_Tools_Git_revert",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git restore",
+      "group": 3,
+      "title": "restore 与 switch",
+      "url": "https://junxnone.github.io/xwiki/#/0462_Tools_Git_restore",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git reflog",
+      "group": 3,
+      "title": "reflog 找回提交",
+      "url": "https://junxnone.github.io/xwiki/#/0463_Tools_Git_reflog",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -5194,6 +5275,69 @@
     {
       "source": "xwiki Tools Git",
       "target": "xwiki Tools Git RoadMap",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git Distributed",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git Areas",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git Basic",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git ignore",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git log",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git reset",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git revert",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git restore",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git reflog",
       "value": 3,
       "visible": true,
       "expand": true

@@ -135,6 +135,15 @@
     - [Git archive](/0118_Tools_Git_archive)
     - [移除 stage 文件](/0119_Tools_Git_RMStageFile)
     - [No newline at end of file](/0120_Tools_Git_NoNewline)
+    - [工作区 暂存区 仓库](/0456_Tools_Git_Areas)
+    - [init clone add commit](/0457_Tools_Git_Basic)
+    - [集中式与分布式](/0455_Tools_Git_Distributed)
+    - [.gitignore](/0458_Tools_Git_ignore)
+    - [git log](/0459_Tools_Git_log)
+    - [reflog 找回提交](/0463_Tools_Git_reflog)
+    - [git reset](/0460_Tools_Git_reset)
+    - [restore 与 switch](/0462_Tools_Git_restore)
+    - [git revert](/0461_Tools_Git_revert)
   - [Github](/0259_Tools_Github)
     - [Github Access with ssh key](/0123_Tools_Github_SSHKey)
     - [Develop with Github `personal access token`](/0307_Tools_Github_Token)
@@ -407,4 +416,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0013311201</sub></kbd>
+<kbd><sub>@0320561201</sub></kbd>

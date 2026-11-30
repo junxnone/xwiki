@@ -4,6 +4,15 @@
 
 #### **Created**
 
+- 2026-12-01 03:20&nbsp;&nbsp; [reflog 找回提交](/0463_Tools_Git_reflog)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:reflog
+- 2026-12-01 03:20&nbsp;&nbsp; [restore 与 switch](/0462_Tools_Git_restore)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:restore
+- 2026-12-01 03:20&nbsp;&nbsp; [git revert](/0461_Tools_Git_revert)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:revert
+- 2026-12-01 03:20&nbsp;&nbsp; [git reset](/0460_Tools_Git_reset)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:reset
+- 2026-12-01 03:19&nbsp;&nbsp; [git log](/0459_Tools_Git_log)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:log
+- 2026-12-01 03:19&nbsp;&nbsp; [.gitignore](/0458_Tools_Git_ignore)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ignore
+- 2026-12-01 03:19&nbsp;&nbsp; [init clone add commit](/0457_Tools_Git_Basic)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Basic
+- 2026-12-01 03:19&nbsp;&nbsp; [工作区 暂存区 仓库](/0456_Tools_Git_Areas)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Areas
+- 2026-12-01 03:19&nbsp;&nbsp; [集中式与分布式](/0455_Tools_Git_Distributed)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Distributed
 - 2026-11-30 23:49&nbsp;&nbsp; [Git RoadMap](/0454_Tools_Git_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:RoadMap
 - 2026-11-29 23:37&nbsp;&nbsp; [硬件阅读路径](/0453_Hardware_Paths)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Paths
 - 2026-11-29 23:37&nbsp;&nbsp; [功耗与散热实战](/0452_Hardware_Practice_PowerThermal)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Practice :bookmark:PowerThermal
@@ -406,10 +415,19 @@
 
 #### **Updated**
 
+- 2026-12-01 03:20&nbsp;&nbsp; [[开发工具 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0337_Programing_DevTools_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0337_Programing_DevTools_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DevTools :bookmark:RoadMap
+- 2026-12-01 03:20&nbsp;&nbsp; [reflog 找回提交](/0463_Tools_Git_reflog)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:reflog
+- 2026-12-01 03:20&nbsp;&nbsp; [restore 与 switch](/0462_Tools_Git_restore)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:restore
+- 2026-12-01 03:20&nbsp;&nbsp; [git revert](/0461_Tools_Git_revert)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:revert
+- 2026-12-01 03:20&nbsp;&nbsp; [git reset](/0460_Tools_Git_reset)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:reset
+- 2026-12-01 03:19&nbsp;&nbsp; [git log](/0459_Tools_Git_log)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:log
+- 2026-12-01 03:19&nbsp;&nbsp; [.gitignore](/0458_Tools_Git_ignore)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ignore
+- 2026-12-01 03:19&nbsp;&nbsp; [init clone add commit](/0457_Tools_Git_Basic)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Basic
+- 2026-12-01 03:19&nbsp;&nbsp; [工作区 暂存区 仓库](/0456_Tools_Git_Areas)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Areas
+- 2026-12-01 03:19&nbsp;&nbsp; [集中式与分布式](/0455_Tools_Git_Distributed)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Distributed
 - 2026-12-01 00:12&nbsp;&nbsp; [Git RoadMap](/0454_Tools_Git_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:RoadMap
 - 2026-12-01 00:12&nbsp;&nbsp; [[硬件 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0339_Hardware_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
 - 2026-12-01 00:12&nbsp;&nbsp; [[C/C++ RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0335_Programing_CPP_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0335_Programing_CPP_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:RoadMap
-- 2026-11-30 23:50&nbsp;&nbsp; [[开发工具 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0337_Programing_DevTools_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0337_Programing_DevTools_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DevTools :bookmark:RoadMap
 - 2026-11-30 17:57&nbsp;&nbsp; [GCC](/0159_Programing_Compiler_GCC)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:GCC
 - 2026-11-30 00:06&nbsp;&nbsp; [[数据处理 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0338_Pandas_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0338_Pandas_RoadMap)&nbsp;&nbsp; :bookmark:Pandas :bookmark:RoadMap
 - 2026-11-30 00:06&nbsp;&nbsp; [[数据结构与算法 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0336_Programing_DS_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0336_Programing_DS_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DS :bookmark:RoadMap
