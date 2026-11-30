@@ -2926,6 +2926,15 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Tools Git RoadMap",
+      "group": 3,
+      "title": "Git RoadMap",
+      "url": "https://junxnone.github.io/xwiki/#/0454_Tools_Git_RoadMap",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -5178,6 +5187,13 @@
     {
       "source": "xwiki Tools Git",
       "target": "xwiki Tools Git stash",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git RoadMap",
       "value": 3,
       "visible": true,
       "expand": true
