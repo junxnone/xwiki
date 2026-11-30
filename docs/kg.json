@@ -3088,6 +3088,24 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Tools Git worktree",
+      "group": 3,
+      "title": "worktree",
+      "url": "https://junxnone.github.io/xwiki/#/0472_Tools_Git_worktree",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git LFS",
+      "group": 3,
+      "title": "Git LFS",
+      "url": "https://junxnone.github.io/xwiki/#/0473_Tools_Git_LFS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -5466,6 +5484,20 @@
     {
       "source": "xwiki Tools Git",
       "target": "xwiki Tools Git bisect",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git worktree",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git LFS",
       "value": 3,
       "visible": true,
       "expand": true

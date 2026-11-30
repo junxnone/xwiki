@@ -142,6 +142,7 @@
     - [集中式与分布式](/0455_Tools_Git_Distributed)
     - [Git Flow](/0467_Tools_Git_Flow)
     - [交互式 rebase 整理提交](/0466_Tools_Git_InteractiveRebase)
+    - [Git LFS](/0473_Tools_Git_LFS)
     - [Trunk Based](/0468_Tools_Git_TrunkBased)
     - [bisect](/0471_Tools_Git_bisect)
     - [hooks](/0470_Tools_Git_hooks)
@@ -152,6 +153,7 @@
     - [git reset](/0460_Tools_Git_reset)
     - [restore 与 switch](/0462_Tools_Git_restore)
     - [git revert](/0461_Tools_Git_revert)
+    - [worktree](/0472_Tools_Git_worktree)
   - [Github](/0259_Tools_Github)
     - [Github Access with ssh key](/0123_Tools_Github_SSHKey)
     - [Develop with Github `personal access token`](/0307_Tools_Github_Token)
@@ -424,4 +426,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0325571201</sub></kbd>
+<kbd><sub>@0326101201</sub></kbd>
