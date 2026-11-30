@@ -119,6 +119,7 @@
 - [Tools](/0257_Tools)
   - [[开发工具 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0337_Programing_DevTools_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0337_Programing_DevTools_RoadMap)
   - [Git](/0111_Tools_Git)
+    - [Git RoadMap](/0454_Tools_Git_RoadMap)
     - [VCS 版本控制系统](/0275_X_VCS)
     - [Git Configs](/0112_Tools_Git_config)
       - [Git Proxy Setup](/0113_Tools_Git_config_proxy)
@@ -134,7 +135,6 @@
     - [Git archive](/0118_Tools_Git_archive)
     - [移除 stage 文件](/0119_Tools_Git_RMStageFile)
     - [No newline at end of file](/0120_Tools_Git_NoNewline)
-    - [Git RoadMap](/0454_Tools_Git_RoadMap)
   - [Github](/0259_Tools_Github)
     - [Github Access with ssh key](/0123_Tools_Github_SSHKey)
     - [Develop with Github `personal access token`](/0307_Tools_Github_Token)
@@ -407,4 +407,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2350501130</sub></kbd>
+<kbd><sub>@2352301130</sub></kbd>
