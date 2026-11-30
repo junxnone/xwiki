@@ -4,6 +4,9 @@
 
 #### **Created**
 
+- 2026-12-01 03:58&nbsp;&nbsp; [工具链文件](/0513_Build_Cmake_Toolchain)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Toolchain
+- 2026-12-01 03:58&nbsp;&nbsp; [CMakePresets](/0512_Build_Cmake_Presets)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Presets
+- 2026-12-01 03:58&nbsp;&nbsp; [FetchContent](/0511_Build_Cmake_FetchContent)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:FetchContent
 - 2026-12-01 03:58&nbsp;&nbsp; [find_package 与 Config 文件](/0510_Build_Cmake_FindPackage)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:FindPackage
 - 2026-12-01 03:58&nbsp;&nbsp; [target 与现代 CMake](/0509_Build_Cmake_Target)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Target
 - 2026-12-01 03:57&nbsp;&nbsp; [Ninja](/0508_Build_Ninja)&nbsp;&nbsp; :bookmark:Build :bookmark:Ninja
@@ -462,6 +465,9 @@
 
 #### **Updated**
 
+- 2026-12-01 03:58&nbsp;&nbsp; [工具链文件](/0513_Build_Cmake_Toolchain)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Toolchain
+- 2026-12-01 03:58&nbsp;&nbsp; [CMakePresets](/0512_Build_Cmake_Presets)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Presets
+- 2026-12-01 03:58&nbsp;&nbsp; [FetchContent](/0511_Build_Cmake_FetchContent)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:FetchContent
 - 2026-12-01 03:58&nbsp;&nbsp; [find_package 与 Config 文件](/0510_Build_Cmake_FindPackage)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:FindPackage
 - 2026-12-01 03:58&nbsp;&nbsp; [target 与现代 CMake](/0509_Build_Cmake_Target)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Target
 - 2026-12-01 03:57&nbsp;&nbsp; [Ninja](/0508_Build_Ninja)&nbsp;&nbsp; :bookmark:Build :bookmark:Ninja

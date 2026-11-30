@@ -128,8 +128,11 @@
     - [Windows](/0061_Build_Cmake_Windows)
     - [Debug](/0057_Build_Cmake_Debug)
     - [CMake UseCase](/0060_Build_Cmake_UseCase)
+    - [FetchContent](/0511_Build_Cmake_FetchContent)
     - [find_package 与 Config 文件](/0510_Build_Cmake_FindPackage)
+    - [CMakePresets](/0512_Build_Cmake_Presets)
     - [target 与现代 CMake](/0509_Build_Cmake_Target)
+    - [工具链文件](/0513_Build_Cmake_Toolchain)
   - [pk-config](/0064_Build_pkgconfig)
   - [Ninja](/0508_Build_Ninja)
 - [Tools](/0257_Tools)
@@ -466,4 +469,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0358351201</sub></kbd>
+<kbd><sub>@0358551201</sub></kbd>

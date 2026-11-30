@@ -3376,6 +3376,33 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Build Cmake FetchContent",
+      "group": 3,
+      "title": "FetchContent",
+      "url": "https://junxnone.github.io/xwiki/#/0511_Build_Cmake_FetchContent",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Build Cmake Presets",
+      "group": 3,
+      "title": "CMakePresets",
+      "url": "https://junxnone.github.io/xwiki/#/0512_Build_Cmake_Presets",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Build Cmake Toolchain",
+      "group": 3,
+      "title": "工具链文件",
+      "url": "https://junxnone.github.io/xwiki/#/0513_Build_Cmake_Toolchain",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -5306,6 +5333,27 @@
     {
       "source": "xwiki Build Cmake",
       "target": "xwiki Build Cmake FindPackage",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Build Cmake",
+      "target": "xwiki Build Cmake FetchContent",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Build Cmake",
+      "target": "xwiki Build Cmake Presets",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Build Cmake",
+      "target": "xwiki Build Cmake Toolchain",
       "value": 3,
       "visible": true,
       "expand": true
