@@ -3,7 +3,7 @@
 | Title     | Hardware RoadMap                                     |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-28T14:28:34Z`                               |
-| Updated @ | `2026-11-29T16:18:31Z`                               |
+| Updated @ | `2026-11-30T15:59:50Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/339) |
 
@@ -618,24 +618,27 @@
 
 ## 18 按目标阅读
 
-| 目标       | 路径入口                                                                 |
-| -------- | -------------------------------------------------------------------- |
-| 系统入门     | [硬件阅读路径 A](/0453_Hardware_Paths)                                     |
-| CPU 性能优化 | [路径 B](/0453_Hardware_Paths)：Roofline → perf → 缓存 → SIMD → 并发 → GEMM |
-| AI 推理与部署 | [路径 C](/0453_Hardware_Paths)：精度 → 矩阵单元 → 带宽 → LLM 基准 → 选型            |
-| 运维与排障    | [路径 D](/0453_Hardware_Paths)：硬件信息 → 监测 → BMC → 排查                    |
-| GPU 计算   | [路径 E](/0453_Hardware_Paths)                                         |
-| 选型       | [路径 F](/0453_Hardware_Paths)                                         |
+  - 阅读路径
+      - [x] [系统入门 → 硬件阅读路径 A](/0453_Hardware_Paths)
+      - [x] [CPU 性能优化 → 路径 B（Roofline → perf → 缓存 → SIMD → 并发 →
+        GEMM）](/0453_Hardware_Paths)
+      - [x] [AI 推理与部署 → 路径 C（精度 → 矩阵单元 → 带宽 → LLM 基准 →
+        选型）](/0453_Hardware_Paths)
+      - [x] [运维与排障 → 路径 D（硬件信息 → 监测 → BMC → 排查）](/0453_Hardware_Paths)
+      - [x] [GPU 计算 → 路径 E](/0453_Hardware_Paths)
+      - [x] [选型 → 路径 F](/0453_Hardware_Paths)
 
 ## 19 相关 RoadMap
 
 硬件知识与以下 RoadMap 互相补充（这些 RoadMap 中也已回链到本系列的对应文章）：
 
-| RoadMap                                                                | 相关内容                                                    |
-| ---------------------------------------------------------------------- | ------------------------------------------------------- |
-| [性能优化 RoadMap](https://junxnone.github.io/opt/#/0077_RoadMap)          | 剖析工具（perf/VTune/TMA）、缓存与内存优化、向量化、多核并行、GPU 优化；本系列提供其硬件原理 |
-| [Linux RoadMap](https://junxnone.github.io/linux/#/0130_Linux_RoadMap) | 硬件信息命令（lscpu/lspci/dmidecode）、内存管理、NUMA、perf、UEFI 与启动   |
-| [数学 RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)           | 浮点与误差、IEEE 754、舍入、定点与量化、算术强度与 Roofline                  |
-| [AI Wiki RoadMap](https://junxnone.github.io/aiwiki/#/0855_RoadMap)    | 模型压缩（量化）、部署与推理优化，依赖本系列的精度、矩阵单元与带宽知识                     |
-| [C++ RoadMap](/0335_Programing_CPP_RoadMap)                            | 内存模型、原子操作、SIMD、对齐与缓存友好的数据结构                             |
-| [Python RoadMap](/0333_Programing_Python_RoadMap)                      | NumPy 向量化、GIL 与多核、性能分析                                  |
+  - 相关路线
+      - [x] [性能优化
+        RoadMap](https://junxnone.github.io/opt/#/0077_RoadMap)
+      - [x] [Linux
+        RoadMap](https://junxnone.github.io/linux/#/0130_Linux_RoadMap)
+      - [x] [数学 RoadMap](https://junxnone.github.io/math/#/0161_RoadMap)
+      - [x] [AI Wiki
+        RoadMap](https://junxnone.github.io/aiwiki/#/0855_RoadMap)
+      - [x] [C++ RoadMap](/0335_Programing_CPP_RoadMap)
+      - [x] [Python RoadMap](/0333_Programing_Python_RoadMap)
