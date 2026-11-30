@@ -1,25 +1,15 @@
 -----
 
-| Title         | Programing Compiler GCC                              |
-| ------------- | ---------------------------------------------------- |
-| Created @     | `2021-07-21T05:45:57Z`                               |
-| Last Modify @ | `2022-12-22T07:31:44Z`                               |
-| Labels        | \`\`                                                 |
-| Edit @        | [here](https://github.com/junxnone/xwiki/issues/159) |
+| Title     | Programing Compiler GCC                              |
+| --------- | ---------------------------------------------------- |
+| Created @ | `2021-07-21T05:45:57Z`                               |
+| Updated @ | `2026-11-30T09:57:06Z`                               |
+| Labels    | \`\`                                                 |
+| Edit @    | [here](https://github.com/junxnone/xwiki/issues/159) |
 
 -----
 
-## Reference
-
-  - [gcc](https://gcc.gnu.org/) \[[wiki](https://gcc.gnu.org/wiki)\]
-    \[[GCC online documentation](https://gcc.gnu.org/onlinedocs/)\]
-  - [GNU C Compiler Internals/GNU C Compiler
-    Architecture](https://en.wikibooks.org/wiki/GNU_C_Compiler_Internals/GNU_C_Compiler_Architecture)
-  - [Language Standards Supported by
-    GCC](https://gcc.gnu.org/onlinedocs/gcc/Standards.html#Go-Language)
-  - [History Timeline](https://gcc.gnu.org/develop.html#timeline)
-
-## Brief
+# GCC
 
   - GCC - GNU Compiler Collection
   - **Supported Languages:** C/C++/Objective-C/Objective-C++/Go/Fortran
@@ -45,3 +35,13 @@
 
 [gist: history
 timeline](https://gist.githubusercontent.com/junxnone/02e8a6a9e657bedb79f10639009b9e4d/raw/gcc_history_timeline.txt ":include :type=code")
+
+## Reference
+
+  - [gcc](https://gcc.gnu.org/) \[[wiki](https://gcc.gnu.org/wiki)\]
+    \[[GCC online documentation](https://gcc.gnu.org/onlinedocs/)\]
+  - [GNU C Compiler Internals/GNU C Compiler
+    Architecture](https://en.wikibooks.org/wiki/GNU_C_Compiler_Internals/GNU_C_Compiler_Architecture)
+  - [Language Standards Supported by
+    GCC](https://gcc.gnu.org/onlinedocs/gcc/Standards.html#Go-Language)
+  - [History Timeline](https://gcc.gnu.org/develop.html#timeline)
