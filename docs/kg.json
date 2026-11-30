@@ -4222,6 +4222,42 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Programing Debug GDB Inspect",
+      "group": 4,
+      "title": "查看变量与内存",
+      "url": "https://junxnone.github.io/xwiki/#/0530_Programing_Debug_GDB_Inspect",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Debug GDB Thread",
+      "group": 4,
+      "title": "多线程调试",
+      "url": "https://junxnone.github.io/xwiki/#/0531_Programing_Debug_GDB_Thread",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Debug GDB Core",
+      "group": 4,
+      "title": "core dump 分析",
+      "url": "https://junxnone.github.io/xwiki/#/0532_Programing_Debug_GDB_Core",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Debug GDB Server",
+      "group": 4,
+      "title": "gdbserver 远程调试",
+      "url": "https://junxnone.github.io/xwiki/#/0533_Programing_Debug_GDB_Server",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Hardware GPU iGPU Tools intelgputools",
       "group": 5,
       "title": "intel-gpu-tools",

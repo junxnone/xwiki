@@ -38,6 +38,10 @@
     - GDB
       - [GDB backtrace](/0529_Programing_Debug_GDB_Backtrace)
       - [GDB 断点](/0528_Programing_Debug_GDB_Breakpoint)
+      - [core dump 分析](/0532_Programing_Debug_GDB_Core)
+      - [查看变量与内存](/0530_Programing_Debug_GDB_Inspect)
+      - [gdbserver 远程调试](/0533_Programing_Debug_GDB_Server)
+      - [多线程调试](/0531_Programing_Debug_GDB_Thread)
     - [日志调试](/0527_Programing_Debug_Logging)
     - [调试符号 -g 与 PDB](/0526_Programing_Debug_Symbols)
   - Package
@@ -488,4 +492,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0413261201</sub></kbd>
+<kbd><sub>@0413551201</sub></kbd>
