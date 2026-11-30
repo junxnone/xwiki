@@ -3,7 +3,7 @@
 | Title     | Programing DevTools RoadMap                          |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-28T14:28:29Z`                               |
-| Updated @ | `2026-11-30T19:51:24Z`                               |
+| Updated @ | `2026-11-30T19:58:32Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/337) |
 
@@ -150,7 +150,7 @@
       - [x] [ldd](https://junxnone.github.io/linux/#/0124_Tools_ldd)
       - [x] [Windows 查看依赖库](/0279_Windows_CallLib)
       - [x] [链接器 ld lld](/0503_Programing_Compiler_Linker)
-      - [ ] 链接脚本
+      - [x] [链接脚本](/0504_Programing_Compiler_LinkerScript)
 
 ## 6 构建系统
 
@@ -158,10 +158,10 @@
       - [x] [构建工具概览](/0190_Build)
       - [x] [Make](/0063_Build_Make)
       - [x] [pkg-config](/0064_Build_pkgconfig)
-      - [ ] Makefile 规则 目标 依赖
-      - [ ] 自动变量 $@ $\<
-      - [ ] 模式规则
-      - [ ] Ninja
+      - [x] [Makefile 规则 目标 依赖](/0505_Build_Make_Rules)
+      - [x] [自动变量 $@ $\<](/0506_Build_Make_AutoVar)
+      - [x] [模式规则](/0507_Build_Make_Pattern)
+      - [x] [Ninja](/0508_Build_Ninja)
   - CMake 基础
       - [x] [CMake 概览](/0053_Build_Cmake)
       - [x] [安装 CMake](/0054_Build_Cmake_Install)
@@ -178,11 +178,11 @@
       - [x] [CMake on Windows](/0061_Build_Cmake_Windows)
       - [x] [install 规则](/0059_Build_Cmake_InstallFiles)
       - [x] [CPack](/0062_Build_Cmake_cpack)
-      - [ ] target 与现代 CMake
-      - [ ] find\_package 与 Config 文件
-      - [ ] FetchContent
-      - [ ] CMakePresets
-      - [ ] 工具链文件
+      - [x] [target 与现代 CMake](/0509_Build_Cmake_Target)
+      - [x] [find\_package 与 Config 文件](/0510_Build_Cmake_FindPackage)
+      - [x] [FetchContent](/0511_Build_Cmake_FetchContent)
+      - [x] [CMakePresets](/0512_Build_Cmake_Presets)
+      - [x] [工具链文件](/0513_Build_Cmake_Toolchain)
   - 其他构建系统
       - [ ] Meson
       - [ ] Bazel
