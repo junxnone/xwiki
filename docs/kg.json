@@ -3016,6 +3016,78 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Tools Git merge",
+      "group": 3,
+      "title": "merge 与冲突解决",
+      "url": "https://junxnone.github.io/xwiki/#/0464_Tools_Git_merge",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git CherryPick",
+      "group": 3,
+      "title": "cherry-pick",
+      "url": "https://junxnone.github.io/xwiki/#/0465_Tools_Git_CherryPick",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git InteractiveRebase",
+      "group": 3,
+      "title": "交互式 rebase 整理提交",
+      "url": "https://junxnone.github.io/xwiki/#/0466_Tools_Git_InteractiveRebase",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git Flow",
+      "group": 3,
+      "title": "Git Flow",
+      "url": "https://junxnone.github.io/xwiki/#/0467_Tools_Git_Flow",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git TrunkBased",
+      "group": 3,
+      "title": "Trunk Based",
+      "url": "https://junxnone.github.io/xwiki/#/0468_Tools_Git_TrunkBased",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git ConventionalCommits",
+      "group": 3,
+      "title": "提交信息规范 Conventional Commits",
+      "url": "https://junxnone.github.io/xwiki/#/0469_Tools_Git_ConventionalCommits",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git hooks",
+      "group": 3,
+      "title": "hooks",
+      "url": "https://junxnone.github.io/xwiki/#/0470_Tools_Git_hooks",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git bisect",
+      "group": 3,
+      "title": "bisect",
+      "url": "https://junxnone.github.io/xwiki/#/0471_Tools_Git_bisect",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -5338,6 +5410,62 @@
     {
       "source": "xwiki Tools Git",
       "target": "xwiki Tools Git reflog",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git merge",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git CherryPick",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git InteractiveRebase",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git Flow",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git TrunkBased",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git ConventionalCommits",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git hooks",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git bisect",
       "value": 3,
       "visible": true,
       "expand": true

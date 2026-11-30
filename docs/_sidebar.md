@@ -137,9 +137,17 @@
     - [No newline at end of file](/0120_Tools_Git_NoNewline)
     - [工作区 暂存区 仓库](/0456_Tools_Git_Areas)
     - [init clone add commit](/0457_Tools_Git_Basic)
+    - [cherry-pick](/0465_Tools_Git_CherryPick)
+    - [提交信息规范 Conventional Commits](/0469_Tools_Git_ConventionalCommits)
     - [集中式与分布式](/0455_Tools_Git_Distributed)
+    - [Git Flow](/0467_Tools_Git_Flow)
+    - [交互式 rebase 整理提交](/0466_Tools_Git_InteractiveRebase)
+    - [Trunk Based](/0468_Tools_Git_TrunkBased)
+    - [bisect](/0471_Tools_Git_bisect)
+    - [hooks](/0470_Tools_Git_hooks)
     - [.gitignore](/0458_Tools_Git_ignore)
     - [git log](/0459_Tools_Git_log)
+    - [merge 与冲突解决](/0464_Tools_Git_merge)
     - [reflog 找回提交](/0463_Tools_Git_reflog)
     - [git reset](/0460_Tools_Git_reset)
     - [restore 与 switch](/0462_Tools_Git_restore)
@@ -416,4 +424,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0320561201</sub></kbd>
+<kbd><sub>@0325571201</sub></kbd>
