@@ -2,7 +2,7 @@
 Title | Programing DevTools RoadMap
 -- | --
 Created @ | `2026-11-28T14:28:29Z`
-Updated @| `2026-11-30T19:25:47Z`
+Updated @| `2026-11-30T19:32:06Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
 
@@ -60,11 +60,11 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [bisect](/0471_Tools_Git_bisect)
   - [x] [worktree](/0472_Tools_Git_worktree)
   - [x] [Git LFS](/0473_Tools_Git_LFS)
-  - [ ] sparse-checkout
+  - [x] [sparse-checkout](/0474_Tools_Git_SparseCheckout)
 - 原理
-  - [ ] 对象模型 blob tree commit
-  - [ ] refs 与 HEAD
-  - [ ] packfile
+  - [x] [对象模型 blob tree commit](/0475_Tools_Git_Objects)
+  - [x] [refs 与 HEAD](/0476_Tools_Git_Refs)
+  - [x] [packfile](/0477_Tools_Git_packfile)
 
 ## 3 协作平台与 CI/CD
 
@@ -77,20 +77,20 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [比较 branch 与 commit](/0236_Tools_Github_Compare)
   - [x] [fork 别人的 fork](/0267_Tools_Github_forkfork)
   - [x] [仓库备份](/0121_Tools_Github_backup)
-  - [ ] gh CLI
-  - [ ] Issues 与 Projects
-  - [ ] Code Review
-  - [ ] Releases
+  - [x] [gh CLI](/0478_Tools_Github_CLI)
+  - [x] [Issues 与 Projects](/0479_Tools_Github_Issues)
+  - [x] [Code Review](/0480_Tools_Github_CodeReview)
+  - [x] [Releases](/0481_Tools_Github_Releases)
 - 浏览器扩展
   - [x] [GitHub Chrome 扩展](/0124_Tools_Github_ChromeExtensions)
   - [x] [Sourcegraph](/0125_Tools_Github_ChromeExtensions_Sourcegraph)
 - GitLab
   - [x] [GitLab](/0133_Tools_Gitlab)
   - [x] [GitLab CI/CD](/0134_Tools_Gitlab_CICD)
-  - [ ] GitLab Runner
+  - [x] [GitLab Runner](/0482_Tools_Gitlab_Runner)
 - CI/CD
   - [x] [GitHub Actions](/0122_Tools_Github_actions)
-  - [ ] workflow 语法
+  - [x] [workflow 语法](/0483_Tools_Github_actions_Syntax)
   - [ ] 矩阵构建
   - [ ] 缓存依赖
   - [ ] 构建产物与发布
@@ -317,6 +317,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [部署到 Gitee](/0172_Tools_Github_Pages_BaiduMap_Issues)
   - [x] [Geojson 地图](/0177_Tools_Github_Pages_GeojsonMap)
   - [x] [Markline 时间线](/0131_Tools_Github_Pages_Markline)
+
 
 
 
