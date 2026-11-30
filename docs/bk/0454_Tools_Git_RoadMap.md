@@ -3,7 +3,7 @@
 | Title     | Tools Git RoadMap                                    |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-30T15:49:58Z`                               |
-| Updated @ | `2026-11-30T15:49:58Z`                               |
+| Updated @ | `2026-11-30T15:59:45Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/454) |
 
@@ -279,8 +279,8 @@
 
 ## 13 相关 RoadMap
 
-| RoadMap                                                                | 与 Git 的关系           |
-| ---------------------------------------------------------------------- | ------------------- |
-| [开发工具 RoadMap](/0337_Programing_DevTools_RoadMap)                      | 版本控制、协作平台、CI/CD 的总览 |
-| [Shell RoadMap](/0334_Programing_Shell_RoadMap)                        | 命令行与脚本化 Git 操作      |
-| [Linux RoadMap](https://junxnone.github.io/linux/#/0130_Linux_RoadMap) | 命令行基础、SSH、权限        |
+  - 相关路线
+      - [x] [开发工具 RoadMap](/0337_Programing_DevTools_RoadMap)
+      - [x] [Shell RoadMap](/0334_Programing_Shell_RoadMap)
+      - [x] [Linux
+        RoadMap](https://junxnone.github.io/linux/#/0130_Linux_RoadMap)
