@@ -3,7 +3,7 @@
 | Title     | Programing DevTools RoadMap                          |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-28T14:28:29Z`                               |
-| Updated @ | `2026-11-30T15:50:03Z`                               |
+| Updated @ | `2026-11-30T19:20:26Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/337) |
 
@@ -19,25 +19,25 @@
       - [x] [VCS 版本控制](/0275_X_VCS)
       - [x] [版本号定义](/0146_X_Version)
       - [x] [开源协议](/0147_X_OpenSourceLicense)
-      - [ ] 集中式与分布式
+      - [x] [集中式与分布式](/0455_Tools_Git_Distributed)
   - Git 入门
       - [x] [Git 概览](/0111_Tools_Git)
       - [x] [Git Bash](/0256_Tools_Git_Bash)
       - [x] [Git 配置](/0112_Tools_Git_config)
       - [x] [Git 代理](/0113_Tools_Git_config_proxy)
-      - [ ] 工作区 暂存区 仓库
-      - [ ] init clone add commit
-      - [ ] .gitignore
-      - [ ] git log
+      - [x] [工作区 暂存区 仓库](/0456_Tools_Git_Areas)
+      - [x] [init clone add commit](/0457_Tools_Git_Basic)
+      - [x] [.gitignore](/0458_Tools_Git_ignore)
+      - [x] [git log](/0459_Tools_Git_log)
   - 查看与撤销
       - [x] [git diff](/0277_Tools_Git_diff)
       - [x] [移除暂存文件](/0119_Tools_Git_RMStageFile)
       - [x] [行尾无换行](/0120_Tools_Git_NoNewline)
       - [x] [CRLF 与 LF](/0145_X_CRLF)
-      - [ ] reset
-      - [ ] revert
-      - [ ] restore 与 switch
-      - [ ] reflog 找回提交
+      - [x] [reset](/0460_Tools_Git_reset)
+      - [x] [revert](/0461_Tools_Git_revert)
+      - [x] [restore 与 switch](/0462_Tools_Git_restore)
+      - [x] [reflog 找回提交](/0463_Tools_Git_reflog)
 
 ## 2 Git 进阶
 
