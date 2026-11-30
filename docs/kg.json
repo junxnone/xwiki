@@ -3214,6 +3214,33 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Tools Vim Config",
+      "group": 3,
+      "title": "Vim 配置与插件",
+      "url": "https://junxnone.github.io/xwiki/#/0491_Tools_Vim_Config",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools IDE CLion",
+      "group": 3,
+      "title": "CLion",
+      "url": "https://junxnone.github.io/xwiki/#/0492_Tools_IDE_CLion",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools IDE PyCharm",
+      "group": 3,
+      "title": "PyCharm",
+      "url": "https://junxnone.github.io/xwiki/#/0493_Tools_IDE_PyCharm",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",

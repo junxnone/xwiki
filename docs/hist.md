@@ -4,6 +4,9 @@
 
 #### **Created**
 
+- 2026-12-01 03:38&nbsp;&nbsp; [PyCharm](/0493_Tools_IDE_PyCharm)&nbsp;&nbsp; :bookmark:Tools :bookmark:IDE :bookmark:PyCharm
+- 2026-12-01 03:38&nbsp;&nbsp; [CLion](/0492_Tools_IDE_CLion)&nbsp;&nbsp; :bookmark:Tools :bookmark:IDE :bookmark:CLion
+- 2026-12-01 03:38&nbsp;&nbsp; [Vim 配置与插件](/0491_Tools_Vim_Config)&nbsp;&nbsp; :bookmark:Tools :bookmark:Vim :bookmark:Config
 - 2026-12-01 03:38&nbsp;&nbsp; [Vim 基础](/0490_Tools_Vim_Basic)&nbsp;&nbsp; :bookmark:Tools :bookmark:Vim :bookmark:Basic
 - 2026-12-01 03:38&nbsp;&nbsp; [Remote SSH 与 Dev Containers](/0489_Tools_VSCode_Remote)&nbsp;&nbsp; :bookmark:Tools :bookmark:VSCode :bookmark:Remote
 - 2026-12-01 03:38&nbsp;&nbsp; [VS Code 扩展与设置同步](/0488_Tools_VSCode_Extensions)&nbsp;&nbsp; :bookmark:Tools :bookmark:VSCode :bookmark:Extensions
@@ -442,6 +445,10 @@
 
 #### **Updated**
 
+- 2026-12-01 03:39&nbsp;&nbsp; [[开发工具 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0337_Programing_DevTools_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0337_Programing_DevTools_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DevTools :bookmark:RoadMap
+- 2026-12-01 03:38&nbsp;&nbsp; [PyCharm](/0493_Tools_IDE_PyCharm)&nbsp;&nbsp; :bookmark:Tools :bookmark:IDE :bookmark:PyCharm
+- 2026-12-01 03:38&nbsp;&nbsp; [CLion](/0492_Tools_IDE_CLion)&nbsp;&nbsp; :bookmark:Tools :bookmark:IDE :bookmark:CLion
+- 2026-12-01 03:38&nbsp;&nbsp; [Vim 配置与插件](/0491_Tools_Vim_Config)&nbsp;&nbsp; :bookmark:Tools :bookmark:Vim :bookmark:Config
 - 2026-12-01 03:38&nbsp;&nbsp; [Vim 基础](/0490_Tools_Vim_Basic)&nbsp;&nbsp; :bookmark:Tools :bookmark:Vim :bookmark:Basic
 - 2026-12-01 03:38&nbsp;&nbsp; [Remote SSH 与 Dev Containers](/0489_Tools_VSCode_Remote)&nbsp;&nbsp; :bookmark:Tools :bookmark:VSCode :bookmark:Remote
 - 2026-12-01 03:38&nbsp;&nbsp; [VS Code 扩展与设置同步](/0488_Tools_VSCode_Extensions)&nbsp;&nbsp; :bookmark:Tools :bookmark:VSCode :bookmark:Extensions
@@ -449,7 +456,6 @@
 - 2026-12-01 03:38&nbsp;&nbsp; [构建产物与发布](/0486_Tools_Github_actions_Artifacts)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Artifacts
 - 2026-12-01 03:38&nbsp;&nbsp; [缓存依赖](/0485_Tools_Github_actions_Cache)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Cache
 - 2026-12-01 03:38&nbsp;&nbsp; [矩阵构建](/0484_Tools_Github_actions_Matrix)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Matrix
-- 2026-12-01 03:32&nbsp;&nbsp; [[开发工具 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0337_Programing_DevTools_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0337_Programing_DevTools_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DevTools :bookmark:RoadMap
 - 2026-12-01 03:31&nbsp;&nbsp; [workflow 语法](/0483_Tools_Github_actions_Syntax)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Syntax
 - 2026-12-01 03:31&nbsp;&nbsp; [GitLab Runner](/0482_Tools_Gitlab_Runner)&nbsp;&nbsp; :bookmark:Tools :bookmark:Gitlab :bookmark:Runner
 - 2026-12-01 03:31&nbsp;&nbsp; [Releases](/0481_Tools_Github_Releases)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Releases

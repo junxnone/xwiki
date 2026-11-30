@@ -212,11 +212,15 @@
   - [opengrok 代码浏览工具](/0143_Tools_opengrok)
   - [putty](/0161_Tools_putty)
   - [yarn](/0178_Tools_yarn)
+  - IDE
+    - [CLion](/0492_Tools_IDE_CLion)
+    - [PyCharm](/0493_Tools_IDE_PyCharm)
   - VSCode
     - [VS Code 扩展与设置同步](/0488_Tools_VSCode_Extensions)
     - [Remote SSH 与 Dev Containers](/0489_Tools_VSCode_Remote)
   - Vim
     - [Vim 基础](/0490_Tools_Vim_Basic)
+    - [Vim 配置与插件](/0491_Tools_Vim_Config)
 - [容器](/0192_Hypervisor)
   - [Docker](/0044_Hypervisor_Docker)
     - [常用命令](/0046_Hypervisor_Docker_UseCase)
@@ -445,4 +449,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0339141201</sub></kbd>
+<kbd><sub>@0339381201</sub></kbd>
