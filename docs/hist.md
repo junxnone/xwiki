@@ -4,6 +4,12 @@
 
 #### **Created**
 
+- 2026-12-01 04:12&nbsp;&nbsp; [GDB backtrace](/0529_Programing_Debug_GDB_Backtrace)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:GDB :bookmark:Backtrace
+- 2026-12-01 04:12&nbsp;&nbsp; [GDB 断点](/0528_Programing_Debug_GDB_Breakpoint)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:GDB :bookmark:Breakpoint
+- 2026-12-01 04:12&nbsp;&nbsp; [日志调试](/0527_Programing_Debug_Logging)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:Logging
+- 2026-12-01 04:12&nbsp;&nbsp; [调试符号 -g 与 PDB](/0526_Programing_Debug_Symbols)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:Symbols
+- 2026-12-01 04:12&nbsp;&nbsp; [断点与单步](/0525_Programing_Debug_Breakpoint)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:Breakpoint
+- 2026-12-01 04:12&nbsp;&nbsp; [Scoop 与 Chocolatey](/0524_Programing_Package_Scoop)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:Scoop
 - 2026-12-01 04:05&nbsp;&nbsp; [winget](/0523_Programing_Package_winget)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:winget
 - 2026-12-01 04:05&nbsp;&nbsp; [pnpm](/0522_Programing_Package_pnpm)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:pnpm
 - 2026-12-01 04:05&nbsp;&nbsp; [npm](/0521_Programing_Package_npm)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:npm
@@ -475,6 +481,12 @@
 
 #### **Updated**
 
+- 2026-12-01 04:12&nbsp;&nbsp; [GDB backtrace](/0529_Programing_Debug_GDB_Backtrace)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:GDB :bookmark:Backtrace
+- 2026-12-01 04:12&nbsp;&nbsp; [GDB 断点](/0528_Programing_Debug_GDB_Breakpoint)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:GDB :bookmark:Breakpoint
+- 2026-12-01 04:12&nbsp;&nbsp; [日志调试](/0527_Programing_Debug_Logging)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:Logging
+- 2026-12-01 04:12&nbsp;&nbsp; [调试符号 -g 与 PDB](/0526_Programing_Debug_Symbols)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:Symbols
+- 2026-12-01 04:12&nbsp;&nbsp; [断点与单步](/0525_Programing_Debug_Breakpoint)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:Breakpoint
+- 2026-12-01 04:12&nbsp;&nbsp; [Scoop 与 Chocolatey](/0524_Programing_Package_Scoop)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:Scoop
 - 2026-12-01 04:05&nbsp;&nbsp; [[开发工具 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0337_Programing_DevTools_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0337_Programing_DevTools_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DevTools :bookmark:RoadMap
 - 2026-12-01 04:05&nbsp;&nbsp; [winget](/0523_Programing_Package_winget)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:winget
 - 2026-12-01 04:05&nbsp;&nbsp; [pnpm](/0522_Programing_Package_pnpm)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:pnpm

@@ -33,8 +33,16 @@
   - [Regex 正则表达式](/0206_Programing_regex)
   - [Test](/0231_Programing_test)
     - [googletest](/0232_Programing_test_googletest)
+  - Debug
+    - [断点与单步](/0525_Programing_Debug_Breakpoint)
+    - GDB
+      - [GDB backtrace](/0529_Programing_Debug_GDB_Backtrace)
+      - [GDB 断点](/0528_Programing_Debug_GDB_Breakpoint)
+    - [日志调试](/0527_Programing_Debug_Logging)
+    - [调试符号 -g 与 PDB](/0526_Programing_Debug_Symbols)
   - Package
     - [Conan](/0519_Programing_Package_Conan)
+    - [Scoop 与 Chocolatey](/0524_Programing_Package_Scoop)
     - [系统包管理 apt](/0520_Programing_Package_apt)
     - [npm](/0521_Programing_Package_npm)
     - [pnpm](/0522_Programing_Package_pnpm)
@@ -480,4 +488,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0405581201</sub></kbd>
+<kbd><sub>@0413261201</sub></kbd>

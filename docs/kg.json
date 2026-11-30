@@ -3493,6 +3493,42 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Programing Package Scoop",
+      "group": 3,
+      "title": "Scoop 与 Chocolatey",
+      "url": "https://junxnone.github.io/xwiki/#/0524_Programing_Package_Scoop",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Debug Breakpoint",
+      "group": 3,
+      "title": "断点与单步",
+      "url": "https://junxnone.github.io/xwiki/#/0525_Programing_Debug_Breakpoint",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Debug Symbols",
+      "group": 3,
+      "title": "调试符号 -g 与 PDB",
+      "url": "https://junxnone.github.io/xwiki/#/0526_Programing_Debug_Symbols",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Debug Logging",
+      "group": 3,
+      "title": "日志调试",
+      "url": "https://junxnone.github.io/xwiki/#/0527_Programing_Debug_Logging",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -4163,6 +4199,24 @@
       "group": 4,
       "title": "优化选项 -O2 -march",
       "url": "https://junxnone.github.io/xwiki/#/0499_Programing_Compiler_GCC_Optimize",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Debug GDB Breakpoint",
+      "group": 4,
+      "title": "GDB 断点",
+      "url": "https://junxnone.github.io/xwiki/#/0528_Programing_Debug_GDB_Breakpoint",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Debug GDB Backtrace",
+      "group": 4,
+      "title": "GDB backtrace",
+      "url": "https://junxnone.github.io/xwiki/#/0529_Programing_Debug_GDB_Backtrace",
       "visible": true,
       "expand": true,
       "childLinks": []
