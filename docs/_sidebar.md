@@ -33,6 +33,9 @@
   - [Regex 正则表达式](/0206_Programing_regex)
   - [Test](/0231_Programing_test)
     - [googletest](/0232_Programing_test_googletest)
+  - Package
+    - [Conan](/0519_Programing_Package_Conan)
+    - [vcpkg](/0518_Programing_Package_vcpkg)
 - [Python](/0078_Programing_Python)
   - [[Python RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0333_Programing_Python_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0333_Programing_Python_RoadMap)
   - [格式化字符串](/0087_Programing_Python_FormatString)
@@ -134,7 +137,11 @@
     - [target 与现代 CMake](/0509_Build_Cmake_Target)
     - [工具链文件](/0513_Build_Cmake_Toolchain)
   - [pk-config](/0064_Build_pkgconfig)
+  - [Bazel](/0515_Build_Bazel)
+  - [MSBuild](/0516_Build_MSBuild)
+  - [Meson](/0514_Build_Meson)
   - [Ninja](/0508_Build_Ninja)
+  - [ccache 加速](/0517_Build_ccache)
 - [Tools](/0257_Tools)
   - [[开发工具 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0337_Programing_DevTools_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0337_Programing_DevTools_RoadMap)
   - [Git](/0111_Tools_Git)
@@ -469,4 +476,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0359051201</sub></kbd>
+<kbd><sub>@0405291201</sub></kbd>

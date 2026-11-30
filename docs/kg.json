@@ -874,6 +874,42 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Build Meson",
+      "group": 2,
+      "title": "Meson",
+      "url": "https://junxnone.github.io/xwiki/#/0514_Build_Meson",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Build Bazel",
+      "group": 2,
+      "title": "Bazel",
+      "url": "https://junxnone.github.io/xwiki/#/0515_Build_Bazel",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Build MSBuild",
+      "group": 2,
+      "title": "MSBuild",
+      "url": "https://junxnone.github.io/xwiki/#/0516_Build_MSBuild",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Build ccache",
+      "group": 2,
+      "title": "ccache 加速",
+      "url": "https://junxnone.github.io/xwiki/#/0517_Build_ccache",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Hardware CPU Intel",
       "group": 3,
       "title": "Intel CPU",
@@ -3403,6 +3439,24 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Programing Package vcpkg",
+      "group": 3,
+      "title": "vcpkg",
+      "url": "https://junxnone.github.io/xwiki/#/0518_Programing_Package_vcpkg",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Package Conan",
+      "group": 3,
+      "title": "Conan",
+      "url": "https://junxnone.github.io/xwiki/#/0519_Programing_Package_Conan",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -4409,6 +4463,34 @@
     {
       "source": "xwiki Build",
       "target": "xwiki Build Ninja",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Build",
+      "target": "xwiki Build Meson",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Build",
+      "target": "xwiki Build Bazel",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Build",
+      "target": "xwiki Build MSBuild",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Build",
+      "target": "xwiki Build ccache",
       "value": 2,
       "visible": true,
       "expand": true

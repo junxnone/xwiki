@@ -4,6 +4,12 @@
 
 #### **Created**
 
+- 2026-12-01 04:05&nbsp;&nbsp; [Conan](/0519_Programing_Package_Conan)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:Conan
+- 2026-12-01 04:04&nbsp;&nbsp; [vcpkg](/0518_Programing_Package_vcpkg)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:vcpkg
+- 2026-12-01 04:04&nbsp;&nbsp; [ccache 加速](/0517_Build_ccache)&nbsp;&nbsp; :bookmark:Build :bookmark:ccache
+- 2026-12-01 04:04&nbsp;&nbsp; [MSBuild](/0516_Build_MSBuild)&nbsp;&nbsp; :bookmark:Build :bookmark:MSBuild
+- 2026-12-01 04:04&nbsp;&nbsp; [Bazel](/0515_Build_Bazel)&nbsp;&nbsp; :bookmark:Build :bookmark:Bazel
+- 2026-12-01 04:04&nbsp;&nbsp; [Meson](/0514_Build_Meson)&nbsp;&nbsp; :bookmark:Build :bookmark:Meson
 - 2026-12-01 03:58&nbsp;&nbsp; [工具链文件](/0513_Build_Cmake_Toolchain)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Toolchain
 - 2026-12-01 03:58&nbsp;&nbsp; [CMakePresets](/0512_Build_Cmake_Presets)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Presets
 - 2026-12-01 03:58&nbsp;&nbsp; [FetchContent](/0511_Build_Cmake_FetchContent)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:FetchContent
@@ -465,6 +471,12 @@
 
 #### **Updated**
 
+- 2026-12-01 04:05&nbsp;&nbsp; [Conan](/0519_Programing_Package_Conan)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:Conan
+- 2026-12-01 04:04&nbsp;&nbsp; [vcpkg](/0518_Programing_Package_vcpkg)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:vcpkg
+- 2026-12-01 04:04&nbsp;&nbsp; [ccache 加速](/0517_Build_ccache)&nbsp;&nbsp; :bookmark:Build :bookmark:ccache
+- 2026-12-01 04:04&nbsp;&nbsp; [MSBuild](/0516_Build_MSBuild)&nbsp;&nbsp; :bookmark:Build :bookmark:MSBuild
+- 2026-12-01 04:04&nbsp;&nbsp; [Bazel](/0515_Build_Bazel)&nbsp;&nbsp; :bookmark:Build :bookmark:Bazel
+- 2026-12-01 04:04&nbsp;&nbsp; [Meson](/0514_Build_Meson)&nbsp;&nbsp; :bookmark:Build :bookmark:Meson
 - 2026-12-01 03:58&nbsp;&nbsp; [[开发工具 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0337_Programing_DevTools_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0337_Programing_DevTools_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DevTools :bookmark:RoadMap
 - 2026-12-01 03:58&nbsp;&nbsp; [工具链文件](/0513_Build_Cmake_Toolchain)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Toolchain
 - 2026-12-01 03:58&nbsp;&nbsp; [CMakePresets](/0512_Build_Cmake_Presets)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Presets
