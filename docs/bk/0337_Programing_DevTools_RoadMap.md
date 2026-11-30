@@ -3,7 +3,7 @@
 | Title     | Programing DevTools RoadMap                          |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-28T14:28:29Z`                               |
-| Updated @ | `2026-11-30T19:20:26Z`                               |
+| Updated @ | `2026-11-30T19:25:47Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/337) |
 
@@ -46,22 +46,23 @@
       - [x] [rebase](/0274_Tools_Git_Rebase)
       - [x] [stash](/0331_Tools_Git_stash)
       - [x] [tag](/0116_Tools_Git_tag)
-      - [ ] merge 与冲突解决
-      - [ ] cherry-pick
-      - [ ] 交互式 rebase 整理提交
+      - [x] [merge 与冲突解决](/0464_Tools_Git_merge)
+      - [x] [cherry-pick](/0465_Tools_Git_CherryPick)
+      - [x] [交互式 rebase 整理提交](/0466_Tools_Git_InteractiveRebase)
   - 工作流
-      - [ ] Git Flow
-      - [ ] Trunk Based
-      - [ ] 提交信息规范 Conventional Commits
+      - [x] [Git Flow](/0467_Tools_Git_Flow)
+      - [x] [Trunk Based](/0468_Tools_Git_TrunkBased)
+      - [x] [提交信息规范 Conventional
+        Commits](/0469_Tools_Git_ConventionalCommits)
   - 高级功能
       - [x] [submodule](/0114_Tools_Git_submodule)
       - [x] [patch](/0226_Tools_Git_Patch)
       - [x] [archive](/0118_Tools_Git_archive)
       - [x] [pre-commit](/0117_Tools_Git_precommit)
-      - [ ] hooks
-      - [ ] bisect
-      - [ ] worktree
-      - [ ] Git LFS
+      - [x] [hooks](/0470_Tools_Git_hooks)
+      - [x] [bisect](/0471_Tools_Git_bisect)
+      - [x] [worktree](/0472_Tools_Git_worktree)
+      - [x] [Git LFS](/0473_Tools_Git_LFS)
       - [ ] sparse-checkout
   - 原理
       - [ ] 对象模型 blob tree commit
