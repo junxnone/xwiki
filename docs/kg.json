@@ -3106,6 +3106,87 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Tools Git SparseCheckout",
+      "group": 3,
+      "title": "sparse-checkout",
+      "url": "https://junxnone.github.io/xwiki/#/0474_Tools_Git_SparseCheckout",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git Objects",
+      "group": 3,
+      "title": "对象模型 blob tree commit",
+      "url": "https://junxnone.github.io/xwiki/#/0475_Tools_Git_Objects",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git Refs",
+      "group": 3,
+      "title": "refs 与 HEAD",
+      "url": "https://junxnone.github.io/xwiki/#/0476_Tools_Git_Refs",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git packfile",
+      "group": 3,
+      "title": "packfile",
+      "url": "https://junxnone.github.io/xwiki/#/0477_Tools_Git_packfile",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github CLI",
+      "group": 3,
+      "title": "gh CLI",
+      "url": "https://junxnone.github.io/xwiki/#/0478_Tools_Github_CLI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github Issues",
+      "group": 3,
+      "title": "Issues 与 Projects",
+      "url": "https://junxnone.github.io/xwiki/#/0479_Tools_Github_Issues",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github CodeReview",
+      "group": 3,
+      "title": "Code Review",
+      "url": "https://junxnone.github.io/xwiki/#/0480_Tools_Github_CodeReview",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github Releases",
+      "group": 3,
+      "title": "Releases",
+      "url": "https://junxnone.github.io/xwiki/#/0481_Tools_Github_Releases",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Gitlab Runner",
+      "group": 3,
+      "title": "GitLab Runner",
+      "url": "https://junxnone.github.io/xwiki/#/0482_Tools_Gitlab_Runner",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -3713,6 +3794,15 @@
       "group": 4,
       "title": "预取器",
       "url": "https://junxnone.github.io/xwiki/#/0433_Hardware_CPU_Cache_Prefetch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github actions Syntax",
+      "group": 4,
+      "title": "workflow 语法",
+      "url": "https://junxnone.github.io/xwiki/#/0483_Tools_Github_actions_Syntax",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -5503,8 +5593,78 @@
       "expand": true
     },
     {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git SparseCheckout",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git Objects",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git Refs",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git packfile",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Github CLI",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Github Issues",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Github CodeReview",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Github Releases",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Gitlab Runner",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Tools Gitlab",
       "target": "xwiki Tools Gitlab CICD",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Gitlab",
+      "target": "xwiki Tools Gitlab Runner",
       "value": 3,
       "visible": true,
       "expand": true
@@ -5820,6 +5980,34 @@
     {
       "source": "xwiki Tools Github",
       "target": "xwiki Tools Github 多账号切换",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github",
+      "target": "xwiki Tools Github CLI",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github",
+      "target": "xwiki Tools Github Issues",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github",
+      "target": "xwiki Tools Github CodeReview",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github",
+      "target": "xwiki Tools Github Releases",
       "value": 3,
       "visible": true,
       "expand": true
@@ -6562,6 +6750,13 @@
     {
       "source": "xwiki Tools Git config",
       "target": "xwiki Tools Git config proxy",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github actions",
+      "target": "xwiki Tools Github actions Syntax",
       "value": 4,
       "visible": true,
       "expand": true
