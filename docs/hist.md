@@ -465,6 +465,7 @@
 
 #### **Updated**
 
+- 2026-12-01 03:58&nbsp;&nbsp; [[开发工具 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0337_Programing_DevTools_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0337_Programing_DevTools_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DevTools :bookmark:RoadMap
 - 2026-12-01 03:58&nbsp;&nbsp; [工具链文件](/0513_Build_Cmake_Toolchain)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Toolchain
 - 2026-12-01 03:58&nbsp;&nbsp; [CMakePresets](/0512_Build_Cmake_Presets)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Presets
 - 2026-12-01 03:58&nbsp;&nbsp; [FetchContent](/0511_Build_Cmake_FetchContent)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:FetchContent
@@ -475,7 +476,6 @@
 - 2026-12-01 03:57&nbsp;&nbsp; [自动变量 $@ $<](/0506_Build_Make_AutoVar)&nbsp;&nbsp; :bookmark:Build :bookmark:Make :bookmark:AutoVar
 - 2026-12-01 03:57&nbsp;&nbsp; [Makefile 规则 目标 依赖](/0505_Build_Make_Rules)&nbsp;&nbsp; :bookmark:Build :bookmark:Make :bookmark:Rules
 - 2026-12-01 03:57&nbsp;&nbsp; [链接脚本](/0504_Programing_Compiler_LinkerScript)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:LinkerScript
-- 2026-12-01 03:51&nbsp;&nbsp; [[开发工具 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0337_Programing_DevTools_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0337_Programing_DevTools_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DevTools :bookmark:RoadMap
 - 2026-12-01 03:51&nbsp;&nbsp; [链接器 ld lld](/0503_Programing_Compiler_Linker)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:Linker
 - 2026-12-01 03:51&nbsp;&nbsp; [MinGW](/0502_Programing_Compiler_MinGW)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:MinGW
 - 2026-12-01 03:51&nbsp;&nbsp; [MSVC cl](/0501_Programing_Compiler_MSVC)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:MSVC
