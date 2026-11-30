@@ -3187,6 +3187,33 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Tools VSCode Extensions",
+      "group": 3,
+      "title": "VS Code 扩展与设置同步",
+      "url": "https://junxnone.github.io/xwiki/#/0488_Tools_VSCode_Extensions",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools VSCode Remote",
+      "group": 3,
+      "title": "Remote SSH 与 Dev Containers",
+      "url": "https://junxnone.github.io/xwiki/#/0489_Tools_VSCode_Remote",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Vim Basic",
+      "group": 3,
+      "title": "Vim 基础",
+      "url": "https://junxnone.github.io/xwiki/#/0490_Tools_Vim_Basic",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -3803,6 +3830,42 @@
       "group": 4,
       "title": "workflow 语法",
       "url": "https://junxnone.github.io/xwiki/#/0483_Tools_Github_actions_Syntax",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github actions Matrix",
+      "group": 4,
+      "title": "矩阵构建",
+      "url": "https://junxnone.github.io/xwiki/#/0484_Tools_Github_actions_Matrix",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github actions Cache",
+      "group": 4,
+      "title": "缓存依赖",
+      "url": "https://junxnone.github.io/xwiki/#/0485_Tools_Github_actions_Cache",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github actions Artifacts",
+      "group": 4,
+      "title": "构建产物与发布",
+      "url": "https://junxnone.github.io/xwiki/#/0486_Tools_Github_actions_Artifacts",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github actions SelfHosted",
+      "group": 4,
+      "title": "自托管 Runner",
+      "url": "https://junxnone.github.io/xwiki/#/0487_Tools_Github_actions_SelfHosted",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -6757,6 +6820,34 @@
     {
       "source": "xwiki Tools Github actions",
       "target": "xwiki Tools Github actions Syntax",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github actions",
+      "target": "xwiki Tools Github actions Matrix",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github actions",
+      "target": "xwiki Tools Github actions Cache",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github actions",
+      "target": "xwiki Tools Github actions Artifacts",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github actions",
+      "target": "xwiki Tools Github actions SelfHosted",
       "value": 4,
       "visible": true,
       "expand": true

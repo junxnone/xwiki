@@ -166,6 +166,10 @@
     - [Github fork other fork](/0267_Tools_Github_forkfork)
     - [比较 branch/commit](/0236_Tools_Github_Compare)
     - [Github Actions](/0122_Tools_Github_actions)
+      - [构建产物与发布](/0486_Tools_Github_actions_Artifacts)
+      - [缓存依赖](/0485_Tools_Github_actions_Cache)
+      - [矩阵构建](/0484_Tools_Github_actions_Matrix)
+      - [自托管 Runner](/0487_Tools_Github_actions_SelfHosted)
       - [workflow 语法](/0483_Tools_Github_actions_Syntax)
     - [Github Pages](/0126_Tools_Github_Pages)
       - [docsify](/0130_Tools_Github_Pages_docsify)
@@ -208,6 +212,11 @@
   - [opengrok 代码浏览工具](/0143_Tools_opengrok)
   - [putty](/0161_Tools_putty)
   - [yarn](/0178_Tools_yarn)
+  - VSCode
+    - [VS Code 扩展与设置同步](/0488_Tools_VSCode_Extensions)
+    - [Remote SSH 与 Dev Containers](/0489_Tools_VSCode_Remote)
+  - Vim
+    - [Vim 基础](/0490_Tools_Vim_Basic)
 - [容器](/0192_Hypervisor)
   - [Docker](/0044_Hypervisor_Docker)
     - [常用命令](/0046_Hypervisor_Docker_UseCase)
@@ -436,4 +445,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0332371201</sub></kbd>
+<kbd><sub>@0339141201</sub></kbd>
