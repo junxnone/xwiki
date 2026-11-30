@@ -865,6 +865,15 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Build Ninja",
+      "group": 2,
+      "title": "Ninja",
+      "url": "https://junxnone.github.io/xwiki/#/0508_Build_Ninja",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Hardware CPU Intel",
       "group": 3,
       "title": "Intel CPU",
@@ -3313,6 +3322,60 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Programing Compiler LinkerScript",
+      "group": 3,
+      "title": "链接脚本",
+      "url": "https://junxnone.github.io/xwiki/#/0504_Programing_Compiler_LinkerScript",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Build Make Rules",
+      "group": 3,
+      "title": "Makefile 规则 目标 依赖",
+      "url": "https://junxnone.github.io/xwiki/#/0505_Build_Make_Rules",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Build Make AutoVar",
+      "group": 3,
+      "title": "自动变量 $@ $<",
+      "url": "https://junxnone.github.io/xwiki/#/0506_Build_Make_AutoVar",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Build Make Pattern",
+      "group": 3,
+      "title": "模式规则",
+      "url": "https://junxnone.github.io/xwiki/#/0507_Build_Make_Pattern",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Build Cmake Target",
+      "group": 3,
+      "title": "target 与现代 CMake",
+      "url": "https://junxnone.github.io/xwiki/#/0509_Build_Cmake_Target",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Build Cmake FindPackage",
+      "group": 3,
+      "title": "find_package 与 Config 文件",
+      "url": "https://junxnone.github.io/xwiki/#/0510_Build_Cmake_FindPackage",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -4317,6 +4380,13 @@
       "expand": true
     },
     {
+      "source": "xwiki Build",
+      "target": "xwiki Build Ninja",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Doc",
       "target": "xwiki Doc Markdown",
       "value": 2,
@@ -5073,6 +5143,13 @@
       "expand": true
     },
     {
+      "source": "xwiki Programing Compiler",
+      "target": "xwiki Programing Compiler LinkerScript",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Hypervisor Docker",
       "target": "xwiki Hypervisor Docker Network",
       "value": 3,
@@ -5215,6 +5292,41 @@
     {
       "source": "xwiki Build Cmake",
       "target": "xwiki Build Cmake if",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Build Cmake",
+      "target": "xwiki Build Cmake Target",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Build Cmake",
+      "target": "xwiki Build Cmake FindPackage",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Build Make",
+      "target": "xwiki Build Make Rules",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Build Make",
+      "target": "xwiki Build Make AutoVar",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Build Make",
+      "target": "xwiki Build Make Pattern",
       "value": 3,
       "visible": true,
       "expand": true

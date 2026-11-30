@@ -13,6 +13,7 @@
     - [Clang](/0500_Programing_Compiler_Clang)
     - [交叉编译](/0497_Programing_Compiler_CrossCompile)
     - [链接器 ld lld](/0503_Programing_Compiler_Linker)
+    - [链接脚本](/0504_Programing_Compiler_LinkerScript)
     - [MSVC cl](/0501_Programing_Compiler_MSVC)
     - [MinGW](/0502_Programing_Compiler_MinGW)
     - [预处理 编译 汇编 链接](/0495_Programing_Compiler_Stages)
@@ -110,6 +111,9 @@
 - [JavaScript](/0276_Programing_js)
 - [构建工具](/0190_Build)
   - [Make](/0063_Build_Make)
+    - [自动变量 $@ $<](/0506_Build_Make_AutoVar)
+    - [模式规则](/0507_Build_Make_Pattern)
+    - [Makefile 规则 目标 依赖](/0505_Build_Make_Rules)
   - [CMake](/0053_Build_Cmake)
     - [Install CMake](/0054_Build_Cmake_Install)
     - [语法](/0055_Build_Cmake_语法)
@@ -124,7 +128,10 @@
     - [Windows](/0061_Build_Cmake_Windows)
     - [Debug](/0057_Build_Cmake_Debug)
     - [CMake UseCase](/0060_Build_Cmake_UseCase)
+    - [find_package 与 Config 文件](/0510_Build_Cmake_FindPackage)
+    - [target 与现代 CMake](/0509_Build_Cmake_Target)
   - [pk-config](/0064_Build_pkgconfig)
+  - [Ninja](/0508_Build_Ninja)
 - [Tools](/0257_Tools)
   - [[开发工具 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0337_Programing_DevTools_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0337_Programing_DevTools_RoadMap)
   - [Git](/0111_Tools_Git)
@@ -459,4 +466,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0352011201</sub></kbd>
+<kbd><sub>@0358351201</sub></kbd>
