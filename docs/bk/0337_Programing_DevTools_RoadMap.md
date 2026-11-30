@@ -3,7 +3,7 @@
 | Title     | Programing DevTools RoadMap                          |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-28T14:28:29Z`                               |
-| Updated @ | `2026-11-30T19:39:06Z`                               |
+| Updated @ | `2026-11-30T19:51:24Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/337) |
 
@@ -119,7 +119,7 @@
       - [x]
         [Sourcegraph](/0125_Tools_Github_ChromeExtensions_Sourcegraph)
       - [x] [ctags](https://junxnone.github.io/linux/#/0003_Tools_ctags)
-      - [ ] clangd 与 LSP
+      - [x] [clangd 与 LSP](/0494_Tools_clangd)
   - 交互式环境
       - [x] [Jupyter](/0163_Tools_Jupyter)
       - [x] [Compiler Explorer](/0253_Tools_CompilerExplorer)
@@ -129,27 +129,27 @@
   - 原理
       - [x] [编译器概览](/0012_Programing_Compiler)
       - [x] [JIT 与 AOT](/0308_X_JITvsAOT)
-      - [ ] 预处理 编译 汇编 链接
-      - [ ] 前端 优化器 后端
-      - [ ] 交叉编译
+      - [x] [预处理 编译 汇编 链接](/0495_Programing_Compiler_Stages)
+      - [x] [前端 优化器 后端](/0496_Programing_Compiler_Architecture)
+      - [x] [交叉编译](/0497_Programing_Compiler_CrossCompile)
   - GCC
       - [x] [GCC](/0159_Programing_Compiler_GCC)
       - [x] [GCC 安装](/0166_Programing_Compiler_GCC_UbuntuInstall)
       - [x] [GCC 常用选项](/0155_Programing_Compiler_GCC_UseCase)
-      - [ ] 警告选项 -Wall -Wextra
-      - [ ] 优化选项 -O2 -march
+      - [x] [警告选项 -Wall -Wextra](/0498_Programing_Compiler_GCC_Warnings)
+      - [x] [优化选项 -O2 -march](/0499_Programing_Compiler_GCC_Optimize)
   - 其他编译器
       - [x] [LLVM](/0227_Programing_Compiler_LLVM)
       - [x] [ICX](/0013_Programing_Compiler_ICX)
-      - [ ] Clang
-      - [ ] MSVC cl
-      - [ ] MinGW
+      - [x] [Clang](/0500_Programing_Compiler_Clang)
+      - [x] [MSVC cl](/0501_Programing_Compiler_MSVC)
+      - [x] [MinGW](/0502_Programing_Compiler_MinGW)
   - 链接
       - [x] [动态库与静态库](/0010_Programing_Library)
       - [x] [库查看工具 nm objdump dumpbin](/0011_Programing_Library_Tools)
       - [x] [ldd](https://junxnone.github.io/linux/#/0124_Tools_ldd)
       - [x] [Windows 查看依赖库](/0279_Windows_CallLib)
-      - [ ] 链接器 ld lld
+      - [x] [链接器 ld lld](/0503_Programing_Compiler_Linker)
       - [ ] 链接脚本
 
 ## 6 构建系统
