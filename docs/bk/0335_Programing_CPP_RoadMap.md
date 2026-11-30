@@ -3,7 +3,7 @@
 | Title     | Programing CPP RoadMap                               |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-28T14:28:24Z`                               |
-| Updated @ | `2026-11-29T16:06:02Z`                               |
+| Updated @ | `2026-11-30T16:12:35Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/335) |
 
@@ -103,7 +103,7 @@
   - 运算符
       - [x] [运算符重载](/0222_Programing_CPP_opoverloading)
       - [ ] 类型转换运算符
-      - [ ] static\_cast dynamic\_cast reinterpret\_cast const\_cast
+      - [ ] C++ 四种类型转换
   - 异常
       - [ ] try catch throw
       - [ ] 异常安全
@@ -161,7 +161,7 @@
       - [ ] list 与 forward\_list
       - [ ] map 与 set
       - [ ] unordered\_map 与哈希
-      - [ ] 容器适配器 stack queue priority\_queue
+      - [ ] 容器适配器
       - [ ] 迭代器与迭代器失效
       - [ ] algorithm
       - [ ] numeric
