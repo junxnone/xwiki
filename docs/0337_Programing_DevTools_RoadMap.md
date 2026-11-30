@@ -2,7 +2,7 @@
 Title | Programing DevTools RoadMap
 -- | --
 Created @ | `2026-11-28T14:28:29Z`
-Updated @| `2026-11-30T19:58:32Z`
+Updated @| `2026-11-30T20:05:32Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
 
@@ -179,17 +179,17 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [CMakePresets](/0512_Build_Cmake_Presets)
   - [x] [工具链文件](/0513_Build_Cmake_Toolchain)
 - 其他构建系统
-  - [ ] Meson
-  - [ ] Bazel
-  - [ ] MSBuild
-  - [ ] ccache 加速
+  - [x] [Meson](/0514_Build_Meson)
+  - [x] [Bazel](/0515_Build_Bazel)
+  - [x] [MSBuild](/0516_Build_MSBuild)
+  - [x] [ccache 加速](/0517_Build_ccache)
 
 ## 7 包管理器
 
 - C/C++
-  - [ ] vcpkg
-  - [ ] Conan
-  - [ ] 系统包管理 apt
+  - [x] [vcpkg](/0518_Programing_Package_vcpkg)
+  - [x] [Conan](/0519_Programing_Package_Conan)
+  - [x] [系统包管理 apt](/0520_Programing_Package_apt)
 - Python
   - [x] [pip](/0095_Programing_Python_pip)
   - [x] [uv](/0315_Programing_Python_Tools_uv)
@@ -197,10 +197,10 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [Conda](/0073_Tools_Conda)
 - JavaScript
   - [x] [yarn](/0178_Tools_yarn)
-  - [ ] npm
-  - [ ] pnpm
+  - [x] [npm](/0521_Programing_Package_npm)
+  - [x] [pnpm](/0522_Programing_Package_pnpm)
 - Windows
-  - [ ] winget
+  - [x] [winget](/0523_Programing_Package_winget)
   - [ ] Scoop 与 Chocolatey
 
 ## 8 调试
@@ -317,6 +317,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [部署到 Gitee](/0172_Tools_Github_Pages_BaiduMap_Issues)
   - [x] [Geojson 地图](/0177_Tools_Github_Pages_GeojsonMap)
   - [x] [Markline 时间线](/0131_Tools_Github_Pages_Markline)
+
 
 
 
