@@ -3457,6 +3457,42 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Programing Package apt",
+      "group": 3,
+      "title": "系统包管理 apt",
+      "url": "https://junxnone.github.io/xwiki/#/0520_Programing_Package_apt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Package npm",
+      "group": 3,
+      "title": "npm",
+      "url": "https://junxnone.github.io/xwiki/#/0521_Programing_Package_npm",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Package pnpm",
+      "group": 3,
+      "title": "pnpm",
+      "url": "https://junxnone.github.io/xwiki/#/0522_Programing_Package_pnpm",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Package winget",
+      "group": 3,
+      "title": "winget",
+      "url": "https://junxnone.github.io/xwiki/#/0523_Programing_Package_winget",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",

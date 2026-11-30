@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-01 04:05&nbsp;&nbsp; [winget](/0523_Programing_Package_winget)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:winget
+- 2026-12-01 04:05&nbsp;&nbsp; [pnpm](/0522_Programing_Package_pnpm)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:pnpm
+- 2026-12-01 04:05&nbsp;&nbsp; [npm](/0521_Programing_Package_npm)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:npm
+- 2026-12-01 04:05&nbsp;&nbsp; [系统包管理 apt](/0520_Programing_Package_apt)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:apt
 - 2026-12-01 04:05&nbsp;&nbsp; [Conan](/0519_Programing_Package_Conan)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:Conan
 - 2026-12-01 04:04&nbsp;&nbsp; [vcpkg](/0518_Programing_Package_vcpkg)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:vcpkg
 - 2026-12-01 04:04&nbsp;&nbsp; [ccache 加速](/0517_Build_ccache)&nbsp;&nbsp; :bookmark:Build :bookmark:ccache
@@ -471,6 +475,10 @@
 
 #### **Updated**
 
+- 2026-12-01 04:05&nbsp;&nbsp; [winget](/0523_Programing_Package_winget)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:winget
+- 2026-12-01 04:05&nbsp;&nbsp; [pnpm](/0522_Programing_Package_pnpm)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:pnpm
+- 2026-12-01 04:05&nbsp;&nbsp; [npm](/0521_Programing_Package_npm)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:npm
+- 2026-12-01 04:05&nbsp;&nbsp; [系统包管理 apt](/0520_Programing_Package_apt)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:apt
 - 2026-12-01 04:05&nbsp;&nbsp; [Conan](/0519_Programing_Package_Conan)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:Conan
 - 2026-12-01 04:04&nbsp;&nbsp; [vcpkg](/0518_Programing_Package_vcpkg)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:vcpkg
 - 2026-12-01 04:04&nbsp;&nbsp; [ccache 加速](/0517_Build_ccache)&nbsp;&nbsp; :bookmark:Build :bookmark:ccache

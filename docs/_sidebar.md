@@ -35,7 +35,11 @@
     - [googletest](/0232_Programing_test_googletest)
   - Package
     - [Conan](/0519_Programing_Package_Conan)
+    - [系统包管理 apt](/0520_Programing_Package_apt)
+    - [npm](/0521_Programing_Package_npm)
+    - [pnpm](/0522_Programing_Package_pnpm)
     - [vcpkg](/0518_Programing_Package_vcpkg)
+    - [winget](/0523_Programing_Package_winget)
 - [Python](/0078_Programing_Python)
   - [[Python RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0333_Programing_Python_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0333_Programing_Python_RoadMap)
   - [格式化字符串](/0087_Programing_Python_FormatString)
@@ -476,4 +480,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0405291201</sub></kbd>
+<kbd><sub>@0405511201</sub></kbd>
