@@ -2,7 +2,7 @@
 Title | Programing DevTools RoadMap
 -- | --
 Created @ | `2026-11-28T14:28:29Z`
-Updated @| `2026-11-30T20:13:24Z`
+Updated @| `2026-12-01T01:16:16Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
 
@@ -217,19 +217,19 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [core dump 分析](/0532_Programing_Debug_GDB_Core)
   - [x] [gdbserver 远程调试](/0533_Programing_Debug_GDB_Server)
 - 其他调试器
-  - [ ] LLDB
-  - [ ] Visual Studio 调试器
-  - [ ] WinDbg
-  - [ ] VS Code 调试配置
+  - [x] [LLDB](/0534_Programing_Debug_LLDB)
+  - [x] [Visual Studio 调试器](/0535_Programing_Debug_VisualStudio)
+  - [x] [WinDbg](/0536_Programing_Debug_WinDbg)
+  - [x] [VS Code 调试配置](/0537_Programing_Debug_VSCode)
 - Python
   - [x] [Python Debug](/0321_Programing_Python_Debug)
   - [x] [pdb 与 ipdb](/0303_Programing_Python_Tools_pdb)
   - [x] [PySnooper](/0304_Programing_Python_Tools_PySnooper)
 - 运行时检查
-  - [ ] AddressSanitizer
-  - [ ] UndefinedBehaviorSanitizer
-  - [ ] ThreadSanitizer
-  - [ ] Valgrind
+  - [x] [AddressSanitizer](/0538_Programing_Debug_ASan)
+  - [x] [UndefinedBehaviorSanitizer](/0539_Programing_Debug_UBSan)
+  - [x] [ThreadSanitizer](/0540_Programing_Debug_TSan)
+  - [x] [Valgrind](/0541_Programing_Debug_Valgrind)
 - 构建调试
   - [x] [CMake message](/0057_Build_Cmake_Debug)
 
@@ -238,8 +238,8 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
 - 测试
   - [x] [测试概览](/0231_Programing_test)
   - [x] [googletest](/0232_Programing_test_googletest)
-  - [ ] Catch2
-  - [ ] pytest
+  - [x] [Catch2](/0542_Programing_test_Catch2)
+  - [x] [pytest](/0543_Programing_test_pytest)
   - [ ] mock
   - [ ] 测试覆盖率 gcov lcov
   - [ ] 集成测试与回归测试
@@ -317,6 +317,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [部署到 Gitee](/0172_Tools_Github_Pages_BaiduMap_Issues)
   - [x] [Geojson 地图](/0177_Tools_Github_Pages_GeojsonMap)
   - [x] [Markline 时间线](/0131_Tools_Github_Pages_Markline)
+
 
 
 
