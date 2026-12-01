@@ -1,0 +1,374 @@
+-----
+
+| Title     | Network RoadMap                                      |
+| --------- | ---------------------------------------------------- |
+| Created @ | `2026-12-01T05:58:07Z`                               |
+| Updated @ | `2026-12-01T05:58:07Z`                               |
+| Labels    | \`\`                                                 |
+| Edit @    | [here](https://github.com/junxnone/xwiki/issues/569) |
+
+-----
+
+# 网络 RoadMap
+
+> 网络专题路线：从**分层模型与基础协议**，到**传输层、应用层、安全**，再到 **Linux
+> 网络工具与内核网络栈**、**代理与隧道**、**高性能网络**。已有文章直接链接，`[
+> ]` 是规划中尚未成文的内容；后续的网络系列文章也放在这里（标题以 `Network` 开头）。
+
+## 1 基础与分层
+
+  - 总览
+      - [ ] 网络分层模型 OSI 与 TCP/IP
+      - [ ] 数据封装与解封装
+      - [ ] 网络术语与单位速查
+      - [ ] 带宽 延迟 丢包 抖动
+      - [ ] 网络学习路径与工具清单
+  - 地址与命名
+      - [ ] MAC 地址与 IP 地址
+      - [ ] 子网掩码与 CIDR
+      - [ ] IPv4 与 IPv6
+      - [ ] 私有地址与公网地址
+      - [ ] 端口与套接字地址
+
+## 2 链路层与局域网
+
+  - 以太网
+      - [ ] 以太网帧格式
+      - [ ] 交换机与 MAC 地址表
+      - [ ] VLAN
+      - [ ] 生成树 STP
+      - [ ] 链路聚合 LACP
+      - [ ] MTU 与 Jumbo Frame
+  - 地址解析
+      - [ ] ARP 协议
+      - [ ] NDP 与邻居发现
+      - [ ] 广播 组播 单播
+  - 无线与接入
+      - [ ] WiFi 基础与标准
+      - [ ] WiFi 信道与漫游
+      - [ ] 蓝牙网络
+      - [ ] 以太网供电 PoE
+
+## 3 网络层
+
+  - IP 协议
+      - [ ] IPv4 报头
+      - [ ] IPv6 报头与扩展头
+      - [ ] 分片与重组
+      - [ ] ICMP 与 ping traceroute
+  - 路由
+      - [ ] 路由表与最长前缀匹配
+      - [ ] 静态路由与默认网关
+      - [ ] RIP OSPF
+      - [ ] BGP 基础
+      - [ ] 策略路由
+  - 地址转换与过滤
+      - [x]
+        [NAT](https://junxnone.github.io/linux/#/0272_Tools_Networks_NAT)
+      - [x]
+        [防火墙](https://junxnone.github.io/linux/#/0271_Tools_Networks_Firewall)
+      - [ ] iptables 与 nftables
+      - [ ] DHCP
+      - [ ] NAT 穿透 STUN TURN ICE
+
+## 4 传输层
+
+  - TCP
+      - [ ] TCP 报文格式
+      - [ ] 三次握手与四次挥手
+      - [ ] TCP 状态机与 TIME\_WAIT
+      - [ ] 可靠传输 序号与确认
+      - [ ] 滑动窗口与流量控制
+      - [ ] 拥塞控制 Reno Cubic BBR
+      - [ ] 重传 快速重传 SACK
+      - [ ] Nagle 与延迟确认
+      - [ ] TCP Keepalive
+      - [ ] TCP 参数调优
+      - [ ] TCP 常见故障排查
+  - UDP 与新协议
+      - [ ] UDP 协议
+      - [ ] QUIC 协议
+      - [ ] SCTP
+      - [ ] 可靠 UDP 与 KCP
+      - [ ] 组播与 IGMP
+
+## 5 应用层协议
+
+  - Web
+      - [ ] HTTP/1.1
+      - [ ] HTTP/2
+      - [ ] HTTP/3
+      - [ ] HTTP 方法 状态码 报头
+      - [ ] Cookie 与 Session
+      - [ ] 缓存与 CDN
+      - [ ] REST 与 API 设计
+      - [ ] CORS
+  - 实时通信
+      - [ ] WebSocket
+      - [ ] Server-Sent Events
+      - [ ] gRPC 与 Protobuf
+      - [ ] MQTT
+      - [ ] WebRTC
+  - 名称与配置
+      - [x]
+        [DNS](https://junxnone.github.io/linux/#/0269_Tools_Networks_DNS)
+      - [x]
+        [hosts](https://junxnone.github.io/linux/#/0270_Tools_Networks_hosts)
+      - [ ] DNS 解析流程与记录类型
+      - [ ] DoH 与 DoT
+      - [ ] NTP 时间同步
+  - 文件与远程
+      - [x] [SSH
+        概览](https://junxnone.github.io/linux/#/0011_Tools_Remote_ssh)
+      - [x] [SSH
+        Key](https://junxnone.github.io/linux/#/0188_Tools_Remote_ssh_Key)
+      - [x] [SSH
+        配置](https://junxnone.github.io/linux/#/0235_Tools_Remote_ssh_Config)
+      - [x] [SSH
+        转发](https://junxnone.github.io/linux/#/0236_Tools_Remote_ssh_Forward)
+      - [x]
+        [sftp](https://junxnone.github.io/linux/#/0239_Tools_Remote_sftp)
+      - [ ] FTP SMB NFS
+      - [ ] SMTP IMAP 邮件协议
+
+## 6 网络安全与加密
+
+  - 加密基础
+      - [ ] 对称加密与非对称加密
+      - [ ] 哈希与数字签名
+      - [ ] 数字证书与 PKI
+      - [ ] 证书链与根证书
+  - TLS
+      - [x]
+        [TLS](https://junxnone.github.io/linux/#/0161_Tools_Networks_Proxy_Security_TLS)
+      - [ ] TLS 握手过程
+      - [ ] TLS 1.3
+      - [ ] HTTPS 与证书部署
+      - [ ] mTLS 双向认证
+  - 防护
+      - [ ] 常见网络攻击 DDoS 中间人
+      - [ ] 防火墙与访问控制设计
+      - [ ] VPN 基础 IPsec WireGuard
+      - [ ] Zero Trust
+      - [ ] 抓包分析可疑流量
+
+## 7 Linux 网络工具
+
+  - 配置
+      - [x] [Networks
+        总览](https://junxnone.github.io/linux/#/0060_Tools_Networks)
+      - [x]
+        [ip](https://junxnone.github.io/linux/#/0190_Tools_Networks_ip)
+      - [x]
+        [NetworkManager](https://junxnone.github.io/linux/#/0268_Tools_Networks_NetworkManager)
+      - [x]
+        [端口](https://junxnone.github.io/linux/#/0056_Tools_Networks_Port)
+      - [ ] netplan 与 systemd-networkd
+      - [ ] 网桥 bridge 与 veth
+      - [ ] 虚拟网卡 TUN TAP
+  - 查看与排查
+      - [x]
+        [ss](https://junxnone.github.io/linux/#/0266_Tools_Networks_ss)
+      - [x] [ss
+        详解](https://junxnone.github.io/linux/#/0328_Tools_Networks_ss_Detail)
+      - [x]
+        [ping](https://junxnone.github.io/linux/#/0267_Tools_Networks_ping)
+      - [ ] traceroute 与 mtr
+      - [ ] curl 与 wget
+      - [ ] nc 与 socat
+      - [ ] nmap 端口扫描
+      - [ ] dig 与 nslookup
+  - 抓包
+      - [x]
+        [tcpdump](https://junxnone.github.io/linux/#/0273_Tools_Networks_tcpdump)
+      - [x] [tcpdump
+        排错](https://junxnone.github.io/linux/#/0331_Tools_Networks_tcpdump_Troubleshooting)
+      - [x]
+        [Wireshark](https://junxnone.github.io/linux/#/0274_Tools_Networks_Wireshark)
+      - [ ] BPF 过滤表达式
+      - [ ] 解读抓包 握手与重传
+      - [ ] TLS 抓包与解密
+  - 性能
+      - [x]
+        [iperf](https://junxnone.github.io/linux/#/0330_Tools_Networks_iperf)
+      - [x] [sar
+        网络指标](https://junxnone.github.io/linux/#/0329_Tools_Networks_sar_Network)
+      - [x]
+        [网络性能工具](https://junxnone.github.io/linux/#/0106_Tools_Networks_PerformanceTools)
+      - [ ] 带宽与时延测量方法
+      - [ ] 丢包与重传分析
+      - [ ] 网络流量监控 iftop nethogs
+
+## 8 内核网络栈
+
+  - 收发路径
+      - [x]
+        [SKB](https://junxnone.github.io/linux/#/0398_Linux_Kernel_Network_SKB)
+      - [x]
+        [Socket](https://junxnone.github.io/linux/#/0399_Linux_Kernel_Network_Socket)
+      - [x]
+        [NAPI](https://junxnone.github.io/linux/#/0403_Linux_Kernel_Network_NAPI)
+      - [x]
+        [netfilter](https://junxnone.github.io/linux/#/0400_Linux_Kernel_Network_netfilter)
+      - [ ] 网卡中断与软中断
+      - [ ] 一个包的接收与发送路径
+  - IO 模型
+      - [x]
+        [epoll](https://junxnone.github.io/linux/#/0401_Linux_Kernel_Network_epoll)
+      - [x]
+        [io\_uring](https://junxnone.github.io/linux/#/0402_Linux_Kernel_Network_iouring)
+      - [ ] 阻塞 非阻塞 多路复用
+      - [ ] Reactor 与 Proactor
+  - 内核参数
+      - [ ] sysctl 网络参数
+      - [ ] 连接队列 backlog
+      - [ ] 缓冲区与窗口大小
+      - [ ] conntrack 连接跟踪
+      - [ ] eBPF 与 XDP 网络
+
+## 9 代理与隧道
+
+  - 总览
+      - [x]
+        [代理总览](https://junxnone.github.io/linux/#/0080_Tools_Networks_Proxy)
+      - [x]
+        [协议总览](https://junxnone.github.io/linux/#/0182_Tools_Networks_Proxy_Protocol)
+      - [x]
+        [传输总览](https://junxnone.github.io/linux/#/0181_Tools_Networks_Proxy_Transport)
+      - [x]
+        [代理对比](https://junxnone.github.io/linux/#/0180_Tools_Networks_Proxy_Comparison)
+  - 协议
+      - [x]
+        [VMess](https://junxnone.github.io/linux/#/0142_Tools_Networks_Proxy_Protocol_VMess)
+      - [x]
+        [VLESS](https://junxnone.github.io/linux/#/0143_Tools_Networks_Proxy_Protocol_VLESS)
+      - [x]
+        [Shadowsocks](https://junxnone.github.io/linux/#/0144_Tools_Networks_Proxy_Protocol_Shadowsocks)
+      - [x]
+        [Trojan](https://junxnone.github.io/linux/#/0145_Tools_Networks_Proxy_Protocol_Trojan)
+      - [x]
+        [Socks](https://junxnone.github.io/linux/#/0146_Tools_Networks_Proxy_Protocol_Socks)
+      - [x] [HTTP
+        代理](https://junxnone.github.io/linux/#/0147_Tools_Networks_Proxy_Protocol_HTTP)
+      - [x]
+        [WireGuard](https://junxnone.github.io/linux/#/0152_Tools_Networks_Proxy_Protocol_WireGuard)
+  - 传输与安全
+      - [x]
+        [TCP](https://junxnone.github.io/linux/#/0154_Tools_Networks_Proxy_Transport_TCP)
+      - [x]
+        [WebSocket](https://junxnone.github.io/linux/#/0155_Tools_Networks_Proxy_Transport_WebSocket)
+      - [x]
+        [HTTP/2](https://junxnone.github.io/linux/#/0156_Tools_Networks_Proxy_Transport_HTTP2)
+      - [x]
+        [gRPC](https://junxnone.github.io/linux/#/0157_Tools_Networks_Proxy_Transport_gRPC)
+      - [x]
+        [mKCP](https://junxnone.github.io/linux/#/0158_Tools_Networks_Proxy_Transport_mKCP)
+      - [x]
+        [QUIC](https://junxnone.github.io/linux/#/0159_Tools_Networks_Proxy_Transport_QUIC)
+      - [x]
+        [XTLS](https://junxnone.github.io/linux/#/0162_Tools_Networks_Proxy_Security_XTLS)
+      - [x]
+        [Reality](https://junxnone.github.io/linux/#/0163_Tools_Networks_Proxy_Security_Reality)
+  - 软件
+      - [x]
+        [V2Ray](https://junxnone.github.io/linux/#/0066_Tools_Networks_Proxy_V2Ray)
+      - [x]
+        [Xray](https://junxnone.github.io/linux/#/0175_Tools_Networks_Proxy_Xray)
+      - [x]
+        [sing-box](https://junxnone.github.io/linux/#/0176_Tools_Networks_Proxy_sing_box)
+      - [x]
+        [Clash](https://junxnone.github.io/linux/#/0177_Tools_Networks_Proxy_Clash)
+      - [x]
+        [Hysteria](https://junxnone.github.io/linux/#/0178_Tools_Networks_Proxy_Hysteria)
+      - [x]
+        [TUIC](https://junxnone.github.io/linux/#/0179_Tools_Networks_Proxy_TUIC)
+      - [x]
+        [Squid](https://junxnone.github.io/linux/#/0141_Tools_Networks_Proxy_Squid)
+      - [x]
+        [Privoxy](https://junxnone.github.io/linux/#/0139_Tools_Networks_Proxy_Privoxy)
+      - [x]
+        [proxychains](https://junxnone.github.io/linux/#/0140_Tools_Networks_Proxy_proxychains)
+  - V2Ray 配置
+      - [x]
+        [路由](https://junxnone.github.io/linux/#/0164_Tools_Networks_Proxy_V2Ray_Routing)
+      - [x] [DNS
+        配置](https://junxnone.github.io/linux/#/0165_Tools_Networks_Proxy_V2Ray_DNS)
+      - [x]
+        [透明代理](https://junxnone.github.io/linux/#/0170_Tools_Networks_Proxy_V2Ray_Transparent)
+      - [x]
+        [排错](https://junxnone.github.io/linux/#/0174_Tools_Networks_Proxy_V2Ray_Troubleshooting)
+  - 通用隧道
+      - [ ] SSH 隧道与端口转发
+      - [ ] 反向代理 Nginx
+      - [ ] 内网穿透
+      - [ ] VPN 选型
+
+## 10 Socket 编程
+
+  - 基础
+      - [x] [Socket](/0109_Programing_Socket)
+      - [x] [Socket 函数](/0110_Programing_Socket_Function)
+      - [ ] TCP 客户端与服务端示例
+      - [ ] UDP 收发示例
+      - [ ] 字节序与协议封包
+      - [ ] 粘包与拆包
+  - 并发模型
+      - [ ] 多进程 多线程服务器
+      - [ ] select poll epoll
+      - [ ] Reactor 模型
+      - [ ] 异步 IO 框架
+      - [ ] 连接池与心跳
+  - 库与框架
+      - [ ] libuv 与 asio
+      - [ ] Python socket 与 asyncio
+      - [ ] Go net 包
+      - [ ] HTTP 客户端库
+      - [ ] 序列化 JSON Protobuf
+
+## 11 高性能与数据中心网络
+
+  - 网卡与卸载
+      - [x] [网卡 NIC](/0442_Hardware_Network_NIC)
+      - [ ] 网卡中断合并与 RSS
+      - [ ] TSO GSO GRO
+      - [ ] SR-IOV 与虚拟网卡
+  - 旁路与加速
+      - [x] [RDMA 与 InfiniBand](/0443_Hardware_Network_RDMA)
+      - [ ] DPDK
+      - [ ] XDP 与 AF\_XDP
+      - [ ] SmartNIC 与 DPU
+  - 数据中心
+      - [ ] Fat-Tree 与 Clos 拓扑
+      - [ ] ECMP 与负载均衡
+      - [ ] 4 层与 7 层负载均衡
+      - [ ] LVS Nginx HAProxy
+      - [ ] 云网络 VPC 与 SDN
+      - [ ] 容器网络 CNI
+      - [ ] 服务网格
+      - [ ] PTP 与精确时钟
+      - [ ] 网络遥测
+
+## 12 实时与流媒体
+
+  - 协议
+      - [ ] RTP 与 RTCP
+      - [ ] RTSP
+      - [ ] RTMP
+      - [ ] HLS 与 DASH
+      - [ ] WebRTC 信令与媒体
+  - 质量
+      - [ ] 视频流延迟分析
+      - [ ] 丢包恢复 FEC NACK
+      - [ ] 拥塞控制 GCC
+      - [ ] 抖动缓冲
+
+## 13 相关 RoadMap
+
+  - 相关路线
+      - [x] [Linux
+        RoadMap](https://junxnone.github.io/linux/#/0130_Linux_RoadMap)
+      - [x] [硬件 RoadMap](/0339_Hardware_RoadMap)
+      - [x] [开发工具 RoadMap](/0337_Programing_DevTools_RoadMap)
+      - [x] [C/C++ RoadMap](/0335_Programing_CPP_RoadMap)
+      - [x] [Python RoadMap](/0333_Programing_Python_RoadMap)
+      - [x] [Shell RoadMap](/0334_Programing_Shell_RoadMap)
