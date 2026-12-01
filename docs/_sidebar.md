@@ -375,6 +375,24 @@
   - [WiFi 信道与漫游](/0618_Network_WiFi_Channel_Roaming)
   - [蓝牙网络](/0619_Network_Bluetooth)
   - [以太网供电 PoE](/0620_Network_PoE)
+  - [HTTP/1.1](/0621_Network_HTTP1)
+  - [HTTP/2](/0622_Network_HTTP2)
+  - [HTTP/3](/0623_Network_HTTP3)
+  - [HTTP 方法 状态码 报头](/0624_Network_HTTP_Methods_Status)
+  - [Cookie 与 Session](/0625_Network_Cookie_Session)
+  - [缓存与 CDN](/0626_Network_Cache_CDN)
+  - [REST 与 API 设计](/0627_Network_REST_API)
+  - [CORS](/0628_Network_CORS)
+  - [WebSocket](/0629_Network_WebSocket)
+  - [Server-Sent Events](/0630_Network_SSE)
+  - [gRPC 与 Protobuf](/0631_Network_gRPC_Protobuf)
+  - [MQTT](/0632_Network_MQTT)
+  - [WebRTC](/0633_Network_WebRTC)
+  - [DNS 解析流程与记录类型](/0634_Network_DNS_Resolution)
+  - [DoH 与 DoT](/0635_Network_DoH_DoT)
+  - [NTP 时间同步](/0636_Network_NTP)
+  - [FTP SMB NFS](/0637_Network_FTP_SMB_NFS)
+  - [SMTP IMAP 邮件协议](/0638_Network_Mail_SMTP_IMAP)
 - [硬件](/0001_Hardware)
   - [[硬件 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0339_Hardware_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0339_Hardware_RoadMap)
   - [硬件阅读路径](/0453_Hardware_Paths)
@@ -579,38 +597,7 @@
   - [Word Cloud  - 词云生成](/0233_X_WordCloud)
   - [iso3dfd](/0209_X_iso3dfd)
 - [参考资源](/0247_Reference)
-- 未归类
-  - Network
-    - Cache
-      - [缓存与 CDN](/0626_Network_Cache_CDN)
-    - Cookie
-      - [Cookie 与 Session](/0625_Network_Cookie_Session)
-    - DNS
-      - [DNS 解析流程与记录类型](/0634_Network_DNS_Resolution)
-    - DoH
-      - [DoH 与 DoT](/0635_Network_DoH_DoT)
-    - FTP
-      - SMB
-        - [FTP SMB NFS](/0637_Network_FTP_SMB_NFS)
-    - HTTP
-      - Methods
-        - [HTTP 方法 状态码 报头](/0624_Network_HTTP_Methods_Status)
-    - [HTTP/1.1](/0621_Network_HTTP1)
-    - [HTTP/2](/0622_Network_HTTP2)
-    - [HTTP/3](/0623_Network_HTTP3)
-    - [MQTT](/0632_Network_MQTT)
-    - Mail
-      - SMTP
-        - [SMTP IMAP 邮件协议](/0638_Network_Mail_SMTP_IMAP)
-    - [NTP 时间同步](/0636_Network_NTP)
-    - REST
-      - [REST 与 API 设计](/0627_Network_REST_API)
-    - [Server-Sent Events](/0630_Network_SSE)
-    - [WebRTC](/0633_Network_WebRTC)
-    - [WebSocket](/0629_Network_WebSocket)
-    - gRPC
-      - [gRPC 与 Protobuf](/0631_Network_gRPC_Protobuf)
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2220361201</sub></kbd>
+<kbd><sub>@2221501201</sub></kbd>

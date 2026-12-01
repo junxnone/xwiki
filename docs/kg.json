@@ -1117,6 +1117,15 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Network CORS",
+      "group": 2,
+      "title": "CORS",
+      "url": "https://junxnone.github.io/xwiki/#/0628_Network_CORS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Network WebSocket",
       "group": 2,
       "title": "WebSocket",

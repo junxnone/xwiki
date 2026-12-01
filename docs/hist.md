@@ -14,6 +14,7 @@
 - 2026-12-01 22:19&nbsp;&nbsp; [gRPC 与 Protobuf](/0631_Network_gRPC_Protobuf)&nbsp;&nbsp; :bookmark:Network :bookmark:gRPC :bookmark:Protobuf
 - 2026-12-01 22:19&nbsp;&nbsp; [Server-Sent Events](/0630_Network_SSE)&nbsp;&nbsp; :bookmark:Network :bookmark:SSE
 - 2026-12-01 22:19&nbsp;&nbsp; [WebSocket](/0629_Network_WebSocket)&nbsp;&nbsp; :bookmark:Network :bookmark:WebSocket
+- 2026-12-01 22:19&nbsp;&nbsp; [CORS](/0628_Network_CORS)&nbsp;&nbsp; :bookmark:Network :bookmark:CORS
 - 2026-12-01 22:19&nbsp;&nbsp; [REST 与 API 设计](/0627_Network_REST_API)&nbsp;&nbsp; :bookmark:Network :bookmark:REST :bookmark:API
 - 2026-12-01 22:19&nbsp;&nbsp; [缓存与 CDN](/0626_Network_Cache_CDN)&nbsp;&nbsp; :bookmark:Network :bookmark:Cache :bookmark:CDN
 - 2026-12-01 22:19&nbsp;&nbsp; [Cookie 与 Session](/0625_Network_Cookie_Session)&nbsp;&nbsp; :bookmark:Network :bookmark:Cookie :bookmark:Session
@@ -600,6 +601,7 @@
 - 2026-12-01 22:19&nbsp;&nbsp; [gRPC 与 Protobuf](/0631_Network_gRPC_Protobuf)&nbsp;&nbsp; :bookmark:Network :bookmark:gRPC :bookmark:Protobuf
 - 2026-12-01 22:19&nbsp;&nbsp; [Server-Sent Events](/0630_Network_SSE)&nbsp;&nbsp; :bookmark:Network :bookmark:SSE
 - 2026-12-01 22:19&nbsp;&nbsp; [WebSocket](/0629_Network_WebSocket)&nbsp;&nbsp; :bookmark:Network :bookmark:WebSocket
+- 2026-12-01 22:19&nbsp;&nbsp; [CORS](/0628_Network_CORS)&nbsp;&nbsp; :bookmark:Network :bookmark:CORS
 - 2026-12-01 22:19&nbsp;&nbsp; [REST 与 API 设计](/0627_Network_REST_API)&nbsp;&nbsp; :bookmark:Network :bookmark:REST :bookmark:API
 - 2026-12-01 22:19&nbsp;&nbsp; [缓存与 CDN](/0626_Network_Cache_CDN)&nbsp;&nbsp; :bookmark:Network :bookmark:Cache :bookmark:CDN
 - 2026-12-01 22:19&nbsp;&nbsp; [Cookie 与 Session](/0625_Network_Cookie_Session)&nbsp;&nbsp; :bookmark:Network :bookmark:Cookie :bookmark:Session
