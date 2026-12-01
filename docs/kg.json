@@ -991,6 +991,33 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Network ICMP",
+      "group": 2,
+      "title": "ICMP 与 ping traceroute",
+      "url": "https://junxnone.github.io/xwiki/#/0589_Network_ICMP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network BGP",
+      "group": 2,
+      "title": "BGP 基础",
+      "url": "https://junxnone.github.io/xwiki/#/0593_Network_BGP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network DHCP",
+      "group": 2,
+      "title": "DHCP",
+      "url": "https://junxnone.github.io/xwiki/#/0596_Network_DHCP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Hardware CPU Intel",
       "group": 3,
       "title": "Intel CPU",
@@ -3965,6 +3992,87 @@
       "group": 3,
       "title": "组播与 IGMP",
       "url": "https://junxnone.github.io/xwiki/#/0585_Network_Multicast_IGMP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network IPv4 Header",
+      "group": 3,
+      "title": "IPv4 报头",
+      "url": "https://junxnone.github.io/xwiki/#/0586_Network_IPv4_Header",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network IPv6 Header",
+      "group": 3,
+      "title": "IPv6 报头与扩展头",
+      "url": "https://junxnone.github.io/xwiki/#/0587_Network_IPv6_Header",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network IP Fragmentation",
+      "group": 3,
+      "title": "分片与重组",
+      "url": "https://junxnone.github.io/xwiki/#/0588_Network_IP_Fragmentation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network Routing Table",
+      "group": 3,
+      "title": "路由表与最长前缀匹配",
+      "url": "https://junxnone.github.io/xwiki/#/0590_Network_Routing_Table",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network Static Route",
+      "group": 3,
+      "title": "静态路由与默认网关",
+      "url": "https://junxnone.github.io/xwiki/#/0591_Network_Static_Route",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network RIP OSPF",
+      "group": 3,
+      "title": "RIP 与 OSPF",
+      "url": "https://junxnone.github.io/xwiki/#/0592_Network_RIP_OSPF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network Policy Routing",
+      "group": 3,
+      "title": "策略路由",
+      "url": "https://junxnone.github.io/xwiki/#/0594_Network_Policy_Routing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network iptables nftables",
+      "group": 3,
+      "title": "iptables 与 nftables",
+      "url": "https://junxnone.github.io/xwiki/#/0595_Network_iptables_nftables",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network NAT Traversal",
+      "group": 3,
+      "title": "NAT 穿透 STUN TURN ICE",
+      "url": "https://junxnone.github.io/xwiki/#/0597_Network_NAT_Traversal",
       "visible": true,
       "expand": true,
       "childLinks": []
