@@ -524,7 +524,7 @@
 - 2022-01-02 12:22&nbsp;&nbsp; [Generators](/0156_Build_Cmake_Generators)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Generators
 - 2022-01-02 12:17&nbsp;&nbsp; [Debug](/0057_Build_Cmake_Debug)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Debug
 - 2021-12-30 14:57&nbsp;&nbsp; [变量](/0056_Build_Cmake_VAR)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:VAR
-- 2021-12-22 15:48&nbsp;&nbsp; [Tools](/0011_Programing_Library_Tools)&nbsp;&nbsp; :bookmark:Programing :bookmark:Library :bookmark:Tools
+- 2021-12-22 15:48&nbsp;&nbsp; [库相关工具](/0011_Programing_Library_Tools)&nbsp;&nbsp; :bookmark:Programing :bookmark:Library :bookmark:Tools
 - 2021-12-22 14:00&nbsp;&nbsp; [库 动态库 静态库](/0010_Programing_Library)&nbsp;&nbsp; :bookmark:Programing :bookmark:Library
 - 2021-12-13 19:35&nbsp;&nbsp; [Intel iGPU Tools](/0153_Hardware_GPU_iGPU_Tools)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Tools
 - 2021-12-13 19:35&nbsp;&nbsp; [Intel GPU 常见问题](/0154_Hardware_GPU_iGPU_Issues)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Issues
@@ -668,6 +668,7 @@
 
 #### **Updated**
 
+- 2026-12-02 01:28&nbsp;&nbsp; [库相关工具](/0011_Programing_Library_Tools)&nbsp;&nbsp; :bookmark:Programing :bookmark:Library :bookmark:Tools
 - 2026-12-02 00:28&nbsp;&nbsp; [网络 RoadMap](/0569_Network_RoadMap)&nbsp;&nbsp; :bookmark:Network :bookmark:RoadMap
 - 2026-12-01 23:14&nbsp;&nbsp; [抖动缓冲](/0716_Network_Jitter_Buffer)&nbsp;&nbsp; :bookmark:Network :bookmark:Jitter :bookmark:Buffer
 - 2026-12-01 23:14&nbsp;&nbsp; [拥塞控制 GCC](/0715_Network_GCC)&nbsp;&nbsp; :bookmark:Network :bookmark:GCC
@@ -1280,7 +1281,6 @@
 - 2022-01-02 12:22&nbsp;&nbsp; [Generators](/0156_Build_Cmake_Generators)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Generators
 - 2022-01-02 12:17&nbsp;&nbsp; [Debug](/0057_Build_Cmake_Debug)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Debug
 - 2021-12-30 14:57&nbsp;&nbsp; [变量](/0056_Build_Cmake_VAR)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:VAR
-- 2021-12-22 15:48&nbsp;&nbsp; [Tools](/0011_Programing_Library_Tools)&nbsp;&nbsp; :bookmark:Programing :bookmark:Library :bookmark:Tools
 - 2021-12-22 14:00&nbsp;&nbsp; [库 动态库 静态库](/0010_Programing_Library)&nbsp;&nbsp; :bookmark:Programing :bookmark:Library
 - 2021-11-19 11:43&nbsp;&nbsp; [VisualStudio](/0144_Tools_VisualStudio)&nbsp;&nbsp; :bookmark:Tools :bookmark:VisualStudio
 - 2021-11-04 17:13&nbsp;&nbsp; [docsify](/0130_Tools_Github_Pages_docsify)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:docsify

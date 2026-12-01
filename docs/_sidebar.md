@@ -18,7 +18,7 @@
     - [MinGW](/0502_Programing_Compiler_MinGW)
     - [预处理 编译 汇编 链接](/0495_Programing_Compiler_Stages)
   - [库 动态库 静态库](/0010_Programing_Library)
-    - [Tools](/0011_Programing_Library_Tools)
+    - [库相关工具](/0011_Programing_Library_Tools)
     - [API Vs ABI](/0252_X_APIvsABI)
     - [BLAS](/0179_X_BLAS)
       - [oneMKL](/0403_X_BLAS_oneMKL)
@@ -723,4 +723,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0129011202</sub></kbd>
+<kbd><sub>@0129331202</sub></kbd>
