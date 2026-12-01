@@ -910,6 +910,51 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Doc TOML",
+      "group": 2,
+      "title": "TOML",
+      "url": "https://junxnone.github.io/xwiki/#/0558_Doc_TOML",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Doc AsciiDoc",
+      "group": 2,
+      "title": "AsciiDoc",
+      "url": "https://junxnone.github.io/xwiki/#/0559_Doc_AsciiDoc",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Doc PlantUML",
+      "group": 2,
+      "title": "PlantUML",
+      "url": "https://junxnone.github.io/xwiki/#/0560_Doc_PlantUML",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Doc Graphviz",
+      "group": 2,
+      "title": "Graphviz",
+      "url": "https://junxnone.github.io/xwiki/#/0561_Doc_Graphviz",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Doc drawio",
+      "group": 2,
+      "title": "draw.io",
+      "url": "https://junxnone.github.io/xwiki/#/0562_Doc_drawio",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Hardware CPU Intel",
       "group": 3,
       "title": "Intel CPU",
@@ -3709,6 +3754,42 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Doc Markdown Code",
+      "group": 3,
+      "title": "代码块与语法高亮",
+      "url": "https://junxnone.github.io/xwiki/#/0554_Doc_Markdown_Code",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Doc Markdown Math",
+      "group": 3,
+      "title": "数学公式 LaTeX",
+      "url": "https://junxnone.github.io/xwiki/#/0555_Doc_Markdown_Math",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Doc Markdown GFM",
+      "group": 3,
+      "title": "GFM 扩展语法",
+      "url": "https://junxnone.github.io/xwiki/#/0556_Doc_Markdown_GFM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Doc Markdown markdownlint",
+      "group": 3,
+      "title": "markdownlint",
+      "url": "https://junxnone.github.io/xwiki/#/0557_Doc_Markdown_markdownlint",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -4839,6 +4920,41 @@
     {
       "source": "xwiki Doc",
       "target": "xwiki Doc FlameGraph",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Doc",
+      "target": "xwiki Doc TOML",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Doc",
+      "target": "xwiki Doc AsciiDoc",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Doc",
+      "target": "xwiki Doc PlantUML",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Doc",
+      "target": "xwiki Doc Graphviz",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Doc",
+      "target": "xwiki Doc drawio",
       "value": 2,
       "visible": true,
       "expand": true
@@ -6484,6 +6600,34 @@
     {
       "source": "xwiki Doc Markdown",
       "target": "xwiki Doc Markdown GithubEmoji",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Doc Markdown",
+      "target": "xwiki Doc Markdown Code",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Doc Markdown",
+      "target": "xwiki Doc Markdown Math",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Doc Markdown",
+      "target": "xwiki Doc Markdown GFM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Doc Markdown",
+      "target": "xwiki Doc Markdown markdownlint",
       "value": 3,
       "visible": true,
       "expand": true
