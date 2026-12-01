@@ -337,6 +337,21 @@ mode: tree
   - @0690  # Go net 包
   - @0691  # HTTP 客户端库
   - @0692  # 序列化 JSON Protobuf
+  - @0693  # 网卡中断合并与 RSS
+  - @0694  # TSO GSO GRO
+  - @0695  # SR-IOV 与虚拟网卡
+  - @0696  # DPDK
+  - @0697  # XDP 与 AF_XDP
+  - @0698  # SmartNIC 与 DPU
+  - @0699  # Fat-Tree 与 Clos 拓扑
+  - @0700  # ECMP 与负载均衡
+  - @0701  # 4 层与 7 层负载均衡
+  - @0702  # LVS Nginx HAProxy
+  - @0703  # 云网络 VPC 与 SDN
+  - @0704  # 容器网络 CNI
+  - @0705  # 服务网格
+  - @0706  # PTP 与精确时钟
+  - @0707  # 网络遥测
 - @0001  # 硬件
   - @0339  # 硬件 RoadMap
   - @0453  # 硬件阅读路径
