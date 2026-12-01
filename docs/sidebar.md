@@ -265,6 +265,24 @@ mode: tree
   - @0618  # WiFi 信道与漫游
   - @0619  # 蓝牙网络
   - @0620  # 以太网供电 PoE
+  - @0621  # HTTP/1.1
+  - @0622  # HTTP/2
+  - @0623  # HTTP/3
+  - @0624  # HTTP 方法 状态码 报头
+  - @0625  # Cookie 与 Session
+  - @0626  # 缓存与 CDN
+  - @0627  # REST 与 API 设计
+  - @0628  # CORS
+  - @0629  # WebSocket
+  - @0630  # Server-Sent Events
+  - @0631  # gRPC 与 Protobuf
+  - @0632  # MQTT
+  - @0633  # WebRTC
+  - @0634  # DNS 解析流程与记录类型
+  - @0635  # DoH 与 DoT
+  - @0636  # NTP 时间同步
+  - @0637  # FTP SMB NFS
+  - @0638  # SMTP IMAP 邮件协议
 - @0001  # 硬件
   - @0339  # 硬件 RoadMap
   - @0453  # 硬件阅读路径
