@@ -246,6 +246,9 @@
         - [部署到 Gitee](/0172_Tools_Github_Pages_BaiduMap_Issues)
       - [Geojson Map](/0177_Tools_Github_Pages_GeojsonMap)
       - [Markline Timeline](/0131_Tools_Github_Pages_Markline)
+      - [自定义域名](/0566_Tools_Github_Pages_CustomDomain)
+      - [Hugo](/0567_Tools_Github_Pages_Hugo)
+      - [VitePress](/0568_Tools_Github_Pages_VitePress)
     - [backup](/0121_Tools_Github_backup)
     - [ChromeExtensions](/0124_Tools_Github_ChromeExtensions)
       - [Sourcegraph](/0125_Tools_Github_ChromeExtensions_Sourcegraph)
@@ -492,6 +495,8 @@
       - [Pandoc: 生成目录TOC](/0273_Doc_Tools_pandoc_mdtoc)
       - [Pandoc: `合并 markdown`](/0272_Doc_Tools_pandoc_mergemd)
     - [Doxygen](/0563_Doc_Tools_Doxygen)
+    - [MkDocs](/0565_Doc_Tools_MkDocs)
+    - [Sphinx](/0564_Doc_Tools_Sphinx)
   - [FlameGraph](/0285_Doc_FlameGraph)
   - [AsciiDoc](/0559_Doc_AsciiDoc)
   - [Graphviz](/0561_Doc_Graphviz)
@@ -525,4 +530,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0930041201</sub></kbd>
+<kbd><sub>@0933571201</sub></kbd>

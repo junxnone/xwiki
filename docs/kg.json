@@ -3799,6 +3799,24 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Doc Tools Sphinx",
+      "group": 3,
+      "title": "Sphinx",
+      "url": "https://junxnone.github.io/xwiki/#/0564_Doc_Tools_Sphinx",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Doc Tools MkDocs",
+      "group": 3,
+      "title": "MkDocs",
+      "url": "https://junxnone.github.io/xwiki/#/0565_Doc_Tools_MkDocs",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -4523,6 +4541,33 @@
       "group": 4,
       "title": "gdbserver 远程调试",
       "url": "https://junxnone.github.io/xwiki/#/0533_Programing_Debug_GDB_Server",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github Pages CustomDomain",
+      "group": 4,
+      "title": "自定义域名",
+      "url": "https://junxnone.github.io/xwiki/#/0566_Tools_Github_Pages_CustomDomain",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github Pages Hugo",
+      "group": 4,
+      "title": "Hugo",
+      "url": "https://junxnone.github.io/xwiki/#/0567_Tools_Github_Pages_Hugo",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github Pages VitePress",
+      "group": 4,
+      "title": "VitePress",
+      "url": "https://junxnone.github.io/xwiki/#/0568_Tools_Github_Pages_VitePress",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -7139,6 +7184,20 @@
       "expand": true
     },
     {
+      "source": "xwiki Doc Tools",
+      "target": "xwiki Doc Tools Sphinx",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Doc Tools",
+      "target": "xwiki Doc Tools MkDocs",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Hardware Precision",
       "target": "xwiki Hardware Precision IEEE754",
       "value": 3,
@@ -7834,6 +7893,27 @@
     {
       "source": "xwiki Tools Github Pages",
       "target": "xwiki Tools Github Pages Debug",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github Pages",
+      "target": "xwiki Tools Github Pages CustomDomain",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github Pages",
+      "target": "xwiki Tools Github Pages Hugo",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github Pages",
+      "target": "xwiki Tools Github Pages VitePress",
       "value": 4,
       "visible": true,
       "expand": true
