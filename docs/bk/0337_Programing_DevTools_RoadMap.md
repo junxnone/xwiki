@@ -3,7 +3,7 @@
 | Title     | Programing DevTools RoadMap                          |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-28T14:28:29Z`                               |
-| Updated @ | `2026-12-01T01:29:34Z`                               |
+| Updated @ | `2026-12-01T01:33:48Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/337) |
 
@@ -301,8 +301,8 @@
       - [x] [提取媒体文件](/0270_Doc_Tools_pandoc_extractmedia)
   - API 文档
       - [x] [Doxygen](/0563_Doc_Tools_Doxygen)
-      - [ ] Sphinx
-      - [ ] MkDocs
+      - [x] [Sphinx](/0564_Doc_Tools_Sphinx)
+      - [x] [MkDocs](/0565_Doc_Tools_MkDocs)
 
 ## 12 文档 站点发布
 
@@ -311,12 +311,12 @@
       - [x] [Pages 调试](/0266_Tools_Github_Pages_Debug)
       - [x] [Pages 镜像](/0128_Tools_Github_Pages_Mirror)
       - [x] [README Stats](/0127_Tools_Github_Pages_ReadmeStats)
-      - [ ] 自定义域名
+      - [x] [自定义域名](/0566_Tools_Github_Pages_CustomDomain)
   - 静态站点生成
       - [x] [docsify](/0130_Tools_Github_Pages_docsify)
       - [x] [jekyll](/0129_Tools_Github_Pages_jekyll)
-      - [ ] Hugo
-      - [ ] VitePress
+      - [x] [Hugo](/0567_Tools_Github_Pages_Hugo)
+      - [x] [VitePress](/0568_Tools_Github_Pages_VitePress)
   - Pages 小应用
       - [x] [百度地图](/0132_Tools_Github_Pages_BaiduMap)
       - [x] [部署到 Gitee](/0172_Tools_Github_Pages_BaiduMap_Issues)
