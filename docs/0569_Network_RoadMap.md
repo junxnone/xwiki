@@ -2,7 +2,7 @@
 Title | Network RoadMap
 -- | --
 Created @ | `2026-12-01T05:58:07Z`
-Updated @| `2026-12-01T14:37:09Z`
+Updated @| `2026-12-01T14:43:48Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/569)
 
@@ -179,19 +179,19 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/569)
   - [x] [Socket](https://junxnone.github.io/linux/#/0399_Linux_Kernel_Network_Socket)
   - [x] [NAPI](https://junxnone.github.io/linux/#/0403_Linux_Kernel_Network_NAPI)
   - [x] [netfilter](https://junxnone.github.io/linux/#/0400_Linux_Kernel_Network_netfilter)
-  - [ ] 网卡中断与软中断
-  - [ ] 一个包的接收与发送路径
+  - [x] [网卡中断与软中断](https://junxnone.github.io/xwiki/#/0666_Network_IRQ_SoftIRQ)
+  - [x] [一个包的接收与发送路径](https://junxnone.github.io/xwiki/#/0667_Network_Packet_Path)
 - IO 模型
   - [x] [epoll](https://junxnone.github.io/linux/#/0401_Linux_Kernel_Network_epoll)
   - [x] [io_uring](https://junxnone.github.io/linux/#/0402_Linux_Kernel_Network_iouring)
-  - [ ] 阻塞 非阻塞 多路复用
-  - [ ] Reactor 与 Proactor
+  - [x] [阻塞 非阻塞 多路复用](https://junxnone.github.io/xwiki/#/0668_Network_IO_Models)
+  - [x] [Reactor 与 Proactor](https://junxnone.github.io/xwiki/#/0669_Network_Reactor_Proactor)
 - 内核参数
-  - [ ] sysctl 网络参数
-  - [ ] 连接队列 backlog
-  - [ ] 缓冲区与窗口大小
-  - [ ] conntrack 连接跟踪
-  - [ ] eBPF 与 XDP 网络
+  - [x] [sysctl 网络参数](https://junxnone.github.io/xwiki/#/0670_Network_Sysctl)
+  - [x] [连接队列 backlog](https://junxnone.github.io/xwiki/#/0671_Network_Backlog)
+  - [x] [缓冲区与窗口大小](https://junxnone.github.io/xwiki/#/0672_Network_Buffers)
+  - [x] [conntrack 连接跟踪](https://junxnone.github.io/xwiki/#/0673_Network_Conntrack)
+  - [x] [eBPF 与 XDP 网络](https://junxnone.github.io/xwiki/#/0674_Network_eBPF_XDP)
 
 ## 9 代理与隧道
 
@@ -306,6 +306,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/569)
   - [x] [C/C++ RoadMap](/0335_Programing_CPP_RoadMap)
   - [x] [Python RoadMap](/0333_Programing_Python_RoadMap)
   - [x] [Shell RoadMap](/0334_Programing_Shell_RoadMap)
+
 
 
 
