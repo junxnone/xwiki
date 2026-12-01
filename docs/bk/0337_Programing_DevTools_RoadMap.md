@@ -3,7 +3,7 @@
 | Title     | Programing DevTools RoadMap                          |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-28T14:28:29Z`                               |
-| Updated @ | `2026-12-01T01:16:16Z`                               |
+| Updated @ | `2026-12-01T01:22:50Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/337) |
 
@@ -245,23 +245,23 @@
       - [x] [googletest](/0232_Programing_test_googletest)
       - [x] [Catch2](/0542_Programing_test_Catch2)
       - [x] [pytest](/0543_Programing_test_pytest)
-      - [ ] mock
-      - [ ] 测试覆盖率 gcov lcov
-      - [ ] 集成测试与回归测试
-      - [ ] CTest
+      - [x] [mock](/0544_Programing_test_mock)
+      - [x] [测试覆盖率 gcov lcov](/0545_Programing_test_Coverage)
+      - [x] [集成测试与回归测试](/0546_Programing_test_Integration)
+      - [x] [CTest](/0547_Programing_test_CTest)
   - 静态分析
       - [x] [pylint](/0092_Programing_Python_Tools_pylint)
       - [x] [bandit](/0091_Programing_Python_Tools_bandit)
-      - [ ] clang-tidy
-      - [ ] cppcheck
-      - [ ] ruff
+      - [x] [clang-tidy](/0548_Programing_Lint_clangtidy)
+      - [x] [cppcheck](/0549_Programing_Lint_cppcheck)
+      - [x] [ruff](/0550_Programing_Lint_ruff)
   - 格式化
       - [x] [yapf](/0093_Programing_Python_Tools_yapf)
-      - [ ] clang-format
-      - [ ] EditorConfig
+      - [x] [clang-format](/0551_Programing_Format_clangformat)
+      - [x] [EditorConfig](/0552_Programing_Format_EditorConfig)
   - 规范
       - [x] [变量命名](/0278_X_Var)
-      - [ ] 代码评审清单
+      - [x] [代码评审清单](/0553_Programing_Review_Checklist)
 
 ## 10 文档 Markdown
 
