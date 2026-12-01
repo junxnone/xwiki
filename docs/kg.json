@@ -1198,6 +1198,42 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Network Sysctl",
+      "group": 2,
+      "title": "sysctl 网络参数",
+      "url": "https://junxnone.github.io/xwiki/#/0670_Network_Sysctl",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network Backlog",
+      "group": 2,
+      "title": "连接队列 backlog",
+      "url": "https://junxnone.github.io/xwiki/#/0671_Network_Backlog",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network Buffers",
+      "group": 2,
+      "title": "缓冲区与窗口大小",
+      "url": "https://junxnone.github.io/xwiki/#/0672_Network_Buffers",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network Conntrack",
+      "group": 2,
+      "title": "conntrack 连接跟踪",
+      "url": "https://junxnone.github.io/xwiki/#/0673_Network_Conntrack",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Hardware CPU Intel",
       "group": 3,
       "title": "Intel CPU",
@@ -4559,6 +4595,51 @@
       "group": 3,
       "title": "网络流量监控 iftop nethogs",
       "url": "https://junxnone.github.io/xwiki/#/0665_Network_Traffic_Monitor",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network IRQ SoftIRQ",
+      "group": 3,
+      "title": "网卡中断与软中断",
+      "url": "https://junxnone.github.io/xwiki/#/0666_Network_IRQ_SoftIRQ",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network Packet Path",
+      "group": 3,
+      "title": "一个包的接收与发送路径",
+      "url": "https://junxnone.github.io/xwiki/#/0667_Network_Packet_Path",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network IO Models",
+      "group": 3,
+      "title": "阻塞 非阻塞 多路复用",
+      "url": "https://junxnone.github.io/xwiki/#/0668_Network_IO_Models",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network Reactor Proactor",
+      "group": 3,
+      "title": "Reactor 与 Proactor",
+      "url": "https://junxnone.github.io/xwiki/#/0669_Network_Reactor_Proactor",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network eBPF XDP",
+      "group": 3,
+      "title": "eBPF 与 XDP 网络",
+      "url": "https://junxnone.github.io/xwiki/#/0674_Network_eBPF_XDP",
       "visible": true,
       "expand": true,
       "childLinks": []
