@@ -1018,6 +1018,15 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Network Encapsulation",
+      "group": 2,
+      "title": "数据封装与解封装",
+      "url": "https://junxnone.github.io/xwiki/#/0599_Network_Encapsulation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Hardware CPU Intel",
       "group": 3,
       "title": "Intel CPU",
@@ -4078,6 +4087,42 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Network Terms Units",
+      "group": 3,
+      "title": "网络术语与单位速查",
+      "url": "https://junxnone.github.io/xwiki/#/0600_Network_Terms_Units",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network Performance Metrics",
+      "group": 3,
+      "title": "带宽 延迟 丢包 抖动",
+      "url": "https://junxnone.github.io/xwiki/#/0601_Network_Performance_Metrics",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network Learning Path",
+      "group": 3,
+      "title": "网络学习路径与工具清单",
+      "url": "https://junxnone.github.io/xwiki/#/0602_Network_Learning_Path",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network Subnet CIDR",
+      "group": 3,
+      "title": "子网掩码与 CIDR",
+      "url": "https://junxnone.github.io/xwiki/#/0604_Network_Subnet_CIDR",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -4829,6 +4874,24 @@
       "group": 4,
       "title": "VitePress",
       "url": "https://junxnone.github.io/xwiki/#/0568_Tools_Github_Pages_VitePress",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network OSI TCPIP Model",
+      "group": 4,
+      "title": "网络分层模型 OSI 与 TCP/IP",
+      "url": "https://junxnone.github.io/xwiki/#/IP](",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network MAC IP Address",
+      "group": 4,
+      "title": "MAC 地址与 IP 地址",
+      "url": "https://junxnone.github.io/xwiki/#/0603_Network_MAC_IP_Address",
       "visible": true,
       "expand": true,
       "childLinks": []
