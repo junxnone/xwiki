@@ -4645,6 +4645,33 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Network SSH Tunnel",
+      "group": 3,
+      "title": "SSH 隧道与端口转发",
+      "url": "https://junxnone.github.io/xwiki/#/0675_Network_SSH_Tunnel",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network Intranet Penetration",
+      "group": 3,
+      "title": "内网穿透",
+      "url": "https://junxnone.github.io/xwiki/#/0677_Network_Intranet_Penetration",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network VPN Selection",
+      "group": 3,
+      "title": "VPN 选型",
+      "url": "https://junxnone.github.io/xwiki/#/0678_Network_VPN_Selection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -5522,6 +5549,15 @@
       "group": 4,
       "title": "丢包与重传分析",
       "url": "https://junxnone.github.io/xwiki/#/0664_Network_Loss_Retransmission_Analysis",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network Nginx Reverse Proxy",
+      "group": 4,
+      "title": "反向代理 Nginx",
+      "url": "https://junxnone.github.io/xwiki/#/0676_Network_Nginx_Reverse_Proxy",
       "visible": true,
       "expand": true,
       "childLinks": []
