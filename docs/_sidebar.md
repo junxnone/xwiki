@@ -429,6 +429,10 @@
   - [缓冲区与窗口大小](/0672_Network_Buffers)
   - [conntrack 连接跟踪](/0673_Network_Conntrack)
   - [eBPF 与 XDP 网络](/0674_Network_eBPF_XDP)
+  - [SSH 隧道与端口转发](/0675_Network_SSH_Tunnel)
+  - [反向代理 Nginx](/0676_Network_Nginx_Reverse_Proxy)
+  - [内网穿透](/0677_Network_Intranet_Penetration)
+  - [VPN 选型](/0678_Network_VPN_Selection)
 - [硬件](/0001_Hardware)
   - [[硬件 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0339_Hardware_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0339_Hardware_RoadMap)
   - [硬件阅读路径](/0453_Hardware_Paths)
@@ -633,18 +637,7 @@
   - [Word Cloud  - 词云生成](/0233_X_WordCloud)
   - [iso3dfd](/0209_X_iso3dfd)
 - [参考资源](/0247_Reference)
-- 未归类
-  - Network
-    - Intranet
-      - [内网穿透](/0677_Network_Intranet_Penetration)
-    - Nginx
-      - Reverse
-        - [反向代理 Nginx](/0676_Network_Nginx_Reverse_Proxy)
-    - SSH
-      - [SSH 隧道与端口转发](/0675_Network_SSH_Tunnel)
-    - VPN
-      - [VPN 选型](/0678_Network_VPN_Selection)
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2247461201</sub></kbd>
+<kbd><sub>@2248071201</sub></kbd>
