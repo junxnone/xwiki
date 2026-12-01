@@ -230,6 +230,18 @@ mode: tree
   - @0583  # SCTP
   - @0584  # 可靠 UDP 与 KCP
   - @0585  # 组播与 IGMP
+  - @0586  # IPv4 报头
+  - @0587  # IPv6 报头与扩展头
+  - @0588  # 分片与重组
+  - @0589  # ICMP 与 ping traceroute
+  - @0590  # 路由表与最长前缀匹配
+  - @0591  # 静态路由与默认网关
+  - @0592  # RIP 与 OSPF
+  - @0593  # BGP 基础
+  - @0594  # 策略路由
+  - @0595  # iptables 与 nftables
+  - @0596  # DHCP
+  - @0597  # NAT 穿透 STUN TURN ICE
 - @0001  # 硬件
   - @0339  # 硬件 RoadMap
   - @0453  # 硬件阅读路径
