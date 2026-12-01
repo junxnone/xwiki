@@ -393,6 +393,19 @@
   - [NTP 时间同步](/0636_Network_NTP)
   - [FTP SMB NFS](/0637_Network_FTP_SMB_NFS)
   - [SMTP IMAP 邮件协议](/0638_Network_Mail_SMTP_IMAP)
+  - [对称加密与非对称加密](/0639_Network_Crypto_Basics)
+  - [哈希与数字签名](/0640_Network_Hash_Signature)
+  - [数字证书与 PKI](/0641_Network_Certificate_PKI)
+  - [证书链与根证书](/0642_Network_Cert_Chain)
+  - [TLS 握手过程](/0643_Network_TLS_Handshake)
+  - [TLS 1.3](/0644_Network_TLS13)
+  - [HTTPS 与证书部署](/0645_Network_HTTPS_Deploy)
+  - [mTLS 双向认证](/0646_Network_mTLS)
+  - [常见网络攻击 DDoS 中间人](/0647_Network_Attacks_DDoS_MITM)
+  - [防火墙与访问控制设计](/0648_Network_Access_Control_Design)
+  - [VPN 基础 IPsec WireGuard](/0649_Network_VPN_IPsec_WireGuard)
+  - [Zero Trust](/0650_Network_Zero_Trust)
+  - [抓包分析可疑流量](/0651_Network_Suspicious_Traffic)
 - [硬件](/0001_Hardware)
   - [[硬件 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0339_Hardware_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0339_Hardware_RoadMap)
   - [硬件阅读路径](/0453_Hardware_Paths)
@@ -600,4 +613,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2221501201</sub></kbd>
+<kbd><sub>@2229111201</sub></kbd>
