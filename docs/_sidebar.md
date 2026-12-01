@@ -352,6 +352,16 @@
   - [iptables 与 nftables](/0595_Network_iptables_nftables)
   - [DHCP](/0596_Network_DHCP)
   - [NAT 穿透 STUN TURN ICE](/0597_Network_NAT_Traversal)
+  - [网络分层模型 OSI 与 TCP/IP](/0598_Network_OSI_TCPIP_Model)
+  - [数据封装与解封装](/0599_Network_Encapsulation)
+  - [网络术语与单位速查](/0600_Network_Terms_Units)
+  - [带宽 延迟 丢包 抖动](/0601_Network_Performance_Metrics)
+  - [网络学习路径与工具清单](/0602_Network_Learning_Path)
+  - [MAC 地址与 IP 地址](/0603_Network_MAC_IP_Address)
+  - [子网掩码与 CIDR](/0604_Network_Subnet_CIDR)
+  - [IPv4 与 IPv6](/0605_Network_IPv4_IPv6)
+  - [私有地址与公网地址](/0606_Network_Private_Public_Address)
+  - [端口与套接字地址](/0607_Network_Port_Socket_Address)
 - [硬件](/0001_Hardware)
   - [[硬件 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0339_Hardware_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0339_Hardware_RoadMap)
   - [硬件阅读路径](/0453_Hardware_Paths)
@@ -556,32 +566,7 @@
   - [Word Cloud  - 词云生成](/0233_X_WordCloud)
   - [iso3dfd](/0209_X_iso3dfd)
 - [参考资源](/0247_Reference)
-- 未归类
-  - Network
-    - [数据封装与解封装](/0599_Network_Encapsulation)
-    - IPv4
-      - [IPv4 与 IPv6](/0605_Network_IPv4_IPv6)
-    - Learning
-      - [网络学习路径与工具清单](/0602_Network_Learning_Path)
-    - MAC
-      - IP
-        - [MAC 地址与 IP 地址](/0603_Network_MAC_IP_Address)
-    - OSI
-      - TCPIP
-        - [网络分层模型 OSI 与 TCP/IP](/0598_Network_OSI_TCPIP_Model)
-    - Performance
-      - [带宽 延迟 丢包 抖动](/0601_Network_Performance_Metrics)
-    - Port
-      - Socket
-        - [端口与套接字地址](/0607_Network_Port_Socket_Address)
-    - Private
-      - Public
-        - [私有地址与公网地址](/0606_Network_Private_Public_Address)
-    - Subnet
-      - [子网掩码与 CIDR](/0604_Network_Subnet_CIDR)
-    - Terms
-      - [网络术语与单位速查](/0600_Network_Terms_Units)
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2205281201</sub></kbd>
+<kbd><sub>@2205451201</sub></kbd>
