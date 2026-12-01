@@ -324,6 +324,17 @@
     - [SettingWithCopyWarning](/0185_Pandas_Issues_SettingWithCopyWarning)
     - [存储为 csv 再读入后, 单元格值 `list` 类型会变成 `str` 类型](/0213_Pandas_Issues_csvliststr)
 - [网络 RoadMap](/0569_Network_RoadMap)
+  - [TCP 报文格式](/0570_Network_TCP_Header)
+  - [TCP 三次握手与四次挥手](/0571_Network_TCP_Handshake)
+  - [TCP 状态机与 TIME_WAIT](/0572_Network_TCP_State)
+  - [TCP 可靠传输](/0573_Network_TCP_Reliable)
+  - [TCP 滑动窗口与流量控制](/0574_Network_TCP_Window)
+  - [TCP 拥塞控制](/0575_Network_TCP_Congestion)
+  - [TCP 重传 快速重传 SACK](/0576_Network_TCP_Retransmission)
+  - [TCP Nagle 与延迟确认](/0577_Network_TCP_Nagle)
+  - [TCP Keepalive](/0578_Network_TCP_Keepalive)
+  - [TCP 参数调优](/0579_Network_TCP_Tuning)
+  - [TCP 常见故障排查](/0580_Network_TCP_Troubleshooting)
 - [硬件](/0001_Hardware)
   - [[硬件 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0339_Hardware_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0339_Hardware_RoadMap)
   - [硬件阅读路径](/0453_Hardware_Paths)
@@ -528,21 +539,7 @@
   - [Word Cloud  - 词云生成](/0233_X_WordCloud)
   - [iso3dfd](/0209_X_iso3dfd)
 - [参考资源](/0247_Reference)
-- 未归类
-  - Network
-    - TCP
-      - [TCP 拥塞控制](/0575_Network_TCP_Congestion)
-      - [TCP 三次握手与四次挥手](/0571_Network_TCP_Handshake)
-      - [TCP 报文格式](/0570_Network_TCP_Header)
-      - [TCP Keepalive](/0578_Network_TCP_Keepalive)
-      - [TCP Nagle 与延迟确认](/0577_Network_TCP_Nagle)
-      - [TCP 可靠传输](/0573_Network_TCP_Reliable)
-      - [TCP 重传 快速重传 SACK](/0576_Network_TCP_Retransmission)
-      - [TCP 状态机与 TIME_WAIT](/0572_Network_TCP_State)
-      - [TCP 常见故障排查](/0580_Network_TCP_Troubleshooting)
-      - [TCP 参数调优](/0579_Network_TCP_Tuning)
-      - [TCP 滑动窗口与流量控制](/0574_Network_TCP_Window)
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2026241201</sub></kbd>
+<kbd><sub>@2027271201</sub></kbd>
