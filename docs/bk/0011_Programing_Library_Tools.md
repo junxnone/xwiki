@@ -1,22 +1,15 @@
 -----
 
-| Title         | Programing Library Tools                            |
-| ------------- | --------------------------------------------------- |
-| Created @     | `2021-12-22T07:48:41Z`                              |
-| Last Modify @ | `2022-12-22T03:33:30Z`                              |
-| Labels        | \`\`                                                |
-| Edit @        | [here](https://github.com/junxnone/xwiki/issues/11) |
+| Title     | Programing Library Tools                            |
+| --------- | --------------------------------------------------- |
+| Created @ | `2021-12-22T07:48:41Z`                              |
+| Updated @ | `2026-12-01T17:28:50Z`                              |
+| Labels    | \`\`                                                |
+| Edit @    | [here](https://github.com/junxnone/xwiki/issues/11) |
 
 -----
 
-## Reference
-
-  - [dumpbin -
-    ms](https://docs.microsoft.com/zh-cn/cpp/build/reference/dumpbin-options?view=msvc-170)
-  - [lib - ms
-    ](https://docs.microsoft.com/zh-cn/cpp/build/reference/overview-of-lib?view=msvc-170)
-
-## Brief
+# 库相关工具
 
   - Linux
       - ldd
@@ -123,4 +116,9 @@
        /VERBOSE
        /WX[:NO]
 
-#### UseCase
+## Reference
+
+  - [dumpbin -
+    ms](https://docs.microsoft.com/zh-cn/cpp/build/reference/dumpbin-options?view=msvc-170)
+  - [lib - ms
+    ](https://docs.microsoft.com/zh-cn/cpp/build/reference/overview-of-lib?view=msvc-170)
