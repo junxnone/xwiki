@@ -2,7 +2,7 @@
 Title | Tools Git RoadMap
 -- | --
 Created @ | `2026-11-30T15:49:58Z`
-Updated @| `2026-11-30T16:12:43Z`
+Updated @| `2026-12-01T01:35:15Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/454)
 
@@ -16,7 +16,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/454)
 - 概念
   - [x] [VCS 版本控制](/0275_X_VCS)
   - [x] [Git 概览](/0111_Tools_Git)
-  - [ ] 集中式与分布式版本控制
+  - [x] [集中式与分布式版本控制](/0455_Tools_Git_Distributed)
   - [ ] Git 的设计思想 快照而非差异
   - [ ] 安装 Git 与图形客户端
 - 配置
@@ -29,11 +29,11 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/454)
   - [ ] 凭据管理 credential helper
   - [ ] includeIf 多身份配置
 - 基本操作
-  - [ ] 工作区 暂存区 仓库
-  - [ ] init 与 clone
-  - [ ] add 与 commit
-  - [ ] status 与 log
-  - [ ] .gitignore 与 .gitattributes
+  - [x] [工作区 暂存区 仓库](/0456_Tools_Git_Areas)
+  - [x] [init 与 clone](/0457_Tools_Git_Basic)
+  - [x] [add 与 commit](/0457_Tools_Git_Basic)
+  - [x] [status 与 log](/0459_Tools_Git_log)
+  - [x] [.gitignore 与 .gitattributes](/0458_Tools_Git_ignore)
   - [ ] 提交信息写法
   - [ ] 远程仓库 remote 与 push pull fetch
   - [ ] 浅克隆与部分克隆
@@ -42,19 +42,19 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/454)
 
 - 查看
   - [x] [git diff](/0277_Tools_Git_diff)
-  - [ ] git log 的格式与过滤
+  - [x] [git log 的格式与过滤](/0459_Tools_Git_log)
   - [ ] git show
   - [ ] git blame 与 git log -S -L
   - [ ] git grep
   - [ ] 比较两个分支 两个提交
 - 撤销与恢复
   - [x] [移除暂存文件](/0119_Tools_Git_RMStageFile)
-  - [ ] restore 与 switch
-  - [ ] reset 的三种模式
-  - [ ] revert
+  - [x] [restore 与 switch](/0462_Tools_Git_restore)
+  - [x] [reset 的三种模式](/0460_Tools_Git_reset)
+  - [x] [revert](/0461_Tools_Git_revert)
   - [ ] commit --amend
   - [ ] clean
-  - [ ] reflog 找回丢失的提交
+  - [x] [reflog 找回丢失的提交](/0463_Tools_Git_reflog)
   - [ ] 撤销已推送的提交
 - 文件与换行
   - [x] [行尾无换行](/0120_Tools_Git_NoNewline)
@@ -73,17 +73,17 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/454)
   - [ ] 远程分支与跟踪分支
   - [ ] 删除与清理分支
 - 合并
-  - [ ] merge 的原理 fast-forward 与三方合并
-  - [ ] 冲突产生与解决
+  - [x] [merge 的原理 fast-forward 与三方合并](/0464_Tools_Git_merge)
+  - [x] [冲突产生与解决](/0464_Tools_Git_merge)
   - [ ] merge 策略 ours theirs
   - [ ] 撤销合并
   - [ ] rerere 重用冲突解决
 - 变基与整理
   - [x] [rebase](/0274_Tools_Git_Rebase)
-  - [ ] 交互式 rebase 整理提交
-  - [ ] fixup 与 autosquash
+  - [x] [交互式 rebase 整理提交](/0466_Tools_Git_InteractiveRebase)
+  - [x] [fixup 与 autosquash](/0466_Tools_Git_InteractiveRebase)
   - [ ] rebase 与 merge 的选择
-  - [ ] cherry-pick
+  - [x] [cherry-pick](/0465_Tools_Git_CherryPick)
   - [ ] 拆分 合并 重排提交
   - [ ] filter-repo 改写历史
 
@@ -92,13 +92,13 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/454)
 - 工作流模型
   - [ ] 集中式工作流
   - [ ] 功能分支工作流
-  - [ ] Git Flow
+  - [x] [Git Flow](/0467_Tools_Git_Flow)
   - [ ] GitHub Flow
-  - [ ] Trunk Based Development
+  - [x] [Trunk Based Development](/0468_Tools_Git_TrunkBased)
   - [ ] Fork 与 Pull Request 模型
   - [ ] 发布分支与热修复
 - 规范
-  - [ ] 提交信息规范 Conventional Commits
+  - [x] [提交信息规范 Conventional Commits](/0469_Tools_Git_ConventionalCommits)
   - [ ] 分支保护与代码所有者 CODEOWNERS
   - [ ] 语义化版本与 Tag 策略
   - [ ] 变更日志 CHANGELOG 生成
@@ -114,10 +114,10 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/454)
 - 子仓库与大仓库
   - [x] [submodule](/0114_Tools_Git_submodule)
   - [ ] subtree
-  - [ ] worktree
-  - [ ] sparse-checkout
+  - [x] [worktree](/0472_Tools_Git_worktree)
+  - [x] [sparse-checkout](/0474_Tools_Git_SparseCheckout)
   - [ ] 部分克隆 partial clone
-  - [ ] Git LFS
+  - [x] [Git LFS](/0473_Tools_Git_LFS)
   - [ ] monorepo 与 polyrepo
 - 导出与补丁
   - [x] [patch](/0226_Tools_Git_Patch)
@@ -126,22 +126,22 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/454)
   - [ ] bundle
 - 自动化与钩子
   - [x] [pre-commit](/0117_Tools_Git_precommit)
-  - [ ] hooks 客户端与服务端
+  - [x] [hooks 客户端与服务端](/0470_Tools_Git_hooks)
   - [ ] husky 与 lint-staged
   - [ ] 提交前检查 格式化 与 密钥扫描
 - 调试
-  - [ ] bisect 二分定位问题提交
+  - [x] [bisect 二分定位问题提交](/0471_Tools_Git_bisect)
   - [ ] blame 追溯代码来源
   - [ ] 日志搜索 pickaxe
 
 ## 6 原理
 
 - 对象模型
-  - [ ] 对象模型 blob tree commit tag
+  - [x] [对象模型 blob tree commit tag](/0475_Tools_Git_Objects)
   - [ ] SHA-1 与 SHA-256
-  - [ ] refs HEAD 与 detached HEAD
+  - [x] [refs HEAD 与 detached HEAD](/0476_Tools_Git_Refs)
   - [ ] index 暂存区的结构
-  - [ ] packfile 与 delta 压缩
+  - [x] [packfile 与 delta 压缩](/0477_Tools_Git_packfile)
   - [ ] 垃圾回收 gc 与 prune
 - 内部命令
   - [ ] plumbing 与 porcelain 命令
@@ -187,14 +187,14 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/454)
   - [x] [Pull Requests](/0301_Tools_Github_PullRequests)
   - [x] [比较 branch 与 commit](/0236_Tools_Github_Compare)
   - [x] [fork 别人的 fork](/0267_Tools_Github_forkfork)
-  - [ ] Issues 与标签
-  - [ ] Projects 看板
-  - [ ] Code Review 与评论建议
-  - [ ] Releases 与 Assets
+  - [x] [Issues 与标签](/0479_Tools_Github_Issues)
+  - [x] [Projects 看板](/0479_Tools_Github_Issues)
+  - [x] [Code Review 与评论建议](/0480_Tools_Github_CodeReview)
+  - [x] [Releases 与 Assets](/0481_Tools_Github_Releases)
   - [ ] Discussions 与 Wiki
   - [ ] 仓库权限与团队
 - 命令行与 API
-  - [ ] gh CLI
+  - [x] [gh CLI](/0478_Tools_Github_CLI)
   - [ ] GitHub REST API 与 GraphQL
   - [ ] Webhooks
   - [ ] GitHub Apps 与 OAuth
@@ -227,7 +227,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/454)
 - GitLab
   - [x] [GitLab](/0133_Tools_Gitlab)
   - [x] [GitLab CI/CD](/0134_Tools_Gitlab_CICD)
-  - [ ] GitLab Runner
+  - [x] [GitLab Runner](/0482_Tools_Gitlab_Runner)
   - [ ] Merge Request 流程
   - [ ] 自托管 GitLab
 - 其他
@@ -241,14 +241,14 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/454)
 
 - GitHub Actions
   - [x] [GitHub Actions](/0122_Tools_Github_actions)
-  - [ ] workflow 语法
+  - [x] [workflow 语法](/0483_Tools_Github_actions_Syntax)
   - [ ] 触发条件与事件
-  - [ ] 矩阵构建
-  - [ ] 缓存依赖
-  - [ ] 构建产物 artifacts 与发布
+  - [x] [矩阵构建](/0484_Tools_Github_actions_Matrix)
+  - [x] [缓存依赖](/0485_Tools_Github_actions_Cache)
+  - [x] [构建产物 artifacts 与发布](/0486_Tools_Github_actions_Artifacts)
   - [ ] 复用 workflow 与自定义 Action
   - [ ] Secrets 与环境
-  - [ ] 自托管 Runner
+  - [x] [自托管 Runner](/0487_Tools_Github_actions_SelfHosted)
   - [ ] Actions 调试与排错
 - 通用
   - [ ] CI 流水线设计原则
@@ -278,6 +278,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/454)
   - [x] [开发工具 RoadMap](/0337_Programing_DevTools_RoadMap)
   - [x] [Shell RoadMap](/0334_Programing_Shell_RoadMap)
   - [x] [Linux RoadMap](https://junxnone.github.io/linux/#/0130_Linux_RoadMap)
+
 
 
 
