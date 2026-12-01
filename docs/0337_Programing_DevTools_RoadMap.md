@@ -2,7 +2,7 @@
 Title | Programing DevTools RoadMap
 -- | --
 Created @ | `2026-11-28T14:28:29Z`
-Updated @| `2026-12-01T01:33:48Z`
+Updated @| `2026-12-01T01:36:30Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
 
@@ -18,6 +18,9 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [版本号定义](/0146_X_Version)
   - [x] [开源协议](/0147_X_OpenSourceLicense)
   - [x] [集中式与分布式](/0455_Tools_Git_Distributed)
+  - [ ] SVN 简介与迁移
+  - [ ] 语义化版本 SemVer
+  - [ ] 软件许可证选择
 - Git 入门
   - [x] [Git 概览](/0111_Tools_Git)
   - [x] [Git Bash](/0256_Tools_Git_Bash)
@@ -27,6 +30,11 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [init clone add commit](/0457_Tools_Git_Basic)
   - [x] [.gitignore](/0458_Tools_Git_ignore)
   - [x] [git log](/0459_Tools_Git_log)
+  - [ ] 远程仓库 remote push pull fetch
+  - [ ] 别名 alias
+  - [ ] 凭据管理 credential helper
+  - [ ] includeIf 多身份配置
+  - [ ] 提交信息写法
 - 查看与撤销
   - [x] [git diff](/0277_Tools_Git_diff)
   - [x] [移除暂存文件](/0119_Tools_Git_RMStageFile)
@@ -36,6 +44,10 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [revert](/0461_Tools_Git_revert)
   - [x] [restore 与 switch](/0462_Tools_Git_restore)
   - [x] [reflog 找回提交](/0463_Tools_Git_reflog)
+  - [ ] git blame
+  - [ ] git grep
+  - [ ] git clean
+  - [ ] commit --amend
 
 ## 2 Git 进阶
 
@@ -47,10 +59,16 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [merge 与冲突解决](/0464_Tools_Git_merge)
   - [x] [cherry-pick](/0465_Tools_Git_CherryPick)
   - [x] [交互式 rebase 整理提交](/0466_Tools_Git_InteractiveRebase)
+  - [ ] 分支命名与管理
+  - [ ] 远程分支与跟踪分支
+  - [ ] 删除与清理分支
 - 工作流
   - [x] [Git Flow](/0467_Tools_Git_Flow)
   - [x] [Trunk Based](/0468_Tools_Git_TrunkBased)
   - [x] [提交信息规范 Conventional Commits](/0469_Tools_Git_ConventionalCommits)
+  - [ ] GitHub Flow
+  - [ ] Fork 与 Pull Request 模型
+  - [ ] 发布分支与热修复
 - 高级功能
   - [x] [submodule](/0114_Tools_Git_submodule)
   - [x] [patch](/0226_Tools_Git_Patch)
@@ -61,10 +79,20 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [worktree](/0472_Tools_Git_worktree)
   - [x] [Git LFS](/0473_Tools_Git_LFS)
   - [x] [sparse-checkout](/0474_Tools_Git_SparseCheckout)
+  - [ ] subtree
+  - [ ] bundle
+  - [ ] format-patch 与 am
+  - [ ] filter-repo 改写历史
+  - [ ] rerere 重用冲突解决
+  - [ ] fsmonitor 与大仓库性能
 - 原理
   - [x] [对象模型 blob tree commit](/0475_Tools_Git_Objects)
   - [x] [refs 与 HEAD](/0476_Tools_Git_Refs)
   - [x] [packfile](/0477_Tools_Git_packfile)
+  - [ ] index 暂存区的结构
+  - [ ] 传输协议 http ssh git
+  - [ ] fetch refspec
+  - [ ] gc 与 prune
 
 ## 3 协作平台与 CI/CD
 
@@ -81,6 +109,12 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [Issues 与 Projects](/0479_Tools_Github_Issues)
   - [x] [Code Review](/0480_Tools_Github_CodeReview)
   - [x] [Releases](/0481_Tools_Github_Releases)
+  - [ ] Webhooks 与 API
+  - [ ] Dependabot 与密钥扫描
+  - [ ] GitHub Packages
+  - [ ] Codespaces
+  - [ ] Discussions 与 Wiki
+  - [ ] 分支保护与 CODEOWNERS
 - 浏览器扩展
   - [x] [GitHub Chrome 扩展](/0124_Tools_Github_ChromeExtensions)
   - [x] [Sourcegraph](/0125_Tools_Github_ChromeExtensions_Sourcegraph)
@@ -88,6 +122,8 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [GitLab](/0133_Tools_Gitlab)
   - [x] [GitLab CI/CD](/0134_Tools_Gitlab_CICD)
   - [x] [GitLab Runner](/0482_Tools_Gitlab_Runner)
+  - [ ] Merge Request 流程
+  - [ ] 自托管 GitLab
 - CI/CD
   - [x] [GitHub Actions](/0122_Tools_Github_actions)
   - [x] [workflow 语法](/0483_Tools_Github_actions_Syntax)
@@ -95,8 +131,20 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [缓存依赖](/0485_Tools_Github_actions_Cache)
   - [x] [构建产物与发布](/0486_Tools_Github_actions_Artifacts)
   - [x] [自托管 Runner](/0487_Tools_Github_actions_SelfHosted)
+  - [ ] 触发条件与事件
+  - [ ] 复用 workflow 与自定义 Action
+  - [ ] Secrets 与环境
+  - [ ] Actions 调试与排错
+  - [ ] Jenkins
+  - [ ] CI 流水线设计原则
+  - [ ] 持续部署 CD 入门
 - 项目管理
   - [x] [OpenProject](/0174_Tools_OpenProject)
+- 其他平台
+  - [ ] Gitea 与 Gogs 自托管
+  - [ ] Gerrit 代码评审
+  - [ ] Gitee 与国内镜像
+  - [ ] Bitbucket 与 Azure DevOps
 
 ## 4 编辑器与 IDE
 
@@ -106,18 +154,39 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [Remote SSH 与 Dev Containers](/0489_Tools_VSCode_Remote)
   - [x] [Vim 基础](/0490_Tools_Vim_Basic)
   - [x] [Vim 配置与插件](/0491_Tools_Vim_Config)
+  - [ ] Neovim
+  - [ ] Emacs
+  - [ ] Sublime Text
+  - [ ] VS Code 任务 tasks.json
+  - [ ] VS Code 快捷键与代码片段
 - IDE
   - [x] [Visual Studio](/0144_Tools_VisualStudio)
   - [x] [CLion](/0492_Tools_IDE_CLion)
   - [x] [PyCharm](/0493_Tools_IDE_PyCharm)
+  - [ ] Eclipse CDT
+  - [ ] Qt Creator
+  - [ ] Xcode
+  - [ ] Android Studio
 - 代码阅读
   - [x] [OpenGrok](/0143_Tools_opengrok)
   - [x] [Sourcegraph](/0125_Tools_Github_ChromeExtensions_Sourcegraph)
   - [x] [ctags](https://junxnone.github.io/linux/#/0003_Tools_ctags)
   - [x] [clangd 与 LSP](/0494_Tools_clangd)
+  - [ ] cscope
+  - [ ] Source Insight 与 Understand
+  - [ ] GitHub 代码搜索
+  - [ ] LSP 多语言服务器
 - 交互式环境
   - [x] [Jupyter](/0163_Tools_Jupyter)
   - [x] [Compiler Explorer](/0253_Tools_CompilerExplorer)
+  - [ ] IPython
+  - [ ] Quarto 与可复现文档
+- 终端效率
+  - [ ] tmux 终端复用
+  - [ ] fzf 与 ripgrep
+  - [ ] zsh 与 oh-my-zsh
+  - [ ] Windows Terminal
+  - [ ] dotfiles 管理
 
 ## 5 编译器
 
@@ -127,18 +196,31 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [预处理 编译 汇编 链接](/0495_Programing_Compiler_Stages)
   - [x] [前端 优化器 后端](/0496_Programing_Compiler_Architecture)
   - [x] [交叉编译](/0497_Programing_Compiler_CrossCompile)
+  - [ ] 词法与语法分析
+  - [ ] 中间表示 IR 与 SSA
+  - [ ] 优化 Pass
+  - [ ] ABI 与调用约定
+  - [ ] 名字改编 name mangling
 - GCC
   - [x] [GCC](/0159_Programing_Compiler_GCC)
   - [x] [GCC 安装](/0166_Programing_Compiler_GCC_UbuntuInstall)
   - [x] [GCC 常用选项](/0155_Programing_Compiler_GCC_UseCase)
   - [x] [警告选项 -Wall -Wextra](/0498_Programing_Compiler_GCC_Warnings)
   - [x] [优化选项 -O2 -march](/0499_Programing_Compiler_GCC_Optimize)
+  - [ ] GCC 内建函数与属性
+  - [ ] GCC 与 Clang 差异
+  - [ ] -fanalyzer 静态分析
+  - [ ] LTO 与 PGO
 - 其他编译器
   - [x] [LLVM](/0227_Programing_Compiler_LLVM)
   - [x] [ICX](/0013_Programing_Compiler_ICX)
   - [x] [Clang](/0500_Programing_Compiler_Clang)
   - [x] [MSVC cl](/0501_Programing_Compiler_MSVC)
   - [x] [MinGW](/0502_Programing_Compiler_MinGW)
+  - [ ] Emscripten 与 WebAssembly
+  - [ ] NVCC 与 CUDA
+  - [ ] zig cc
+  - [ ] Rust rustc
 - 链接
   - [x] [动态库与静态库](/0010_Programing_Library)
   - [x] [库查看工具 nm objdump dumpbin](/0011_Programing_Library_Tools)
@@ -146,6 +228,17 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [Windows 查看依赖库](/0279_Windows_CallLib)
   - [x] [链接器 ld lld](/0503_Programing_Compiler_Linker)
   - [x] [链接脚本](/0504_Programing_Compiler_LinkerScript)
+  - [ ] 符号可见性与导出
+  - [ ] RPATH 与运行时库搜索
+  - [ ] LD_PRELOAD
+  - [ ] ELF 格式
+  - [ ] PE 格式
+  - [ ] Mach-O 格式
+- 预处理与头文件
+  - [ ] 宏与条件编译
+  - [ ] 预编译头 PCH
+  - [ ] include-what-you-use
+  - [ ] C++ Modules
 
 ## 6 构建系统
 
@@ -157,6 +250,10 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [自动变量 $@ $<](/0506_Build_Make_AutoVar)
   - [x] [模式规则](/0507_Build_Make_Pattern)
   - [x] [Ninja](/0508_Build_Ninja)
+  - [ ] Makefile 并行与递归
+  - [ ] Makefile 函数与条件
+  - [ ] Autotools
+  - [ ] 依赖自动生成
 - CMake 基础
   - [x] [CMake 概览](/0053_Build_Cmake)
   - [x] [安装 CMake](/0054_Build_Cmake_Install)
@@ -167,6 +264,9 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [命令行](/0151_Build_Cmake_CMD)
   - [x] [option 编译选项](/0228_Build_Cmake_CMD_option)
   - [x] [CMake UseCase](/0060_Build_Cmake_UseCase)
+  - [ ] 生成器表达式
+  - [ ] add_subdirectory 与项目结构
+  - [ ] CMake 缓存变量
 - CMake 进阶
   - [x] [Generators](/0156_Build_Cmake_Generators)
   - [x] [Platforms](/0058_Build_Cmake_Platforms)
@@ -178,11 +278,28 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [FetchContent](/0511_Build_Cmake_FetchContent)
   - [x] [CMakePresets](/0512_Build_Cmake_Presets)
   - [x] [工具链文件](/0513_Build_Cmake_Toolchain)
+  - [ ] 安装与导出包
+  - [ ] 预编译头与 Unity build
+  - [ ] 编写 Find 模块
+  - [ ] CUDA 与多语言项目
 - 其他构建系统
   - [x] [Meson](/0514_Build_Meson)
   - [x] [Bazel](/0515_Build_Bazel)
   - [x] [MSBuild](/0516_Build_MSBuild)
   - [x] [ccache 加速](/0517_Build_ccache)
+  - [ ] Gradle
+  - [ ] Maven
+  - [ ] Cargo
+  - [ ] Go modules
+  - [ ] xmake
+  - [ ] SCons
+  - [ ] Buck2
+- 构建加速
+  - [ ] distcc 与 icecc
+  - [ ] sccache
+  - [ ] 构建耗时分析
+  - [ ] 容器化构建环境
+  - [ ] 可复现构建
 
 ## 7 包管理器
 
@@ -190,18 +307,43 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [vcpkg](/0518_Programing_Package_vcpkg)
   - [x] [Conan](/0519_Programing_Package_Conan)
   - [x] [系统包管理 apt](/0520_Programing_Package_apt)
+  - [ ] CPM.cmake 与 Hunter
+  - [ ] Conan 私有仓库
+  - [ ] C++ 二进制包与 ABI
 - Python
   - [x] [pip](/0095_Programing_Python_pip)
   - [x] [uv](/0315_Programing_Python_Tools_uv)
   - [x] [pipx](/0330_Programing_Python_Tools_pipx)
   - [x] [Conda](/0073_Tools_Conda)
+  - [ ] venv 与 virtualenv
+  - [ ] Poetry
+  - [ ] pip-tools 依赖锁定
+  - [ ] wheel 与 sdist
+  - [ ] 发布到 PyPI
 - JavaScript
   - [x] [yarn](/0178_Tools_yarn)
   - [x] [npm](/0521_Programing_Package_npm)
   - [x] [pnpm](/0522_Programing_Package_pnpm)
+  - [ ] nvm 与 Node 版本管理
+  - [ ] yarn Berry
+  - [ ] npm workspaces
+  - [ ] 发布 npm 包
 - Windows
   - [x] [winget](/0523_Programing_Package_winget)
   - [x] [Scoop 与 Chocolatey](/0524_Programing_Package_Scoop)
+  - [ ] NuGet
+  - [ ] MSIX 与安装包制作
+- 其他语言
+  - [ ] Cargo
+  - [ ] Go modules
+  - [ ] Maven 与 Gradle 依赖
+  - [ ] Homebrew
+- 依赖治理
+  - [ ] 语义化版本与依赖范围
+  - [ ] 依赖漏洞扫描
+  - [ ] SBOM
+  - [ ] 许可证扫描
+  - [ ] 私有仓库 Artifactory 与 Nexus
 
 ## 8 调试
 
@@ -209,6 +351,9 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [断点与单步](/0525_Programing_Debug_Breakpoint)
   - [x] [调试符号 -g 与 PDB](/0526_Programing_Debug_Symbols)
   - [x] [日志调试](/0527_Programing_Debug_Logging)
+  - [ ] 最小复现
+  - [ ] 二分法定位 bug
+  - [ ] 反向调试 rr
 - GDB
   - [x] [GDB 断点](/0528_Programing_Debug_GDB_Breakpoint)
   - [x] [GDB backtrace](/0529_Programing_Debug_GDB_Backtrace)
@@ -216,22 +361,44 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [多线程调试](/0531_Programing_Debug_GDB_Thread)
   - [x] [core dump 分析](/0532_Programing_Debug_GDB_Core)
   - [x] [gdbserver 远程调试](/0533_Programing_Debug_GDB_Server)
+  - [ ] GDB TUI 与 .gdbinit
+  - [ ] GDB Python 脚本
+  - [ ] GDB 汇编级调试
+  - [ ] pwndbg 与 gef
 - 其他调试器
   - [x] [LLDB](/0534_Programing_Debug_LLDB)
   - [x] [Visual Studio 调试器](/0535_Programing_Debug_VisualStudio)
   - [x] [WinDbg](/0536_Programing_Debug_WinDbg)
   - [x] [VS Code 调试配置](/0537_Programing_Debug_VSCode)
+  - [ ] lldb-dap
+  - [ ] Delve Go 调试
+  - [ ] JTAG 与 OpenOCD
+  - [ ] Frida 动态插桩
 - Python
   - [x] [Python Debug](/0321_Programing_Python_Debug)
   - [x] [pdb 与 ipdb](/0303_Programing_Python_Tools_pdb)
   - [x] [PySnooper](/0304_Programing_Python_Tools_PySnooper)
+  - [ ] debugpy
+  - [ ] py-spy
+  - [ ] 内存分析 objgraph 与 tracemalloc
 - 运行时检查
   - [x] [AddressSanitizer](/0538_Programing_Debug_ASan)
   - [x] [UndefinedBehaviorSanitizer](/0539_Programing_Debug_UBSan)
   - [x] [ThreadSanitizer](/0540_Programing_Debug_TSan)
   - [x] [Valgrind](/0541_Programing_Debug_Valgrind)
+  - [ ] MemorySanitizer
+  - [ ] LeakSanitizer
+  - [ ] heaptrack
+  - [ ] Dr. Memory
 - 构建调试
   - [x] [CMake message](/0057_Build_Cmake_Debug)
+- 崩溃与性能
+  - [ ] Breakpad 与 Crashpad
+  - [ ] Sentry 错误追踪
+  - [ ] debuginfod 符号服务
+  - [ ] gprof
+  - [ ] perf 与火焰图
+  - [ ] Tracy 帧分析
 
 ## 9 测试与代码质量
 
@@ -244,19 +411,46 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [测试覆盖率 gcov lcov](/0545_Programing_test_Coverage)
   - [x] [集成测试与回归测试](/0546_Programing_test_Integration)
   - [x] [CTest](/0547_Programing_test_CTest)
+  - [ ] 测试驱动开发 TDD
+  - [ ] BDD 行为驱动
+  - [ ] 属性测试 Hypothesis
+  - [ ] 模糊测试 libFuzzer 与 AFL
+  - [ ] 变异测试
+  - [ ] 性能测试
+  - [ ] 快照测试
+  - [ ] 契约测试
 - 静态分析
   - [x] [pylint](/0092_Programing_Python_Tools_pylint)
   - [x] [bandit](/0091_Programing_Python_Tools_bandit)
   - [x] [clang-tidy](/0548_Programing_Lint_clangtidy)
   - [x] [cppcheck](/0549_Programing_Lint_cppcheck)
   - [x] [ruff](/0550_Programing_Lint_ruff)
+  - [ ] SonarQube
+  - [ ] CodeQL
+  - [ ] semgrep
+  - [ ] mypy 类型检查
+  - [ ] Coverity
 - 格式化
   - [x] [yapf](/0093_Programing_Python_Tools_yapf)
   - [x] [clang-format](/0551_Programing_Format_clangformat)
   - [x] [EditorConfig](/0552_Programing_Format_EditorConfig)
+  - [ ] Prettier
+  - [ ] black
+  - [ ] rustfmt
+  - [ ] cmake-format
 - 规范
   - [x] [变量命名](/0278_X_Var)
   - [x] [代码评审清单](/0553_Programing_Review_Checklist)
+  - [ ] Google C++ Style
+  - [ ] C++ Core Guidelines
+  - [ ] MISRA C
+  - [ ] PEP 8
+  - [ ] 代码复杂度度量
+- 安全检查
+  - [ ] SAST 与 DAST
+  - [ ] gitleaks 密钥泄漏检测
+  - [ ] 依赖漏洞扫描
+  - [ ] 安全编码清单
 
 ## 10 文档 Markdown
 
@@ -273,11 +467,26 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [数学公式 LaTeX](/0555_Doc_Markdown_Math)
   - [x] [GFM 扩展语法](/0556_Doc_Markdown_GFM)
   - [x] [markdownlint](/0557_Doc_Markdown_markdownlint)
+  - [ ] 脚注与引用
+  - [ ] 链接与锚点
+  - [ ] front matter
+  - [ ] 徽章 badges
+  - [ ] Markdown 速查表
 - 其他标记语言
   - [x] [YAML](/0140_Doc_YAML)
   - [x] [reStructuredText](/0246_Doc_reStructuredText)
   - [x] [TOML](/0558_Doc_TOML)
   - [x] [AsciiDoc](/0559_Doc_AsciiDoc)
+  - [ ] LaTeX
+  - [ ] Org-mode
+  - [ ] HTML 基础
+- 写作规范
+  - [ ] 技术写作原则
+  - [ ] README 模板
+  - [ ] CHANGELOG 与 Keep a Changelog
+  - [ ] Docs as Code
+  - [ ] ADR 架构决策记录
+  - [ ] 术语表
 
 ## 11 文档 图表与工具
 
@@ -287,6 +496,11 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [PlantUML](/0560_Doc_PlantUML)
   - [x] [Graphviz](/0561_Doc_Graphviz)
   - [x] [draw.io](/0562_Doc_drawio)
+  - [ ] D2
+  - [ ] Excalidraw
+  - [ ] Kroki
+  - [ ] ASCII 图
+  - [ ] 数据图表 Matplotlib
 - Pandoc
   - [x] [文档工具概览](/0271_Doc_Tools)
   - [x] [Pandoc](/0268_Doc_Tools_pandoc)
@@ -294,10 +508,23 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [生成目录 TOC](/0273_Doc_Tools_pandoc_mdtoc)
   - [x] [合并 Markdown](/0272_Doc_Tools_pandoc_mergemd)
   - [x] [提取媒体文件](/0270_Doc_Tools_pandoc_extractmedia)
+  - [ ] Pandoc 过滤器
+  - [ ] Pandoc 模板
+  - [ ] 转 Word docx
+  - [ ] 转 EPUB
 - API 文档
   - [x] [Doxygen](/0563_Doc_Tools_Doxygen)
   - [x] [Sphinx](/0564_Doc_Tools_Sphinx)
   - [x] [MkDocs](/0565_Doc_Tools_MkDocs)
+  - [ ] OpenAPI 与 Swagger
+  - [ ] Redoc
+  - [ ] Javadoc
+  - [ ] rustdoc
+  - [ ] TypeDoc
+- 演示文稿
+  - [ ] Marp
+  - [ ] reveal.js
+  - [ ] Slidev
 
 ## 12 文档 站点发布
 
@@ -307,28 +534,64 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/337)
   - [x] [Pages 镜像](/0128_Tools_Github_Pages_Mirror)
   - [x] [README Stats](/0127_Tools_Github_Pages_ReadmeStats)
   - [x] [自定义域名](/0566_Tools_Github_Pages_CustomDomain)
+  - [ ] Actions 部署 Pages
 - 静态站点生成
   - [x] [docsify](/0130_Tools_Github_Pages_docsify)
   - [x] [jekyll](/0129_Tools_Github_Pages_jekyll)
   - [x] [Hugo](/0567_Tools_Github_Pages_Hugo)
   - [x] [VitePress](/0568_Tools_Github_Pages_VitePress)
+  - [ ] Docusaurus
+  - [ ] Astro Starlight
+  - [ ] GitBook
+  - [ ] Zola
+  - [ ] Eleventy
 - Pages 小应用
   - [x] [百度地图](/0132_Tools_Github_Pages_BaiduMap)
   - [x] [部署到 Gitee](/0172_Tools_Github_Pages_BaiduMap_Issues)
   - [x] [Geojson 地图](/0177_Tools_Github_Pages_GeojsonMap)
   - [x] [Markline 时间线](/0131_Tools_Github_Pages_Markline)
+- 站点优化
+  - [ ] SEO
+  - [ ] 站内搜索 Algolia
+  - [ ] 访问统计
+  - [ ] CDN 与缓存
+  - [ ] 评论系统 giscus
+  - [ ] RSS 订阅
 
+## 13 软件工程实践
 
+- 项目管理
+  - [ ] Issue 管理规范
+  - [ ] 看板与迭代
+  - [ ] 路线图编写
+  - [ ] 发布流程与检查清单
+- 质量保障
+  - [ ] 代码评审流程
+  - [ ] CI 门禁与合并策略
+  - [ ] 技术债管理
+  - [ ] 事后复盘
+- 开源协作
+  - [ ] CONTRIBUTING 与 Code of Conduct
+  - [ ] 开源许可证选择
+  - [ ] 维护者与 Release 管理
+  - [ ] 安全披露 SECURITY.md
 
+## 14 开发环境与效率
 
-
-
-
-
-
-
-
-
-
-
+- 容器与环境
+  - [ ] Dev Containers
+  - [ ] Docker 开发环境
+  - [ ] WSL2 开发
+  - [ ] Nix 与可复现环境
+  - [ ] direnv
+- 远程开发
+  - [ ] Remote SSH 实践
+  - [ ] Codespaces 与云开发环境
+  - [ ] JupyterHub
+  - [ ] 开发板与交叉开发环境
+- 效率工具
+  - [ ] 终端 Shell 别名与函数
+  - [ ] Makefile 与 just 任务运行
+  - [ ] pre-commit 全家桶
+  - [ ] 自动化脚本与 Git 钩子
 
