@@ -1054,6 +1054,42 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Network ARP",
+      "group": 2,
+      "title": "ARP 协议",
+      "url": "https://junxnone.github.io/xwiki/#/0614_Network_ARP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network NDP",
+      "group": 2,
+      "title": "NDP 与邻居发现",
+      "url": "https://junxnone.github.io/xwiki/#/0615_Network_NDP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network Bluetooth",
+      "group": 2,
+      "title": "蓝牙网络",
+      "url": "https://junxnone.github.io/xwiki/#/0619_Network_Bluetooth",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network PoE",
+      "group": 2,
+      "title": "以太网供电 PoE",
+      "url": "https://junxnone.github.io/xwiki/#/0620_Network_PoE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Hardware CPU Intel",
       "group": 3,
       "title": "Intel CPU",
@@ -4168,6 +4204,33 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Network MTU Jumbo",
+      "group": 3,
+      "title": "MTU 与 Jumbo Frame",
+      "url": "https://junxnone.github.io/xwiki/#/0613_Network_MTU_Jumbo",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network Cast Types",
+      "group": 3,
+      "title": "广播 组播 单播",
+      "url": "https://junxnone.github.io/xwiki/#/0616_Network_Cast_Types",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network WiFi Basics",
+      "group": 3,
+      "title": "WiFi 基础与标准",
+      "url": "https://junxnone.github.io/xwiki/#/0617_Network_WiFi_Basics",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -4964,6 +5027,15 @@
       "group": 4,
       "title": "交换机与 MAC 地址表",
       "url": "https://junxnone.github.io/xwiki/#/0609_Network_Switch_MAC_Table",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network WiFi Channel Roaming",
+      "group": 4,
+      "title": "WiFi 信道与漫游",
+      "url": "https://junxnone.github.io/xwiki/#/0618_Network_WiFi_Channel_Roaming",
       "visible": true,
       "expand": true,
       "childLinks": []

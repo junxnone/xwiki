@@ -362,6 +362,19 @@
   - [IPv4 与 IPv6](/0605_Network_IPv4_IPv6)
   - [私有地址与公网地址](/0606_Network_Private_Public_Address)
   - [端口与套接字地址](/0607_Network_Port_Socket_Address)
+  - [以太网帧格式](/0608_Network_Ethernet_Frame)
+  - [交换机与 MAC 地址表](/0609_Network_Switch_MAC_Table)
+  - [VLAN](/0610_Network_VLAN)
+  - [生成树 STP](/0611_Network_STP)
+  - [链路聚合 LACP](/0612_Network_LACP)
+  - [MTU 与 Jumbo Frame](/0613_Network_MTU_Jumbo)
+  - [ARP 协议](/0614_Network_ARP)
+  - [NDP 与邻居发现](/0615_Network_NDP)
+  - [广播 组播 单播](/0616_Network_Cast_Types)
+  - [WiFi 基础与标准](/0617_Network_WiFi_Basics)
+  - [WiFi 信道与漫游](/0618_Network_WiFi_Channel_Roaming)
+  - [蓝牙网络](/0619_Network_Bluetooth)
+  - [以太网供电 PoE](/0620_Network_PoE)
 - [硬件](/0001_Hardware)
   - [[硬件 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0339_Hardware_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0339_Hardware_RoadMap)
   - [硬件阅读路径](/0453_Hardware_Paths)
@@ -566,17 +579,7 @@
   - [Word Cloud  - 词云生成](/0233_X_WordCloud)
   - [iso3dfd](/0209_X_iso3dfd)
 - [参考资源](/0247_Reference)
-- 未归类
-  - Network
-    - Ethernet
-      - [以太网帧格式](/0608_Network_Ethernet_Frame)
-    - [链路聚合 LACP](/0612_Network_LACP)
-    - [生成树 STP](/0611_Network_STP)
-    - Switch
-      - MAC
-        - [交换机与 MAC 地址表](/0609_Network_Switch_MAC_Table)
-    - [VLAN](/0610_Network_VLAN)
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2211211201</sub></kbd>
+<kbd><sub>@2212041201</sub></kbd>
