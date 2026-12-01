@@ -4,6 +4,16 @@
 
 #### **Created**
 
+- 2026-12-01 09:16&nbsp;&nbsp; [pytest](/0543_Programing_test_pytest)&nbsp;&nbsp; :bookmark:Programing :bookmark:test :bookmark:pytest
+- 2026-12-01 09:16&nbsp;&nbsp; [Catch2](/0542_Programing_test_Catch2)&nbsp;&nbsp; :bookmark:Programing :bookmark:test :bookmark:Catch2
+- 2026-12-01 09:15&nbsp;&nbsp; [Valgrind](/0541_Programing_Debug_Valgrind)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:Valgrind
+- 2026-12-01 09:15&nbsp;&nbsp; [ThreadSanitizer](/0540_Programing_Debug_TSan)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:TSan
+- 2026-12-01 09:15&nbsp;&nbsp; [UndefinedBehaviorSanitizer](/0539_Programing_Debug_UBSan)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:UBSan
+- 2026-12-01 09:15&nbsp;&nbsp; [AddressSanitizer](/0538_Programing_Debug_ASan)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:ASan
+- 2026-12-01 09:15&nbsp;&nbsp; [VS Code 调试配置](/0537_Programing_Debug_VSCode)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:VSCode
+- 2026-12-01 09:15&nbsp;&nbsp; [WinDbg](/0536_Programing_Debug_WinDbg)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:WinDbg
+- 2026-12-01 09:15&nbsp;&nbsp; [Visual Studio 调试器](/0535_Programing_Debug_VisualStudio)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:VisualStudio
+- 2026-12-01 09:15&nbsp;&nbsp; [LLDB](/0534_Programing_Debug_LLDB)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:LLDB
 - 2026-12-01 04:13&nbsp;&nbsp; [gdbserver 远程调试](/0533_Programing_Debug_GDB_Server)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:GDB :bookmark:Server
 - 2026-12-01 04:13&nbsp;&nbsp; [core dump 分析](/0532_Programing_Debug_GDB_Core)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:GDB :bookmark:Core
 - 2026-12-01 04:13&nbsp;&nbsp; [多线程调试](/0531_Programing_Debug_GDB_Thread)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:GDB :bookmark:Thread
@@ -485,7 +495,17 @@
 
 #### **Updated**
 
-- 2026-12-01 04:13&nbsp;&nbsp; [[开发工具 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0337_Programing_DevTools_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0337_Programing_DevTools_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DevTools :bookmark:RoadMap
+- 2026-12-01 09:16&nbsp;&nbsp; [[开发工具 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0337_Programing_DevTools_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0337_Programing_DevTools_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DevTools :bookmark:RoadMap
+- 2026-12-01 09:16&nbsp;&nbsp; [pytest](/0543_Programing_test_pytest)&nbsp;&nbsp; :bookmark:Programing :bookmark:test :bookmark:pytest
+- 2026-12-01 09:16&nbsp;&nbsp; [Catch2](/0542_Programing_test_Catch2)&nbsp;&nbsp; :bookmark:Programing :bookmark:test :bookmark:Catch2
+- 2026-12-01 09:15&nbsp;&nbsp; [Valgrind](/0541_Programing_Debug_Valgrind)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:Valgrind
+- 2026-12-01 09:15&nbsp;&nbsp; [ThreadSanitizer](/0540_Programing_Debug_TSan)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:TSan
+- 2026-12-01 09:15&nbsp;&nbsp; [UndefinedBehaviorSanitizer](/0539_Programing_Debug_UBSan)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:UBSan
+- 2026-12-01 09:15&nbsp;&nbsp; [AddressSanitizer](/0538_Programing_Debug_ASan)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:ASan
+- 2026-12-01 09:15&nbsp;&nbsp; [VS Code 调试配置](/0537_Programing_Debug_VSCode)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:VSCode
+- 2026-12-01 09:15&nbsp;&nbsp; [WinDbg](/0536_Programing_Debug_WinDbg)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:WinDbg
+- 2026-12-01 09:15&nbsp;&nbsp; [Visual Studio 调试器](/0535_Programing_Debug_VisualStudio)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:VisualStudio
+- 2026-12-01 09:15&nbsp;&nbsp; [LLDB](/0534_Programing_Debug_LLDB)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:LLDB
 - 2026-12-01 04:13&nbsp;&nbsp; [gdbserver 远程调试](/0533_Programing_Debug_GDB_Server)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:GDB :bookmark:Server
 - 2026-12-01 04:13&nbsp;&nbsp; [core dump 分析](/0532_Programing_Debug_GDB_Core)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:GDB :bookmark:Core
 - 2026-12-01 04:13&nbsp;&nbsp; [多线程调试](/0531_Programing_Debug_GDB_Thread)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:GDB :bookmark:Thread

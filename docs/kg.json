@@ -3529,6 +3529,96 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Programing Debug LLDB",
+      "group": 3,
+      "title": "LLDB",
+      "url": "https://junxnone.github.io/xwiki/#/0534_Programing_Debug_LLDB",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Debug VisualStudio",
+      "group": 3,
+      "title": "Visual Studio 调试器",
+      "url": "https://junxnone.github.io/xwiki/#/0535_Programing_Debug_VisualStudio",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Debug WinDbg",
+      "group": 3,
+      "title": "WinDbg",
+      "url": "https://junxnone.github.io/xwiki/#/0536_Programing_Debug_WinDbg",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Debug VSCode",
+      "group": 3,
+      "title": "VS Code 调试配置",
+      "url": "https://junxnone.github.io/xwiki/#/0537_Programing_Debug_VSCode",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Debug ASan",
+      "group": 3,
+      "title": "AddressSanitizer",
+      "url": "https://junxnone.github.io/xwiki/#/0538_Programing_Debug_ASan",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Debug UBSan",
+      "group": 3,
+      "title": "UndefinedBehaviorSanitizer",
+      "url": "https://junxnone.github.io/xwiki/#/0539_Programing_Debug_UBSan",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Debug TSan",
+      "group": 3,
+      "title": "ThreadSanitizer",
+      "url": "https://junxnone.github.io/xwiki/#/0540_Programing_Debug_TSan",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Debug Valgrind",
+      "group": 3,
+      "title": "Valgrind",
+      "url": "https://junxnone.github.io/xwiki/#/0541_Programing_Debug_Valgrind",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing test Catch2",
+      "group": 3,
+      "title": "Catch2",
+      "url": "https://junxnone.github.io/xwiki/#/0542_Programing_test_Catch2",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing test pytest",
+      "group": 3,
+      "title": "pytest",
+      "url": "https://junxnone.github.io/xwiki/#/0543_Programing_test_pytest",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -6479,6 +6569,20 @@
     {
       "source": "xwiki Programing test",
       "target": "xwiki Programing test googletest",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing test",
+      "target": "xwiki Programing test Catch2",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing test",
+      "target": "xwiki Programing test pytest",
       "value": 3,
       "visible": true,
       "expand": true
