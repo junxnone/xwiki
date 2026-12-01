@@ -296,6 +296,20 @@ mode: tree
   - @0649  # VPN 基础 IPsec WireGuard
   - @0650  # Zero Trust
   - @0651  # 抓包分析可疑流量
+  - @0652  # netplan 与 systemd-networkd
+  - @0653  # 网桥 bridge 与 veth
+  - @0654  # 虚拟网卡 TUN TAP
+  - @0655  # traceroute 与 mtr
+  - @0656  # curl 与 wget
+  - @0657  # nc 与 socat
+  - @0658  # nmap 端口扫描
+  - @0659  # dig 与 nslookup
+  - @0660  # BPF 过滤表达式
+  - @0661  # 解读抓包 握手与重传
+  - @0662  # TLS 抓包与解密
+  - @0663  # 带宽与时延测量方法
+  - @0664  # 丢包与重传分析
+  - @0665  # 网络流量监控 iftop nethogs
 - @0001  # 硬件
   - @0339  # 硬件 RoadMap
   - @0453  # 硬件阅读路径
