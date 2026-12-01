@@ -3790,6 +3790,15 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Doc Tools Doxygen",
+      "group": 3,
+      "title": "Doxygen",
+      "url": "https://junxnone.github.io/xwiki/#/0563_Doc_Tools_Doxygen",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -7118,6 +7127,13 @@
     {
       "source": "xwiki Doc Tools",
       "target": "xwiki Doc Tools pandoc",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Doc Tools",
+      "target": "xwiki Doc Tools Doxygen",
       "value": 3,
       "visible": true,
       "expand": true
