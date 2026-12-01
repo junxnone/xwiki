@@ -3,7 +3,7 @@
 | Title     | Programing DevTools RoadMap                          |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-28T14:28:29Z`                               |
-| Updated @ | `2026-12-01T01:22:50Z`                               |
+| Updated @ | `2026-12-01T01:29:34Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/337) |
 
@@ -274,24 +274,24 @@
       - [x] [表格](/0138_Doc_Markdown_Table)
       - [x] [图像](/0139_Doc_Markdown_Image)
       - [x] [GitHub Emoji](/0160_Doc_Markdown_GithubEmoji)
-      - [ ] 代码块与语法高亮
-      - [ ] 数学公式 LaTeX
-      - [ ] GFM 扩展语法
-      - [ ] markdownlint
+      - [x] [代码块与语法高亮](/0554_Doc_Markdown_Code)
+      - [x] [数学公式 LaTeX](/0555_Doc_Markdown_Math)
+      - [x] [GFM 扩展语法](/0556_Doc_Markdown_GFM)
+      - [x] [markdownlint](/0557_Doc_Markdown_markdownlint)
   - 其他标记语言
       - [x] [YAML](/0140_Doc_YAML)
       - [x] [reStructuredText](/0246_Doc_reStructuredText)
-      - [ ] TOML
-      - [ ] AsciiDoc
+      - [x] [TOML](/0558_Doc_TOML)
+      - [x] [AsciiDoc](/0559_Doc_AsciiDoc)
 
 ## 11 文档 图表与工具
 
   - 图表
       - [x] [Mermaid](/0242_Doc_Mermaid)
       - [x] [FlameGraph](/0285_Doc_FlameGraph)
-      - [ ] PlantUML
-      - [ ] Graphviz
-      - [ ] draw.io
+      - [x] [PlantUML](/0560_Doc_PlantUML)
+      - [x] [Graphviz](/0561_Doc_Graphviz)
+      - [x] [draw.io](/0562_Doc_drawio)
   - Pandoc
       - [x] [文档工具概览](/0271_Doc_Tools)
       - [x] [Pandoc](/0268_Doc_Tools_pandoc)
@@ -300,7 +300,7 @@
       - [x] [合并 Markdown](/0272_Doc_Tools_pandoc_mergemd)
       - [x] [提取媒体文件](/0270_Doc_Tools_pandoc_extractmedia)
   - API 文档
-      - [ ] Doxygen
+      - [x] [Doxygen](/0563_Doc_Tools_Doxygen)
       - [ ] Sphinx
       - [ ] MkDocs
 
