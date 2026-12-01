@@ -520,6 +520,7 @@
 
 #### **Updated**
 
+- 2026-12-01 09:35&nbsp;&nbsp; [Git RoadMap](/0454_Tools_Git_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:RoadMap
 - 2026-12-01 09:33&nbsp;&nbsp; [[开发工具 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0337_Programing_DevTools_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0337_Programing_DevTools_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DevTools :bookmark:RoadMap
 - 2026-12-01 09:33&nbsp;&nbsp; [VitePress](/0568_Tools_Github_Pages_VitePress)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:VitePress
 - 2026-12-01 09:33&nbsp;&nbsp; [Hugo](/0567_Tools_Github_Pages_Hugo)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:Hugo
@@ -635,7 +636,6 @@
 - 2026-12-01 03:19&nbsp;&nbsp; [init clone add commit](/0457_Tools_Git_Basic)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Basic
 - 2026-12-01 03:19&nbsp;&nbsp; [工作区 暂存区 仓库](/0456_Tools_Git_Areas)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Areas
 - 2026-12-01 03:19&nbsp;&nbsp; [集中式与分布式](/0455_Tools_Git_Distributed)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Distributed
-- 2026-12-01 00:12&nbsp;&nbsp; [Git RoadMap](/0454_Tools_Git_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:RoadMap
 - 2026-12-01 00:12&nbsp;&nbsp; [[硬件 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0339_Hardware_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
 - 2026-12-01 00:12&nbsp;&nbsp; [[C/C++ RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0335_Programing_CPP_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0335_Programing_CPP_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:RoadMap
 - 2026-11-30 17:57&nbsp;&nbsp; [GCC](/0159_Programing_Compiler_GCC)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:GCC
