@@ -559,6 +559,8 @@
 - 未归类
   - Network
     - [数据封装与解封装](/0599_Network_Encapsulation)
+    - IPv4
+      - [IPv4 与 IPv6](/0605_Network_IPv4_IPv6)
     - Learning
       - [网络学习路径与工具清单](/0602_Network_Learning_Path)
     - MAC
@@ -569,6 +571,12 @@
         - [网络分层模型 OSI 与 TCP/IP](/0598_Network_OSI_TCPIP_Model)
     - Performance
       - [带宽 延迟 丢包 抖动](/0601_Network_Performance_Metrics)
+    - Port
+      - Socket
+        - [端口与套接字地址](/0607_Network_Port_Socket_Address)
+    - Private
+      - Public
+        - [私有地址与公网地址](/0606_Network_Private_Public_Address)
     - Subnet
       - [子网掩码与 CIDR](/0604_Network_Subnet_CIDR)
     - Terms
@@ -576,4 +584,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2205051201</sub></kbd>
+<kbd><sub>@2205281201</sub></kbd>
