@@ -3619,6 +3619,96 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Programing test mock",
+      "group": 3,
+      "title": "mock",
+      "url": "https://junxnone.github.io/xwiki/#/0544_Programing_test_mock",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing test Coverage",
+      "group": 3,
+      "title": "测试覆盖率 gcov lcov",
+      "url": "https://junxnone.github.io/xwiki/#/0545_Programing_test_Coverage",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing test Integration",
+      "group": 3,
+      "title": "集成测试与回归测试",
+      "url": "https://junxnone.github.io/xwiki/#/0546_Programing_test_Integration",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing test CTest",
+      "group": 3,
+      "title": "CTest",
+      "url": "https://junxnone.github.io/xwiki/#/0547_Programing_test_CTest",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Lint clangtidy",
+      "group": 3,
+      "title": "clang-tidy",
+      "url": "https://junxnone.github.io/xwiki/#/0548_Programing_Lint_clangtidy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Lint cppcheck",
+      "group": 3,
+      "title": "cppcheck",
+      "url": "https://junxnone.github.io/xwiki/#/0549_Programing_Lint_cppcheck",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Lint ruff",
+      "group": 3,
+      "title": "ruff",
+      "url": "https://junxnone.github.io/xwiki/#/0550_Programing_Lint_ruff",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Format clangformat",
+      "group": 3,
+      "title": "clang-format",
+      "url": "https://junxnone.github.io/xwiki/#/0551_Programing_Format_clangformat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Format EditorConfig",
+      "group": 3,
+      "title": "EditorConfig",
+      "url": "https://junxnone.github.io/xwiki/#/0552_Programing_Format_EditorConfig",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Review Checklist",
+      "group": 3,
+      "title": "代码评审清单",
+      "url": "https://junxnone.github.io/xwiki/#/0553_Programing_Review_Checklist",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -6583,6 +6673,34 @@
     {
       "source": "xwiki Programing test",
       "target": "xwiki Programing test pytest",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing test",
+      "target": "xwiki Programing test mock",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing test",
+      "target": "xwiki Programing test Coverage",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing test",
+      "target": "xwiki Programing test Integration",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing test",
+      "target": "xwiki Programing test CTest",
       "value": 3,
       "visible": true,
       "expand": true

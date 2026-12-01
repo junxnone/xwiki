@@ -4,6 +4,16 @@
 
 #### **Created**
 
+- 2026-12-01 09:22&nbsp;&nbsp; [代码评审清单](/0553_Programing_Review_Checklist)&nbsp;&nbsp; :bookmark:Programing :bookmark:Review :bookmark:Checklist
+- 2026-12-01 09:22&nbsp;&nbsp; [EditorConfig](/0552_Programing_Format_EditorConfig)&nbsp;&nbsp; :bookmark:Programing :bookmark:Format :bookmark:EditorConfig
+- 2026-12-01 09:22&nbsp;&nbsp; [clang-format](/0551_Programing_Format_clangformat)&nbsp;&nbsp; :bookmark:Programing :bookmark:Format :bookmark:clangformat
+- 2026-12-01 09:22&nbsp;&nbsp; [ruff](/0550_Programing_Lint_ruff)&nbsp;&nbsp; :bookmark:Programing :bookmark:Lint :bookmark:ruff
+- 2026-12-01 09:22&nbsp;&nbsp; [cppcheck](/0549_Programing_Lint_cppcheck)&nbsp;&nbsp; :bookmark:Programing :bookmark:Lint :bookmark:cppcheck
+- 2026-12-01 09:22&nbsp;&nbsp; [clang-tidy](/0548_Programing_Lint_clangtidy)&nbsp;&nbsp; :bookmark:Programing :bookmark:Lint :bookmark:clangtidy
+- 2026-12-01 09:22&nbsp;&nbsp; [CTest](/0547_Programing_test_CTest)&nbsp;&nbsp; :bookmark:Programing :bookmark:test :bookmark:CTest
+- 2026-12-01 09:22&nbsp;&nbsp; [集成测试与回归测试](/0546_Programing_test_Integration)&nbsp;&nbsp; :bookmark:Programing :bookmark:test :bookmark:Integration
+- 2026-12-01 09:22&nbsp;&nbsp; [测试覆盖率 gcov lcov](/0545_Programing_test_Coverage)&nbsp;&nbsp; :bookmark:Programing :bookmark:test :bookmark:Coverage
+- 2026-12-01 09:21&nbsp;&nbsp; [mock](/0544_Programing_test_mock)&nbsp;&nbsp; :bookmark:Programing :bookmark:test :bookmark:mock
 - 2026-12-01 09:16&nbsp;&nbsp; [pytest](/0543_Programing_test_pytest)&nbsp;&nbsp; :bookmark:Programing :bookmark:test :bookmark:pytest
 - 2026-12-01 09:16&nbsp;&nbsp; [Catch2](/0542_Programing_test_Catch2)&nbsp;&nbsp; :bookmark:Programing :bookmark:test :bookmark:Catch2
 - 2026-12-01 09:15&nbsp;&nbsp; [Valgrind](/0541_Programing_Debug_Valgrind)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:Valgrind
@@ -495,7 +505,17 @@
 
 #### **Updated**
 
-- 2026-12-01 09:16&nbsp;&nbsp; [[开发工具 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0337_Programing_DevTools_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0337_Programing_DevTools_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DevTools :bookmark:RoadMap
+- 2026-12-01 09:22&nbsp;&nbsp; [[开发工具 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0337_Programing_DevTools_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0337_Programing_DevTools_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DevTools :bookmark:RoadMap
+- 2026-12-01 09:22&nbsp;&nbsp; [代码评审清单](/0553_Programing_Review_Checklist)&nbsp;&nbsp; :bookmark:Programing :bookmark:Review :bookmark:Checklist
+- 2026-12-01 09:22&nbsp;&nbsp; [EditorConfig](/0552_Programing_Format_EditorConfig)&nbsp;&nbsp; :bookmark:Programing :bookmark:Format :bookmark:EditorConfig
+- 2026-12-01 09:22&nbsp;&nbsp; [clang-format](/0551_Programing_Format_clangformat)&nbsp;&nbsp; :bookmark:Programing :bookmark:Format :bookmark:clangformat
+- 2026-12-01 09:22&nbsp;&nbsp; [ruff](/0550_Programing_Lint_ruff)&nbsp;&nbsp; :bookmark:Programing :bookmark:Lint :bookmark:ruff
+- 2026-12-01 09:22&nbsp;&nbsp; [cppcheck](/0549_Programing_Lint_cppcheck)&nbsp;&nbsp; :bookmark:Programing :bookmark:Lint :bookmark:cppcheck
+- 2026-12-01 09:22&nbsp;&nbsp; [clang-tidy](/0548_Programing_Lint_clangtidy)&nbsp;&nbsp; :bookmark:Programing :bookmark:Lint :bookmark:clangtidy
+- 2026-12-01 09:22&nbsp;&nbsp; [CTest](/0547_Programing_test_CTest)&nbsp;&nbsp; :bookmark:Programing :bookmark:test :bookmark:CTest
+- 2026-12-01 09:22&nbsp;&nbsp; [集成测试与回归测试](/0546_Programing_test_Integration)&nbsp;&nbsp; :bookmark:Programing :bookmark:test :bookmark:Integration
+- 2026-12-01 09:22&nbsp;&nbsp; [测试覆盖率 gcov lcov](/0545_Programing_test_Coverage)&nbsp;&nbsp; :bookmark:Programing :bookmark:test :bookmark:Coverage
+- 2026-12-01 09:21&nbsp;&nbsp; [mock](/0544_Programing_test_mock)&nbsp;&nbsp; :bookmark:Programing :bookmark:test :bookmark:mock
 - 2026-12-01 09:16&nbsp;&nbsp; [pytest](/0543_Programing_test_pytest)&nbsp;&nbsp; :bookmark:Programing :bookmark:test :bookmark:pytest
 - 2026-12-01 09:16&nbsp;&nbsp; [Catch2](/0542_Programing_test_Catch2)&nbsp;&nbsp; :bookmark:Programing :bookmark:test :bookmark:Catch2
 - 2026-12-01 09:15&nbsp;&nbsp; [Valgrind](/0541_Programing_Debug_Valgrind)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:Valgrind
