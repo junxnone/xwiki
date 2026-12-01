@@ -1027,6 +1027,33 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Network VLAN",
+      "group": 2,
+      "title": "VLAN",
+      "url": "https://junxnone.github.io/xwiki/#/0610_Network_VLAN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network STP",
+      "group": 2,
+      "title": "生成树 STP",
+      "url": "https://junxnone.github.io/xwiki/#/0611_Network_STP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network LACP",
+      "group": 2,
+      "title": "链路聚合 LACP",
+      "url": "https://junxnone.github.io/xwiki/#/0612_Network_LACP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Hardware CPU Intel",
       "group": 3,
       "title": "Intel CPU",
@@ -4132,6 +4159,15 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Network Ethernet Frame",
+      "group": 3,
+      "title": "以太网帧格式",
+      "url": "https://junxnone.github.io/xwiki/#/0608_Network_Ethernet_Frame",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -4919,6 +4955,15 @@
       "group": 4,
       "title": "端口与套接字地址",
       "url": "https://junxnone.github.io/xwiki/#/0607_Network_Port_Socket_Address",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network Switch MAC Table",
+      "group": 4,
+      "title": "交换机与 MAC 地址表",
+      "url": "https://junxnone.github.io/xwiki/#/0609_Network_Switch_MAC_Table",
       "visible": true,
       "expand": true,
       "childLinks": []
