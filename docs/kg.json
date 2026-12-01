@@ -1189,6 +1189,15 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Network Nmap",
+      "group": 2,
+      "title": "nmap 端口扫描",
+      "url": "https://junxnone.github.io/xwiki/#/0658_Network_Nmap",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Hardware CPU Intel",
       "group": 3,
       "title": "Intel CPU",
@@ -4456,6 +4465,105 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Network Netplan Networkd",
+      "group": 3,
+      "title": "netplan 与 systemd-networkd",
+      "url": "https://junxnone.github.io/xwiki/#/0652_Network_Netplan_Networkd",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network Bridge Veth",
+      "group": 3,
+      "title": "网桥 bridge 与 veth",
+      "url": "https://junxnone.github.io/xwiki/#/0653_Network_Bridge_Veth",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network TUN TAP",
+      "group": 3,
+      "title": "虚拟网卡 TUN TAP",
+      "url": "https://junxnone.github.io/xwiki/#/0654_Network_TUN_TAP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network Traceroute MTR",
+      "group": 3,
+      "title": "traceroute 与 mtr",
+      "url": "https://junxnone.github.io/xwiki/#/0655_Network_Traceroute_MTR",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network Curl Wget",
+      "group": 3,
+      "title": "curl 与 wget",
+      "url": "https://junxnone.github.io/xwiki/#/0656_Network_Curl_Wget",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network Nc Socat",
+      "group": 3,
+      "title": "nc 与 socat",
+      "url": "https://junxnone.github.io/xwiki/#/0657_Network_Nc_Socat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network Dig Nslookup",
+      "group": 3,
+      "title": "dig 与 nslookup",
+      "url": "https://junxnone.github.io/xwiki/#/0659_Network_Dig_Nslookup",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network BPF Filter",
+      "group": 3,
+      "title": "BPF 过滤表达式",
+      "url": "https://junxnone.github.io/xwiki/#/0660_Network_BPF_Filter",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network Capture Reading",
+      "group": 3,
+      "title": "解读抓包 握手与重传",
+      "url": "https://junxnone.github.io/xwiki/#/0661_Network_Capture_Reading",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network TLS Decrypt",
+      "group": 3,
+      "title": "TLS 抓包与解密",
+      "url": "https://junxnone.github.io/xwiki/#/0662_Network_TLS_Decrypt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network Traffic Monitor",
+      "group": 3,
+      "title": "网络流量监控 iftop nethogs",
+      "url": "https://junxnone.github.io/xwiki/#/0665_Network_Traffic_Monitor",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -5315,6 +5423,24 @@
       "group": 4,
       "title": "VPN 基础 IPsec WireGuard",
       "url": "https://junxnone.github.io/xwiki/#/0649_Network_VPN_IPsec_WireGuard",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network Bandwidth Latency Measure",
+      "group": 4,
+      "title": "带宽与时延测量方法",
+      "url": "https://junxnone.github.io/xwiki/#/0663_Network_Bandwidth_Latency_Measure",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network Loss Retransmission Analysis",
+      "group": 4,
+      "title": "丢包与重传分析",
+      "url": "https://junxnone.github.io/xwiki/#/0664_Network_Loss_Retransmission_Analysis",
       "visible": true,
       "expand": true,
       "childLinks": []
