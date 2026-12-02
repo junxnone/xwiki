@@ -2,18 +2,13 @@
 Title | Programing Python assert
 -- | --
 Created @ | `2019-11-15T06:21:57Z`
-Last Modify @| `2022-12-22T06:36:35Z`
+Updated @| `2026-12-02T09:42:15Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/94)
 
 ---
-## Reference
 
-- [bandit - B101: Test for use of assert](https://bandit.readthedocs.io/en/latest/plugins/b101_assert_used.html)
-- [The assert statement](https://docs.python.org/3/reference/simple_stmts.html#the-assert-statement)
-- [python断言(assert) 与 __debug__](https://blog.csdn.net/You_are_my_dream/article/details/53328293)
-
-## Brief
+# assert
 
 **Python assert（断言）用于判断一个表达式，在表达式条件为 false 的时候触发异常。**
 ```
@@ -73,3 +68,10 @@ if len(net.inputs.keys()) != 1:
     print("Sample supports only YOLO V3 based single input topologies")
     sys.exit(1)
 ```
+
+## Reference
+
+- [bandit - B101: Test for use of assert](https://bandit.readthedocs.io/en/latest/plugins/b101_assert_used.html)
+- [The assert statement](https://docs.python.org/3/reference/simple_stmts.html#the-assert-statement)
+- [python断言(assert) 与 __debug__](https://blog.csdn.net/You_are_my_dream/article/details/53328293)
+
