@@ -3,25 +3,13 @@
 | Title     | Tools Github Pages BaiduMap                          |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2021-02-09T09:21:30Z`                               |
-| Updated @ | `2023-02-23T08:35:08Z`                               |
+| Updated @ | `2026-12-02T09:16:05Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/132) |
 
 -----
 
-## Reference
-
-  - [Baidu Map geojson
-    editor](https://lyj289.github.io/BaiduMap-geojson-editor/)
-  - [Google Map geojson
-    editor](https://tomscholz.github.io/geojson-editor/)
-  - [Baidu API Examples](http://lbsyun.baidu.com/jsdemo.htm#webgl0_1)
-  - [坐标拾取](http://api.map.baidu.com/lbsapi/getpoint/index.html)
-  - [坐标系转换](https://github.com/hujiulong/gcoord/wiki/%E5%9C%B0%E7%90%86%E5%9D%90%E6%A0%87%E7%B3%BB)
-  - [Baidu Map API
-    Reference](https://mapopen-pub-jsapi.bj.bcebos.com/jsapi/reference/jsapi_reference.html)
-  - [JavaScript API
-    GL](https://lbsyun.baidu.com/index.php?title=jspopularGL)
+# Baidu Map
 
 ## TODO
 
@@ -52,3 +40,17 @@
 | 21 |                           | 从 geojson 中构建多点移动轨迹 |                                                    |
 
   - [baidu map develop to gitee](./baidu_map_develop_to_gitee)
+
+## Reference
+
+  - [Baidu Map geojson
+    editor](https://lyj289.github.io/BaiduMap-geojson-editor/)
+  - [Google Map geojson
+    editor](https://tomscholz.github.io/geojson-editor/)
+  - [Baidu API Examples](http://lbsyun.baidu.com/jsdemo.htm#webgl0_1)
+  - [坐标拾取](http://api.map.baidu.com/lbsapi/getpoint/index.html)
+  - [坐标系转换](https://github.com/hujiulong/gcoord/wiki/%E5%9C%B0%E7%90%86%E5%9D%90%E6%A0%87%E7%B3%BB)
+  - [Baidu Map API
+    Reference](https://mapopen-pub-jsapi.bj.bcebos.com/jsapi/reference/jsapi_reference.html)
+  - [JavaScript API
+    GL](https://lbsyun.baidu.com/index.php?title=jspopularGL)
