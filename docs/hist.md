@@ -668,6 +668,7 @@
 
 #### **Updated**
 
+- 2026-12-02 17:18&nbsp;&nbsp; [target 与现代 CMake](/0509_Build_Cmake_Target)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Target
 - 2026-12-02 17:16&nbsp;&nbsp; [Baidu Map](/0132_Tools_Github_Pages_BaiduMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:BaiduMap
 - 2026-12-02 11:30&nbsp;&nbsp; [Markline](/0131_Tools_Github_Pages_Markline)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:Markline
 - 2026-12-02 01:28&nbsp;&nbsp; [库相关工具](/0011_Programing_Library_Tools)&nbsp;&nbsp; :bookmark:Programing :bookmark:Library :bookmark:Tools
@@ -882,7 +883,6 @@
 - 2026-12-01 03:58&nbsp;&nbsp; [CMakePresets](/0512_Build_Cmake_Presets)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Presets
 - 2026-12-01 03:58&nbsp;&nbsp; [FetchContent](/0511_Build_Cmake_FetchContent)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:FetchContent
 - 2026-12-01 03:58&nbsp;&nbsp; [find_package 与 Config 文件](/0510_Build_Cmake_FindPackage)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:FindPackage
-- 2026-12-01 03:58&nbsp;&nbsp; [target 与现代 CMake](/0509_Build_Cmake_Target)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Target
 - 2026-12-01 03:57&nbsp;&nbsp; [Ninja](/0508_Build_Ninja)&nbsp;&nbsp; :bookmark:Build :bookmark:Ninja
 - 2026-12-01 03:57&nbsp;&nbsp; [模式规则](/0507_Build_Make_Pattern)&nbsp;&nbsp; :bookmark:Build :bookmark:Make :bookmark:Pattern
 - 2026-12-01 03:57&nbsp;&nbsp; [自动变量 $@ $<](/0506_Build_Make_AutoVar)&nbsp;&nbsp; :bookmark:Build :bookmark:Make :bookmark:AutoVar
