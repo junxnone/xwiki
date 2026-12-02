@@ -2,14 +2,14 @@
 Title | Build Cmake Target
 -- | --
 Created @ | `2026-11-30T19:58:03Z`
-Updated @| `2026-11-30T19:58:03Z`
+Updated @| `2026-12-02T09:18:45Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/509)
 
 ---
 # target 与现代 CMake
 
-**现代 CMake（Modern CMake，3.0+ 倡导，3.12+ 成熟）**的核心思想一句话：**以 target（目标）为中心，用属性描述每个目标的需求，通过链接关系自动传递**。不再使用全局的 `include_directories()`、`add_definitions()`、`link_libraries()` 这类"污染所有目标"的命令。理解 target 的 `PRIVATE/PUBLIC/INTERFACE`，就掌握了现代 CMake 的 80%。基础见 [CMake 概览](0053_Build_Cmake.md)、[语法](0055_Build_Cmake_语法.md)。
+**现代 CMake（Modern CMake，3.0+ 倡导，3.12+ 成熟）** 的核心思想一句话：**以 target（目标）为中心，用属性描述每个目标的需求，通过链接关系自动传递**。不再使用全局的 `include_directories()`、`add_definitions()`、`link_libraries()` 这类"污染所有目标"的命令。理解 target 的 `PRIVATE/PUBLIC/INTERFACE`，就掌握了现代 CMake 的 80%。基础见 [CMake 概览](0053_Build_Cmake.md)、[语法](0055_Build_Cmake_语法.md)。
 
 ## 什么是 target
 
