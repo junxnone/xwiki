@@ -1,18 +1,15 @@
 -----
 
-| Title         | Hypervisor Docker Dockerfile                        |
-| ------------- | --------------------------------------------------- |
-| Created @     | `2019-11-18T05:35:05Z`                              |
-| Last Modify @ | `2022-12-22T05:54:44Z`                              |
-| Labels        | \`\`                                                |
-| Edit @        | [here](https://github.com/junxnone/xwiki/issues/48) |
+| Title     | Hypervisor Docker Dockerfile                        |
+| --------- | --------------------------------------------------- |
+| Created @ | `2019-11-18T05:35:05Z`                              |
+| Updated @ | `2026-12-02T09:41:14Z`                              |
+| Labels    | \`\`                                                |
+| Edit @    | [here](https://github.com/junxnone/xwiki/issues/48) |
 
 -----
 
-## Reference
-
-  - [Dockerfile
-    reference](https://docs.docker.com/engine/reference/builder/)
+# Dockerfile
 
 ## UseCase
 
@@ -35,3 +32,8 @@
     ADD requirements.txt .
     RUN pip3 install -r requirements.txt && \
         pip3 install bandit pylint
+
+## Reference
+
+  - [Dockerfile
+    reference](https://docs.docker.com/engine/reference/builder/)
