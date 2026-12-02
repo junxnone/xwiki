@@ -668,6 +668,7 @@
 
 #### **Updated**
 
+- 2026-12-02 17:42&nbsp;&nbsp; [assert](/0094_Programing_Python_assert)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:assert
 - 2026-12-02 17:41&nbsp;&nbsp; [Dockerfile](/0048_Hypervisor_Docker_Dockerfile)&nbsp;&nbsp; :bookmark:Hypervisor :bookmark:Docker :bookmark:Dockerfile
 - 2026-12-02 17:39&nbsp;&nbsp; [Host UI](/0051_Hypervisor_Docker_UI)&nbsp;&nbsp; :bookmark:Hypervisor :bookmark:Docker :bookmark:UI
 - 2026-12-02 17:33&nbsp;&nbsp; [JupyterLab](/0065_Tools_Jupyter_JupyterLab)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:JupyterLab
@@ -1308,7 +1309,6 @@
 - 2020-05-14 16:15&nbsp;&nbsp; [Regex 正则表达式](/0206_Programing_regex)&nbsp;&nbsp; :bookmark:Programing :bookmark:regex
 - 2020-03-19 14:36&nbsp;&nbsp; [移动数据到新位置](/0052_Hypervisor_Docker_MoveData)&nbsp;&nbsp; :bookmark:Hypervisor :bookmark:Docker :bookmark:MoveData
 - 2019-12-08 00:50&nbsp;&nbsp; [Arch](/0069_Tools_Jupyter_Arch)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:Arch
-- 2019-11-15 14:21&nbsp;&nbsp; [assert](/0094_Programing_Python_assert)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:assert
 - 2019-11-15 10:20&nbsp;&nbsp; [CICD](/0134_Tools_Gitlab_CICD)&nbsp;&nbsp; :bookmark:Tools :bookmark:Gitlab :bookmark:CICD
 - 2019-10-29 11:46&nbsp;&nbsp; [UseLocalPackage](/0068_Tools_Jupyter_UseLocalPackage)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:UseLocalPackage
 - 2019-09-08 17:40&nbsp;&nbsp; [Docker Image](/0070_Tools_Jupyter_DockerImage)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:DockerImage
