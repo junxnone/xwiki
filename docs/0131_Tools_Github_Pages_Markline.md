@@ -2,17 +2,16 @@
 Title | Tools Github Pages Markline
 -- | --
 Created @ | `2021-02-07T11:41:15Z`
-Last Modify @| `2022-12-22T07:04:03Z`
+Updated @| `2026-12-02T03:30:44Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/131)
 
 ---
-# Markline Timeline 
+# Markline 
 
-## Reference
-- [code](https://github.com/hotoo/markline)
+- Timeline 工具
 
-## Brief
+
 
 ## ~~Install~~
 
@@ -43,3 +42,8 @@ Num | Steps | Description
 - 可以一个仓库创建多条 `timeline web`, 参考 [这里](https://github.com/junxnone/ht)
 
 > 格式可以参考  [这里](https://github.com/junxnone/template_ht_markline)
+
+## Reference
+- [code](https://github.com/hotoo/markline)
+
+
