@@ -668,6 +668,7 @@
 
 #### **Updated**
 
+- 2026-12-02 17:39&nbsp;&nbsp; [Host UI](/0051_Hypervisor_Docker_UI)&nbsp;&nbsp; :bookmark:Hypervisor :bookmark:Docker :bookmark:UI
 - 2026-12-02 17:33&nbsp;&nbsp; [JupyterLab](/0065_Tools_Jupyter_JupyterLab)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:JupyterLab
 - 2026-12-02 17:18&nbsp;&nbsp; [target 与现代 CMake](/0509_Build_Cmake_Target)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Target
 - 2026-12-02 17:16&nbsp;&nbsp; [Baidu Map](/0132_Tools_Github_Pages_BaiduMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:BaiduMap
@@ -1270,7 +1271,6 @@
 - 2022-12-22 16:27&nbsp;&nbsp; [文档文本](/0191_Doc)&nbsp;&nbsp; :bookmark:Doc
 - 2022-12-22 16:26&nbsp;&nbsp; [构建工具](/0190_Build)&nbsp;&nbsp; :bookmark:Build
 - 2022-12-15 09:59&nbsp;&nbsp; [manim](/0141_Tools_manim)&nbsp;&nbsp; :bookmark:Tools :bookmark:manim
-- 2022-08-25 15:27&nbsp;&nbsp; [Host UI](/0051_Hypervisor_Docker_UI)&nbsp;&nbsp; :bookmark:Hypervisor :bookmark:Docker :bookmark:UI
 - 2022-08-25 11:39&nbsp;&nbsp; [Issues](/0149_Hypervisor_Docker_Issues)&nbsp;&nbsp; :bookmark:Hypervisor :bookmark:Docker :bookmark:Issues
 - 2022-07-11 09:39&nbsp;&nbsp; [Base64](/0208_X_Base64)&nbsp;&nbsp; :bookmark:X :bookmark:Base64
 - 2022-05-27 16:22&nbsp;&nbsp; [switch](/0081_Programing_CPP_switch)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:switch
