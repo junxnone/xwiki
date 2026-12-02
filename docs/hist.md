@@ -668,6 +668,7 @@
 
 #### **Updated**
 
+- 2026-12-02 17:33&nbsp;&nbsp; [JupyterLab](/0065_Tools_Jupyter_JupyterLab)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:JupyterLab
 - 2026-12-02 17:18&nbsp;&nbsp; [target 与现代 CMake](/0509_Build_Cmake_Target)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Target
 - 2026-12-02 17:16&nbsp;&nbsp; [Baidu Map](/0132_Tools_Github_Pages_BaiduMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:BaiduMap
 - 2026-12-02 11:30&nbsp;&nbsp; [Markline](/0131_Tools_Github_Pages_Markline)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:Markline
@@ -1296,7 +1297,6 @@
 - 2021-02-13 11:29&nbsp;&nbsp; [部署到 Gitee](/0172_Tools_Github_Pages_BaiduMap_Issues)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:BaiduMap :bookmark:Issues
 - 2021-02-08 11:53&nbsp;&nbsp; [README Stats](/0127_Tools_Github_Pages_ReadmeStats)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:ReadmeStats
 - 2021-02-06 18:45&nbsp;&nbsp; [Geojson Map](/0177_Tools_Github_Pages_GeojsonMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:GeojsonMap
-- 2021-01-13 16:15&nbsp;&nbsp; [JupyterLab](/0065_Tools_Jupyter_JupyterLab)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:JupyterLab
 - 2020-11-03 10:53&nbsp;&nbsp; [Volume](/0049_Hypervisor_Docker_Volume)&nbsp;&nbsp; :bookmark:Hypervisor :bookmark:Docker :bookmark:Volume
 - 2020-11-01 15:58&nbsp;&nbsp; [动态显示图片](/0072_Tools_Jupyter_ShowImageDynamic)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:ShowImageDynamic
 - 2020-10-28 18:21&nbsp;&nbsp; [Tools](/0050_Hypervisor_Docker_Tools)&nbsp;&nbsp; :bookmark:Hypervisor :bookmark:Docker :bookmark:Tools
