@@ -1,23 +1,15 @@
 -----
 
-| Title         | Tools Jupyter JupyterLab                            |
-| ------------- | --------------------------------------------------- |
-| Created @     | `2021-01-13T08:15:18Z`                              |
-| Last Modify @ | `2022-12-22T06:13:12Z`                              |
-| Labels        | \`\`                                                |
-| Edit @        | [here](https://github.com/junxnone/xwiki/issues/65) |
+| Title     | Tools Jupyter JupyterLab                            |
+| --------- | --------------------------------------------------- |
+| Created @ | `2021-01-13T08:15:18Z`                              |
+| Updated @ | `2026-12-02T09:33:10Z`                              |
+| Labels    | \`\`                                                |
+| Edit @    | [here](https://github.com/junxnone/xwiki/issues/65) |
 
 -----
 
-## Reference
-
-  - [Docs](https://jupyterlab.readthedocs.io/en/stable/)
-  - [Jupyterlab 使用手册：号称要取代 Jupyter
-    Notebook](https://cloud.tencent.com/developer/article/1509069)
-  - [Jupyter
-    Widgets](https://ipywidgets.readthedocs.io/en/stable/user_install.html)
-
-## Brief
+# JupyterLab
 
   - Feature
       - 折叠单元格
@@ -86,3 +78,11 @@
     jupyter labextension install @jupyterlab/git
     pip install jupyterlab-git
     jupyter serverextension enable --py jupyterlab_git
+
+## Reference
+
+  - [Docs](https://jupyterlab.readthedocs.io/en/stable/)
+  - [Jupyterlab 使用手册：号称要取代 Jupyter
+    Notebook](https://cloud.tencent.com/developer/article/1509069)
+  - [Jupyter
+    Widgets](https://ipywidgets.readthedocs.io/en/stable/user_install.html)
