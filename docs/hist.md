@@ -564,7 +564,7 @@
 - 2021-04-08 16:24&nbsp;&nbsp; [Decorator 装饰器](/0088_Programing_Python_Decorator)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Decorator
 - 2021-03-10 13:45&nbsp;&nbsp; [psutil](/0098_Programing_Python_Tools_psutil)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:psutil
 - 2021-02-13 11:29&nbsp;&nbsp; [部署到 Gitee](/0172_Tools_Github_Pages_BaiduMap_Issues)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:BaiduMap :bookmark:Issues
-- 2021-02-09 17:21&nbsp;&nbsp; [BaiduMap](/0132_Tools_Github_Pages_BaiduMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:BaiduMap
+- 2021-02-09 17:21&nbsp;&nbsp; [Baidu Map](/0132_Tools_Github_Pages_BaiduMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:BaiduMap
 - 2021-02-08 11:53&nbsp;&nbsp; [README Stats](/0127_Tools_Github_Pages_ReadmeStats)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:ReadmeStats
 - 2021-02-07 19:41&nbsp;&nbsp; [Markline](/0131_Tools_Github_Pages_Markline)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:Markline
 - 2021-02-06 18:45&nbsp;&nbsp; [Geojson Map](/0177_Tools_Github_Pages_GeojsonMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:GeojsonMap
@@ -668,6 +668,7 @@
 
 #### **Updated**
 
+- 2026-12-02 17:16&nbsp;&nbsp; [Baidu Map](/0132_Tools_Github_Pages_BaiduMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:BaiduMap
 - 2026-12-02 11:30&nbsp;&nbsp; [Markline](/0131_Tools_Github_Pages_Markline)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:Markline
 - 2026-12-02 01:28&nbsp;&nbsp; [库相关工具](/0011_Programing_Library_Tools)&nbsp;&nbsp; :bookmark:Programing :bookmark:Library :bookmark:Tools
 - 2026-12-02 00:28&nbsp;&nbsp; [网络 RoadMap](/0569_Network_RoadMap)&nbsp;&nbsp; :bookmark:Network :bookmark:RoadMap
@@ -1263,7 +1264,6 @@
 - 2023-03-17 17:02&nbsp;&nbsp; [Intel GPUs Table](/0224_Hardware_GPU_iGPU_table)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:table
 - 2023-03-14 11:08&nbsp;&nbsp; [运算符重载](/0222_Programing_CPP_opoverloading)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:opoverloading
 - 2023-03-01 15:58&nbsp;&nbsp; [lambda](/0214_Programing_CPP_lambda)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:lambda
-- 2023-02-23 16:35&nbsp;&nbsp; [BaiduMap](/0132_Tools_Github_Pages_BaiduMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:BaiduMap
 - 2022-12-29 14:33&nbsp;&nbsp; [GithubEmoji](/0160_Doc_Markdown_GithubEmoji)&nbsp;&nbsp; :bookmark:Doc :bookmark:Markdown :bookmark:GithubEmoji
 - 2022-12-22 16:30&nbsp;&nbsp; [容器](/0192_Hypervisor)&nbsp;&nbsp; :bookmark:Hypervisor
 - 2022-12-22 16:27&nbsp;&nbsp; [文档文本](/0191_Doc)&nbsp;&nbsp; :bookmark:Doc

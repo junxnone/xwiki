@@ -242,7 +242,7 @@
       - [Mirror](/0128_Tools_Github_Pages_Mirror)
       - [README Stats](/0127_Tools_Github_Pages_ReadmeStats)
       - [Debug Github Pages](/0266_Tools_Github_Pages_Debug)
-      - [BaiduMap](/0132_Tools_Github_Pages_BaiduMap)
+      - [Baidu Map](/0132_Tools_Github_Pages_BaiduMap)
         - [部署到 Gitee](/0172_Tools_Github_Pages_BaiduMap_Issues)
       - [Geojson Map](/0177_Tools_Github_Pages_GeojsonMap)
       - [Markline](/0131_Tools_Github_Pages_Markline)
@@ -723,4 +723,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1131441202</sub></kbd>
+<kbd><sub>@1716581202</sub></kbd>
