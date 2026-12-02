@@ -1,21 +1,15 @@
 -----
 
-| Title         | Hypervisor Docker UI                                |
-| ------------- | --------------------------------------------------- |
-| Created @     | `2022-08-25T07:27:52Z`                              |
-| Last Modify @ | `2022-12-22T09:18:56Z`                              |
-| Labels        | \`\`                                                |
-| Edit @        | [here](https://github.com/junxnone/xwiki/issues/51) |
+| Title     | Hypervisor Docker UI                                |
+| --------- | --------------------------------------------------- |
+| Created @ | `2022-08-25T07:27:52Z`                              |
+| Updated @ | `2026-12-02T09:39:49Z`                              |
+| Labels    | \`\`                                                |
+| Edit @    | [here](https://github.com/junxnone/xwiki/issues/51) |
 
 -----
 
 # Host UI
-
-## Reference
-
-  - [Docker容器显示图形到宿主机屏幕](https://blog.csdn.net/Frank_Abagnale/article/details/80243939)
-
-## Brief
 
   - **两种方式**: `网络方式` 和 `挂载方式`
   - HOST 端安装有 Xserver
@@ -57,3 +51,7 @@
   - xarclock - 时钟小工具
 
 > 在 docker bash 中运行 xarclock, 可在当前 UI 显示时钟
+
+## Reference
+
+  - [Docker容器显示图形到宿主机屏幕](https://blog.csdn.net/Frank_Abagnale/article/details/80243939)
