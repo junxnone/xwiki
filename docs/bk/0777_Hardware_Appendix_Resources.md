@@ -3,7 +3,7 @@
 | Title     | Hardware Appendix Resources                          |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-09T10:53:59Z`                               |
-| Updated @ | `2026-12-09T10:53:59Z`                               |
+| Updated @ | `2026-12-09T11:01:12Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/777) |
 
@@ -11,7 +11,7 @@
 
 # 资料导航：书籍课程 论文与厂商文档
 
-本文汇总学习硬件的**推荐书籍与课程**、**关键论文**和**厂商文档入口**。链接与书目以官方页面为准。学习路径见《[系统分层](@A)》。
+本文汇总学习硬件的**推荐书籍与课程**、**关键论文**和**厂商文档入口**。链接与书目以官方页面为准。学习路径见《[系统分层](/0717_Hardware_System_Layers)》。
 
 ## 推荐书籍与课程
 
@@ -43,26 +43,26 @@
 | Coursera / edX 上的体系结构课程                        | 入门           |
 
 表中两列：「课程」「内容」。**学习建议**：先 CSAPP 建立整体，再读 CAQA
-的关键章节；读书同时做《[实验](@BA1)》，用实测验证书中的数字。
+的关键章节；读书同时做《[实验](/0773_Hardware_Lab_Cache)》，用实测验证书中的数字。
 
 ## 关键论文清单
 
-| 主题                 | 论文                                                                        | 价值                                                      |
-| ------------------ | ------------------------------------------------------------------------- | ------------------------------------------------------- |
-| **性能模型**           | Williams 等, *Roofline: An Insightful Visual Performance Model*, CACM 2009 | 算术强度与屋顶线，见《[Roofline 模型](/0406_Hardware_Perf_Roofline)》 |
-| **尾延迟**            | Dean & Barroso, *The Tail at Scale*, 2013                                 | 扇出与尾延迟                                                  |
-| **推测执行安全**         | Kocher 等, *Spectre Attacks*；Lipp 等, *Meltdown*                            | 见《[CPU 侧信道](@AU)》                                       |
-| **Rowhammer**      | Kim 等, *Flipping Bits in Memory Without Accessing Them*, ISCA 2014        | DRAM 可靠性与安全                                             |
-| **缓存一致性**          | Sorin, Hill, Wood, *A Primer on Memory Consistency and Cache Coherence*   | 一致性与内存模型                                                |
-| **TPU**            | Jouppi 等, *In-Datacenter Performance Analysis of a TPU*, ISCA 2017        | AI 加速器设计                                                |
-| **Transformer 加速** | Dao 等, *FlashAttention*, 2022                                             | IO 感知算法，见《[GPU 软件](@X)》                                 |
-| **LLM 推理**         | Kwon 等, *PagedAttention*, SOSP 2023                                       | KV Cache 管理，见《[推理服务](@AS1)》                             |
-| **规模与算力**          | Kaplan 等, *Scaling Laws*；Hoffmann 等, *Chinchilla*                         | 算力与数据配比                                                 |
-| **并行训练**           | Shoeybi 等, *Megatron-LM*；Rajbhandari 等, *ZeRO*                            | 见《[训练并行](@AR2)》《[训练显存](@AR1)》                           |
-| **数据中心**           | Barroso, Hölzle, *The Case for Energy-Proportional Computing*, 2007       | 能效比例性                                                   |
-| **存储**             | Rosenblum & Ousterhout, *Log-Structured File System*；Gray 等               | 日志结构与 SSD 的影响                                           |
-| **RISC 与 RISC-V**  | Patterson & Ditzel 的 RISC 论文；Asanović 等的 RISC-V 报告                        | 指令集演进，见《[RISC-V](@J)》                                   |
-| **网络**             | Alizadeh 等, *DCTCP*；Zhu 等, *DCQCN*                                        | 数据中心拥塞控制，见《[网络高级](@AI)》                                 |
+| 主题                 | 论文                                                                        | 价值                                                                                        |
+| ------------------ | ------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| **性能模型**           | Williams 等, *Roofline: An Insightful Visual Performance Model*, CACM 2009 | 算术强度与屋顶线，见《[Roofline 模型](/0406_Hardware_Perf_Roofline)》                                   |
+| **尾延迟**            | Dean & Barroso, *The Tail at Scale*, 2013                                 | 扇出与尾延迟                                                                                    |
+| **推测执行安全**         | Kocher 等, *Spectre Attacks*；Lipp 等, *Meltdown*                            | 见《[CPU 侧信道](/0767_Hardware_Security_SideChannel)》                                         |
+| **Rowhammer**      | Kim 等, *Flipping Bits in Memory Without Accessing Them*, ISCA 2014        | DRAM 可靠性与安全                                                                               |
+| **缓存一致性**          | Sorin, Hill, Wood, *A Primer on Memory Consistency and Cache Coherence*   | 一致性与内存模型                                                                                  |
+| **TPU**            | Jouppi 等, *In-Datacenter Performance Analysis of a TPU*, ISCA 2017        | AI 加速器设计                                                                                  |
+| **Transformer 加速** | Dao 等, *FlashAttention*, 2022                                             | IO 感知算法，见《[GPU 软件](/0742_Hardware_GPU_Software)》                                          |
+| **LLM 推理**         | Kwon 等, *PagedAttention*, SOSP 2023                                       | KV Cache 管理，见《[推理服务](/0764_Hardware_AI_Inference_Serving)》                                |
+| **规模与算力**          | Kaplan 等, *Scaling Laws*；Hoffmann 等, *Chinchilla*                         | 算力与数据配比                                                                                   |
+| **并行训练**           | Shoeybi 等, *Megatron-LM*；Rajbhandari 等, *ZeRO*                            | 见《[训练并行](/0763_Hardware_AI_Training_Parallel)》《[训练显存](/0762_Hardware_AI_Training_Memory)》 |
+| **数据中心**           | Barroso, Hölzle, *The Case for Energy-Proportional Computing*, 2007       | 能效比例性                                                                                     |
+| **存储**             | Rosenblum & Ousterhout, *Log-Structured File System*；Gray 等               | 日志结构与 SSD 的影响                                                                             |
+| **RISC 与 RISC-V**  | Patterson & Ditzel 的 RISC 论文；Asanović 等的 RISC-V 报告                        | 指令集演进，见《[RISC-V](/0726_Hardware_CPU_ISA_RISCV)》                                           |
+| **网络**             | Alizadeh 等, *DCTCP*；Zhu 等, *DCQCN*                                        | 数据中心拥塞控制，见《[网络高级](/0753_Hardware_Network_Advanced)》                                       |
 
 表中三列：「主题」「论文」「价值」。**会议与期刊**：体系结构顶会 **ISCA、MICRO、HPCA、ASPLOS**；系统
 **OSDI、SOSP、EuroSys、NSDI**；存储 **FAST**；芯片与电路 **ISSCC、Hot
@@ -88,12 +88,12 @@ Micro、CACM**。**阅读方法**：先读摘要、图与结论，再读方法�
   - 查**指令延迟与吞吐**用 uops.info、Agner Fog 的表；查**微架构细节**可读 Chips and
     Cheese、WikiChip、AnandTech 档案；
   - 勘误（errata）里记录了**真实硬件的缺陷**，排查诡异问题时先查；
-  - 开源硬件与文档：RISC-V、OpenTitan、Chipyard，见《[芯片设计](@AL)》；
-  - 数据手册（datasheet）的阅读方法见《[规格表单位外形与术语](@D)》《[读规格表](@D)》。
+  - 开源硬件与文档：RISC-V、OpenTitan、Chipyard，见《[芯片设计](/0756_Hardware_Chip_Design)》；
+  - 数据手册（datasheet）的阅读方法见《[规格表单位外形与术语](/0720_Hardware_Spec_Reading)》《[读规格表](/0720_Hardware_Spec_Reading)》。
 
 ## 相关文章
 
-  - 速查表见《[速查附录](@BC)》；选型见《[硬件选型指南](/0450_Hardware_Practice_Selection)》。
+  - 速查表见《[速查附录](/0776_Hardware_Appendix_Cheatsheet)》；选型见《[硬件选型指南](/0450_Hardware_Practice_Selection)》。
 
 ## Reference
 
