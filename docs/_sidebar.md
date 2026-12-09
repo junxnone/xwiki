@@ -583,6 +583,8 @@
     - [Intel 与 AMD 微架构演进与专用指令](/0727_Hardware_CPU_Evolution)
     - Microarch
       - [微架构核心机制：重命名 ROB 预测 与访存单元](/0724_Hardware_CPU_Microarch_Core)
+    - Perf
+      - [虚拟化性能与 CPI IPC Amdahl 定律](/0731_Hardware_CPU_Perf_Model)
     - [特权级 上下文切换 MMU 与 IOMMU](/0725_Hardware_CPU_Privilege)
     - [CPU 可靠性：MCA RAS 勘误与 PT LBR](/0728_Hardware_CPU_RAS)
     - [调度 中断亲和 实时性与核隔离](/0730_Hardware_CPU_Scheduling)
@@ -600,6 +602,10 @@
     - [HBM](/0376_Hardware_Memory_HBM)
     - [ECC 与 RAS](/0414_Hardware_Memory_ECC)
     - [CXL 与内存扩展](/0422_Hardware_Memory_CXL)
+    - [DRAM 原理 内存控制器 训练与 RowHammer](/0732_Hardware_Memory_DRAM)
+    - [内存管理进阶：碎片 THP swap NUMA balancing](/0736_Hardware_Memory_Management)
+    - [内存测量：错误测试与带宽延迟方法](/0737_Hardware_Memory_Measure)
+    - [内存类型：LPDDR GDDR 持久内存 V-Cache 与带宽分配](/0733_Hardware_Memory_Types)
   - [NUMA 架构](/0158_Hardware_NUMA)
   - [存储](/0312_Hardware_Storage)
     - [HDD 与 SSD](/0377_Hardware_Storage_HDDSSD)
@@ -608,6 +614,8 @@
     - [I/O 栈](/0419_Hardware_Storage_IOStack)
     - [文件系统与持久化](/0435_Hardware_Storage_Filesystem)
     - [SSD 内部：FTL 与垃圾回收](/0436_Hardware_Storage_FTL)
+    - [存储进阶：SPDK io_uring NVMe-oF ZNS 与 DAX](/0734_Hardware_Storage_Advanced)
+    - [存储运维：SMART 监测 分布式存储选型与冷存储](/0735_Hardware_Storage_Operations)
   - [SIMD](/0007_Hardware_SIMD)
     - [SIMD 原理](/0008_Hardware_SIMD_原理)
     - [SSE](/0380_Hardware_SIMD_SSE)
@@ -622,6 +630,8 @@
     - [intrinsics](/0386_Hardware_SIMD_Intrinsics)
     - [自动向量化](/0387_Hardware_SIMD_AutoVec)
     - [CPU 特性检测 cpuid](/0388_Hardware_SIMD_CPUID)
+    - [向量扩展进阶：AVX-512 Gather SVE2 与 RISC-V Vector](/0738_Hardware_SIMD_Advanced)
+    - [可移植 SIMD：WebAssembly SIMD 与 Highway xsimd 手写汇编](/0739_Hardware_SIMD_Portable)
   - [GPU](/0218_Hardware_GPU)
     - [GPU 与 CPU 的区别](/0389_Hardware_GPU_VsCPU)
     - [SIMT 执行模型](/0390_Hardware_GPU_SIMT)
@@ -652,6 +662,8 @@
         - [XPU Manager](/0397_Hardware_GPU_iGPU_Tools_XPUManager)
       - [Intel GPU 常见问题](/0154_Hardware_GPU_iGPU_Issues)
     - [Vulkan Compute](/0396_Hardware_GPU_Vulkan)
+    - [GPU 微架构：Warp 调度 共享内存 Tensor Core 与光追](/0740_Hardware_GPU_Microarch)
+    - [多 GPU：统一内存 NVSwitch 拓扑与 MIG MPS](/0741_Hardware_GPU_MultiGPU)
   - [专用加速器概览](/0441_Hardware_Accelerator)
   - 网络与管理
     - [网卡 NIC](/0442_Hardware_Network_NIC)
@@ -741,4 +753,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1849031209</sub></kbd>
+<kbd><sub>@1850261209</sub></kbd>

@@ -4978,6 +4978,96 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Hardware Memory DRAM",
+      "group": 3,
+      "title": "DRAM 原理 内存控制器 训练与 RowHammer",
+      "url": "https://junxnone.github.io/xwiki/#/0732_Hardware_Memory_DRAM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Memory Types",
+      "group": 3,
+      "title": "内存类型：LPDDR GDDR 持久内存 V-Cache 与带宽分配",
+      "url": "https://junxnone.github.io/xwiki/#/0733_Hardware_Memory_Types",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Storage Advanced",
+      "group": 3,
+      "title": "存储进阶：SPDK io_uring NVMe-oF ZNS 与 DAX",
+      "url": "https://junxnone.github.io/xwiki/#/0734_Hardware_Storage_Advanced",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Storage Operations",
+      "group": 3,
+      "title": "存储运维：SMART 监测 分布式存储选型与冷存储",
+      "url": "https://junxnone.github.io/xwiki/#/0735_Hardware_Storage_Operations",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Memory Management",
+      "group": 3,
+      "title": "内存管理进阶：碎片 THP swap NUMA balancing",
+      "url": "https://junxnone.github.io/xwiki/#/0736_Hardware_Memory_Management",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Memory Measure",
+      "group": 3,
+      "title": "内存测量：错误测试与带宽延迟方法",
+      "url": "https://junxnone.github.io/xwiki/#/0737_Hardware_Memory_Measure",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware SIMD Advanced",
+      "group": 3,
+      "title": "向量扩展进阶：AVX-512 Gather SVE2 与 RISC-V Vector",
+      "url": "https://junxnone.github.io/xwiki/#/0738_Hardware_SIMD_Advanced",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware SIMD Portable",
+      "group": 3,
+      "title": "可移植 SIMD：WebAssembly SIMD 与 Highway xsimd 手写汇编",
+      "url": "https://junxnone.github.io/xwiki/#/0739_Hardware_SIMD_Portable",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU Microarch",
+      "group": 3,
+      "title": "GPU 微架构：Warp 调度 共享内存 Tensor Core 与光追",
+      "url": "https://junxnone.github.io/xwiki/#/0740_Hardware_GPU_Microarch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU MultiGPU",
+      "group": 3,
+      "title": "多 GPU：统一内存 NVSwitch 拓扑与 MIG MPS",
+      "url": "https://junxnone.github.io/xwiki/#/0741_Hardware_GPU_MultiGPU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -6031,6 +6121,15 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Hardware CPU Perf Model",
+      "group": 4,
+      "title": "虚拟化性能与 CPI IPC Amdahl 定律",
+      "url": "https://junxnone.github.io/xwiki/#/0731_Hardware_CPU_Perf_Model",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Hardware GPU iGPU Tools intelgputools",
       "group": 5,
       "title": "intel-gpu-tools",
@@ -7074,6 +7173,34 @@
       "expand": true
     },
     {
+      "source": "xwiki Hardware Memory",
+      "target": "xwiki Hardware Memory DRAM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Memory",
+      "target": "xwiki Hardware Memory Types",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Memory",
+      "target": "xwiki Hardware Memory Management",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Memory",
+      "target": "xwiki Hardware Memory Measure",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Hardware SIMD",
       "target": "xwiki Hardware SIMD 原理",
       "value": 3,
@@ -7132,6 +7259,20 @@
     {
       "source": "xwiki Hardware SIMD",
       "target": "xwiki Hardware SIMD ARM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware SIMD",
+      "target": "xwiki Hardware SIMD Advanced",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware SIMD",
+      "target": "xwiki Hardware SIMD Portable",
       "value": 3,
       "visible": true,
       "expand": true
@@ -8341,6 +8482,20 @@
       "expand": true
     },
     {
+      "source": "xwiki Hardware GPU",
+      "target": "xwiki Hardware GPU Microarch",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware GPU",
+      "target": "xwiki Hardware GPU MultiGPU",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Windows batch",
       "target": "xwiki Windows batch for",
       "value": 3,
@@ -8777,6 +8932,20 @@
     {
       "source": "xwiki Hardware Storage",
       "target": "xwiki Hardware Storage FTL",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Storage",
+      "target": "xwiki Hardware Storage Advanced",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Storage",
+      "target": "xwiki Hardware Storage Operations",
       "value": 3,
       "visible": true,
       "expand": true
