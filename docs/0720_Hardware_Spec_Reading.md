@@ -2,7 +2,7 @@
 Title | Hardware Spec Reading
 -- | --
 Created @ | `2026-12-09T10:46:58Z`
-Updated @| `2026-12-09T10:46:58Z`
+Updated @| `2026-12-09T10:55:03Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/720)
 
@@ -24,7 +24,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/720)
 | 内存支持 | 类型、通道数、最大频率与容量 | 每通道带宽乘通道数才是理论带宽，见《[DDR 与通道](/0372_Hardware_Memory_DDR)》 |
 | PCIe | 版本与通道数（lanes） | 通道数是 CPU 直连的数量，芯片组另算 |
 | 指令集扩展 | AVX2、AVX-512、AMX 等 | 见《[SIMD 概览](/0007_Hardware_SIMD)》 |
-| 制程与封装 | 工艺节点、插座、是否 chiplet | 节点名称是营销命名，不同厂商不可直接比较，见《[制程与封装](@AM)》 |
+| 制程与封装 | 工艺节点、插座、是否 chiplet | 节点名称是营销命名，不同厂商不可直接比较，见《[制程与封装](/0757_Hardware_Chip_Manufacturing)》 |
 
 表中三列：「字段」是项目，「看什么」是含义，「注意」是常见误读。
 
@@ -87,7 +87,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/720)
 
 ## 相关文章
 
-- 术语速查见《[术语表与速查](@BC)》；阅读资料导航见《[资料与文档导航](@BD)》。
+- 术语速查见《[术语表与速查](/0776_Hardware_Appendix_Cheatsheet)》；阅读资料导航见《[资料与文档导航](/0777_Hardware_Appendix_Resources)》。
 
 ## Reference
 
