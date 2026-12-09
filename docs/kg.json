@@ -4933,6 +4933,24 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Hardware CPU Privilege",
+      "group": 3,
+      "title": "特权级 上下文切换 MMU 与 IOMMU",
+      "url": "https://junxnone.github.io/xwiki/#/0725_Hardware_CPU_Privilege",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Evolution",
+      "group": 3,
+      "title": "Intel 与 AMD 微架构演进与专用指令",
+      "url": "https://junxnone.github.io/xwiki/#/0727_Hardware_CPU_Evolution",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -5968,6 +5986,24 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Hardware CPU Microarch Core",
+      "group": 4,
+      "title": "微架构核心机制：重命名 ROB 预测 与访存单元",
+      "url": "https://junxnone.github.io/xwiki/#/0724_Hardware_CPU_Microarch_Core",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU ISA RISCV",
+      "group": 4,
+      "title": "RISC-V 与国产 CPU",
+      "url": "https://junxnone.github.io/xwiki/#/0726_Hardware_CPU_ISA_RISCV",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Hardware GPU iGPU Tools intelgputools",
       "group": 5,
       "title": "intel-gpu-tools",
@@ -6922,6 +6958,20 @@
     {
       "source": "xwiki Hardware CPU",
       "target": "xwiki Hardware CPU Microcode",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU Privilege",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU Evolution",
       "value": 3,
       "visible": true,
       "expand": true
@@ -9414,6 +9464,13 @@
     {
       "source": "xwiki Hardware CPU Hybrid",
       "target": "xwiki Hardware CPU Hybrid ThreadDirector",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU ISA",
+      "target": "xwiki Hardware CPU ISA RISCV",
       "value": 4,
       "visible": true,
       "expand": true

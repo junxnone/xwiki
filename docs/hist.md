@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-09 18:47&nbsp;&nbsp; [Intel 与 AMD 微架构演进与专用指令](/0727_Hardware_CPU_Evolution)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Evolution
+- 2026-12-09 18:47&nbsp;&nbsp; [RISC-V 与国产 CPU](/0726_Hardware_CPU_ISA_RISCV)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:ISA :bookmark:RISCV
+- 2026-12-09 18:47&nbsp;&nbsp; [特权级 上下文切换 MMU 与 IOMMU](/0725_Hardware_CPU_Privilege)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Privilege
+- 2026-12-09 18:47&nbsp;&nbsp; [微架构核心机制：重命名 ROB 预测 与访存单元](/0724_Hardware_CPU_Microarch_Core)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Microarch :bookmark:Core
 - 2026-12-09 18:47&nbsp;&nbsp; [进阶数值：十进制浮点 Posit Kahan 与浮点异常](/0723_Hardware_Precision_Advanced)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision :bookmark:Advanced
 - 2026-12-09 18:47&nbsp;&nbsp; [校验纠错 哈希与压缩编码](/0722_Hardware_Data_Integrity)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Data :bookmark:Integrity
 - 2026-12-09 18:47&nbsp;&nbsp; [多维数组布局与位运算](/0721_Hardware_Data_Layout)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Data :bookmark:Layout
@@ -675,6 +679,10 @@
 
 #### **Updated**
 
+- 2026-12-09 18:47&nbsp;&nbsp; [Intel 与 AMD 微架构演进与专用指令](/0727_Hardware_CPU_Evolution)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Evolution
+- 2026-12-09 18:47&nbsp;&nbsp; [RISC-V 与国产 CPU](/0726_Hardware_CPU_ISA_RISCV)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:ISA :bookmark:RISCV
+- 2026-12-09 18:47&nbsp;&nbsp; [特权级 上下文切换 MMU 与 IOMMU](/0725_Hardware_CPU_Privilege)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Privilege
+- 2026-12-09 18:47&nbsp;&nbsp; [微架构核心机制：重命名 ROB 预测 与访存单元](/0724_Hardware_CPU_Microarch_Core)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Microarch :bookmark:Core
 - 2026-12-09 18:47&nbsp;&nbsp; [进阶数值：十进制浮点 Posit Kahan 与浮点异常](/0723_Hardware_Precision_Advanced)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision :bookmark:Advanced
 - 2026-12-09 18:47&nbsp;&nbsp; [校验纠错 哈希与压缩编码](/0722_Hardware_Data_Integrity)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Data :bookmark:Integrity
 - 2026-12-09 18:47&nbsp;&nbsp; [多维数组布局与位运算](/0721_Hardware_Data_Layout)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Data :bookmark:Layout

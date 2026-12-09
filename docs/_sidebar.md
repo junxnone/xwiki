@@ -552,6 +552,7 @@
   - [CPU](/0002_Hardware_CPU)
     - [CPU History](/0289_Hardware_CPU_History)
     - [指令集 x86 与 ARM](/0355_Hardware_CPU_ISA)
+      - [RISC-V 与国产 CPU](/0726_Hardware_CPU_ISA_RISCV)
     - [寄存器](/0356_Hardware_CPU_Registers)
     - [汇编入门](/0357_Hardware_CPU_Assembly)
     - [主频 睿频与功耗](/0358_Hardware_CPU_Frequency)
@@ -578,6 +579,10 @@
       - [NPU](/0367_Hardware_CPU_Intel_NPU)
     - [AMD Zen 架构](/0431_Hardware_CPU_AMD)
     - [Arm 服务器与 Apple Silicon](/0432_Hardware_CPU_ARM)
+    - [Intel 与 AMD 微架构演进与专用指令](/0727_Hardware_CPU_Evolution)
+    - Microarch
+      - [微架构核心机制：重命名 ROB 预测 与访存单元](/0724_Hardware_CPU_Microarch_Core)
+    - [特权级 上下文切换 MMU 与 IOMMU](/0725_Hardware_CPU_Privilege)
   - [Memory](/0004_Hardware_Memory)
     - [Cache Memory](/0016_Hardware_CPU_Cache)
       - [L1 L2 L3 缓存层次](/0368_Hardware_CPU_Cache_Hierarchy)
@@ -733,4 +738,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1847541209</sub></kbd>
+<kbd><sub>@1848351209</sub></kbd>
