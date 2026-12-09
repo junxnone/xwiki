@@ -2,14 +2,14 @@
 Title | Hardware CPU RAS
 -- | --
 Created @ | `2026-12-09T10:47:59Z`
-Updated @| `2026-12-09T10:47:59Z`
+Updated @| `2026-12-09T10:55:54Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/728)
 
 ---
 # CPU 可靠性：MCA RAS 勘误与 PT LBR
 
-服务器 CPU 需要在硬件出错时**检测、报告、尽可能恢复**，工程师则需要知道**CPU 本身有哪些已知缺陷**，并在出问题时**回溯程序执行轨迹**。本文讲三件事：MCA 与 RAS，CPU 勘误（Errata），Intel PT 与 LBR 的执行跟踪。内存侧的 ECC 见《[内存 ECC 与 RAS](/0414_Hardware_Memory_ECC)》，日志工具见《[rasdaemon 与 MCE 日志](@AD)》。
+服务器 CPU 需要在硬件出错时**检测、报告、尽可能恢复**，工程师则需要知道**CPU 本身有哪些已知缺陷**，并在出问题时**回溯程序执行轨迹**。本文讲三件事：MCA 与 RAS，CPU 勘误（Errata），Intel PT 与 LBR 的执行跟踪。内存侧的 ECC 见《[内存 ECC 与 RAS](/0414_Hardware_Memory_ECC)》，日志工具见《[rasdaemon 与 MCE 日志](/0748_Hardware_Tools_Measurement)》。
 
 ## MCA 与 RAS
 
@@ -22,7 +22,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/728)
 | **未纠正不可恢复** | 数据已被污染并可能已传播 | 触发 MCE，内核通常直接 panic 以避免数据损坏 |
 | **数据毒化（poison）** | 错误数据被标记，使用时才报错 | 延迟上报，可以只影响真正使用它的进程 |
 
-表中三列：「错误分类」「含义」「处理」。**Linux 的处理**：内核的 MCE 处理程序读取 MC bank；`mcelog` 或 **`rasdaemon`** 收集日志；**`EDAC`** 子系统报告内存与缓存的纠错事件；`/sys/devices/system/edac/`、`ras-mc-ctl --summary` 可查看；**内存页离线**（soft offline / hard offline）避免反复触发；`mce=` 内核参数调整行为。**预测性维护**：同一位置的已纠正错误速率上升是硬件将失效的预警，见《[预测性维护](@AP)》。更多相关机制：**Patrol scrub** 后台扫描纠错、**Demand scrub**、**内存镜像与备用（sparing）**、**PCIe AER（高级错误报告）**、**Intel RAS 特性**（如 Intel Xeon 的 Memory Poison、Machine Check Recovery）、**AMD 的 SMCA 与 RAS 特性**；Arm 对应 **RAS Extension**。云厂商还需要处理**静默数据错误**，见《[静默数据错误](@AP)》。
+表中三列：「错误分类」「含义」「处理」。**Linux 的处理**：内核的 MCE 处理程序读取 MC bank；`mcelog` 或 **`rasdaemon`** 收集日志；**`EDAC`** 子系统报告内存与缓存的纠错事件；`/sys/devices/system/edac/`、`ras-mc-ctl --summary` 可查看；**内存页离线**（soft offline / hard offline）避免反复触发；`mce=` 内核参数调整行为。**预测性维护**：同一位置的已纠正错误速率上升是硬件将失效的预警，见《[预测性维护](/0760_Hardware_Datacenter_Reliability)》。更多相关机制：**Patrol scrub** 后台扫描纠错、**Demand scrub**、**内存镜像与备用（sparing）**、**PCIe AER（高级错误报告）**、**Intel RAS 特性**（如 Intel Xeon 的 Memory Poison、Machine Check Recovery）、**AMD 的 SMCA 与 RAS 特性**；Arm 对应 **RAS Extension**。云厂商还需要处理**静默数据错误**，见《[静默数据错误](/0760_Hardware_Datacenter_Reliability)》。
 
 ## CPU 勘误 Errata
 
@@ -56,7 +56,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/728)
 | 开销 | 很低 | 程序约几个百分点到几十个百分点（取决于配置与带宽）；缓冲区写满会丢包 |
 | 典型用途 | 采样、调用图、分支分析 | **事后重放**、精确的延迟分析、崩溃复盘、安全审计 |
 
-表中三列：「对比」「LBR」「Intel PT」。使用方法：`perf record -e intel_pt//u ./app`，`perf script --itrace=i100us` 解码，可用 `perf report`、`perf script` 的 `--itrace` 选项控制粒度；需要内核支持与具备 PT 的 CPU（`/sys/bus/event_source/devices/intel_pt`）；过滤用 **IP filter**、**CR3 filter** 限制到目标进程与地址范围。**限制**：需要精确的**二进制与 JIT 代码镜像**才能解码（JIT 需要额外信息）；虚拟机里是否可用取决于 hypervisor；Arm 对应 **ETM/CoreSight**，RISC-V 有 Trace Encoder 规范。相关调试能力见《[硬件调试 JTAG 与 DCI](@L2)》。
+表中三列：「对比」「LBR」「Intel PT」。使用方法：`perf record -e intel_pt//u ./app`，`perf script --itrace=i100us` 解码，可用 `perf report`、`perf script` 的 `--itrace` 选项控制粒度；需要内核支持与具备 PT 的 CPU（`/sys/bus/event_source/devices/intel_pt`）；过滤用 **IP filter**、**CR3 filter** 限制到目标进程与地址范围。**限制**：需要精确的**二进制与 JIT 代码镜像**才能解码（JIT 需要额外信息）；虚拟机里是否可用取决于 hypervisor；Arm 对应 **ETM/CoreSight**，RISC-V 有 Trace Encoder 规范。相关调试能力见《[硬件调试 JTAG 与 DCI](/0729_Hardware_CPU_Debug)》。
 
 ## 相关文章
 
