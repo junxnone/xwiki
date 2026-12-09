@@ -662,9 +662,15 @@
         - [XPU Manager](/0397_Hardware_GPU_iGPU_Tools_XPUManager)
       - [Intel GPU 常见问题](/0154_Hardware_GPU_iGPU_Issues)
     - [Vulkan Compute](/0396_Hardware_GPU_Vulkan)
+    - [GPU 开发工具：Metal WebGPU Nsight ROCm 剖析与调试](/0743_Hardware_GPU_DebugTools)
+    - LLM
+      - [大模型与 GPU：FP4 结构化稀疏与 Hopper Blackwell](/0745_Hardware_GPU_LLM_Architecture)
+      - [大模型 GPU 平台：Gaudi Arc DVFS 降频与 HGX DGX](/0746_Hardware_GPU_LLM_Platform)
     - [GPU 微架构：Warp 调度 共享内存 Tensor Core 与光追](/0740_Hardware_GPU_Microarch)
     - [多 GPU：统一内存 NVSwitch 拓扑与 MIG MPS](/0741_Hardware_GPU_MultiGPU)
+    - [GPU 软件优化：Stream Graph FlashAttention 与 Triton CUTLASS](/0742_Hardware_GPU_Software)
   - [专用加速器概览](/0441_Hardware_Accelerator)
+    - [加速器进阶：TPU NPU FPGA 存算一体与晶圆级](/0744_Hardware_Accelerator_Advanced)
   - 网络与管理
     - [网卡 NIC](/0442_Hardware_Network_NIC)
     - [RDMA 与 InfiniBand](/0443_Hardware_Network_RDMA)
@@ -697,6 +703,8 @@
     - [规格表单位外形与术语](/0720_Hardware_Spec_Reading)
   - System
     - [系统层次与总线中断 DMA](/0717_Hardware_System_Layers)
+  - Tools
+    - [观测进阶：pcm eBPF DCGM 与 Prometheus](/0747_Hardware_Tools_Observability)
 - [文档文本](/0191_Doc)
   - [Markdown](/0135_Doc_Markdown)
     - [Text Format](/0136_Doc_Markdown_Text)
@@ -753,4 +761,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1850261209</sub></kbd>
+<kbd><sub>@1851271209</sub></kbd>

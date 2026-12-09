@@ -5068,6 +5068,42 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Hardware GPU Software",
+      "group": 3,
+      "title": "GPU 软件优化：Stream Graph FlashAttention 与 Triton CUTLASS",
+      "url": "https://junxnone.github.io/xwiki/#/0742_Hardware_GPU_Software",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU DebugTools",
+      "group": 3,
+      "title": "GPU 开发工具：Metal WebGPU Nsight ROCm 剖析与调试",
+      "url": "https://junxnone.github.io/xwiki/#/0743_Hardware_GPU_DebugTools",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Accelerator Advanced",
+      "group": 3,
+      "title": "加速器进阶：TPU NPU FPGA 存算一体与晶圆级",
+      "url": "https://junxnone.github.io/xwiki/#/0744_Hardware_Accelerator_Advanced",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Tools Observability",
+      "group": 3,
+      "title": "观测进阶：pcm eBPF DCGM 与 Prometheus",
+      "url": "https://junxnone.github.io/xwiki/#/0747_Hardware_Tools_Observability",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -6125,6 +6161,24 @@
       "group": 4,
       "title": "虚拟化性能与 CPI IPC Amdahl 定律",
       "url": "https://junxnone.github.io/xwiki/#/0731_Hardware_CPU_Perf_Model",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU LLM Architecture",
+      "group": 4,
+      "title": "大模型与 GPU：FP4 结构化稀疏与 Hopper Blackwell",
+      "url": "https://junxnone.github.io/xwiki/#/0745_Hardware_GPU_LLM_Architecture",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU LLM Platform",
+      "group": 4,
+      "title": "大模型 GPU 平台：Gaudi Arc DVFS 降频与 HGX DGX",
+      "url": "https://junxnone.github.io/xwiki/#/0746_Hardware_GPU_LLM_Platform",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -8496,6 +8550,20 @@
       "expand": true
     },
     {
+      "source": "xwiki Hardware GPU",
+      "target": "xwiki Hardware GPU Software",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware GPU",
+      "target": "xwiki Hardware GPU DebugTools",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Windows batch",
       "target": "xwiki Windows batch for",
       "value": 3,
@@ -9135,6 +9203,13 @@
     {
       "source": "xwiki Hardware Practice",
       "target": "xwiki Hardware Practice PowerThermal",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Accelerator",
+      "target": "xwiki Hardware Accelerator Advanced",
       "value": 3,
       "visible": true,
       "expand": true
