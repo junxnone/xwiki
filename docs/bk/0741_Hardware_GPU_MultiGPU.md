@@ -3,7 +3,7 @@
 | Title     | Hardware GPU MultiGPU                                |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-09T10:49:42Z`                               |
-| Updated @ | `2026-12-09T10:49:42Z`                               |
+| Updated @ | `2026-12-09T10:57:18Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/741) |
 
@@ -41,13 +41,13 @@ GPU 同时访问同一页会产生**页抖动**，用 `ReadMostly`
 
 多 GPU 的卡间带宽取决于**拓扑**：
 
-| 拓扑                       | 说明                                                 | 带宽特征                                                                         |
-| ------------------------ | -------------------------------------------------- | ---------------------------------------------------------------------------- |
-| 仅 PCIe                   | 卡经 CPU 根复合体或 PCIe 交换芯片互连                           | 受 PCIe 带宽与 CPU 拓扑限制；跨 CPU 插槽的路径更慢                                            |
-| **NVLink 点对点**（桥接）       | 相邻的卡成对直连                                           | 成对高带宽，其余走 PCIe                                                               |
-| **NVSwitch**             | 专用交换芯片，所有 GPU 与交换芯片相连，**任意两卡全带宽通信（全互连）**           | DGX 与 HGX 平台，见《[参考服务器 HGX DGX 形态](@AB)》；第三代起 NVSwitch 支持**在交换芯片内做归约**（SHARP） |
-| **NVLink Switch 系统**     | 跨节点用 NVLink 交换机连接多个节点（如 GB200 NVL72 的机柜级 NVLink 域） | 机柜内 72 卡全互连                                                                  |
-| AMD Infinity Fabric 环/网格 | 卡间 xGMI 连接                                         | 拓扑依平台                                                                        |
+| 拓扑                       | 说明                                                 | 带宽特征                                                                                                     |
+| ------------------------ | -------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| 仅 PCIe                   | 卡经 CPU 根复合体或 PCIe 交换芯片互连                           | 受 PCIe 带宽与 CPU 拓扑限制；跨 CPU 插槽的路径更慢                                                                        |
+| **NVLink 点对点**（桥接）       | 相邻的卡成对直连                                           | 成对高带宽，其余走 PCIe                                                                                           |
+| **NVSwitch**             | 专用交换芯片，所有 GPU 与交换芯片相连，**任意两卡全带宽通信（全互连）**           | DGX 与 HGX 平台，见《[参考服务器 HGX DGX 形态](/0746_Hardware_GPU_LLM_Platform)》；第三代起 NVSwitch 支持**在交换芯片内做归约**（SHARP） |
+| **NVLink Switch 系统**     | 跨节点用 NVLink 交换机连接多个节点（如 GB200 NVL72 的机柜级 NVLink 域） | 机柜内 72 卡全互连                                                                                              |
+| AMD Infinity Fabric 环/网格 | 卡间 xGMI 连接                                         | 拓扑依平台                                                                                                    |
 
 表中三列：「拓扑」「说明」「带宽特征」。**查看拓扑**：`nvidia-smi topo -m` 输出矩阵：`NV#`（经 \# 条
 NVLink）、`PIX`（同一 PCIe 交换芯片）、`PXB`（跨多个 PCIe 桥）、`PHB`（经 CPU 主桥）、`NODE`（同
@@ -55,7 +55,7 @@ NUMA 节点内跨主桥）、`SYS`（跨 NUMA/QPI）。**用法**：通信密集
 `NCCL_DEBUG=INFO` 看实际选择的通信路径，用 `nccl-tests`（`all_reduce_perf`）测带宽；绑定 CPU
 与 NIC 的亲和（GPU 与 NIC 在同一 PCIe 交换芯片下可用 GPUDirect RDMA）；NUMA
 对齐见《[NUMA](/0158_Hardware_NUMA)》。集合通信模型见《[集合通信 AllReduce
-与带宽模型](@AR2)》。
+与带宽模型](/0763_Hardware_AI_Training_Parallel)》。
 
 ## MIG 与 MPS
 
@@ -69,11 +69,13 @@ NUMA 节点内跨主桥）、`SYS`（跨 NUMA/QPI）。**用法**：通信密集
 表中四列：「技术」「层次」「隔离性」「说明」。**选型**：多租户与服务质量（SLA）要求用 MIG；同一用户的多个小进程想提高利用率用
 MPS（如多个推理进程共享一张卡）；两者可叠加使用。**限制**：MIG 实例**之间无 NVLink**，实例的大小固定，**碎片**（如
 7 个 1g 实例用不完 3g 的需求）；MIG 实例上不能做多 GPU 通信。**监控**：DCGM 对 MIG
-实例有独立指标，见《[DCGM 与 GPU 集群监控](@AC)》。
+实例有独立指标，见《[DCGM 与 GPU
+集群监控](/0747_Hardware_Tools_Observability)》。
 
 ## 相关文章
 
-  - GPU 微架构见《[GPU 微架构](@V)》；软件优化见《[GPU 软件](@X)》。
+  - GPU 微架构见《[GPU 微架构](/0740_Hardware_GPU_Microarch)》；软件优化见《[GPU
+    软件](/0742_Hardware_GPU_Software)》。
 
 ## Reference
 
