@@ -2,14 +2,14 @@
 Title | Hardware Lab System
 -- | --
 Created @ | `2026-12-09T10:53:38Z`
-Updated @| `2026-12-09T10:53:38Z`
+Updated @| `2026-12-09T11:00:53Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/774)
 
 ---
 # 实验：内存带宽 False Sharing NUMA 与降频
 
-本文给出四个系统级实验：内存带宽随线程数的曲线、False Sharing、NUMA 远端访问代价、降频与 Turbo 曲线。单核微基准见《[微基准实验](@BA1)》，方法陷阱见《[实验方法](@BB)》。
+本文给出四个系统级实验：内存带宽随线程数的曲线、False Sharing、NUMA 远端访问代价、降频与 Turbo 曲线。单核微基准见《[微基准实验](/0773_Hardware_Lab_Cache)》，方法陷阱见《[实验方法](/0775_Hardware_Lab_Method)》。
 
 ## 测量内存带宽随线程数的曲线
 
@@ -31,7 +31,7 @@ for (long i = 0; i < N; i++) a[i] = b[i] + s * c[i];
 | 达到平台的线程数远小于总核数 | 带宽受限型程序不需要所有核 |
 | `close` 与 `spread` 绑定不同 | 多路时 spread 能同时用满两路的通道 |
 
-表中两列：「现象」「解释」。其中 Little 定律：并发 = 吞吐 × 延迟（见《[实验方法](@BB)》）。**对照**：理论峰值 = 通道数 × 传输速率 × 8 字节（如 8 通道 DDR5-4800 约 307 GB/s，见《[内存 DRAM](@O)》），实测通常达 **70% 到 90%**；与 `Intel MLC`、`stream` 比较。
+表中两列：「现象」「解释」。其中 Little 定律：并发 = 吞吐 × 延迟（见《[实验方法](/0775_Hardware_Lab_Method)》）。**对照**：理论峰值 = 通道数 × 传输速率 × 8 字节（如 8 通道 DDR5-4800 约 307 GB/s，见《[内存 DRAM](/0732_Hardware_Memory_DRAM)》），实测通常达 **70% 到 90%**；与 `Intel MLC`、`stream` 比较。
 
 ## 观察 False Sharing
 
@@ -68,7 +68,7 @@ numactl --interleave=all ./bench                     # 交错分配
 | 延迟 | 约 80 到 100 ns | 约 130 到 200 ns（多 1.5 到 2 倍） |
 | 带宽 | 满带宽 | 受互连（UPI/Infinity Fabric）限制，常为本地的 50% 到 70% |
 
-表中三列：「指标」「本地」「远端」。以上为量级示意，以实测为准。**还要观察**：默认**首次触碰（first touch）**策略——由哪个线程第一次写页，页就放在该线程所在节点；单线程初始化再多线程使用会造成**全部页在一个节点**；`numastat -p <pid>` 显示各节点分配，`perf mem`、`numa_maps` 观察。**优化**：并行初始化、绑核绑内存、`interleave` 用于带宽型、自动 NUMA 平衡的利弊，见《[内存管理](@S1)》《[CPU 调度](@M)》。
+表中三列：「指标」「本地」「远端」。以上为量级示意，以实测为准。**还要观察**：默认**首次触碰（first touch）**策略——由哪个线程第一次写页，页就放在该线程所在节点；单线程初始化再多线程使用会造成**全部页在一个节点**；`numastat -p <pid>` 显示各节点分配，`perf mem`、`numa_maps` 观察。**优化**：并行初始化、绑核绑内存、`interleave` 用于带宽型、自动 NUMA 平衡的利弊，见《[内存管理](/0736_Hardware_Memory_Management)》《[CPU 调度](/0730_Hardware_CPU_Scheduling)》。
 
 ## 观察降频与 Turbo 曲线
 
@@ -85,11 +85,11 @@ numactl --interleave=all ./bench                     # 交错分配
 | 稳态 | 功耗落到 PL1，频率降低 |
 | 过热 | 温度到达上限，进一步降频或节流 |
 
-表中两列：「阶段」「表现」。**结论**：**同一颗 CPU 的性能依赖散热与功耗设置**；基准测试要**记录频率与温度**或固定频率（`cpupower frequency-set`、关闭 Turbo）。见《[板级电源与时钟](@C)》《[功耗与散热实战](/0452_Hardware_Practice_PowerThermal)》。
+表中两列：「阶段」「表现」。**结论**：**同一颗 CPU 的性能依赖散热与功耗设置**；基准测试要**记录频率与温度**或固定频率（`cpupower frequency-set`、关闭 Turbo）。见《[板级电源与时钟](/0719_Hardware_Board_PowerClock)》《[功耗与散热实战](/0452_Hardware_Practice_PowerThermal)》。
 
 ## 相关文章
 
-- 单核微基准见《[微基准实验](@BA1)》；测量工具见《[观测与测量](@AD)》。
+- 单核微基准见《[微基准实验](/0773_Hardware_Lab_Cache)》；测量工具见《[观测与测量](/0748_Hardware_Tools_Measurement)》。
 
 ## Reference
 
