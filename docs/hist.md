@@ -4,6 +4,27 @@
 
 #### **Created**
 
+- 2026-12-09 18:53&nbsp;&nbsp; [数据安全：磁盘加密与安全擦除](/0769_Hardware_Security_Data)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Security :bookmark:Data
+- 2026-12-09 18:52&nbsp;&nbsp; [硬件可信：TPM 信任根 固件安全 内存加密与供应链](/0768_Hardware_Security_Trust)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Security :bookmark:Trust
+- 2026-12-09 18:52&nbsp;&nbsp; [CPU 侧信道：Spectre Meltdown 缓解代价与缓存攻击](/0767_Hardware_Security_SideChannel)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Security :bookmark:SideChannel
+- 2026-12-09 18:52&nbsp;&nbsp; [AI 硬件参考：模型算力带宽需求估算与选型案例](/0766_Hardware_AI_Reference)&nbsp;&nbsp; :bookmark:Hardware :bookmark:AI :bookmark:Reference
+- 2026-12-09 18:52&nbsp;&nbsp; [推理效率：投机解码 量化硬件支持 端侧约束与每 token 成本](/0765_Hardware_AI_Inference_Efficiency)&nbsp;&nbsp; :bookmark:Hardware :bookmark:AI :bookmark:Inference :bookmark:Efficiency
+- 2026-12-09 18:52&nbsp;&nbsp; [推理服务：Prefill Decode KV Cache 与连续批处理](/0764_Hardware_AI_Inference_Serving)&nbsp;&nbsp; :bookmark:Hardware :bookmark:AI :bookmark:Inference :bookmark:Serving
+- 2026-12-09 18:52&nbsp;&nbsp; [训练并行：数据 张量 流水并行 集合通信与稳定性](/0763_Hardware_AI_Training_Parallel)&nbsp;&nbsp; :bookmark:Hardware :bookmark:AI :bookmark:Training :bookmark:Parallel
+- 2026-12-09 18:52&nbsp;&nbsp; [训练显存：构成 混合精度与激活重计算](/0762_Hardware_AI_Training_Memory)&nbsp;&nbsp; :bookmark:Hardware :bookmark:AI :bookmark:Training :bookmark:Memory
+- 2026-12-09 18:52&nbsp;&nbsp; [数据中心成本：TCO 计算与采购生命周期](/0761_Hardware_Datacenter_Cost)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Datacenter :bookmark:Cost
+- 2026-12-09 18:51&nbsp;&nbsp; [数据中心可靠性：MTBF 静默错误预测维护与能效碳排](/0760_Hardware_Datacenter_Reliability)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Datacenter :bookmark:Reliability
+- 2026-12-09 18:51&nbsp;&nbsp; [数据中心基础设施：机架供电 PUE 制冷与服务器形态](/0759_Hardware_Datacenter_Infra)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Datacenter :bookmark:Infra
+- 2026-12-09 18:51&nbsp;&nbsp; [前沿：光互连与硅光 量子计算与神经形态](/0758_Hardware_Chip_Frontier)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Chip :bookmark:Frontier
+- 2026-12-09 18:51&nbsp;&nbsp; [制程与封装：FinFET GAA Chiplet 摩尔定律与背面供电](/0757_Hardware_Chip_Manufacturing)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Chip :bookmark:Manufacturing
+- 2026-12-09 18:51&nbsp;&nbsp; [芯片设计：数字电路 RTL EDA 流片与 SoC 总线](/0756_Hardware_Chip_Design)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Chip :bookmark:Design
+- 2026-12-09 18:51&nbsp;&nbsp; [部署实践：故障案例 嵌入式边缘与云上实例](/0755_Hardware_Practice_Deployment)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Practice :bookmark:Deployment
+- 2026-12-09 18:51&nbsp;&nbsp; [运维工程：容量规划 虚拟化调优 容器隔离与固件升级](/0754_Hardware_Practice_Operations)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Practice :bookmark:Operations
+- 2026-12-09 18:51&nbsp;&nbsp; [网络进阶：Ultra Ethernet PTP 光模块与 SmartNIC DPU](/0753_Hardware_Network_Advanced)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Network :bookmark:Advanced
+- 2026-12-09 18:51&nbsp;&nbsp; [网络性能：TCP 栈 DPDK XDP 数据中心拓扑与 InfiniBand](/0752_Hardware_Network_Stack)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Network :bookmark:Stack
+- 2026-12-09 18:50&nbsp;&nbsp; [基准进阶：NPB MLPerf 消费级跑分与统计可复现](/0751_Hardware_Perf_Benchmarks)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Perf :bookmark:Benchmarks
+- 2026-12-09 18:50&nbsp;&nbsp; [编译器与推理引擎：深度学习编译器 引擎对比与 -march](/0750_Hardware_Lib_Compiler)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lib :bookmark:Compiler
+- 2026-12-09 18:50&nbsp;&nbsp; [计算库进阶：BLAS 原理 稀疏库与硬件加速库](/0749_Hardware_Lib_Math)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lib :bookmark:Math
 - 2026-12-09 18:50&nbsp;&nbsp; [观测与测量：rasdaemon 功率计 Windows 工具与温度](/0748_Hardware_Tools_Measurement)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Tools :bookmark:Measurement
 - 2026-12-09 18:50&nbsp;&nbsp; [观测进阶：pcm eBPF DCGM 与 Prometheus](/0747_Hardware_Tools_Observability)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Tools :bookmark:Observability
 - 2026-12-09 18:50&nbsp;&nbsp; [大模型 GPU 平台：Gaudi Arc DVFS 降频与 HGX DGX](/0746_Hardware_GPU_LLM_Platform)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:LLM :bookmark:Platform
@@ -700,6 +721,27 @@
 
 #### **Updated**
 
+- 2026-12-09 18:53&nbsp;&nbsp; [数据安全：磁盘加密与安全擦除](/0769_Hardware_Security_Data)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Security :bookmark:Data
+- 2026-12-09 18:52&nbsp;&nbsp; [硬件可信：TPM 信任根 固件安全 内存加密与供应链](/0768_Hardware_Security_Trust)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Security :bookmark:Trust
+- 2026-12-09 18:52&nbsp;&nbsp; [CPU 侧信道：Spectre Meltdown 缓解代价与缓存攻击](/0767_Hardware_Security_SideChannel)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Security :bookmark:SideChannel
+- 2026-12-09 18:52&nbsp;&nbsp; [AI 硬件参考：模型算力带宽需求估算与选型案例](/0766_Hardware_AI_Reference)&nbsp;&nbsp; :bookmark:Hardware :bookmark:AI :bookmark:Reference
+- 2026-12-09 18:52&nbsp;&nbsp; [推理效率：投机解码 量化硬件支持 端侧约束与每 token 成本](/0765_Hardware_AI_Inference_Efficiency)&nbsp;&nbsp; :bookmark:Hardware :bookmark:AI :bookmark:Inference :bookmark:Efficiency
+- 2026-12-09 18:52&nbsp;&nbsp; [推理服务：Prefill Decode KV Cache 与连续批处理](/0764_Hardware_AI_Inference_Serving)&nbsp;&nbsp; :bookmark:Hardware :bookmark:AI :bookmark:Inference :bookmark:Serving
+- 2026-12-09 18:52&nbsp;&nbsp; [训练并行：数据 张量 流水并行 集合通信与稳定性](/0763_Hardware_AI_Training_Parallel)&nbsp;&nbsp; :bookmark:Hardware :bookmark:AI :bookmark:Training :bookmark:Parallel
+- 2026-12-09 18:52&nbsp;&nbsp; [训练显存：构成 混合精度与激活重计算](/0762_Hardware_AI_Training_Memory)&nbsp;&nbsp; :bookmark:Hardware :bookmark:AI :bookmark:Training :bookmark:Memory
+- 2026-12-09 18:52&nbsp;&nbsp; [数据中心成本：TCO 计算与采购生命周期](/0761_Hardware_Datacenter_Cost)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Datacenter :bookmark:Cost
+- 2026-12-09 18:51&nbsp;&nbsp; [数据中心可靠性：MTBF 静默错误预测维护与能效碳排](/0760_Hardware_Datacenter_Reliability)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Datacenter :bookmark:Reliability
+- 2026-12-09 18:51&nbsp;&nbsp; [数据中心基础设施：机架供电 PUE 制冷与服务器形态](/0759_Hardware_Datacenter_Infra)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Datacenter :bookmark:Infra
+- 2026-12-09 18:51&nbsp;&nbsp; [前沿：光互连与硅光 量子计算与神经形态](/0758_Hardware_Chip_Frontier)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Chip :bookmark:Frontier
+- 2026-12-09 18:51&nbsp;&nbsp; [制程与封装：FinFET GAA Chiplet 摩尔定律与背面供电](/0757_Hardware_Chip_Manufacturing)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Chip :bookmark:Manufacturing
+- 2026-12-09 18:51&nbsp;&nbsp; [芯片设计：数字电路 RTL EDA 流片与 SoC 总线](/0756_Hardware_Chip_Design)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Chip :bookmark:Design
+- 2026-12-09 18:51&nbsp;&nbsp; [部署实践：故障案例 嵌入式边缘与云上实例](/0755_Hardware_Practice_Deployment)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Practice :bookmark:Deployment
+- 2026-12-09 18:51&nbsp;&nbsp; [运维工程：容量规划 虚拟化调优 容器隔离与固件升级](/0754_Hardware_Practice_Operations)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Practice :bookmark:Operations
+- 2026-12-09 18:51&nbsp;&nbsp; [网络进阶：Ultra Ethernet PTP 光模块与 SmartNIC DPU](/0753_Hardware_Network_Advanced)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Network :bookmark:Advanced
+- 2026-12-09 18:51&nbsp;&nbsp; [网络性能：TCP 栈 DPDK XDP 数据中心拓扑与 InfiniBand](/0752_Hardware_Network_Stack)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Network :bookmark:Stack
+- 2026-12-09 18:50&nbsp;&nbsp; [基准进阶：NPB MLPerf 消费级跑分与统计可复现](/0751_Hardware_Perf_Benchmarks)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Perf :bookmark:Benchmarks
+- 2026-12-09 18:50&nbsp;&nbsp; [编译器与推理引擎：深度学习编译器 引擎对比与 -march](/0750_Hardware_Lib_Compiler)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lib :bookmark:Compiler
+- 2026-12-09 18:50&nbsp;&nbsp; [计算库进阶：BLAS 原理 稀疏库与硬件加速库](/0749_Hardware_Lib_Math)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lib :bookmark:Math
 - 2026-12-09 18:50&nbsp;&nbsp; [观测与测量：rasdaemon 功率计 Windows 工具与温度](/0748_Hardware_Tools_Measurement)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Tools :bookmark:Measurement
 - 2026-12-09 18:50&nbsp;&nbsp; [观测进阶：pcm eBPF DCGM 与 Prometheus](/0747_Hardware_Tools_Observability)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Tools :bookmark:Observability
 - 2026-12-09 18:50&nbsp;&nbsp; [大模型 GPU 平台：Gaudi Arc DVFS 降频与 HGX DGX](/0746_Hardware_GPU_LLM_Platform)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:LLM :bookmark:Platform

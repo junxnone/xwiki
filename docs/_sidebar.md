@@ -691,14 +691,43 @@
     - [STREAM 带宽测试](/0407_Hardware_Perf_STREAM)
     - [标准基准测试套件](/0448_Hardware_Perf_Suites)
     - [LLM 推理基准](/0449_Hardware_Perf_LLMBench)
+    - [基准进阶：NPB MLPerf 消费级跑分与统计可复现](/0751_Hardware_Perf_Benchmarks)
   - [实战与选型](/0411_Hardware_Practice)
     - [GEMM 优化演进](/0412_Hardware_Practice_GEMM)
     - [性能问题排查清单](/0423_Hardware_Practice_Troubleshooting)
     - [硬件选型指南](/0450_Hardware_Practice_Selection)
     - [系统配置清单](/0451_Hardware_Practice_Config)
     - [功耗与散热实战](/0452_Hardware_Practice_PowerThermal)
+    - [部署实践：故障案例 嵌入式边缘与云上实例](/0755_Hardware_Practice_Deployment)
+    - [运维工程：容量规划 虚拟化调优 容器隔离与固件升级](/0754_Hardware_Practice_Operations)
+  - AI
+    - Inference
+      - [推理效率：投机解码 量化硬件支持 端侧约束与每 token 成本](/0765_Hardware_AI_Inference_Efficiency)
+      - [推理服务：Prefill Decode KV Cache 与连续批处理](/0764_Hardware_AI_Inference_Serving)
+    - [AI 硬件参考：模型算力带宽需求估算与选型案例](/0766_Hardware_AI_Reference)
+    - Training
+      - [训练显存：构成 混合精度与激活重计算](/0762_Hardware_AI_Training_Memory)
+      - [训练并行：数据 张量 流水并行 集合通信与稳定性](/0763_Hardware_AI_Training_Parallel)
+  - Chip
+    - [芯片设计：数字电路 RTL EDA 流片与 SoC 总线](/0756_Hardware_Chip_Design)
+    - [前沿：光互连与硅光 量子计算与神经形态](/0758_Hardware_Chip_Frontier)
+    - [制程与封装：FinFET GAA Chiplet 摩尔定律与背面供电](/0757_Hardware_Chip_Manufacturing)
+  - Datacenter
+    - [数据中心成本：TCO 计算与采购生命周期](/0761_Hardware_Datacenter_Cost)
+    - [数据中心基础设施：机架供电 PUE 制冷与服务器形态](/0759_Hardware_Datacenter_Infra)
+    - [数据中心可靠性：MTBF 静默错误预测维护与能效碳排](/0760_Hardware_Datacenter_Reliability)
   - Firmware
     - [ACPI 设备树与安全启动](/0718_Hardware_Firmware_ACPI)
+  - Lib
+    - [编译器与推理引擎：深度学习编译器 引擎对比与 -march](/0750_Hardware_Lib_Compiler)
+    - [计算库进阶：BLAS 原理 稀疏库与硬件加速库](/0749_Hardware_Lib_Math)
+  - Network
+    - [网络进阶：Ultra Ethernet PTP 光模块与 SmartNIC DPU](/0753_Hardware_Network_Advanced)
+    - [网络性能：TCP 栈 DPDK XDP 数据中心拓扑与 InfiniBand](/0752_Hardware_Network_Stack)
+  - Security
+    - [数据安全：磁盘加密与安全擦除](/0769_Hardware_Security_Data)
+    - [CPU 侧信道：Spectre Meltdown 缓解代价与缓存攻击](/0767_Hardware_Security_SideChannel)
+    - [硬件可信：TPM 信任根 固件安全 内存加密与供应链](/0768_Hardware_Security_Trust)
   - Spec
     - [规格表单位外形与术语](/0720_Hardware_Spec_Reading)
   - System
@@ -762,4 +791,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1851561209</sub></kbd>
+<kbd><sub>@1853441209</sub></kbd>

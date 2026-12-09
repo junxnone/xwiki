@@ -5113,6 +5113,159 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Hardware Lib Math",
+      "group": 3,
+      "title": "计算库进阶：BLAS 原理 稀疏库与硬件加速库",
+      "url": "https://junxnone.github.io/xwiki/#/0749_Hardware_Lib_Math",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Lib Compiler",
+      "group": 3,
+      "title": "编译器与推理引擎：深度学习编译器 引擎对比与 -march",
+      "url": "https://junxnone.github.io/xwiki/#/0750_Hardware_Lib_Compiler",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Perf Benchmarks",
+      "group": 3,
+      "title": "基准进阶：NPB MLPerf 消费级跑分与统计可复现",
+      "url": "https://junxnone.github.io/xwiki/#/0751_Hardware_Perf_Benchmarks",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Network Stack",
+      "group": 3,
+      "title": "网络性能：TCP 栈 DPDK XDP 数据中心拓扑与 InfiniBand",
+      "url": "https://junxnone.github.io/xwiki/#/0752_Hardware_Network_Stack",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Network Advanced",
+      "group": 3,
+      "title": "网络进阶：Ultra Ethernet PTP 光模块与 SmartNIC DPU",
+      "url": "https://junxnone.github.io/xwiki/#/0753_Hardware_Network_Advanced",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Practice Operations",
+      "group": 3,
+      "title": "运维工程：容量规划 虚拟化调优 容器隔离与固件升级",
+      "url": "https://junxnone.github.io/xwiki/#/0754_Hardware_Practice_Operations",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Practice Deployment",
+      "group": 3,
+      "title": "部署实践：故障案例 嵌入式边缘与云上实例",
+      "url": "https://junxnone.github.io/xwiki/#/0755_Hardware_Practice_Deployment",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Chip Design",
+      "group": 3,
+      "title": "芯片设计：数字电路 RTL EDA 流片与 SoC 总线",
+      "url": "https://junxnone.github.io/xwiki/#/0756_Hardware_Chip_Design",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Chip Manufacturing",
+      "group": 3,
+      "title": "制程与封装：FinFET GAA Chiplet 摩尔定律与背面供电",
+      "url": "https://junxnone.github.io/xwiki/#/0757_Hardware_Chip_Manufacturing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Chip Frontier",
+      "group": 3,
+      "title": "前沿：光互连与硅光 量子计算与神经形态",
+      "url": "https://junxnone.github.io/xwiki/#/0758_Hardware_Chip_Frontier",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Datacenter Infra",
+      "group": 3,
+      "title": "数据中心基础设施：机架供电 PUE 制冷与服务器形态",
+      "url": "https://junxnone.github.io/xwiki/#/0759_Hardware_Datacenter_Infra",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Datacenter Reliability",
+      "group": 3,
+      "title": "数据中心可靠性：MTBF 静默错误预测维护与能效碳排",
+      "url": "https://junxnone.github.io/xwiki/#/0760_Hardware_Datacenter_Reliability",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Datacenter Cost",
+      "group": 3,
+      "title": "数据中心成本：TCO 计算与采购生命周期",
+      "url": "https://junxnone.github.io/xwiki/#/0761_Hardware_Datacenter_Cost",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware AI Reference",
+      "group": 3,
+      "title": "AI 硬件参考：模型算力带宽需求估算与选型案例",
+      "url": "https://junxnone.github.io/xwiki/#/0766_Hardware_AI_Reference",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Security SideChannel",
+      "group": 3,
+      "title": "CPU 侧信道：Spectre Meltdown 缓解代价与缓存攻击",
+      "url": "https://junxnone.github.io/xwiki/#/0767_Hardware_Security_SideChannel",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Security Trust",
+      "group": 3,
+      "title": "硬件可信：TPM 信任根 固件安全 内存加密与供应链",
+      "url": "https://junxnone.github.io/xwiki/#/0768_Hardware_Security_Trust",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Security Data",
+      "group": 3,
+      "title": "数据安全：磁盘加密与安全擦除",
+      "url": "https://junxnone.github.io/xwiki/#/0769_Hardware_Security_Data",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -6188,6 +6341,42 @@
       "group": 4,
       "title": "大模型 GPU 平台：Gaudi Arc DVFS 降频与 HGX DGX",
       "url": "https://junxnone.github.io/xwiki/#/0746_Hardware_GPU_LLM_Platform",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware AI Training Memory",
+      "group": 4,
+      "title": "训练显存：构成 混合精度与激活重计算",
+      "url": "https://junxnone.github.io/xwiki/#/0762_Hardware_AI_Training_Memory",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware AI Training Parallel",
+      "group": 4,
+      "title": "训练并行：数据 张量 流水并行 集合通信与稳定性",
+      "url": "https://junxnone.github.io/xwiki/#/0763_Hardware_AI_Training_Parallel",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware AI Inference Serving",
+      "group": 4,
+      "title": "推理服务：Prefill Decode KV Cache 与连续批处理",
+      "url": "https://junxnone.github.io/xwiki/#/0764_Hardware_AI_Inference_Serving",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware AI Inference Efficiency",
+      "group": 4,
+      "title": "推理效率：投机解码 量化硬件支持 端侧约束与每 token 成本",
+      "url": "https://junxnone.github.io/xwiki/#/0765_Hardware_AI_Inference_Efficiency",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -9140,6 +9329,27 @@
       "expand": true
     },
     {
+      "source": "xwiki Hardware Data",
+      "target": "xwiki Hardware Datacenter Infra",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Data",
+      "target": "xwiki Hardware Datacenter Reliability",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Data",
+      "target": "xwiki Hardware Datacenter Cost",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Hardware Info",
       "target": "xwiki Hardware Info Lscpu",
       "value": 3,
@@ -9182,6 +9392,13 @@
       "expand": true
     },
     {
+      "source": "xwiki Hardware Perf",
+      "target": "xwiki Hardware Perf Benchmarks",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Hardware Practice",
       "target": "xwiki Hardware Practice GEMM",
       "value": 3,
@@ -9212,6 +9429,20 @@
     {
       "source": "xwiki Hardware Practice",
       "target": "xwiki Hardware Practice PowerThermal",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Practice",
+      "target": "xwiki Hardware Practice Operations",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Practice",
+      "target": "xwiki Hardware Practice Deployment",
       "value": 3,
       "visible": true,
       "expand": true
