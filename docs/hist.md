@@ -729,6 +729,12 @@
 
 #### **Updated**
 
+- 2026-12-09 18:56&nbsp;&nbsp; [内存测量：错误测试与带宽延迟方法](/0737_Hardware_Memory_Measure)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:Measure
+- 2026-12-09 18:56&nbsp;&nbsp; [内存管理进阶：碎片 THP swap NUMA balancing](/0736_Hardware_Memory_Management)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:Management
+- 2026-12-09 18:56&nbsp;&nbsp; [存储运维：SMART 监测 分布式存储选型与冷存储](/0735_Hardware_Storage_Operations)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage :bookmark:Operations
+- 2026-12-09 18:56&nbsp;&nbsp; [存储进阶：SPDK io_uring NVMe-oF ZNS 与 DAX](/0734_Hardware_Storage_Advanced)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage :bookmark:Advanced
+- 2026-12-09 18:56&nbsp;&nbsp; [内存类型：LPDDR GDDR 持久内存 V-Cache 与带宽分配](/0733_Hardware_Memory_Types)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:Types
+- 2026-12-09 18:56&nbsp;&nbsp; [DRAM 原理 内存控制器 训练与 RowHammer](/0732_Hardware_Memory_DRAM)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:DRAM
 - 2026-12-09 18:56&nbsp;&nbsp; [虚拟化性能与 CPI IPC Amdahl 定律](/0731_Hardware_CPU_Perf_Model)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Perf :bookmark:Model
 - 2026-12-09 18:56&nbsp;&nbsp; [调度 中断亲和 实时性与核隔离](/0730_Hardware_CPU_Scheduling)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Scheduling
 - 2026-12-09 18:56&nbsp;&nbsp; [硬件调试 JTAG DCI 与机密计算](/0729_Hardware_CPU_Debug)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Debug
@@ -784,12 +790,6 @@
 - 2026-12-09 18:49&nbsp;&nbsp; [GPU 微架构：Warp 调度 共享内存 Tensor Core 与光追](/0740_Hardware_GPU_Microarch)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Microarch
 - 2026-12-09 18:49&nbsp;&nbsp; [可移植 SIMD：WebAssembly SIMD 与 Highway xsimd 手写汇编](/0739_Hardware_SIMD_Portable)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:Portable
 - 2026-12-09 18:49&nbsp;&nbsp; [向量扩展进阶：AVX-512 Gather SVE2 与 RISC-V Vector](/0738_Hardware_SIMD_Advanced)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:Advanced
-- 2026-12-09 18:49&nbsp;&nbsp; [内存测量：错误测试与带宽延迟方法](/0737_Hardware_Memory_Measure)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:Measure
-- 2026-12-09 18:48&nbsp;&nbsp; [内存管理进阶：碎片 THP swap NUMA balancing](/0736_Hardware_Memory_Management)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:Management
-- 2026-12-09 18:48&nbsp;&nbsp; [存储运维：SMART 监测 分布式存储选型与冷存储](/0735_Hardware_Storage_Operations)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage :bookmark:Operations
-- 2026-12-09 18:48&nbsp;&nbsp; [存储进阶：SPDK io_uring NVMe-oF ZNS 与 DAX](/0734_Hardware_Storage_Advanced)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage :bookmark:Advanced
-- 2026-12-09 18:48&nbsp;&nbsp; [内存类型：LPDDR GDDR 持久内存 V-Cache 与带宽分配](/0733_Hardware_Memory_Types)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:Types
-- 2026-12-09 18:48&nbsp;&nbsp; [DRAM 原理 内存控制器 训练与 RowHammer](/0732_Hardware_Memory_DRAM)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:DRAM
 - 2026-12-02 17:42&nbsp;&nbsp; [assert](/0094_Programing_Python_assert)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:assert
 - 2026-12-02 17:41&nbsp;&nbsp; [Dockerfile](/0048_Hypervisor_Docker_Dockerfile)&nbsp;&nbsp; :bookmark:Hypervisor :bookmark:Docker :bookmark:Dockerfile
 - 2026-12-02 17:39&nbsp;&nbsp; [Host UI](/0051_Hypervisor_Docker_UI)&nbsp;&nbsp; :bookmark:Hypervisor :bookmark:Docker :bookmark:UI
