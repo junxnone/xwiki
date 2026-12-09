@@ -710,6 +710,7 @@
       - [训练并行：数据 张量 流水并行 集合通信与稳定性](/0763_Hardware_AI_Training_Parallel)
   - Appendix
     - [速查附录：术语 延迟数量级 命令与常见误区](/0776_Hardware_Appendix_Cheatsheet)
+    - [资料导航：书籍课程 论文与厂商文档](/0777_Hardware_Appendix_Resources)
   - Chip
     - [芯片设计：数字电路 RTL EDA 流片与 SoC 总线](/0756_Hardware_Chip_Design)
     - [前沿：光互连与硅光 量子计算与神经形态](/0758_Hardware_Chip_Frontier)
@@ -803,4 +804,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1854401209</sub></kbd>
+<kbd><sub>@1855011209</sub></kbd>

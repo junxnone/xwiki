@@ -5329,6 +5329,15 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Hardware Appendix Resources",
+      "group": 3,
+      "title": "资料导航：书籍课程 论文与厂商文档",
+      "url": "https://junxnone.github.io/xwiki/#/0777_Hardware_Appendix_Resources",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",

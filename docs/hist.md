@@ -4,6 +4,7 @@
 
 #### **Created**
 
+- 2026-12-09 18:53&nbsp;&nbsp; [资料导航：书籍课程 论文与厂商文档](/0777_Hardware_Appendix_Resources)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Appendix :bookmark:Resources
 - 2026-12-09 18:53&nbsp;&nbsp; [速查附录：术语 延迟数量级 命令与常见误区](/0776_Hardware_Appendix_Cheatsheet)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Appendix :bookmark:Cheatsheet
 - 2026-12-09 18:53&nbsp;&nbsp; [实验方法：排队论 微基准陷阱与实验报告](/0775_Hardware_Lab_Method)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lab :bookmark:Method
 - 2026-12-09 18:53&nbsp;&nbsp; [实验：内存带宽 False Sharing NUMA 与降频](/0774_Hardware_Lab_System)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lab :bookmark:System
@@ -728,6 +729,7 @@
 
 #### **Updated**
 
+- 2026-12-09 18:53&nbsp;&nbsp; [资料导航：书籍课程 论文与厂商文档](/0777_Hardware_Appendix_Resources)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Appendix :bookmark:Resources
 - 2026-12-09 18:53&nbsp;&nbsp; [速查附录：术语 延迟数量级 命令与常见误区](/0776_Hardware_Appendix_Cheatsheet)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Appendix :bookmark:Cheatsheet
 - 2026-12-09 18:53&nbsp;&nbsp; [实验方法：排队论 微基准陷阱与实验报告](/0775_Hardware_Lab_Method)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lab :bookmark:Method
 - 2026-12-09 18:53&nbsp;&nbsp; [实验：内存带宽 False Sharing NUMA 与降频](/0774_Hardware_Lab_System)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lab :bookmark:System
