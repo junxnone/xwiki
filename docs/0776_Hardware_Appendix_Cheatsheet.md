@@ -2,14 +2,14 @@
 Title | Hardware Appendix Cheatsheet
 -- | --
 Created @ | `2026-12-09T10:53:52Z`
-Updated @| `2026-12-09T10:53:52Z`
+Updated @| `2026-12-09T11:01:06Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/776)
 
 ---
 # 速查附录：术语 延迟数量级 命令与常见误区
 
-本文是硬件学习的速查表：术语表、常用延迟数量级、常用命令、常见误区。**数值是量级参考，因代际与型号而异，需实测核对**。详细原理见《[系统分层](@A)》《[规格表单位外形与术语](@D)》。
+本文是硬件学习的速查表：术语表、常用延迟数量级、常用命令、常见误区。**数值是量级参考，因代际与型号而异，需实测核对**。详细原理见《[系统分层](/0717_Hardware_System_Layers)》《[规格表单位外形与术语](/0720_Hardware_Spec_Reading)》。
 
 ## 术语表
 
@@ -85,7 +85,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/776)
 | 网络 | `ethtool`、`ip -s link`、`ss`、`iperf3` | `Get-NetAdapter`、`netstat`、`iperf3` |
 | 综合监控 | `htop`、`vmstat`、`iostat`、`sar`、`bpftrace` | 资源监视器、性能监视器 `perfmon` |
 
-表中三列：「目标」「Linux」「Windows」。更多见《[观测与测量](@AC)》《[测量工具](@AD)》。
+表中三列：「目标」「Linux」「Windows」。更多见《[观测与测量](/0747_Hardware_Tools_Observability)》《[测量工具](/0748_Hardware_Tools_Measurement)》。
 
 ## 常见误区
 
@@ -97,12 +97,12 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/776)
 | **超线程等于两倍核** | 只提高 20% 到 30% 左右的吞吐，共享执行资源 |
 | **标称带宽就是实测带宽** | 实测通常 70% 到 90%，且与访问模式有关 |
 | **SSD 没有磨损问题** | NAND 有 P/E 寿命，写放大影响寿命与性能 |
-| **TRIM 或删除等于安全擦除** | 不是，见《[磁盘加密与安全擦除](@AW)》 |
+| **TRIM 或删除等于安全擦除** | 不是，见《[磁盘加密与安全擦除](/0769_Hardware_Security_Data)》 |
 | **GPU 一定比 CPU 快** | 小规模与分支多的任务，传输与启动开销可能抵消 |
-| **FLOPS 高就是推理快** | LLM Decode 受带宽限制，见《[推理服务](@AS1)》 |
+| **FLOPS 高就是推理快** | LLM Decode 受带宽限制，见《[推理服务](/0764_Hardware_AI_Inference_Serving)》 |
 | **多线程一定更快** | 锁争用、False Sharing、NUMA 可能更慢 |
-| **平均延迟代表体验** | 尾延迟（P99）才决定体验，见《[实验方法](@BB)》 |
-| **跑分等于真实性能** | 基准与工作负载不一致，要在真实负载上测，见《[性能基准](@AG)》 |
+| **平均延迟代表体验** | 尾延迟（P99）才决定体验，见《[实验方法](/0775_Hardware_Lab_Method)》 |
+| **跑分等于真实性能** | 基准与工作负载不一致，要在真实负载上测，见《[性能基准](/0751_Hardware_Perf_Benchmarks)》 |
 | **升级 BIOS 或开 Turbo 只有好处** | 可能降低稳定性、增加功耗与发热 |
 | **虚拟化没有开销** | 内存访问（嵌套页表）、I/O 都有开销，见《[CPU 虚拟化](/0417_Hardware_CPU_Virtualization)》 |
 
@@ -110,7 +110,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/776)
 
 ## 相关文章
 
-- 资料导航见《[资料导航](@BD)》；实验见《[微基准实验](@BA1)》。
+- 资料导航见《[资料导航](/0777_Hardware_Appendix_Resources)》；实验见《[微基准实验](/0773_Hardware_Lab_Cache)》。
 
 ## Reference
 
