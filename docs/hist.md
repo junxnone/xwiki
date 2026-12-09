@@ -729,6 +729,9 @@
 
 #### **Updated**
 
+- 2026-12-09 18:56&nbsp;&nbsp; [虚拟化性能与 CPI IPC Amdahl 定律](/0731_Hardware_CPU_Perf_Model)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Perf :bookmark:Model
+- 2026-12-09 18:56&nbsp;&nbsp; [调度 中断亲和 实时性与核隔离](/0730_Hardware_CPU_Scheduling)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Scheduling
+- 2026-12-09 18:56&nbsp;&nbsp; [硬件调试 JTAG DCI 与机密计算](/0729_Hardware_CPU_Debug)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Debug
 - 2026-12-09 18:55&nbsp;&nbsp; [CPU 可靠性：MCA RAS 勘误与 PT LBR](/0728_Hardware_CPU_RAS)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:RAS
 - 2026-12-09 18:55&nbsp;&nbsp; [Intel 与 AMD 微架构演进与专用指令](/0727_Hardware_CPU_Evolution)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Evolution
 - 2026-12-09 18:55&nbsp;&nbsp; [RISC-V 与国产 CPU](/0726_Hardware_CPU_ISA_RISCV)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:ISA :bookmark:RISCV
@@ -787,9 +790,6 @@
 - 2026-12-09 18:48&nbsp;&nbsp; [存储进阶：SPDK io_uring NVMe-oF ZNS 与 DAX](/0734_Hardware_Storage_Advanced)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage :bookmark:Advanced
 - 2026-12-09 18:48&nbsp;&nbsp; [内存类型：LPDDR GDDR 持久内存 V-Cache 与带宽分配](/0733_Hardware_Memory_Types)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:Types
 - 2026-12-09 18:48&nbsp;&nbsp; [DRAM 原理 内存控制器 训练与 RowHammer](/0732_Hardware_Memory_DRAM)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:DRAM
-- 2026-12-09 18:48&nbsp;&nbsp; [虚拟化性能与 CPI IPC Amdahl 定律](/0731_Hardware_CPU_Perf_Model)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Perf :bookmark:Model
-- 2026-12-09 18:48&nbsp;&nbsp; [调度 中断亲和 实时性与核隔离](/0730_Hardware_CPU_Scheduling)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Scheduling
-- 2026-12-09 18:48&nbsp;&nbsp; [硬件调试 JTAG DCI 与机密计算](/0729_Hardware_CPU_Debug)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Debug
 - 2026-12-02 17:42&nbsp;&nbsp; [assert](/0094_Programing_Python_assert)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:assert
 - 2026-12-02 17:41&nbsp;&nbsp; [Dockerfile](/0048_Hypervisor_Docker_Dockerfile)&nbsp;&nbsp; :bookmark:Hypervisor :bookmark:Docker :bookmark:Dockerfile
 - 2026-12-02 17:39&nbsp;&nbsp; [Host UI](/0051_Hypervisor_Docker_UI)&nbsp;&nbsp; :bookmark:Hypervisor :bookmark:Docker :bookmark:UI
