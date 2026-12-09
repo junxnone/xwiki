@@ -2,7 +2,7 @@
 Title | Hardware Network Stack
 -- | --
 Created @ | `2026-12-09T10:51:01Z`
-Updated @| `2026-12-09T10:51:01Z`
+Updated @| `2026-12-09T10:58:27Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/752)
 
@@ -23,7 +23,7 @@ $$ \text{Throughput} \le \frac{\text{Window}}{\text{RTT}} $$
 | -- | -- |
 | 套接字缓冲 | `net.core.rmem_max`、`wmem_max`，`net.ipv4.tcp_rmem/tcp_wmem`（自动调优范围）；窗口缩放（RFC 1323）默认开启 |
 | **卸载** | 网卡的 **TSO/GSO**（发送大段由硬件切分）、**GRO/LRO**（接收合并）、校验和卸载；减少每包 CPU 开销，见《[网卡 NIC](/0442_Hardware_Network_NIC)》 |
-| **多队列与 RSS** | 把不同流分到不同核；RPS/RFS/XPS，见《[调度 中断亲和](@M)》 |
+| **多队列与 RSS** | 把不同流分到不同核；RPS/RFS/XPS，见《[调度 中断亲和](/0730_Hardware_CPU_Scheduling)》 |
 | **MTU** | 巨型帧（9000）减少每字节的包处理开销，见《[MTU 与巨型帧](/0613_Network_MTU_Jumbo)》 |
 | 中断合并 | 吞吐与延迟的折中 |
 | 内存拷贝 | 传统路径有内核到用户的拷贝；`sendfile`、`splice`、`MSG_ZEROCOPY`、`io_uring` 的零拷贝发送；**TCP 接收零拷贝**（`mmap` 方式） |
@@ -50,10 +50,10 @@ $$ \text{Throughput} \le \frac{\text{Window}}{\text{RTT}} $$
 | **DPDK**（Data Plane Development Kit） | 用户态 **PMD（轮询模式驱动）**直接操作网卡队列（通过 VFIO/UIO），**忙轮询**收发包，**大页**内存池、无锁环、批处理、CPU 独占核 | 单核千万 pps 级；完全绕过内核，要自己实现协议栈（或用 VPP、F-Stack 等）；占满核；见《[DPDK](/0696_Network_DPDK)》 |
 | **XDP**（eXpress Data Path） | 在**网卡驱动收包的最早位置**运行 **eBPF 程序**，可 `XDP_DROP`、`XDP_PASS`、`XDP_TX`、`XDP_REDIRECT` | 留在内核内，与内核协议栈**共存**，DDoS 过滤、负载均衡（Katran、Cilium）；部分驱动支持 **native**，其余 generic 较慢，**offload** 模式可在 SmartNIC 上运行 |
 | **AF_XDP** | 把 XDP 重定向来的帧**零拷贝地交给用户态**（UMEM 环） | 介于 XDP 与 DPDK 之间，用标准内核驱动获得接近 DPDK 的性能 |
-| **io_uring 网络** | 异步套接字操作，批量 | 减少系统调用，见《[存储进阶 io_uring](@Q)》 |
+| **io_uring 网络** | 异步套接字操作，批量 | 减少系统调用，见《[存储进阶 io_uring](/0734_Hardware_Storage_Advanced)》 |
 | **RDMA / Kernel bypass** | 硬件完成传输 | 见《[RDMA](/0443_Hardware_Network_RDMA)》 |
 
-表中三列：「技术」「做法」「特点」。**选择**：**需要完整 Linux 网络功能**用 XDP/AF_XDP；**极致线速的用户态数据面**（路由、网关、vSwitch）用 DPDK；**一般应用**优化套接字参数与卸载即可。**硬件要点**：网卡的多队列与 RSS、大页（见《[大页](/0375_Hardware_Memory_HugePage)》）、CPU 核隔离与 NUMA 亲和（见《[核隔离](@M)》）、PCIe 带宽（单张 100G 网卡需要 PCIe 4.0 x16 或 5.0 x8 以上，见《[规格表单位外形与术语](@D)》）。
+表中三列：「技术」「做法」「特点」。**选择**：**需要完整 Linux 网络功能**用 XDP/AF_XDP；**极致线速的用户态数据面**（路由、网关、vSwitch）用 DPDK；**一般应用**优化套接字参数与卸载即可。**硬件要点**：网卡的多队列与 RSS、大页（见《[大页](/0375_Hardware_Memory_HugePage)》）、CPU 核隔离与 NUMA 亲和（见《[核隔离](/0730_Hardware_CPU_Scheduling)》）、PCIe 带宽（单张 100G 网卡需要 PCIe 4.0 x16 或 5.0 x8 以上，见《[规格表单位外形与术语](/0720_Hardware_Spec_Reading)》）。
 
 ## 数据中心网络拓扑 Fat-Tree
 
@@ -79,11 +79,11 @@ flowchart TB
 | **ECMP** | 等价多路径路由，按流哈希选路径；**哈希冲突**使部分链路拥塞，用**自适应路由、包喷洒（packet spraying）**、流 flowlet 缓解（AI 集群尤其重视） |
 | **收敛比** | 例如 3:1 表示上行带宽是下行的 1/3；AI 训练网络通常要求 **1:1（无收敛）** |
 | **Rail-optimized** | AI 集群：每台服务器的第 $i$ 张网卡连到第 $i$ 个「rail」交换机组，使同序号 GPU 之间只经一跳，配合 NCCL 的拓扑 |
-| **Dragonfly、Torus** | HPC 常用，Dragonfly 用全局长链路组间互连，Torus 如 TPU 的 3D 环面，见《[TPU 与 XLA](@Z)》 |
-| 布线与光模块 | 规模大时布线复杂，光模块占成本与故障，见《[网络进阶 光模块与线缆](@AI)》 |
+| **Dragonfly、Torus** | HPC 常用，Dragonfly 用全局长链路组间互连，Torus 如 TPU 的 3D 环面，见《[TPU 与 XLA](/0744_Hardware_Accelerator_Advanced)》 |
+| 布线与光模块 | 规模大时布线复杂，光模块占成本与故障，见《[网络进阶 光模块与线缆](/0753_Hardware_Network_Advanced)》 |
 | 可靠性 | 多路径提供冗余，交换机故障自动绕行；BGP 或专有路由 |
 
-表中两列：「概念」「说明」。**对应用的含义**：同机架（同 ToR）内通信延迟最低；跨 pod 的延迟与哈希冲突更高；**调度器应感知拓扑**，把通信密集任务放在邻近节点；集合通信的算法与拓扑配合，见《[集合通信 AllReduce 与带宽模型](@AR2)》。
+表中两列：「概念」「说明」。**对应用的含义**：同机架（同 ToR）内通信延迟最低；跨 pod 的延迟与哈希冲突更高；**调度器应感知拓扑**，把通信密集任务放在邻近节点；集合通信的算法与拓扑配合，见《[集合通信 AllReduce 与带宽模型](/0763_Hardware_AI_Training_Parallel)》。
 
 ## InfiniBand 子网与路由
 
@@ -102,7 +102,7 @@ flowchart TB
 | **SHARP** | 交换机内聚合（In-Network Computing），在网络中做 AllReduce 的归约，降低流量与延迟 |
 | **管理与诊断** | `ibstat`、`ibstatus`、`iblinkinfo`、`ibnetdiscover`、`ibdiagnet`、`perfquery`、`ib_write_bw`/`ib_send_lat`（perftest）、`opensm`、UFM 平台 |
 
-表中两列：「概念」「说明」。**排障思路**：`ibstat` 看端口是否 Active 与速率；`perfquery` 看错误计数（**SymbolErrors、LinkDowned、PortRcvErrors**，增长说明线缆或光模块有问题）；`ibdiagnet` 做整网检查；用 `ib_write_bw` 测点对点带宽；检查 **MTU**（IB 的 MTU 与以太网不同，常见 4096）、**PCIe 链路宽度与速率**；多网卡时的 GPU-NIC 亲和。**与以太网（RoCE）的取舍**：IB 成熟、延迟低、集合通信加速；RoCE 利用以太网生态与成本，但需要精细的 ECN/PFC 配置；新的 **Ultra Ethernet** 试图解决以太网在 AI 场景的问题，见《[网络进阶 Ultra Ethernet](@AI)》。
+表中两列：「概念」「说明」。**排障思路**：`ibstat` 看端口是否 Active 与速率；`perfquery` 看错误计数（**SymbolErrors、LinkDowned、PortRcvErrors**，增长说明线缆或光模块有问题）；`ibdiagnet` 做整网检查；用 `ib_write_bw` 测点对点带宽；检查 **MTU**（IB 的 MTU 与以太网不同，常见 4096）、**PCIe 链路宽度与速率**；多网卡时的 GPU-NIC 亲和。**与以太网（RoCE）的取舍**：IB 成熟、延迟低、集合通信加速；RoCE 利用以太网生态与成本，但需要精细的 ECN/PFC 配置；新的 **Ultra Ethernet** 试图解决以太网在 AI 场景的问题，见《[网络进阶 Ultra Ethernet](/0753_Hardware_Network_Advanced)》。
 
 ## 相关文章
 
