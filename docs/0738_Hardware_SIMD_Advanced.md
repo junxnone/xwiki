@@ -2,7 +2,7 @@
 Title | Hardware SIMD Advanced
 -- | --
 Created @ | `2026-12-09T10:49:13Z`
-Updated @| `2026-12-09T10:49:13Z`
+Updated @| `2026-12-09T10:56:58Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/738)
 
@@ -24,11 +24,11 @@ AVX-512 不是一个指令集，而是一**族子集**，不同 CPU 支持不同
 | VNNI | 整数点积，见《[VNNI](/0385_Hardware_SIMD_VNNI)》 |
 | BF16、FP16 | 低精度浮点 |
 | IFMA、VBMI/VBMI2、BITALG、VPOPCNTDQ | 大整数乘加、字节重排、位操作 |
-| 其他 | VAES、VPCLMULQDQ、GFNI（见《[专用指令](@K)》） |
+| 其他 | VAES、VPCLMULQDQ、GFNI（见《[专用指令](/0727_Hardware_CPU_Evolution)》） |
 
 表中两列：「子集」「内容」。**碎片化**：`Skylake-X` 支持 F/CD/BW/DQ/VL，`Ice Lake` 加 VBMI/VNNI/IFMA 等，`Sapphire Rapids` 加 FP16；Intel 消费级 Alder Lake 一度因 P 核与 E 核指令集不一致而**禁用** AVX-512，后来 AVX10 试图统一，见《[AVX10](/0383_Hardware_SIMD_AVX_AVX10)》；AMD Zen 4 支持（256 位数据通路双泵）。使用时按 `cpuid` 运行时分发，见《[CPU 特性检测 cpuid](/0388_Hardware_SIMD_CPUID)》。
 
-**降频（license-based throttling）**：早期的 Skylake-X 等核心执行 512 位重指令（尤其浮点与乘法）时，**为控制功耗与电流而降低频率**，且频率切换有数十微秒的过渡期，影响同核上的其他代码。常见分级（L0 标量与轻 SSE、L1 AVX2 重指令与 AVX-512 轻指令、L2 AVX-512 重指令）。**影响**：混合负载里零星使用 AVX-512 可能**总体变慢**；新核心（Ice Lake 之后，Sapphire Rapids）降频幅度大为缓解，AMD Zen 4 基本无此问题。**建议**：用 `perf stat` 看 `CORE_POWER.LVL*_TURBO_LICENSE` 事件；对**长时间向量密集**的核使用 512 位，零散使用时选 256 位版本（`-mprefer-vector-width=256`，AVX-512VL）；基准要在整机真实负载下比较，见《[观察降频与实验](@BA2)》。
+**降频（license-based throttling）**：早期的 Skylake-X 等核心执行 512 位重指令（尤其浮点与乘法）时，**为控制功耗与电流而降低频率**，且频率切换有数十微秒的过渡期，影响同核上的其他代码。常见分级（L0 标量与轻 SSE、L1 AVX2 重指令与 AVX-512 轻指令、L2 AVX-512 重指令）。**影响**：混合负载里零星使用 AVX-512 可能**总体变慢**；新核心（Ice Lake 之后，Sapphire Rapids）降频幅度大为缓解，AMD Zen 4 基本无此问题。**建议**：用 `perf stat` 看 `CORE_POWER.LVL*_TURBO_LICENSE` 事件；对**长时间向量密集**的核使用 512 位，零散使用时选 256 位版本（`-mprefer-vector-width=256`，AVX-512VL）；基准要在整机真实负载下比较，见《[观察降频与实验](/0774_Hardware_Lab_System)》。
 
 ## Gather Scatter 与掩码性能
 
@@ -40,7 +40,7 @@ AVX-512 不是一个指令集，而是一**族子集**，不同 CPU 支持不同
 | 压缩与扩展 | `VPCOMPRESS`、`VPEXPAND` | 过滤、稀疏打包的高效原语；部分平台内存目的版本很慢 |
 | 冲突检测 | `VPCONFLICT` | 散点累加（直方图）时检测相同索引 |
 
-表中三列：「操作」「作用」「性能特征」。**优化原则**：能用连续加载就不用 gather（改数据布局：AoS 转 SoA，见《[多维数组布局与位运算](@E)》）；gather 的所有元素尽量落在**同一或相邻缓存行**；对小表查找，用 `VPERMB` 等寄存器内置换代替内存 gather；掩码处理循环尾部（无需单独标量尾循环）；SVE 的谓词与 `whilelt` 让**同一份代码适应任意向量长度**。
+表中三列：「操作」「作用」「性能特征」。**优化原则**：能用连续加载就不用 gather（改数据布局：AoS 转 SoA，见《[多维数组布局与位运算](/0721_Hardware_Data_Layout)》）；gather 的所有元素尽量落在**同一或相邻缓存行**；对小表查找，用 `VPERMB` 等寄存器内置换代替内存 gather；掩码处理循环尾部（无需单独标量尾循环）；SVE 的谓词与 `whilelt` 让**同一份代码适应任意向量长度**。
 
 ## SVE2 与 SME
 
@@ -68,13 +68,13 @@ AVX-512 不是一个指令集，而是一**族子集**，不同 CPU 支持不同
 | **LMUL** | 把多个向量寄存器**编组**成一个更长的向量（1、2、4、8，或分数 1/2、1/4、1/8），用于提高效率或支持混合宽度 |
 | 掩码 | 用 `v0` 作为掩码寄存器，指令可选用 |
 | 内存访问 | 单位步长、跨步、索引（gather/scatter）、**首个错误**加载 |
-| 配置文件 | RVA23 把 V 列为必需扩展，见《[RISC-V 与国产 CPU](@J)》 |
+| 配置文件 | RVA23 把 V 列为必需扩展，见《[RISC-V 与国产 CPU](/0726_Hardware_CPU_ISA_RISCV)》 |
 
 表中两列：「概念」「说明」。典型循环（汇编示意）：每次 `vsetvli t0, a0, e32, m1` 取 `vl`，加载、计算、存储，指针前进 `vl`，`a0 -= vl`，直到为 0。**生态**：GCC/LLVM 支持自动向量化与内建函数（`riscv_vector.h`）；OpenCV、FFmpeg 等已有 RVV 优化（见 OpenCV 的 `hal/riscv-rvv`）；实现差异大（有的 VLEN 只有 128 位），**性能可移植性**仍是挑战，需要真机测试。
 
 ## 相关文章
 
-- 可移植 SIMD 库见《[可移植 SIMD 与手写汇编](@U)》；intrinsics 见《[intrinsics](/0386_Hardware_SIMD_Intrinsics)》。
+- 可移植 SIMD 库见《[可移植 SIMD 与手写汇编](/0739_Hardware_SIMD_Portable)》；intrinsics 见《[intrinsics](/0386_Hardware_SIMD_Intrinsics)》。
 
 ## Reference
 
