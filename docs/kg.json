@@ -4951,6 +4951,33 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Hardware CPU RAS",
+      "group": 3,
+      "title": "CPU 可靠性：MCA RAS 勘误与 PT LBR",
+      "url": "https://junxnone.github.io/xwiki/#/0728_Hardware_CPU_RAS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Debug",
+      "group": 3,
+      "title": "硬件调试 JTAG DCI 与机密计算",
+      "url": "https://junxnone.github.io/xwiki/#/0729_Hardware_CPU_Debug",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Scheduling",
+      "group": 3,
+      "title": "调度 中断亲和 实时性与核隔离",
+      "url": "https://junxnone.github.io/xwiki/#/0730_Hardware_CPU_Scheduling",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -6972,6 +6999,27 @@
     {
       "source": "xwiki Hardware CPU",
       "target": "xwiki Hardware CPU Evolution",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU RAS",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU Debug",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU Scheduling",
       "value": 3,
       "visible": true,
       "expand": true

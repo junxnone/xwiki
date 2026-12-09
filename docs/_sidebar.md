@@ -579,10 +579,13 @@
       - [NPU](/0367_Hardware_CPU_Intel_NPU)
     - [AMD Zen 架构](/0431_Hardware_CPU_AMD)
     - [Arm 服务器与 Apple Silicon](/0432_Hardware_CPU_ARM)
+    - [硬件调试 JTAG DCI 与机密计算](/0729_Hardware_CPU_Debug)
     - [Intel 与 AMD 微架构演进与专用指令](/0727_Hardware_CPU_Evolution)
     - Microarch
       - [微架构核心机制：重命名 ROB 预测 与访存单元](/0724_Hardware_CPU_Microarch_Core)
     - [特权级 上下文切换 MMU 与 IOMMU](/0725_Hardware_CPU_Privilege)
+    - [CPU 可靠性：MCA RAS 勘误与 PT LBR](/0728_Hardware_CPU_RAS)
+    - [调度 中断亲和 实时性与核隔离](/0730_Hardware_CPU_Scheduling)
   - [Memory](/0004_Hardware_Memory)
     - [Cache Memory](/0016_Hardware_CPU_Cache)
       - [L1 L2 L3 缓存层次](/0368_Hardware_CPU_Cache_Hierarchy)
@@ -738,4 +741,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1848351209</sub></kbd>
+<kbd><sub>@1849031209</sub></kbd>

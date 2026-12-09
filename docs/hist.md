@@ -4,6 +4,9 @@
 
 #### **Created**
 
+- 2026-12-09 18:48&nbsp;&nbsp; [调度 中断亲和 实时性与核隔离](/0730_Hardware_CPU_Scheduling)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Scheduling
+- 2026-12-09 18:48&nbsp;&nbsp; [硬件调试 JTAG DCI 与机密计算](/0729_Hardware_CPU_Debug)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Debug
+- 2026-12-09 18:47&nbsp;&nbsp; [CPU 可靠性：MCA RAS 勘误与 PT LBR](/0728_Hardware_CPU_RAS)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:RAS
 - 2026-12-09 18:47&nbsp;&nbsp; [Intel 与 AMD 微架构演进与专用指令](/0727_Hardware_CPU_Evolution)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Evolution
 - 2026-12-09 18:47&nbsp;&nbsp; [RISC-V 与国产 CPU](/0726_Hardware_CPU_ISA_RISCV)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:ISA :bookmark:RISCV
 - 2026-12-09 18:47&nbsp;&nbsp; [特权级 上下文切换 MMU 与 IOMMU](/0725_Hardware_CPU_Privilege)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Privilege
@@ -679,6 +682,9 @@
 
 #### **Updated**
 
+- 2026-12-09 18:48&nbsp;&nbsp; [调度 中断亲和 实时性与核隔离](/0730_Hardware_CPU_Scheduling)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Scheduling
+- 2026-12-09 18:48&nbsp;&nbsp; [硬件调试 JTAG DCI 与机密计算](/0729_Hardware_CPU_Debug)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Debug
+- 2026-12-09 18:47&nbsp;&nbsp; [CPU 可靠性：MCA RAS 勘误与 PT LBR](/0728_Hardware_CPU_RAS)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:RAS
 - 2026-12-09 18:47&nbsp;&nbsp; [Intel 与 AMD 微架构演进与专用指令](/0727_Hardware_CPU_Evolution)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Evolution
 - 2026-12-09 18:47&nbsp;&nbsp; [RISC-V 与国产 CPU](/0726_Hardware_CPU_ISA_RISCV)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:ISA :bookmark:RISCV
 - 2026-12-09 18:47&nbsp;&nbsp; [特权级 上下文切换 MMU 与 IOMMU](/0725_Hardware_CPU_Privilege)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Privilege
