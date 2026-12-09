@@ -2,14 +2,14 @@
 Title | Hardware AI Inference Efficiency
 -- | --
 Created @ | `2026-12-09T10:52:34Z`
-Updated @| `2026-12-09T10:52:34Z`
+Updated @| `2026-12-09T10:59:50Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/765)
 
 ---
 # 推理效率：投机解码 量化硬件支持 端侧约束与每 token 成本
 
-在 Decode 受带宽限制的前提下，提升推理效率有四条路线：**投机解码**用算力换带宽，**量化**直接减少字节数，**端侧**要在紧约束下取舍，**每 token 能耗与成本**让优化可衡量。本文逐一讲。前置见《[推理服务](@AS1)》《[INT8 与量化](/0353_Hardware_Precision_INT8)》。
+在 Decode 受带宽限制的前提下，提升推理效率有四条路线：**投机解码**用算力换带宽，**量化**直接减少字节数，**端侧**要在紧约束下取舍，**每 token 能耗与成本**让优化可衡量。本文逐一讲。前置见《[推理服务](/0764_Hardware_AI_Inference_Serving)》《[INT8 与量化](/0353_Hardware_Precision_INT8)》。
 
 ## 投机解码的硬件视角
 
@@ -60,9 +60,9 @@ $$ \mathbb{E}[\text{接受数}] = \frac{1 - \alpha^{k+1}}{1 - \alpha} $$
 | **W8A8（SmoothQuant）** | 权重与激活 INT8 | 用 INT8 Tensor Core，**算力受限的 Prefill 与大批量受益** |
 | **W4A16（GPTQ、AWQ）** | 权重 4 位，激活 FP16 | **权重存储减 4 倍**，Decode 带宽受益；内核在寄存器里把 INT4 **反量化**到 FP16 再乘（Marlin 等优化 kernel），Prefill 受益小 |
 | **FP8 W8A8** | Hopper/Blackwell 原生 | 精度好、实现简单，硬件直接计算 |
-| **FP4（NVFP4/MXFP4）** | 块缩放 4 位 | Blackwell 原生，见《[FP4 与结构化稀疏](@AA)》 |
+| **FP4（NVFP4/MXFP4）** | 块缩放 4 位 | Blackwell 原生，见《[FP4 与结构化稀疏](/0745_Hardware_GPU_LLM_Architecture)》 |
 | **GGUF（Q4_K、Q5_K、Q8_0）** | llama.cpp 的块量化格式 | CPU/GPU/Apple 通用，端侧常用 |
-| **KV Cache 量化** | FP8/INT8 | 减小 KV 带宽与容量，见《[KV Cache 管理](@AS1)》 |
+| **KV Cache 量化** | FP8/INT8 | 减小 KV 带宽与容量，见《[KV Cache 管理](/0764_Hardware_AI_Inference_Serving)》 |
 
 表中三列：「方法」「内容」「硬件映射」。**关键判断**：**权重量化主要加速 Decode（带宽）**；**激活也量化（W8A8、FP8）才能加速 Prefill（算力）**；**精度验证**必须用任务指标（困惑度、下游评测）；**硬件不支持的格式**（如在 Ampere 上用 FP8）只能做**存储压缩加软件反量化**，计算仍用高精度，收益有限。
 
@@ -73,15 +73,15 @@ $$ \mathbb{E}[\text{接受数}] = \frac{1 - \alpha^{k+1}}{1 - \alpha} $$
 | 约束 | 说明 |
 | -- | -- |
 | **内存容量小** | 手机 8 到 16 GB、PC 16 到 64 GB，且**与系统和应用共享**；7B 模型 INT4 约 3.5 到 4 GB，13B 约 7 GB，需要留出 KV Cache 与系统占用 |
-| **内存带宽低** | LPDDR5X 约 60 到 130 GB/s（手机到高端 SoC，如 M 系列更高），**远低于 HBM 的数 TB/s**，Decode 的每 token 时间长：带宽 100 GB/s、4 GB 模型，上限约 25 token/s，见《[LPDDR](@P)》 |
+| **内存带宽低** | LPDDR5X 约 60 到 130 GB/s（手机到高端 SoC，如 M 系列更高），**远低于 HBM 的数 TB/s**，Decode 的每 token 时间长：带宽 100 GB/s、4 GB 模型，上限约 25 token/s，见《[LPDDR](/0733_Hardware_Memory_Types)》 |
 | **功耗与热** | 手机持续功耗约几瓦，**热降频**限制持续性能，电池寿命，见《[功耗与散热实战](/0452_Hardware_Practice_PowerThermal)》 |
-| **异构计算** | CPU、GPU、**NPU**，NPU 能效最高但算子与精度受限，见《[端侧 NPU 架构与编译](@Z)》 |
+| **异构计算** | CPU、GPU、**NPU**，NPU 能效最高但算子与精度受限，见《[端侧 NPU 架构与编译](/0744_Hardware_Accelerator_Advanced)》 |
 | **统一内存** | Apple 与高通等 SoC 的 CPU/GPU/NPU 共享内存，免拷贝 |
 | **模型选择** | 小模型（1B 到 8B）、蒸馏、**MoE 的激活参数少但总参数大（内存仍占用大）** |
 | **技术** | **低比特量化（INT4、混合精度）**、**KV 量化**、**滑动窗口**、**投机解码**（小批量延迟，见上）、**模型分片与内存映射（mmap）**使得模型从存储按需加载、**权重共享/层重用** |
-| **框架** | llama.cpp、MLX、MLC-LLM、ExecuTorch、ONNX Runtime GenAI、Core ML、Qualcomm AI Engine、OpenVINO，见《[编译器与推理引擎](@AF)》 |
+| **框架** | llama.cpp、MLX、MLC-LLM、ExecuTorch、ONNX Runtime GenAI、Core ML、Qualcomm AI Engine、OpenVINO，见《[编译器与推理引擎](/0750_Hardware_Lib_Compiler)》 |
 
-表中两列：「约束」「说明」。**估算**：Decode 速度上限 ≈ 内存带宽 / (权重字节 + KV 字节)；Prefill 受算力约束，**首 token 延迟**随提示词长度增加；**功耗**：测量每 token 能耗，见《[观测与测量](@AD)》；**用户体验**：流式输出、后台限制、温度。
+表中两列：「约束」「说明」。**估算**：Decode 速度上限 ≈ 内存带宽 / (权重字节 + KV 字节)；Prefill 受算力约束，**首 token 延迟**随提示词长度增加；**功耗**：测量每 token 能耗，见《[观测与测量](/0748_Hardware_Tools_Measurement)》；**用户体验**：流式输出、后台限制、温度。
 
 ## 每 token 能耗与成本模型
 
@@ -89,11 +89,11 @@ $$ \mathbb{E}[\text{接受数}] = \frac{1 - \alpha^{k+1}}{1 - \alpha} $$
 
 $$ E_{\text{token}} = \frac{P_{\text{avg}}}{R_{\text{throughput}}} \quad (\text{焦耳/token} = \text{瓦} \div \text{token/秒}) $$
 
-其中：$P_{\text{avg}}$ 为服务期间的平均功率（含 GPU、CPU、内存、网络，墙上测量更完整，见《[观测与测量](@AD)》），$R_{\text{throughput}}$ 为稳定的 token 吞吐（tokens/s）。**单位成本**：
+其中：$P_{\text{avg}}$ 为服务期间的平均功率（含 GPU、CPU、内存、网络，墙上测量更完整，见《[观测与测量](/0748_Hardware_Tools_Measurement)》），$R_{\text{throughput}}$ 为稳定的 token 吞吐（tokens/s）。**单位成本**：
 
 $$ \text{Cost}_{\text{token}} = \frac{C_{\text{硬件摊销/小时}} + C_{\text{电费/小时}} + C_{\text{运维/小时}}}{R_{\text{throughput}} \times 3600 \times U} $$
 
-其中：$U$ 为**平均利用率**（实际有效服务时间占比）；硬件摊销按采购价与折旧年限计，见《[TCO 计算案例](@AQ)》。**估算示例（假设值）**：一台 8 卡服务器每小时综合成本 40 元、利用率 50%、总吞吐 20 000 tokens/s，则 $40 / (20000 \times 3600 \times 0.5) \approx 1.1 \times 10^{-6}$ 元/token，即约 **1.1 元/百万 token**。
+其中：$U$ 为**平均利用率**（实际有效服务时间占比）；硬件摊销按采购价与折旧年限计，见《[TCO 计算案例](/0761_Hardware_Datacenter_Cost)》。**估算示例（假设值）**：一台 8 卡服务器每小时综合成本 40 元、利用率 50%、总吞吐 20 000 tokens/s，则 $40 / (20000 \times 3600 \times 0.5) \approx 1.1 \times 10^{-6}$ 元/token，即约 **1.1 元/百万 token**。
 
 | 因素 | 影响 |
 | -- | -- |
@@ -102,15 +102,15 @@ $$ \text{Cost}_{\text{token}} = \frac{C_{\text{硬件摊销/小时}} + C_{\text{
 | **输入输出比** | Prefill 与 Decode 的单价不同（输出 token 更贵，常是输入的数倍） |
 | **上下文长度** | KV Cache 占显存限制并发，长上下文每 token 成本上升 |
 | **硬件选择** | 带宽/瓦与带宽/元高的更适合 Decode |
-| **电力与 PUE** | 电价与制冷，见《[PUE 与制冷](@AO)》 |
+| **电力与 PUE** | 电价与制冷，见《[PUE 与制冷](/0759_Hardware_Datacenter_Infra)》 |
 | **调度与缓存** | 前缀缓存减少重复 Prefill |
 | **SLO 约束** | 严格的延迟目标要求**小批量**，成本上升；**goodput（满足 SLO 的吞吐）**才是有效产出 |
 
-表中两列：「因素」「影响」。**优化流程**：先测**基线（tokens/s、P99 延迟、功耗）**，再逐项应用批量调优、量化、投机解码、缓存、PD 分离，每项**测收益**；报告同时给出**吞吐、延迟、能耗、成本**，避免只看单一指标；碳排放见《[能效与碳排放](@AP)》。
+表中两列：「因素」「影响」。**优化流程**：先测**基线（tokens/s、P99 延迟、功耗）**，再逐项应用批量调优、量化、投机解码、缓存、PD 分离，每项**测收益**；报告同时给出**吞吐、延迟、能耗、成本**，避免只看单一指标；碳排放见《[能效与碳排放](/0760_Hardware_Datacenter_Reliability)》。
 
 ## 相关文章
 
-- 服务调度见《[推理服务](@AS1)》；硬件需求估算见《[典型模型的算力与带宽需求估算表与选型案例](@AT)》。
+- 服务调度见《[推理服务](/0764_Hardware_AI_Inference_Serving)》；硬件需求估算见《[典型模型的算力与带宽需求估算表与选型案例](/0766_Hardware_AI_Reference)》。
 
 ## Reference
 
