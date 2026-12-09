@@ -2,7 +2,7 @@
 Title | Hardware CPU Privilege
 -- | --
 Created @ | `2026-12-09T10:47:37Z`
-Updated @| `2026-12-09T10:47:37Z`
+Updated @| `2026-12-09T10:55:35Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/725)
 
@@ -17,7 +17,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/725)
 
 | 事件 | 来源 | 例子 | 处理 |
 | -- | -- | -- | -- |
-| **中断（interrupt）** | 外部**异步** | 设备完成、定时器 | 保存现场进入内核处理程序，见《[总线 中断与 DMA](@A)》 |
+| **中断（interrupt）** | 外部**异步** | 设备完成、定时器 | 保存现场进入内核处理程序，见《[总线 中断与 DMA](/0717_Hardware_System_Layers)》 |
 | **异常（exception）** | 指令执行**同步**产生 | 缺页、除零、非法指令、断点 | 分三类：**故障**（fault，可恢复，返回重新执行，如缺页）、**陷阱**（trap，执行后返回下一条，如系统调用、断点）、**中止**（abort，不可恢复） |
 | 系统调用 | 用户主动 | `syscall`、`svc`、`ecall` | 属于陷阱，切换特权级 |
 
@@ -25,7 +25,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/725)
 
 ## 系统调用与上下文切换开销
 
-**系统调用开销**：用户态进入内核的硬件指令（`syscall`/`sysret`）本身约几十到一百余个周期；加上**保存与恢复寄存器**、**内核入口代码**，在存在 Meltdown 缓解（KPTI，内核与用户使用分离页表）的系统上，每次需要切换页表并可能清除 TLB（用 PCID 缓解），总体常在百纳秒量级（具体取决于 CPU 与内核配置）。减少系统调用的办法：**批处理**（`readv/writev`、`io_uring`，见《[SPDK 与 io_uring](@Q)》）、**vDSO**（`gettimeofday`/`clock_gettime` 不进内核）、用户态协议栈（DPDK，见《[DPDK](/0696_Network_DPDK)》）。
+**系统调用开销**：用户态进入内核的硬件指令（`syscall`/`sysret`）本身约几十到一百余个周期；加上**保存与恢复寄存器**、**内核入口代码**，在存在 Meltdown 缓解（KPTI，内核与用户使用分离页表）的系统上，每次需要切换页表并可能清除 TLB（用 PCID 缓解），总体常在百纳秒量级（具体取决于 CPU 与内核配置）。减少系统调用的办法：**批处理**（`readv/writev`、`io_uring`，见《[SPDK 与 io_uring](/0734_Hardware_Storage_Advanced)》）、**vDSO**（`gettimeofday`/`clock_gettime` 不进内核）、用户态协议栈（DPDK，见《[DPDK](/0696_Network_DPDK)》）。
 
 **上下文切换**：切换线程或进程时要保存与恢复寄存器、栈指针、（跨进程时）页表基址；开销不仅在切换指令，更在**缓存与 TLB 变冷**：
 
@@ -35,9 +35,9 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/725)
 | 页表切换 | 写 CR3；无 PCID 时需刷新 TLB |
 | 缓存污染 | 新任务的工作集不在 L1/L2，需要重新装载 |
 | 调度器自身 | 选择下一个任务的计算、锁 |
-| 间接开销 | 切换频繁导致的缓存抖动，远大于直接开销，测量方法见《[观察降频与实验](@BA2)》 |
+| 间接开销 | 切换频繁导致的缓存抖动，远大于直接开销，测量方法见《[观察降频与实验](/0774_Hardware_Lab_System)》 |
 
-表中两列：「开销来源」「说明」。线程切换比进程切换便宜（共享地址空间，不用换页表）。**降低切换**：减少线程数（线程池、协程）、绑核、减少锁争用，调度器行为见《[调度与中断亲和](@M)》。
+表中两列：「开销来源」「说明」。线程切换比进程切换便宜（共享地址空间，不用换页表）。**降低切换**：减少线程数（线程池、协程）、绑核、减少锁争用，调度器行为见《[调度与中断亲和](/0730_Hardware_CPU_Scheduling)》。
 
 ## MMU 与页表遍历硬件
 
@@ -75,11 +75,11 @@ flowchart LR
 | **中断重映射** | 限制设备可发的中断，防止中断伪造，支撑大规模 x2APIC |
 | **IOVA 管理** | 内核的 DMA API 分配 IO 虚拟地址，维护 IOMMU 页表，有 IOTLB 缓存翻译 |
 
-表中两列：「作用」「说明」。**开销**：每次映射与解除映射要修改页表并（可能）使 IOTLB 失效，在高 IOPS 的 NVMe 与高速网卡上是可测量的开销，所以有**延迟失效（lazy）**、**持久映射**、直通模式（`iommu=pt`）等优化；Linux 用 `intel_iommu=on`、`amd_iommu=on` 开启，**VFIO** 框架把设备交给用户态或虚拟机。**ACPI 描述**：DMAR（Intel）与 IVRS（AMD）表，见《[ACPI 与设备树](@B)》。设备分组（IOMMU group）决定直通的最小单位，与 PCIe ACS 能力有关，见《[PCIe 基础](/0342_Hardware_PCIe)》。
+表中两列：「作用」「说明」。**开销**：每次映射与解除映射要修改页表并（可能）使 IOTLB 失效，在高 IOPS 的 NVMe 与高速网卡上是可测量的开销，所以有**延迟失效（lazy）**、**持久映射**、直通模式（`iommu=pt`）等优化；Linux 用 `intel_iommu=on`、`amd_iommu=on` 开启，**VFIO** 框架把设备交给用户态或虚拟机。**ACPI 描述**：DMAR（Intel）与 IVRS（AMD）表，见《[ACPI 与设备树](/0718_Hardware_Firmware_ACPI)》。设备分组（IOMMU group）决定直通的最小单位，与 PCIe ACS 能力有关，见《[PCIe 基础](/0342_Hardware_PCIe)》。
 
 ## 相关文章
 
-- 微架构核心机制见《[微架构核心机制](@H)》；机密计算见《[硬件调试与机密计算](@L2)》。
+- 微架构核心机制见《[微架构核心机制](/0724_Hardware_CPU_Microarch_Core)》；机密计算见《[硬件调试与机密计算](/0729_Hardware_CPU_Debug)》。
 
 ## Reference
 
