@@ -2,7 +2,7 @@
 Title | Hardware Lib Math
 -- | --
 Created @ | `2026-12-09T10:50:40Z`
-Updated @| `2026-12-09T10:50:40Z`
+Updated @| `2026-12-09T10:58:08Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/749)
 
@@ -27,7 +27,7 @@ flowchart TB
 
 | 层 | 参数 | 约束 |
 | -- | -- | -- |
-| 微内核 | $m_r \times n_r$ | 寄存器数量，FMA 延迟 × 吞吐（需要足够多独立累加器），见《[可移植 SIMD 与手写汇编](@U)》 |
+| 微内核 | $m_r \times n_r$ | 寄存器数量，FMA 延迟 × 吞吐（需要足够多独立累加器），见《[可移植 SIMD 与手写汇编](/0739_Hardware_SIMD_Portable)》 |
 | L1 | $k_c$ | $n_r \times k_c$ 的 B 细条加 $m_r \times k_c$ 的 A 细条能留在 L1 |
 | L2 | $m_c$ | $m_c \times k_c$ 的 A 块留在 L2 |
 | L3 | $n_c$ | $k_c \times n_c$ 的 B 面板留在 L3（或几乎不受限制） |
@@ -45,7 +45,7 @@ flowchart TB
 | ELL / SELL-C-σ | 每行补齐到相同长度，列主序存放 | GPU 与 SIMD，规则性好 |
 | BSR | 块压缩，存稠密小块 | 有块结构（有限元）、可使用密集内核 |
 | DIA | 对角线存储 | 带状矩阵 |
-| 2:4 结构化稀疏 | 见《[FP4 与结构化稀疏](@AA)》 | 深度学习权重 |
+| 2:4 结构化稀疏 | 见《[FP4 与结构化稀疏](/0745_Hardware_GPU_LLM_Architecture)》 | 深度学习权重 |
 
 表中三列：「格式」「结构」「适用」。**性能特征**：SpMV（稀疏矩阵乘向量）**算术强度极低**（每个非零约 2 次浮点运算而要读 12 字节以上），**强烈受内存带宽限制**，且对 $x$ 的访问不规则（缓存与预取不友好）。优化手段：**重排序**（RCM、图划分，提高局部性与降低带宽）、**块化**、**向量化**（SELL-C-σ、AVX-512 gather）、**多线程负载均衡**（按非零数而非行数划分，如 merge-path）。**库**：
 
@@ -65,10 +65,10 @@ flowchart TB
 | 领域 | 硬件加速 | 库与做法 |
 | -- | -- | -- |
 | **随机数** | `RDRAND`/`RDSEED`（硬件熵源）；向量化的 PRNG（SIMD 并行多个流）；GPU 的 `curand`（Philox、XORWOW、MRG32k3a） | **Intel MKL VSL**、`std::mt19937` 的 SIMD 版（SFMT）、PCG、xoshiro；**可复现与并行流**：Philox、Threefry 等**基于计数器**的生成器，每个线程用不同计数区间或密钥，无需共享状态 |
-| **密码学（对称）** | **AES-NI、VAES**、ARM Crypto、SHA 扩展；见《[专用指令 AES-NI CLMUL SHA BMI](@K)》 | OpenSSL、BoringSSL、libsodium（ChaCha20-Poly1305 用 SIMD）；**QAT（Intel QuickAssist）**、卸载加密到专用引擎；**网卡与 DPU 的 inline 加密**（IPsec、TLS 卸载） |
+| **密码学（对称）** | **AES-NI、VAES**、ARM Crypto、SHA 扩展；见《[专用指令 AES-NI CLMUL SHA BMI](/0727_Hardware_CPU_Evolution)》 | OpenSSL、BoringSSL、libsodium（ChaCha20-Poly1305 用 SIMD）；**QAT（Intel QuickAssist）**、卸载加密到专用引擎；**网卡与 DPU 的 inline 加密**（IPsec、TLS 卸载） |
 | **非对称与大整数** | **ADX、MULX、AVX-512 IFMA** | 加速 RSA、ECC 的大整数乘；Intel 的 IPP Crypto |
 | **压缩** | 软件 SIMD 优化（zstd、LZ4、Brotli）；**Intel QAT 与 IAA（In-Memory Analytics Accelerator）**、**DSA（Data Streaming Accelerator）**；GPU 的 **nvCOMP**、Hopper 的**解压缩引擎**；Zstandard 的字典与多线程 | **zlib-ng**（SIMD 加速的 zlib 分支）、**libdeflate**、Intel ISA-L（x86 高速 CRC、压缩）；存储与网络场景用硬件卸载以节省 CPU |
-| **哈希与校验** | CRC32C 指令、PCLMULQDQ、SHA 扩展 | 见《[校验纠错 哈希与压缩编码](@F)》 |
+| **哈希与校验** | CRC32C 指令、PCLMULQDQ、SHA 扩展 | 见《[校验纠错 哈希与压缩编码](/0722_Hardware_Data_Integrity)》 |
 | **视频编解码** | GPU 媒体引擎（NVENC/NVDEC、Quick Sync、VCN） | 见《[媒体引擎与视频编解码](/0440_Hardware_GPU_MediaEngine)》 |
 | **FFT** | 向量化与 GPU | 见《[FFT 库](/0447_Hardware_Lib_FFT)》 |
 
@@ -76,7 +76,7 @@ flowchart TB
 
 ## 相关文章
 
-- 编译器与推理引擎见《[深度学习编译器与推理引擎](@AF)》；基准见《[基准进阶](@AG)》。
+- 编译器与推理引擎见《[深度学习编译器与推理引擎](/0750_Hardware_Lib_Compiler)》；基准见《[基准进阶](/0751_Hardware_Perf_Benchmarks)》。
 
 ## Reference
 
