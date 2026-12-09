@@ -708,6 +708,8 @@
     - Training
       - [训练显存：构成 混合精度与激活重计算](/0762_Hardware_AI_Training_Memory)
       - [训练并行：数据 张量 流水并行 集合通信与稳定性](/0763_Hardware_AI_Training_Parallel)
+  - Appendix
+    - [速查附录：术语 延迟数量级 命令与常见误区](/0776_Hardware_Appendix_Cheatsheet)
   - Chip
     - [芯片设计：数字电路 RTL EDA 流片与 SoC 总线](/0756_Hardware_Chip_Design)
     - [前沿：光互连与硅光 量子计算与神经形态](/0758_Hardware_Chip_Frontier)
@@ -718,12 +720,20 @@
     - [数据中心可靠性：MTBF 静默错误预测维护与能效碳排](/0760_Hardware_Datacenter_Reliability)
   - Firmware
     - [ACPI 设备树与安全启动](/0718_Hardware_Firmware_ACPI)
+  - Lab
+    - [实验：缓存 TLB 分支与 SIMD 的微基准测量](/0773_Hardware_Lab_Cache)
+    - [实验方法：排队论 微基准陷阱与实验报告](/0775_Hardware_Lab_Method)
+    - [实验：内存带宽 False Sharing NUMA 与降频](/0774_Hardware_Lab_System)
   - Lib
     - [编译器与推理引擎：深度学习编译器 引擎对比与 -march](/0750_Hardware_Lib_Compiler)
     - [计算库进阶：BLAS 原理 稀疏库与硬件加速库](/0749_Hardware_Lib_Math)
+  - Mobile
+    - [移动平台：笔记本 EC 手机 SoC 与嵌入式 BSP](/0771_Hardware_Mobile_Platform)
   - Network
     - [网络进阶：Ultra Ethernet PTP 光模块与 SmartNIC DPU](/0753_Hardware_Network_Advanced)
     - [网络性能：TCP 栈 DPDK XDP 数据中心拓扑与 InfiniBand](/0752_Hardware_Network_Stack)
+  - OS
+    - [操作系统驱动：设备驱动模型 WHEA 与电源计划](/0772_Hardware_OS_Driver)
   - Peripheral
     - [外设接口：USB SATA SAS 显示接口与无线](/0770_Hardware_Peripheral_Interface)
   - Security
@@ -793,4 +803,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1853561209</sub></kbd>
+<kbd><sub>@1854401209</sub></kbd>

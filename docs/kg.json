@@ -5275,6 +5275,60 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Hardware Mobile Platform",
+      "group": 3,
+      "title": "移动平台：笔记本 EC 手机 SoC 与嵌入式 BSP",
+      "url": "https://junxnone.github.io/xwiki/#/0771_Hardware_Mobile_Platform",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware OS Driver",
+      "group": 3,
+      "title": "操作系统驱动：设备驱动模型 WHEA 与电源计划",
+      "url": "https://junxnone.github.io/xwiki/#/0772_Hardware_OS_Driver",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Lab Cache",
+      "group": 3,
+      "title": "实验：缓存 TLB 分支与 SIMD 的微基准测量",
+      "url": "https://junxnone.github.io/xwiki/#/0773_Hardware_Lab_Cache",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Lab System",
+      "group": 3,
+      "title": "实验：内存带宽 False Sharing NUMA 与降频",
+      "url": "https://junxnone.github.io/xwiki/#/0774_Hardware_Lab_System",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Lab Method",
+      "group": 3,
+      "title": "实验方法：排队论 微基准陷阱与实验报告",
+      "url": "https://junxnone.github.io/xwiki/#/0775_Hardware_Lab_Method",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Appendix Cheatsheet",
+      "group": 3,
+      "title": "速查附录：术语 延迟数量级 命令与常见误区",
+      "url": "https://junxnone.github.io/xwiki/#/0776_Hardware_Appendix_Cheatsheet",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
