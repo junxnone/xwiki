@@ -2,14 +2,14 @@
 Title | Hardware Security SideChannel
 -- | --
 Created @ | `2026-12-09T10:52:48Z`
-Updated @| `2026-12-09T10:52:48Z`
+Updated @| `2026-12-09T11:00:11Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/767)
 
 ---
 # CPU 侧信道：Spectre Meltdown 缓解代价与缓存攻击
 
-**侧信道**不破解算法，而是从**物理或微架构的副作用**（时间、缓存状态、功耗）推断秘密。2018 年披露的 **Spectre 与 Meltdown** 表明：CPU 的**推测执行**本身就是攻击面。本文讲三件事：两类漏洞的原理，缓解措施与性能代价，缓存侧信道（Prime+Probe 等）。基础见《[CPU 安全](/0418_Hardware_CPU_Security)》《[微架构核心机制](@H)》《[分支预测](/0219_Hardware_CPU_BP)》。
+**侧信道**不破解算法，而是从**物理或微架构的副作用**（时间、缓存状态、功耗）推断秘密。2018 年披露的 **Spectre 与 Meltdown** 表明：CPU 的**推测执行**本身就是攻击面。本文讲三件事：两类漏洞的原理，缓解措施与性能代价，缓存侧信道（Prime+Probe 等）。基础见《[CPU 安全](/0418_Hardware_CPU_Security)》《[微架构核心机制](/0724_Hardware_CPU_Microarch_Core)》《[分支预测](/0219_Hardware_CPU_BP)》。
 
 ## Spectre 与 Meltdown 原理
 
@@ -56,7 +56,7 @@ flowchart LR
 | **硬件修复** | 新一代 CPU（Intel Cascade Lake/Ice Lake 后，AMD Zen 系的不同变体）在硅里修复部分漏洞 | 无软件代价，**这是长期方案** |
 | **应用层** | 浏览器**站点隔离**、降低计时器精度；进程内 JIT 加固；**敏感操作使用恒定时间**算法 | — |
 
-表中三列：「缓解」「做法」「代价」。**Linux 查看状态**：`cat /sys/devices/system/cpu/vulnerabilities/*`（每个漏洞显示 *Not affected*、*Mitigation: ...*、*Vulnerable*），`lscpu` 也列出；内核参数 `mitigations=off`（**关闭全部缓解，仅限隔离环境**）、`mitigations=auto,nosmt`、`spectre_v2=`、`mds=`、`l1tf=`；`spectre-meltdown-checker` 脚本检查。**代价的量级**：与负载强相关——**纯计算**几乎无影响；**系统调用与中断密集**（数据库、网络、文件服务）可达 **5% 到 30%**；**虚拟化与 I/O 密集**更明显；不同 CPU 世代差异大（新 CPU 硬件缓解后代价小）。**决策**：多租户与互联网暴露的系统**保持缓解开启**；单租户、可信代码、对性能极端敏感的 HPC 集群可评估关闭部分缓解，**但要有书面的风险评估**；基准测试时记录缓解状态，见《[基准结果统计与可复现性](@AG)》。
+表中三列：「缓解」「做法」「代价」。**Linux 查看状态**：`cat /sys/devices/system/cpu/vulnerabilities/*`（每个漏洞显示 *Not affected*、*Mitigation: ...*、*Vulnerable*），`lscpu` 也列出；内核参数 `mitigations=off`（**关闭全部缓解，仅限隔离环境**）、`mitigations=auto,nosmt`、`spectre_v2=`、`mds=`、`l1tf=`；`spectre-meltdown-checker` 脚本检查。**代价的量级**：与负载强相关——**纯计算**几乎无影响；**系统调用与中断密集**（数据库、网络、文件服务）可达 **5% 到 30%**；**虚拟化与 I/O 密集**更明显；不同 CPU 世代差异大（新 CPU 硬件缓解后代价小）。**决策**：多租户与互联网暴露的系统**保持缓解开启**；单租户、可信代码、对性能极端敏感的 HPC 集群可评估关闭部分缓解，**但要有书面的风险评估**；基准测试时记录缓解状态，见《[基准结果统计与可复现性](/0751_Hardware_Perf_Benchmarks)》。
 
 ## 缓存侧信道 Prime+Probe
 
@@ -70,22 +70,22 @@ flowchart LR
 | **Flush+Flush** | 测 `clflush` 本身的耗时 | 更隐蔽 |
 | **其他共享资源通道** | **TLB**、分支预测器、**执行端口争用（PortSmash）**、内存总线（锁总线）、DRAM 行缓冲（DRAMA）、**功耗与频率**（Hertzbleed：功耗影响降频，把数据相关的功耗变成**远程可测的时间**）、**GPU 缓存** | SMT 共享核时端口与缓存通道更强 |
 
-表中三列：「技术」「做法」「前提」。**典型受害者**：**AES 的 T-table 实现**（查表地址依赖密钥，缓存留痕泄露密钥，这是 **AES-NI 与恒定时间实现**被强调的原因，见《[专用指令 AES-NI CLMUL SHA BMI](@K)》）、RSA 的平方乘法序列、键盘击键时序、JavaScript 数组访问。**防御**：
+表中三列：「技术」「做法」「前提」。**典型受害者**：**AES 的 T-table 实现**（查表地址依赖密钥，缓存留痕泄露密钥，这是 **AES-NI 与恒定时间实现**被强调的原因，见《[专用指令 AES-NI CLMUL SHA BMI](/0727_Hardware_CPU_Evolution)》）、RSA 的平方乘法序列、键盘击键时序、JavaScript 数组访问。**防御**：
 
 | 层面 | 方法 |
 | -- | -- |
 | **算法与实现** | **恒定时间**（无秘密依赖的分支与内存访问）、使用硬件加密指令、位切片实现 |
-| **硬件与系统** | **缓存分区**（Intel CAT 给不同租户分隔 LLC，见《[缓存与带宽分配 RDT CAT](@P)》）、**页着色**、禁用 SMT、**关闭页面去重（KSM）**、核绑定隔离租户、见《[核隔离](@M)》 |
+| **硬件与系统** | **缓存分区**（Intel CAT 给不同租户分隔 LLC，见《[缓存与带宽分配 RDT CAT](/0733_Hardware_Memory_Types)》）、**页着色**、禁用 SMT、**关闭页面去重（KSM）**、核绑定隔离租户、见《[核隔离](/0730_Hardware_CPU_Scheduling)》 |
 | **随机化** | 缓存组映射随机化（研究，如 CEASER） |
 | **检测** | 用 PMU 监测异常的缓存缺失模式（HexPADS 等），误报率高 |
-| **云策略** | **独占物理核与整机**给敏感租户，**机密计算**（见《[硬件调试与机密计算](@L2)》，但侧信道不一定被覆盖） |
+| **云策略** | **独占物理核与整机**给敏感租户，**机密计算**（见《[硬件调试与机密计算](/0729_Hardware_CPU_Debug)》，但侧信道不一定被覆盖） |
 | **降低时钟分辨率** | 浏览器与沙箱限制计时 API |
 
-表中两列：「层面」「方法」。**判断风险**：侧信道攻击要求攻击者与受害者**共享某种微架构资源**（同核、同 LLC、同机器），所以**物理隔离**是最强防御；编写密码代码时用经过审计的库（libsodium、BoringSSL），不要自己实现，见《[哈希与签名](/0640_Network_Hash_Signature)》《[硬件信任根](@AV)》。
+表中两列：「层面」「方法」。**判断风险**：侧信道攻击要求攻击者与受害者**共享某种微架构资源**（同核、同 LLC、同机器），所以**物理隔离**是最强防御；编写密码代码时用经过审计的库（libsodium、BoringSSL），不要自己实现，见《[哈希与签名](/0640_Network_Hash_Signature)》《[硬件信任根](/0768_Hardware_Security_Trust)》。
 
 ## 相关文章
 
-- 推测执行机制见《[微架构核心机制](@H)》；CPU 安全总览见《[CPU 安全](/0418_Hardware_CPU_Security)》。
+- 推测执行机制见《[微架构核心机制](/0724_Hardware_CPU_Microarch_Core)》；CPU 安全总览见《[CPU 安全](/0418_Hardware_CPU_Security)》。
 
 ## Reference
 
