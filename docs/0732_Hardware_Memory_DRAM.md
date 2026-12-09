@@ -2,7 +2,7 @@
 Title | Hardware Memory DRAM
 -- | --
 Created @ | `2026-12-09T10:48:28Z`
-Updated @| `2026-12-09T10:48:28Z`
+Updated @| `2026-12-09T10:56:20Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/732)
 
@@ -61,10 +61,10 @@ flowchart LR
 | 页策略 | 开页（open-page，保持行打开等待命中）与闭页（close-page，访问后立即预充电）；自适应策略 |
 | 刷新管理 | 在空闲时插入刷新，或推迟允许的次数 |
 | 时序与电源 | 满足所有 t* 约束；空闲时进入掉电（power-down）与自刷新状态 |
-| 公平与 QoS | 多核、多设备争用时的优先级与带宽分配，见《[缓存与带宽分配 RDT](@P)》 |
-| **RAS** | ECC 编码、巡检擦洗、错误上报，见《[内存 ECC 与 RAS](/0414_Hardware_Memory_ECC)》与《[CPU 可靠性](@L1)》 |
+| 公平与 QoS | 多核、多设备争用时的优先级与带宽分配，见《[缓存与带宽分配 RDT](/0733_Hardware_Memory_Types)》 |
+| **RAS** | ECC 编码、巡检擦洗、错误上报，见《[内存 ECC 与 RAS](/0414_Hardware_Memory_ECC)》与《[CPU 可靠性](/0728_Hardware_CPU_RAS)》 |
 
-表中两列：「功能」「说明」。**性能含义**：访问模式决定行命中率——顺序访问高命中，随机访问以行缺失为主；多线程的混合流会相互破坏行局部性；**排队**使延迟随带宽利用率上升而陡增（接近峰值时延迟成倍增加），见《[排队论与尾延迟](@BB)》。位于 CPU 内的控制器与「通道数」是带宽的上限，见《[DDR 与通道](/0372_Hardware_Memory_DDR)》。
+表中两列：「功能」「说明」。**性能含义**：访问模式决定行命中率——顺序访问高命中，随机访问以行缺失为主；多线程的混合流会相互破坏行局部性；**排队**使延迟随带宽利用率上升而陡增（接近峰值时延迟成倍增加），见《[排队论与尾延迟](/0775_Hardware_Lab_Method)》。位于 CPU 内的控制器与「通道数」是带宽的上限，见《[DDR 与通道](/0372_Hardware_Memory_DDR)》。
 
 ## 内存训练与 SPD XMP
 
@@ -81,7 +81,7 @@ flowchart LR
 | 参考电压（VREF）训练 | 找到最佳判决电平 |
 | 均衡（DFE 等，DDR5） | 补偿信道损耗 |
 
-表中两列：「训练项」「目的」。**现象**：开机慢（首次或更换内存后训练耗时数十秒到数分钟，服务器内存多更久）；**内存兼容性与稳定性**问题大多与训练或时序余量有关；BIOS 的「Memory Context Restore / Fast Boot」缓存训练结果以加快启动，**更换内存、BIOS 升级或主板异常后需要重训**。排查：看 POST 码、尝试降低频率、减少内存条数量、逐条测试，测试工具见《[memtest](@S2)》。
+表中两列：「训练项」「目的」。**现象**：开机慢（首次或更换内存后训练耗时数十秒到数分钟，服务器内存多更久）；**内存兼容性与稳定性**问题大多与训练或时序余量有关；BIOS 的「Memory Context Restore / Fast Boot」缓存训练结果以加快启动，**更换内存、BIOS 升级或主板异常后需要重训**。排查：看 POST 码、尝试降低频率、减少内存条数量、逐条测试，测试工具见《[memtest](/0737_Hardware_Memory_Measure)》。
 
 ## RowHammer
 
@@ -99,7 +99,7 @@ flowchart LR
 
 ## 相关文章
 
-- 其他内存类型见《[内存类型 LPDDR GDDR 持久内存与缓存分配](@P)》；GPU 显存见《[显存与带宽](/0391_Hardware_GPU_Memory)》。
+- 其他内存类型见《[内存类型 LPDDR GDDR 持久内存与缓存分配](/0733_Hardware_Memory_Types)》；GPU 显存见《[显存与带宽](/0391_Hardware_GPU_Memory)》。
 
 ## Reference
 
