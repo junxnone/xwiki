@@ -3,7 +3,7 @@
 | Title     | Hardware CPU Microarch Core                          |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-09T10:47:29Z`                               |
-| Updated @ | `2026-12-09T10:47:29Z`                               |
+| Updated @ | `2026-12-09T10:55:28Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/724) |
 
@@ -91,7 +91,8 @@ CPU 在分支结果出来前就**沿预测路径继续执行**，称为推测执
 | 异常精确性   | 异常只在指令**退休时**才被处理，保证按程序顺序、先前指令都已完成，后续指令没有副作用             |
 
 表中两列：「机制」「作用」。**安全含义**：推测执行遗留的**微架构侧效应**（缓存状态、预测器状态）不会被回滚，这是
-Spectre/Meltdown 类漏洞的根源，见《[Spectre 与 Meltdown](@AU)》与《[CPU
+Spectre/Meltdown 类漏洞的根源，见《[Spectre 与
+Meltdown](/0767_Hardware_Security_SideChannel)》与《[CPU
 安全](/0418_Hardware_CPU_Security)》。
 
 ## 访存单元 Load Store Buffer
@@ -111,15 +112,16 @@ Spectre/Meltdown 类漏洞的根源，见《[Spectre 与 Meltdown](@AU)》与《
 
 表中两列：「结构」「作用」。性能含义：load 缓冲、store 缓冲、MSHR
 的条目数，限制了能隐藏多少内存延迟；**指针追逐**无法并行，而独立的流式访问能填满
-MSHR，见《[测量缓存大小与延迟](@BA1)》。**常见陷阱**：store 转发失败（load 的范围部分重叠或跨越多个
-store，或地址对齐问题）会带来数十周期停顿；**4K 别名**（地址低 12
+MSHR，见《[测量缓存大小与延迟](/0773_Hardware_Lab_Cache)》。**常见陷阱**：store 转发失败（load
+的范围部分重叠或跨越多个 store，或地址对齐问题）会带来数十周期停顿；**4K 别名**（地址低 12
 位相同导致误判依赖）；以及伪共享，见《[Cache
 Line](/0369_Hardware_CPU_Cache_Line)》。
 
 ## 相关文章
 
-  - 页表遍历与特权级见《[特权级 上下文切换 MMU 与 IOMMU](@I)》；性能模型见《[CPI IPC 与 Amdahl
-    定律](@N)》。
+  - 页表遍历与特权级见《[特权级 上下文切换 MMU 与
+    IOMMU](/0725_Hardware_CPU_Privilege)》；性能模型见《[CPI IPC 与
+    Amdahl 定律](/0731_Hardware_CPU_Perf_Model)》。
 
 ## Reference
 
