@@ -704,6 +704,7 @@
   - System
     - [系统层次与总线中断 DMA](/0717_Hardware_System_Layers)
   - Tools
+    - [观测与测量：rasdaemon 功率计 Windows 工具与温度](/0748_Hardware_Tools_Measurement)
     - [观测进阶：pcm eBPF DCGM 与 Prometheus](/0747_Hardware_Tools_Observability)
 - [文档文本](/0191_Doc)
   - [Markdown](/0135_Doc_Markdown)
@@ -761,4 +762,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1851271209</sub></kbd>
+<kbd><sub>@1851561209</sub></kbd>

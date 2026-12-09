@@ -5104,6 +5104,15 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Hardware Tools Measurement",
+      "group": 3,
+      "title": "观测与测量：rasdaemon 功率计 Windows 工具与温度",
+      "url": "https://junxnone.github.io/xwiki/#/0748_Hardware_Tools_Measurement",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",

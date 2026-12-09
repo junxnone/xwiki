@@ -4,6 +4,7 @@
 
 #### **Created**
 
+- 2026-12-09 18:50&nbsp;&nbsp; [观测与测量：rasdaemon 功率计 Windows 工具与温度](/0748_Hardware_Tools_Measurement)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Tools :bookmark:Measurement
 - 2026-12-09 18:50&nbsp;&nbsp; [观测进阶：pcm eBPF DCGM 与 Prometheus](/0747_Hardware_Tools_Observability)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Tools :bookmark:Observability
 - 2026-12-09 18:50&nbsp;&nbsp; [大模型 GPU 平台：Gaudi Arc DVFS 降频与 HGX DGX](/0746_Hardware_GPU_LLM_Platform)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:LLM :bookmark:Platform
 - 2026-12-09 18:50&nbsp;&nbsp; [大模型与 GPU：FP4 结构化稀疏与 Hopper Blackwell](/0745_Hardware_GPU_LLM_Architecture)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:LLM :bookmark:Architecture
@@ -699,6 +700,7 @@
 
 #### **Updated**
 
+- 2026-12-09 18:50&nbsp;&nbsp; [观测与测量：rasdaemon 功率计 Windows 工具与温度](/0748_Hardware_Tools_Measurement)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Tools :bookmark:Measurement
 - 2026-12-09 18:50&nbsp;&nbsp; [观测进阶：pcm eBPF DCGM 与 Prometheus](/0747_Hardware_Tools_Observability)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Tools :bookmark:Observability
 - 2026-12-09 18:50&nbsp;&nbsp; [大模型 GPU 平台：Gaudi Arc DVFS 降频与 HGX DGX](/0746_Hardware_GPU_LLM_Platform)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:LLM :bookmark:Platform
 - 2026-12-09 18:50&nbsp;&nbsp; [大模型与 GPU：FP4 结构化稀疏与 Hopper Blackwell](/0745_Hardware_GPU_LLM_Architecture)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:LLM :bookmark:Architecture
