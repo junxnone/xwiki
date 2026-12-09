@@ -3,7 +3,7 @@
 | Title     | Hardware GPU Software                                |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-09T10:49:49Z`                               |
-| Updated @ | `2026-12-09T10:49:49Z`                               |
+| Updated @ | `2026-12-09T10:57:24Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/742) |
 
@@ -43,7 +43,8 @@ stream）与其他阻塞流同步；`cudaStreamNonBlocking` 创建的流不与�
 | 框架支持            | PyTorch 的 `torch.cuda.CUDAGraph`、`torch.compile(mode="reduce-overhead")`，TensorRT、vLLM 都用到 |
 
 表中两列：「好处」「说明」。排查工具：`nsys` 时间线上看 kernel 之间的**间隙**，间隙大说明 CPU
-启动是瓶颈，见《[Nsight 与 ROCm 剖析工具](@Y)》。
+启动是瓶颈，见《[Nsight 与 ROCm
+剖析工具](/0743_Hardware_GPU_DebugTools)》。
 
 ## FlashAttention 与硬件亲和算法
 
@@ -69,12 +70,12 @@ $$ m' = \\max(m, m\_{\\text{blk}}), \\quad \\ell' = e^{m - m'} \\ell +
 为新块的分数，$v\_j$ 为对应的 value 行，带撇的量为更新后的值。结果与标准 softmax
 **数学上等价**（不是近似）。
 
-| 版本                   | 要点                                                                                          |
-| -------------------- | ------------------------------------------------------------------------------------------- |
-| FlashAttention-1     | 分块与在线 softmax，HBM 访问量从 $O(N^2)$ 降为 $O(N^2 d / M)$（$M$ 为 SRAM 大小）                            |
-| **FlashAttention-2** | 重新划分并行（序列长度维度并行）、减少非矩阵乘的运算、改善 warp 间分工                                                      |
-| **FlashAttention-3** | 面向 Hopper：利用 **TMA 与 WGMMA 异步**、warp 专业化（生产者消费者）、FP8 支持                                     |
-| 变体                   | FlashDecoding（解码阶段沿 KV 长度并行）、PagedAttention（见《[KV Cache 管理](@AS1)》）、Ring Attention（跨设备序列并行） |
+| 版本                   | 要点                                                                                                                         |
+| -------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| FlashAttention-1     | 分块与在线 softmax，HBM 访问量从 $O(N^2)$ 降为 $O(N^2 d / M)$（$M$ 为 SRAM 大小）                                                           |
+| **FlashAttention-2** | 重新划分并行（序列长度维度并行）、减少非矩阵乘的运算、改善 warp 间分工                                                                                     |
+| **FlashAttention-3** | 面向 Hopper：利用 **TMA 与 WGMMA 异步**、warp 专业化（生产者消费者）、FP8 支持                                                                    |
+| 变体                   | FlashDecoding（解码阶段沿 KV 长度并行）、PagedAttention（见《[KV Cache 管理](/0764_Hardware_AI_Inference_Serving)》）、Ring Attention（跨设备序列并行） |
 
 表中两列：「版本」「要点」。**通用启示（硬件亲和算法的设计方法）**：先用 Roofline 判断是否访存受限（《[Roofline
 模型](/0406_Hardware_Perf_Roofline)》）；**融合算子**减少中间结果落到
@@ -108,11 +109,12 @@ def add_kernel(x_ptr, y_ptr, out_ptr, n, BLOCK: tl.constexpr):
 `BLOCK`、`num_warps`、`num_stages` 等参数。**选择建议**：能用库就用库；融合算子与自定义算子用
 Triton；追求极限与新硬件特性（如 Hopper 的 TMA）用 CUTLASS 或 CuTe；Triton 对非 NVIDIA
 后端（AMD、Intel）也有支持。调优流程：用 Nsight Compute 看是否达到带宽或算力峰值，见《[Nsight 与
-ROCm 剖析工具](@Y)》。
+ROCm 剖析工具](/0743_Hardware_GPU_DebugTools)》。
 
 ## 相关文章
 
-  - GPU 微架构见《[GPU 微架构](@V)》；GPU 数学库见《[GPU 计算库](/0446_Hardware_Lib_GPU)》。
+  - GPU 微架构见《[GPU 微架构](/0740_Hardware_GPU_Microarch)》；GPU 数学库见《[GPU
+    计算库](/0446_Hardware_Lib_GPU)》。
 
 ## Reference
 

@@ -2,7 +2,7 @@
 Title | Hardware GPU Software
 -- | --
 Created @ | `2026-12-09T10:49:49Z`
-Updated @| `2026-12-09T10:49:49Z`
+Updated @| `2026-12-09T10:57:24Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/742)
 
@@ -32,7 +32,7 @@ GPU 编程模型提供了「多个流并发」「把一串 kernel 录成图」�
 | 限制 | 图内**参数固定**（可更新节点参数 `cudaGraphExecKernelNodeSetParams`），**形状变化需重新捕获**，捕获期间不能有同步或隐式分配 |
 | 框架支持 | PyTorch 的 `torch.cuda.CUDAGraph`、`torch.compile(mode="reduce-overhead")`，TensorRT、vLLM 都用到 |
 
-表中两列：「好处」「说明」。排查工具：`nsys` 时间线上看 kernel 之间的**间隙**，间隙大说明 CPU 启动是瓶颈，见《[Nsight 与 ROCm 剖析工具](@Y)》。
+表中两列：「好处」「说明」。排查工具：`nsys` 时间线上看 kernel 之间的**间隙**，间隙大说明 CPU 启动是瓶颈，见《[Nsight 与 ROCm 剖析工具](/0743_Hardware_GPU_DebugTools)》。
 
 ## FlashAttention 与硬件亲和算法
 
@@ -55,7 +55,7 @@ $$ m' = \max(m, m_{\text{blk}}), \quad \ell' = e^{m - m'} \ell + \sum_j e^{s_j -
 | FlashAttention-1 | 分块与在线 softmax，HBM 访问量从 $O(N^2)$ 降为 $O(N^2 d / M)$（$M$ 为 SRAM 大小） |
 | **FlashAttention-2** | 重新划分并行（序列长度维度并行）、减少非矩阵乘的运算、改善 warp 间分工 |
 | **FlashAttention-3** | 面向 Hopper：利用 **TMA 与 WGMMA 异步**、warp 专业化（生产者消费者）、FP8 支持 |
-| 变体 | FlashDecoding（解码阶段沿 KV 长度并行）、PagedAttention（见《[KV Cache 管理](@AS1)》）、Ring Attention（跨设备序列并行） |
+| 变体 | FlashDecoding（解码阶段沿 KV 长度并行）、PagedAttention（见《[KV Cache 管理](/0764_Hardware_AI_Inference_Serving)》）、Ring Attention（跨设备序列并行） |
 
 表中两列：「版本」「要点」。**通用启示（硬件亲和算法的设计方法）**：先用 Roofline 判断是否访存受限（《[Roofline 模型](/0406_Hardware_Perf_Roofline)》）；**融合算子**减少中间结果落到 HBM；**分块**使数据复用在更快的存储层；以**重计算**换访存；让数据搬运与计算**异步重叠**。
 
@@ -83,11 +83,11 @@ def add_kernel(x_ptr, y_ptr, out_ptr, n, BLOCK: tl.constexpr):
     tl.store(out_ptr + offs, x + y, mask=mask)
 ```
 
-每个**程序实例**处理 `BLOCK` 个元素，掩码处理边界；用 `triton.autotune` 搜索 `BLOCK`、`num_warps`、`num_stages` 等参数。**选择建议**：能用库就用库；融合算子与自定义算子用 Triton；追求极限与新硬件特性（如 Hopper 的 TMA）用 CUTLASS 或 CuTe；Triton 对非 NVIDIA 后端（AMD、Intel）也有支持。调优流程：用 Nsight Compute 看是否达到带宽或算力峰值，见《[Nsight 与 ROCm 剖析工具](@Y)》。
+每个**程序实例**处理 `BLOCK` 个元素，掩码处理边界；用 `triton.autotune` 搜索 `BLOCK`、`num_warps`、`num_stages` 等参数。**选择建议**：能用库就用库；融合算子与自定义算子用 Triton；追求极限与新硬件特性（如 Hopper 的 TMA）用 CUTLASS 或 CuTe；Triton 对非 NVIDIA 后端（AMD、Intel）也有支持。调优流程：用 Nsight Compute 看是否达到带宽或算力峰值，见《[Nsight 与 ROCm 剖析工具](/0743_Hardware_GPU_DebugTools)》。
 
 ## 相关文章
 
-- GPU 微架构见《[GPU 微架构](@V)》；GPU 数学库见《[GPU 计算库](/0446_Hardware_Lib_GPU)》。
+- GPU 微架构见《[GPU 微架构](/0740_Hardware_GPU_Microarch)》；GPU 数学库见《[GPU 计算库](/0446_Hardware_Lib_GPU)》。
 
 ## Reference
 
