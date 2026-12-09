@@ -3,7 +3,7 @@
 | Title     | Hardware Peripheral Interface                        |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-09T10:53:10Z`                               |
-| Updated @ | `2026-12-09T10:53:10Z`                               |
+| Updated @ | `2026-12-09T11:00:29Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/770) |
 
@@ -13,7 +13,7 @@
 
 CPU 与内存之外，系统通过各类**外设接口**连接存储、显示和无线设备。本文讲 USB 与 Thunderbolt、SATA 与
 SAS、HDMI 与 DisplayPort、WiFi
-与蓝牙的要点。总线基础见《[系统分层](@A)》，存储介质见《[存储高级](@Q)》。
+与蓝牙的要点。总线基础见《[系统分层](/0717_Hardware_System_Layers)》，存储介质见《[存储高级](/0734_Hardware_Storage_Advanced)》。
 
 ## USB 与 Thunderbolt
 
@@ -41,7 +41,8 @@ NVMe 盒走 PCIe 隧道，延迟与带宽低于直连；**DMA 攻击**风险（T
 
 表中三列：「项」「SATA」「SAS」。**HBA 与 RAID 卡**：HBA 做直通（IT 模式），RAID 卡做硬件 RAID；SAS
 控制器兼容 SATA 盘，反过来不行。**趋势**：NVMe 在性能上全面超过 SATA/SAS，**SATA
-保留在大容量低成本场景**，大容量 HDD 阵列仍用 SAS。见《[存储运维](@R)》。
+保留在大容量低成本场景**，大容量 HDD 阵列仍用
+SAS。见《[存储运维](/0735_Hardware_Storage_Operations)》。
 
 ## 显示接口 HDMI 与 DisplayPort
 
@@ -67,11 +68,11 @@ b$（宽、高、刷新率、每像素位数）加消隐开销；\*\*DSC（显�
 
 表中三列：「技术」「频段与速率」「说明」。**要点**：理论速率远高于实测（共享介质、距离、干扰）；2.4 GHz 拥挤，蓝牙与 WiFi
 **共存**需要调度；功耗与 **省电模式**（TWT）；无线网卡多为 **M.2 或 CNVi（集成）** 模块；安全用
-**WPA3**。网络栈见《[网络栈](@AH)》。
+**WPA3**。网络栈见《[网络栈](/0752_Hardware_Network_Stack)》。
 
 ## 相关文章
 
-  - 笔记本与移动形态见《[移动平台](@AY)》；驱动模型见《[操作系统驱动](@AZ)》。
+  - 笔记本与移动形态见《[移动平台](/0771_Hardware_Mobile_Platform)》；驱动模型见《[操作系统驱动](/0772_Hardware_OS_Driver)》。
 
 ## Reference
 
