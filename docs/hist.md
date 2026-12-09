@@ -729,6 +729,16 @@
 
 #### **Updated**
 
+- 2026-12-09 18:57&nbsp;&nbsp; [观测进阶：pcm eBPF DCGM 与 Prometheus](/0747_Hardware_Tools_Observability)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Tools :bookmark:Observability
+- 2026-12-09 18:57&nbsp;&nbsp; [大模型 GPU 平台：Gaudi Arc DVFS 降频与 HGX DGX](/0746_Hardware_GPU_LLM_Platform)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:LLM :bookmark:Platform
+- 2026-12-09 18:57&nbsp;&nbsp; [大模型与 GPU：FP4 结构化稀疏与 Hopper Blackwell](/0745_Hardware_GPU_LLM_Architecture)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:LLM :bookmark:Architecture
+- 2026-12-09 18:57&nbsp;&nbsp; [加速器进阶：TPU NPU FPGA 存算一体与晶圆级](/0744_Hardware_Accelerator_Advanced)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Accelerator :bookmark:Advanced
+- 2026-12-09 18:57&nbsp;&nbsp; [GPU 开发工具：Metal WebGPU Nsight ROCm 剖析与调试](/0743_Hardware_GPU_DebugTools)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:DebugTools
+- 2026-12-09 18:57&nbsp;&nbsp; [GPU 软件优化：Stream Graph FlashAttention 与 Triton CUTLASS](/0742_Hardware_GPU_Software)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Software
+- 2026-12-09 18:57&nbsp;&nbsp; [多 GPU：统一内存 NVSwitch 拓扑与 MIG MPS](/0741_Hardware_GPU_MultiGPU)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:MultiGPU
+- 2026-12-09 18:57&nbsp;&nbsp; [GPU 微架构：Warp 调度 共享内存 Tensor Core 与光追](/0740_Hardware_GPU_Microarch)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Microarch
+- 2026-12-09 18:57&nbsp;&nbsp; [可移植 SIMD：WebAssembly SIMD 与 Highway xsimd 手写汇编](/0739_Hardware_SIMD_Portable)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:Portable
+- 2026-12-09 18:56&nbsp;&nbsp; [向量扩展进阶：AVX-512 Gather SVE2 与 RISC-V Vector](/0738_Hardware_SIMD_Advanced)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:Advanced
 - 2026-12-09 18:56&nbsp;&nbsp; [内存测量：错误测试与带宽延迟方法](/0737_Hardware_Memory_Measure)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:Measure
 - 2026-12-09 18:56&nbsp;&nbsp; [内存管理进阶：碎片 THP swap NUMA balancing](/0736_Hardware_Memory_Management)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:Management
 - 2026-12-09 18:56&nbsp;&nbsp; [存储运维：SMART 监测 分布式存储选型与冷存储](/0735_Hardware_Storage_Operations)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage :bookmark:Operations
@@ -780,16 +790,6 @@
 - 2026-12-09 18:50&nbsp;&nbsp; [编译器与推理引擎：深度学习编译器 引擎对比与 -march](/0750_Hardware_Lib_Compiler)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lib :bookmark:Compiler
 - 2026-12-09 18:50&nbsp;&nbsp; [计算库进阶：BLAS 原理 稀疏库与硬件加速库](/0749_Hardware_Lib_Math)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lib :bookmark:Math
 - 2026-12-09 18:50&nbsp;&nbsp; [观测与测量：rasdaemon 功率计 Windows 工具与温度](/0748_Hardware_Tools_Measurement)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Tools :bookmark:Measurement
-- 2026-12-09 18:50&nbsp;&nbsp; [观测进阶：pcm eBPF DCGM 与 Prometheus](/0747_Hardware_Tools_Observability)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Tools :bookmark:Observability
-- 2026-12-09 18:50&nbsp;&nbsp; [大模型 GPU 平台：Gaudi Arc DVFS 降频与 HGX DGX](/0746_Hardware_GPU_LLM_Platform)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:LLM :bookmark:Platform
-- 2026-12-09 18:50&nbsp;&nbsp; [大模型与 GPU：FP4 结构化稀疏与 Hopper Blackwell](/0745_Hardware_GPU_LLM_Architecture)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:LLM :bookmark:Architecture
-- 2026-12-09 18:50&nbsp;&nbsp; [加速器进阶：TPU NPU FPGA 存算一体与晶圆级](/0744_Hardware_Accelerator_Advanced)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Accelerator :bookmark:Advanced
-- 2026-12-09 18:49&nbsp;&nbsp; [GPU 开发工具：Metal WebGPU Nsight ROCm 剖析与调试](/0743_Hardware_GPU_DebugTools)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:DebugTools
-- 2026-12-09 18:49&nbsp;&nbsp; [GPU 软件优化：Stream Graph FlashAttention 与 Triton CUTLASS](/0742_Hardware_GPU_Software)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Software
-- 2026-12-09 18:49&nbsp;&nbsp; [多 GPU：统一内存 NVSwitch 拓扑与 MIG MPS](/0741_Hardware_GPU_MultiGPU)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:MultiGPU
-- 2026-12-09 18:49&nbsp;&nbsp; [GPU 微架构：Warp 调度 共享内存 Tensor Core 与光追](/0740_Hardware_GPU_Microarch)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Microarch
-- 2026-12-09 18:49&nbsp;&nbsp; [可移植 SIMD：WebAssembly SIMD 与 Highway xsimd 手写汇编](/0739_Hardware_SIMD_Portable)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:Portable
-- 2026-12-09 18:49&nbsp;&nbsp; [向量扩展进阶：AVX-512 Gather SVE2 与 RISC-V Vector](/0738_Hardware_SIMD_Advanced)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:Advanced
 - 2026-12-02 17:42&nbsp;&nbsp; [assert](/0094_Programing_Python_assert)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:assert
 - 2026-12-02 17:41&nbsp;&nbsp; [Dockerfile](/0048_Hypervisor_Docker_Dockerfile)&nbsp;&nbsp; :bookmark:Hypervisor :bookmark:Docker :bookmark:Dockerfile
 - 2026-12-02 17:39&nbsp;&nbsp; [Host UI](/0051_Hypervisor_Docker_UI)&nbsp;&nbsp; :bookmark:Hypervisor :bookmark:Docker :bookmark:UI
