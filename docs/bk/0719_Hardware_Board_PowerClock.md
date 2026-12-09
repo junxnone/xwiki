@@ -3,7 +3,7 @@
 | Title     | Hardware Board PowerClock                            |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-09T10:46:50Z`                               |
-| Updated @ | `2026-12-09T10:46:50Z`                               |
+| Updated @ | `2026-12-09T10:54:56Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/719) |
 
@@ -99,7 +99,7 @@ PG、检查最小系统（去掉外设）。后续的固件阶段见《[启动�
 
 ## 相关文章
 
-  - 总线、中断与 DMA 见《[系统层次与总线中断 DMA](@A)》。
+  - 总线、中断与 DMA 见《[系统层次与总线中断 DMA](/0717_Hardware_System_Layers)》。
 
 ## Reference
 
