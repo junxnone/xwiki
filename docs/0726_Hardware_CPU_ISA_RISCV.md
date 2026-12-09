@@ -2,7 +2,7 @@
 Title | Hardware CPU ISA RISCV
 -- | --
 Created @ | `2026-12-09T10:47:44Z`
-Updated @| `2026-12-09T10:47:44Z`
+Updated @| `2026-12-09T10:55:42Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/726)
 
@@ -32,7 +32,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/726)
 | F、D | 单、双精度浮点 |
 | G | 通用组合：IMAFD（加 Zicsr、Zifencei） |
 | C | 压缩指令，降低代码体积 |
-| **V** | 向量扩展，向量长度无关，见《[向量扩展进阶](@T)》 |
+| **V** | 向量扩展，向量长度无关，见《[向量扩展进阶](/0738_Hardware_SIMD_Advanced)》 |
 | B | 位操作（Zba、Zbb、Zbc、Zbs） |
 | Zicond 等 | 条件操作与其他小扩展 |
 | **配置文件（profile）** | RVA22、RVA23 等，规定一组必需扩展，方便软件生态以统一目标发布二进制 |
@@ -56,13 +56,13 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/726)
 - 首先看**指令集**：x86 兼容的软件迁移最容易；Arm 与 LoongArch 需要重新编译与适配（闭源商业软件常不支持）；
 - **软件栈**：操作系统（麒麟、统信 UOS、openEuler、龙芯 Loongnix）、编译器、数据库、中间件的适配；用 `lscpu` 与 `uname -m` 确认架构，见《[lscpu 与 lspci](/0401_Hardware_Info_Lscpu)》；
 - **性能**：核心微架构与主频、内存通道、缓存、互连都影响实际性能，不能只看核数，用《[Roofline 模型](/0406_Hardware_Perf_Roofline)》与实测验证；
-- **向量与加密**：不同产品的 SIMD（NEON/SVE、LSX/LASX、AVX 家族）与加密指令支持不同，见《[向量扩展进阶](@T)》；
+- **向量与加密**：不同产品的 SIMD（NEON/SVE、LSX/LASX、AVX 家族）与加密指令支持不同，见《[向量扩展进阶](/0738_Hardware_SIMD_Advanced)》；
 - **平台**：芯片组、BMC、固件（UEFI）与驱动生态；
 - 资料更新很快，具体型号与规格以厂商官方文档为准。
 
 ## 相关文章
 
-- 微架构演进见《[Intel 与 AMD 微架构演进](@K)》；机密计算与可信见《[硬件调试与机密计算](@L2)》。
+- 微架构演进见《[Intel 与 AMD 微架构演进](/0727_Hardware_CPU_Evolution)》；机密计算与可信见《[硬件调试与机密计算](/0729_Hardware_CPU_Debug)》。
 
 ## Reference
 
