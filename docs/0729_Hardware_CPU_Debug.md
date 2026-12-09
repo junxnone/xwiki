@@ -2,7 +2,7 @@
 Title | Hardware CPU Debug
 -- | --
 Created @ | `2026-12-09T10:48:06Z`
-Updated @| `2026-12-09T10:48:06Z`
+Updated @| `2026-12-09T10:56:01Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/729)
 
@@ -33,8 +33,8 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/729)
 | POST code 与诊断灯 | BIOS 阶段的进度码 |
 | 内核调试（kgdb、kdump） | 软件级，需要系统已启动 |
 | BMC 的串口重定向与 KVM | 见《[BMC 与带外管理](/0445_Hardware_Management_BMC)》 |
-| 逻辑分析仪与示波器 | 观察总线与电源时序，见《[电源机箱风道与时钟复位](@C)》 |
-| 安全含义 | 调试接口是**攻击面**：量产设备应熔断或认证后才开启，见《[硬件信任根](@AV)》 |
+| 逻辑分析仪与示波器 | 观察总线与电源时序，见《[电源机箱风道与时钟复位](/0719_Hardware_Board_PowerClock)》 |
+| 安全含义 | 调试接口是**攻击面**：量产设备应熔断或认证后才开启，见《[硬件信任根](/0768_Hardware_Security_Trust)》 |
 
 表中两列：「途径」「说明」。
 
@@ -48,7 +48,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/729)
 | **TDX（Trust Domain Extensions）** | Intel | **整个虚拟机**（信任域 TD） | 在 VT-x 基础上，Hypervisor 被排除在 TCB 之外，内存用 MKTME 加密并有完整性保护；应用**无需修改**即可「抬升」运行；由 TDX Module（经签名的固件）管理 |
 | **SEV / SEV-ES / SEV-SNP** | AMD | **整个虚拟机** | 用内存控制器里的 AES 引擎加密每个 VM 的内存（每 VM 独立密钥）；**SEV-ES** 加密寄存器状态；**SEV-SNP** 再加入内存完整性（防重放、重映射）与更强的证明 |
 | **CCA（Confidential Compute Architecture）** | Arm | 「领域（Realm）」VM | Armv9 的机密计算架构，由 RMM（Realm Management Monitor）管理 |
-| 其他 | NVIDIA H100 机密计算 | GPU 内存与传输加密 | 让 GPU 工作负载纳入 TEE，见《[Hopper 与 Blackwell 架构](@AA)》 |
+| 其他 | NVIDIA H100 机密计算 | GPU 内存与传输加密 | 让 GPU 工作负载纳入 TEE，见《[Hopper 与 Blackwell 架构](/0745_Hardware_GPU_LLM_Architecture)》 |
 
 表中四列：「技术」「厂商」「保护粒度」「要点」。**核心机制**：
 
@@ -69,15 +69,15 @@ flowchart LR
 | -- | -- |
 | 性能 | 内存加密与完整性检查有开销（多为个位数到约十几个百分点，取决于工作负载与实现）；I/O 需要经过共享（非保护）内存的**反弹缓冲**（bounce buffer），网络与存储密集场景代价较高 |
 | 信任边界 | 信任**CPU 厂商**（微码、固件与证明服务）；TCB 比传统方案小但不为零 |
-| 侧信道 | 访问模式、缓存时序、页错误等**侧信道不一定被覆盖**（SGX 历史上受到多次此类攻击），见《[缓存侧信道](@AU)》 |
+| 侧信道 | 访问模式、缓存时序、页错误等**侧信道不一定被覆盖**（SGX 历史上受到多次此类攻击），见《[缓存侧信道](/0767_Hardware_Security_SideChannel)》 |
 | 兼容性 | 需要平台、固件、Hypervisor 与客户机内核都支持（Linux 对 TDX、SEV-SNP 客户机有支持），云上以特定实例类型提供 |
 | 运维 | 调试受限（无法从宿主机检查 VM 内存），快照与迁移更复杂 |
 
-表中两列：「方面」「说明」。**典型应用**：金融与医疗的隐私数据联合计算、跨组织的数据协作、AI 模型与权重保护、密钥管理。与其他安全机制的关系：Secure Boot 保证**启动代码**可信（《[ACPI 设备树与安全启动](@B)》），TPM 提供度量与密封（《[TPM 与可信启动](@AV)》），机密计算保护**运行时的数据**。内存加密的更多形态见《[内存加密与完整性](@AV)》，CPU 虚拟化基础见《[CPU 虚拟化](/0417_Hardware_CPU_Virtualization)》。
+表中两列：「方面」「说明」。**典型应用**：金融与医疗的隐私数据联合计算、跨组织的数据协作、AI 模型与权重保护、密钥管理。与其他安全机制的关系：Secure Boot 保证**启动代码**可信（《[ACPI 设备树与安全启动](/0718_Hardware_Firmware_ACPI)》），TPM 提供度量与密封（《[TPM 与可信启动](/0768_Hardware_Security_Trust)》），机密计算保护**运行时的数据**。内存加密的更多形态见《[内存加密与完整性](/0768_Hardware_Security_Trust)》，CPU 虚拟化基础见《[CPU 虚拟化](/0417_Hardware_CPU_Virtualization)》。
 
 ## 相关文章
 
-- CPU 安全总览见《[CPU 安全](/0418_Hardware_CPU_Security)》；执行跟踪见《[CPU 可靠性](@L1)》。
+- CPU 安全总览见《[CPU 安全](/0418_Hardware_CPU_Security)》；执行跟踪见《[CPU 可靠性](/0728_Hardware_CPU_RAS)》。
 
 ## Reference
 
