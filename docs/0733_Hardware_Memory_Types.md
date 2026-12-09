@@ -2,7 +2,7 @@
 Title | Hardware Memory Types
 -- | --
 Created @ | `2026-12-09T10:48:36Z`
-Updated @| `2026-12-09T10:48:36Z`
+Updated @| `2026-12-09T10:56:26Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/733)
 
@@ -29,7 +29,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/733)
 | GDDR6X/7 | 高 | 中 | 高 | 中到高 |
 | HBM3/3E | **最高** | 受堆叠与封装限制 | 每比特能耗低 | **高** |
 
-表中五列：方案与四个维度。**使用要点**：LPDDR 的 **LPCAMM2** 等新模块形态让笔记本可更换内存；统一内存的 SoC（Apple M 系列用 LPDDR）CPU 与 GPU 共享，见《[Apple GPU 与统一内存](/0438_Hardware_GPU_Apple)》；GDDR 与 HBM 的差异决定了消费 GPU 与数据中心 GPU 的定位，见《[显存与带宽](/0391_Hardware_GPU_Memory)》。带宽计算：位宽 × 速率 / 8，见《[规格表单位外形与术语](@D)》。
+表中五列：方案与四个维度。**使用要点**：LPDDR 的 **LPCAMM2** 等新模块形态让笔记本可更换内存；统一内存的 SoC（Apple M 系列用 LPDDR）CPU 与 GPU 共享，见《[Apple GPU 与统一内存](/0438_Hardware_GPU_Apple)》；GDDR 与 HBM 的差异决定了消费 GPU 与数据中心 GPU 的定位，见《[显存与带宽](/0391_Hardware_GPU_Memory)》。带宽计算：位宽 × 速率 / 8，见《[规格表单位外形与术语](/0720_Hardware_Spec_Reading)》。
 
 ## 持久内存与 NVDIMM
 
@@ -41,7 +41,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/733)
 | **Intel Optane DC Persistent Memory（傲腾持久内存）** | 基于 3D XPoint，插在 DIMM 槽，容量大于 DRAM，延迟约为 DRAM 的数倍；**Intel 已宣布终止 Optane 业务**，现有部署仍在维护 |
 | **CXL 附加持久内存/内存扩展** | 通过 CXL.mem 接入，延续这一方向，见《[CXL](/0422_Hardware_Memory_CXL)》 |
 
-表中两列：「产品」「说明」。**工作模式**（以 Optane 为例）：**Memory Mode**（把 DRAM 当缓存，PMem 当大容量易失内存，对软件透明）、**App Direct**（PMem 作为字节寻址持久设备，由应用或文件系统管理）。**编程模型**：用 **DAX**（直接访问，绕过页缓存，见《[SPDK 与 io_uring](@Q)》）挂载文件系统，应用 `mmap` 后直接 load/store；**持久化语义**需要显式指令把数据推到持久域：`CLWB`（回写缓存行不驱逐）、`CLFLUSHOPT`、`SFENCE`；库用 **PMDK**（libpmem、libpmemobj）封装事务与分配；注意**崩溃一致性**（需要日志或原子更新保证）。ADR/eADR 平台特性决定哪一级缓存在断电时被保护。该方向的现状：产品化受挫，但**软件模型**（持久内存、CXL 内存池）仍在影响系统设计。
+表中两列：「产品」「说明」。**工作模式**（以 Optane 为例）：**Memory Mode**（把 DRAM 当缓存，PMem 当大容量易失内存，对软件透明）、**App Direct**（PMem 作为字节寻址持久设备，由应用或文件系统管理）。**编程模型**：用 **DAX**（直接访问，绕过页缓存，见《[SPDK 与 io_uring](/0734_Hardware_Storage_Advanced)》）挂载文件系统，应用 `mmap` 后直接 load/store；**持久化语义**需要显式指令把数据推到持久域：`CLWB`（回写缓存行不驱逐）、`CLFLUSHOPT`、`SFENCE`；库用 **PMDK**（libpmem、libpmemobj）封装事务与分配；注意**崩溃一致性**（需要日志或原子更新保证）。ADR/eADR 平台特性决定哪一级缓存在断电时被保护。该方向的现状：产品化受挫，但**软件模型**（持久内存、CXL 内存池）仍在影响系统设计。
 
 ## 3D V-Cache 与大容量缓存
 
@@ -54,7 +54,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/733)
 | 适用判断 | 用 `perf` 的 LLC 缺失率与访存停顿判断，缓存缺失占比高才有收益，见《[TMA](https://junxnone.github.io/opt/#/0047_OPT_TMA)》 |
 | 其他大缓存方案 | Intel 的 Xeon Max（HBM 作缓存/内存）、IBM POWER 与 Z 的大容量 eDRAM 缓存、**Intel Foveros / EMIB 的封装内缓存（base tile）**、Apple 的系统级缓存（SLC）、AMD Infinity Cache（GPU 与 CPU 的片上大缓存） |
 
-表中两列：「方面」「说明」。缓存背景见《[L1 L2 L3 层次](/0368_Hardware_CPU_Cache_Hierarchy)》。软件层面不需要改动，但 **NUMA/调度拓扑**会因缓存分布不对称（只有部分 CCD 有大缓存）而复杂，需要把对缓存敏感的线程放到带大缓存的 CCD 上，见《[调度 中断亲和 实时性与核隔离](@M)》。
+表中两列：「方面」「说明」。缓存背景见《[L1 L2 L3 层次](/0368_Hardware_CPU_Cache_Hierarchy)》。软件层面不需要改动，但 **NUMA/调度拓扑**会因缓存分布不对称（只有部分 CCD 有大缓存）而复杂，需要把对缓存敏感的线程放到带大缓存的 CCD 上，见《[调度 中断亲和 实时性与核隔离](/0730_Hardware_CPU_Scheduling)》。
 
 ## 缓存与带宽分配 RDT CAT MBA
 
@@ -68,7 +68,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/733)
 | CDP | Code and Data Prioritization | 代码与数据使用独立的路 |
 | **MBA** | Memory Bandwidth Allocation | 限制某类任务的内存带宽（用请求节流实现） |
 
-表中三列：「功能」「全称」「作用」。AMD 有对应的 **QoS 扩展**（PQoS），Arm 有 **MPAM**。**Linux 接口**：`resctrl` 文件系统（`mount -t resctrl resctrl /sys/fs/resctrl`），创建目录即创建一个资源组，写 `schemata` 文件设置各缓存与带宽的分配，写 `tasks` 加入进程，读 `mon_data` 得监控数据；`pqos` 工具（intel-cmt-cat 包）。**使用场景与要点**：为延迟敏感任务**预留**缓存路，限制批处理任务；避免过度划分导致整体缓存利用率下降；MBA 是**节流**而非严格保证；结合 NUMA 与核隔离使用，见《[核隔离](@M)》。
+表中三列：「功能」「全称」「作用」。AMD 有对应的 **QoS 扩展**（PQoS），Arm 有 **MPAM**。**Linux 接口**：`resctrl` 文件系统（`mount -t resctrl resctrl /sys/fs/resctrl`），创建目录即创建一个资源组，写 `schemata` 文件设置各缓存与带宽的分配，写 `tasks` 加入进程，读 `mon_data` 得监控数据；`pqos` 工具（intel-cmt-cat 包）。**使用场景与要点**：为延迟敏感任务**预留**缓存路，限制批处理任务；避免过度划分导致整体缓存利用率下降；MBA 是**节流**而非严格保证；结合 NUMA 与核隔离使用，见《[核隔离](/0730_Hardware_CPU_Scheduling)》。
 
 ## 非临时存储与写合并
 
@@ -86,7 +86,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/733)
 
 ## 相关文章
 
-- 内存测量见《[内存测量与错误测试](@S2)》；DRAM 内部原理见《[DRAM 原理 内存控制器 训练与 RowHammer](@O)》。
+- 内存测量见《[内存测量与错误测试](/0737_Hardware_Memory_Measure)》；DRAM 内部原理见《[DRAM 原理 内存控制器 训练与 RowHammer](/0732_Hardware_Memory_DRAM)》。
 
 ## Reference
 

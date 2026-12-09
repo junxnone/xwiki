@@ -3,7 +3,7 @@
 | Title     | Hardware Memory Types                                |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-09T10:48:36Z`                               |
-| Updated @ | `2026-12-09T10:48:36Z`                               |
+| Updated @ | `2026-12-09T10:56:26Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/733) |
 
@@ -36,7 +36,7 @@ V-Cache；多租户场景则需要**分配缓存与带宽**（RDT）；写入密
 SoC（Apple M 系列用 LPDDR）CPU 与 GPU 共享，见《[Apple GPU
 与统一内存](/0438_Hardware_GPU_Apple)》；GDDR 与 HBM 的差异决定了消费 GPU
 与数据中心 GPU 的定位，见《[显存与带宽](/0391_Hardware_GPU_Memory)》。带宽计算：位宽 ×
-速率 / 8，见《[规格表单位外形与术语](@D)》。
+速率 / 8，见《[规格表单位外形与术语](/0720_Hardware_Spec_Reading)》。
 
 ## 持久内存与 NVDIMM
 
@@ -51,7 +51,8 @@ SoC（Apple M 系列用 LPDDR）CPU 与 GPU 共享，见《[Apple GPU
 表中两列：「产品」「说明」。**工作模式**（以 Optane 为例）：**Memory Mode**（把 DRAM 当缓存，PMem
 当大容量易失内存，对软件透明）、**App Direct**（PMem
 作为字节寻址持久设备，由应用或文件系统管理）。**编程模型**：用
-**DAX**（直接访问，绕过页缓存，见《[SPDK 与 io\_uring](@Q)》）挂载文件系统，应用 `mmap` 后直接
+**DAX**（直接访问，绕过页缓存，见《[SPDK 与
+io\_uring](/0734_Hardware_Storage_Advanced)》）挂载文件系统，应用 `mmap` 后直接
 load/store；**持久化语义**需要显式指令把数据推到持久域：`CLWB`（回写缓存行不驱逐）、`CLFLUSHOPT`、`SFENCE`；库用
 **PMDK**（libpmem、libpmemobj）封装事务与分配；注意**崩溃一致性**（需要日志或原子更新保证）。ADR/eADR
 平台特性决定哪一级缓存在断电时被保护。该方向的现状：产品化受挫，但**软件模型**（持久内存、CXL 内存池）仍在影响系统设计。
@@ -71,7 +72,7 @@ load/store；**持久化语义**需要显式指令把数据推到持久域：`CL
 表中两列：「方面」「说明」。缓存背景见《[L1 L2 L3
 层次](/0368_Hardware_CPU_Cache_Hierarchy)》。软件层面不需要改动，但
 **NUMA/调度拓扑**会因缓存分布不对称（只有部分 CCD 有大缓存）而复杂，需要把对缓存敏感的线程放到带大缓存的 CCD
-上，见《[调度 中断亲和 实时性与核隔离](@M)》。
+上，见《[调度 中断亲和 实时性与核隔离](/0730_Hardware_CPU_Scheduling)》。
 
 ## 缓存与带宽分配 RDT CAT MBA
 
@@ -91,7 +92,7 @@ Director Technology）\*\*提供一组监控与分配能力：
 /sys/fs/resctrl`），创建目录即创建一个资源组，写 `schemata` 文件设置各缓存与带宽的分配，写
 `tasks` 加入进程，读 `mon_data` 得监控数据；`pqos` 工具（intel-cmt-cat
 包）。**使用场景与要点**：为延迟敏感任务**预留**缓存路，限制批处理任务；避免过度划分导致整体缓存利用率下降；MBA
-是**节流**而非严格保证；结合 NUMA 与核隔离使用，见《[核隔离](@M)》。
+是**节流**而非严格保证；结合 NUMA 与核隔离使用，见《[核隔离](/0730_Hardware_CPU_Scheduling)》。
 
 ## 非临时存储与写合并
 
@@ -114,8 +115,8 @@ Director Technology）\*\*提供一组监控与分配能力：
 
 ## 相关文章
 
-  - 内存测量见《[内存测量与错误测试](@S2)》；DRAM 内部原理见《[DRAM 原理 内存控制器 训练与
-    RowHammer](@O)》。
+  - 内存测量见《[内存测量与错误测试](/0737_Hardware_Memory_Measure)》；DRAM 内部原理见《[DRAM
+    原理 内存控制器 训练与 RowHammer](/0732_Hardware_Memory_DRAM)》。
 
 ## Reference
 
