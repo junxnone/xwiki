@@ -2,7 +2,7 @@
 Title | Hardware GPU DebugTools
 -- | --
 Created @ | `2026-12-09T10:49:56Z`
-Updated @| `2026-12-09T10:49:56Z`
+Updated @| `2026-12-09T10:57:30Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/743)
 
@@ -62,7 +62,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/743)
 | `printf` in kernel | 简单有效，注意缓冲与顺序 |
 | `-lineinfo`、`-G` | 保留行号信息用于剖析，`-G` 生成调试版（关闭优化，很慢） |
 | `nvidia-smi` / `dmesg` | 查 **Xid 错误**（如 Xid 13 图形引擎异常、Xid 31 内存页错误、Xid 48 双位 ECC、Xid 79 掉卡） |
-| `dcgmi diag` | 硬件诊断，见《[DCGM 与 GPU 集群监控](@AC)》 |
+| `dcgmi diag` | 硬件诊断，见《[DCGM 与 GPU 集群监控](/0747_Hardware_Tools_Observability)》 |
 | `NCCL_DEBUG=INFO`、`TORCH_DISTRIBUTED_DEBUG=DETAIL` | 多卡通信问题 |
 | **PyTorch** | `torch.autograd.set_detect_anomaly(True)`、`CUDA_LAUNCH_BLOCKING`，`torch.cuda.memory_summary()` 看显存 |
 
@@ -70,19 +70,19 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/743)
 
 | 现象 | 常见原因 | 办法 |
 | -- | -- | -- |
-| `CUDA out of memory` | 显存不足、碎片、其他进程占用 | `nvidia-smi` 看占用；减小批量；`PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True`；梯度检查点，见《[训练显存构成](@AR1)》 |
+| `CUDA out of memory` | 显存不足、碎片、其他进程占用 | `nvidia-smi` 看占用；减小批量；`PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True`；梯度检查点，见《[训练显存构成](/0762_Hardware_AI_Training_Memory)》 |
 | `an illegal memory access was encountered` | 越界访问、已释放的指针 | `compute-sanitizer`，`CUDA_LAUNCH_BLOCKING=1` |
 | `device-side assert triggered` | kernel 内断言（如索引越界、类别标签越界） | 设 `CUDA_LAUNCH_BLOCKING=1` 找出具体算子；先在 CPU 上复现 |
 | `unspecified launch failure`、Xid 错误 | 硬件、驱动、电源、过热 | 查 `dmesg` 的 Xid，更新驱动，检查散热与供电，见《[硬件问题排查](/0423_Hardware_Practice_Troubleshooting)》 |
-| 结果不对（NaN、Inf） | 数值溢出、混合精度、未初始化内存 | 检测 NaN，用 FP32 对照，见《[混合精度训练与硬件支持](@AR1)》 |
-| 性能异常慢 | 降频（功耗/温度）、PCIe 链路降速、CPU 瓶颈 | `nvidia-smi -q -d PERFORMANCE`、`clocks_throttle_reasons`，见《[GPU 功耗 DVFS 与降频原因](@AB)》 |
+| 结果不对（NaN、Inf） | 数值溢出、混合精度、未初始化内存 | 检测 NaN，用 FP32 对照，见《[混合精度训练与硬件支持](/0762_Hardware_AI_Training_Memory)》 |
+| 性能异常慢 | 降频（功耗/温度）、PCIe 链路降速、CPU 瓶颈 | `nvidia-smi -q -d PERFORMANCE`、`clocks_throttle_reasons`，见《[GPU 功耗 DVFS 与降频原因](/0746_Hardware_GPU_LLM_Platform)》 |
 | 多卡挂起 | 某卡掉线、死锁、网络问题 | NCCL 超时与日志，检查拓扑与 IB |
 
 表中三列：「现象」「常见原因」「办法」。
 
 ## 相关文章
 
-- GPU 软件优化见《[GPU 软件优化](@X)》；GPU 监控见《[GPU 工具概览](/0153_Hardware_GPU_iGPU_Tools)》。
+- GPU 软件优化见《[GPU 软件优化](/0742_Hardware_GPU_Software)》；GPU 监控见《[GPU 工具概览](/0153_Hardware_GPU_iGPU_Tools)》。
 
 ## Reference
 
