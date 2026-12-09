@@ -2,7 +2,7 @@
 Title | Hardware Storage Advanced
 -- | --
 Created @ | `2026-12-09T10:48:43Z`
-Updated @| `2026-12-09T10:48:43Z`
+Updated @| `2026-12-09T10:56:33Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/734)
 
@@ -30,7 +30,7 @@ flowchart LR
     CQ -->|"读取 CQE"| APP
 ```
 
-图中：应用把请求（SQE）写入共享环，**无需每次系统调用**（`io_uring_enter` 可批量提交或完全由内核线程轮询）；完成事件（CQE）放入 CQ 环。关键能力：`IOSQE_IO_LINK`（链式依赖）、固定缓冲区（`IORING_REGISTER_BUFFERS`，省去每次映射）、多发 accept/recv、零拷贝发送等。**选择建议**：多数应用用 **io_uring**（保留内核文件系统与权限模型，改动小）；要把单盘或网络存储节点的 IOPS 与延迟压到极限、且能接受独占与自管理时用 **SPDK**；对 **I/O 栈**的完整认识见《[存储 I/O 栈](/0419_Hardware_Storage_IOStack)》。性能测量工具：`fio`（支持 `ioengine=io_uring`、`spdk`），延迟分析用 `bpftrace`，见《[eBPF 与 bpftrace 观测硬件事件](@AC)》。
+图中：应用把请求（SQE）写入共享环，**无需每次系统调用**（`io_uring_enter` 可批量提交或完全由内核线程轮询）；完成事件（CQE）放入 CQ 环。关键能力：`IOSQE_IO_LINK`（链式依赖）、固定缓冲区（`IORING_REGISTER_BUFFERS`，省去每次映射）、多发 accept/recv、零拷贝发送等。**选择建议**：多数应用用 **io_uring**（保留内核文件系统与权限模型，改动小）；要把单盘或网络存储节点的 IOPS 与延迟压到极限、且能接受独占与自管理时用 **SPDK**；对 **I/O 栈**的完整认识见《[存储 I/O 栈](/0419_Hardware_Storage_IOStack)》。性能测量工具：`fio`（支持 `ioengine=io_uring`、`spdk`），延迟分析用 `bpftrace`，见《[eBPF 与 bpftrace 观测硬件事件](/0747_Hardware_Tools_Observability)》。
 
 ## NVMe-oF
 
@@ -64,7 +64,7 @@ flowchart LR
 
 | 方面 | 说明 |
 | -- | -- |
-| 前提 | 设备能直接映射到物理地址空间（NVDIMM、CXL 持久内存、`/dev/dax`），见《[内存类型 持久内存与 NVDIMM](@P)》 |
+| 前提 | 设备能直接映射到物理地址空间（NVDIMM、CXL 持久内存、`/dev/dax`），见《[内存类型 持久内存与 NVDIMM](/0733_Hardware_Memory_Types)》 |
 | 使用 | `mount -o dax`（新内核用 `dax=always` 或 `dax=inode`），文件 `mmap` 后无页缓存拷贝，缺页时直接映射设备页 |
 | 持久化 | 需要用户态用 `CLWB` + `SFENCE` 或 `msync`（视平台）保证落盘，**PMDK** 提供封装 |
 | 大页 | 用 2 MiB 映射减少 TLB 压力 |
@@ -74,7 +74,7 @@ flowchart LR
 
 ## 相关文章
 
-- 存储运维见《[存储运维 SMART 选型与冷存储](@R)》；存储基础见《[存储](/0312_Hardware_Storage)》。
+- 存储运维见《[存储运维 SMART 选型与冷存储](/0735_Hardware_Storage_Operations)》；存储基础见《[存储](/0312_Hardware_Storage)》。
 
 ## Reference
 

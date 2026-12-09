@@ -3,7 +3,7 @@
 | Title     | Hardware Storage Advanced                            |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-09T10:48:43Z`                               |
-| Updated @ | `2026-12-09T10:48:43Z`                               |
+| Updated @ | `2026-12-09T10:56:33Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/734) |
 
@@ -45,7 +45,7 @@ accept/recv、零拷贝发送等。**选择建议**：多数应用用
 IOPS 与延迟压到极限、且能接受独占与自管理时用 **SPDK**；对 **I/O 栈**的完整认识见《[存储 I/O
 栈](/0419_Hardware_Storage_IOStack)》。性能测量工具：`fio`（支持
 `ioengine=io_uring`、`spdk`），延迟分析用 `bpftrace`，见《[eBPF 与 bpftrace
-观测硬件事件](@AC)》。
+观测硬件事件](/0747_Hardware_Tools_Observability)》。
 
 ## NVMe-oF
 
@@ -92,7 +92,7 @@ bdev。**代价**：应用与文件系统必须**改成追加写**；通用工�
 
 | 方面           | 说明                                                                                                                                       |
 | ------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| 前提           | 设备能直接映射到物理地址空间（NVDIMM、CXL 持久内存、`/dev/dax`），见《[内存类型 持久内存与 NVDIMM](@P)》                                                                    |
+| 前提           | 设备能直接映射到物理地址空间（NVDIMM、CXL 持久内存、`/dev/dax`），见《[内存类型 持久内存与 NVDIMM](/0733_Hardware_Memory_Types)》                                           |
 | 使用           | `mount -o dax`（新内核用 `dax=always` 或 `dax=inode`），文件 `mmap` 后无页缓存拷贝，缺页时直接映射设备页                                                             |
 | 持久化          | 需要用户态用 `CLWB` + `SFENCE` 或 `msync`（视平台）保证落盘，**PMDK** 提供封装                                                                                |
 | 大页           | 用 2 MiB 映射减少 TLB 压力                                                                                                                      |
@@ -104,7 +104,8 @@ bdev。**代价**：应用与文件系统必须**改成追加写**；通用工�
 
 ## 相关文章
 
-  - 存储运维见《[存储运维 SMART 选型与冷存储](@R)》；存储基础见《[存储](/0312_Hardware_Storage)》。
+  - 存储运维见《[存储运维 SMART
+    选型与冷存储](/0735_Hardware_Storage_Operations)》；存储基础见《[存储](/0312_Hardware_Storage)》。
 
 ## Reference
 
