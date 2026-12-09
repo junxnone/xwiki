@@ -3,7 +3,7 @@
 | Title     | Hardware SIMD Portable                               |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-09T10:49:20Z`                               |
-| Updated @ | `2026-12-09T10:49:20Z`                               |
+| Updated @ | `2026-12-09T10:57:05Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/739) |
 
@@ -13,7 +13,7 @@
 
 写 SIMD 代码的难点是**可移植性**：不同指令集、不同向量宽度、不同 CPU 型号。本文讲三种应对思路：**WebAssembly
 SIMD**（浏览器与运行时的统一向量接口）、**可移植 SIMD 库**（Highway、xsimd 等）、**手写汇编
-Kernel**（性能极限的最后手段）及案例。基础见《[intrinsics](/0386_Hardware_SIMD_Intrinsics)》《[自动向量化](/0387_Hardware_SIMD_AutoVec)》《[向量扩展进阶](@T)》。
+Kernel**（性能极限的最后手段）及案例。基础见《[intrinsics](/0386_Hardware_SIMD_Intrinsics)》《[自动向量化](/0387_Hardware_SIMD_AutoVec)》《[向量扩展进阶](/0738_Hardware_SIMD_Advanced)》。
 
 ## WebAssembly SIMD
 
