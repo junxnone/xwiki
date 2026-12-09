@@ -525,6 +525,7 @@
     - [板级互连](/0444_Hardware_Board_Interconnect)
     - [电源与供电](/0425_Hardware_Board_Power)
     - [散热与热设计](/0426_Hardware_Board_Thermal)
+    - [电源机箱风道与时钟复位](/0719_Hardware_Board_PowerClock)
   - [PCIe 基础](/0342_Hardware_PCIe)
   - [BIOS](/0316_X_BIOS)
     - [UEFI](/0343_X_BIOS_UEFI)
@@ -545,6 +546,9 @@
       - [INT8 与量化](/0353_Hardware_Precision_INT8)
       - [MX 微缩放格式与 FP4](/0428_Hardware_Precision_MX)
       - [舍入误差与非规格化数](/0354_Hardware_Precision_Rounding)
+      - [进阶数值：十进制浮点 Posit Kahan 与浮点异常](/0723_Hardware_Precision_Advanced)
+    - [校验纠错 哈希与压缩编码](/0722_Hardware_Data_Integrity)
+    - [多维数组布局与位运算](/0721_Hardware_Data_Layout)
   - [CPU](/0002_Hardware_CPU)
     - [CPU History](/0289_Hardware_CPU_History)
     - [指令集 x86 与 ARM](/0355_Hardware_CPU_ISA)
@@ -667,6 +671,12 @@
     - [硬件选型指南](/0450_Hardware_Practice_Selection)
     - [系统配置清单](/0451_Hardware_Practice_Config)
     - [功耗与散热实战](/0452_Hardware_Practice_PowerThermal)
+  - Firmware
+    - [ACPI 设备树与安全启动](/0718_Hardware_Firmware_ACPI)
+  - Spec
+    - [规格表单位外形与术语](/0720_Hardware_Spec_Reading)
+  - System
+    - [系统层次与总线中断 DMA](/0717_Hardware_System_Layers)
 - [文档文本](/0191_Doc)
   - [Markdown](/0135_Doc_Markdown)
     - [Text Format](/0136_Doc_Markdown_Text)
@@ -723,4 +733,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1743071202</sub></kbd>
+<kbd><sub>@1847541209</sub></kbd>

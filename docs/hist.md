@@ -4,6 +4,13 @@
 
 #### **Created**
 
+- 2026-12-09 18:47&nbsp;&nbsp; [进阶数值：十进制浮点 Posit Kahan 与浮点异常](/0723_Hardware_Precision_Advanced)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision :bookmark:Advanced
+- 2026-12-09 18:47&nbsp;&nbsp; [校验纠错 哈希与压缩编码](/0722_Hardware_Data_Integrity)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Data :bookmark:Integrity
+- 2026-12-09 18:47&nbsp;&nbsp; [多维数组布局与位运算](/0721_Hardware_Data_Layout)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Data :bookmark:Layout
+- 2026-12-09 18:46&nbsp;&nbsp; [规格表单位外形与术语](/0720_Hardware_Spec_Reading)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Spec :bookmark:Reading
+- 2026-12-09 18:46&nbsp;&nbsp; [电源机箱风道与时钟复位](/0719_Hardware_Board_PowerClock)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Board :bookmark:PowerClock
+- 2026-12-09 18:46&nbsp;&nbsp; [ACPI 设备树与安全启动](/0718_Hardware_Firmware_ACPI)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Firmware :bookmark:ACPI
+- 2026-12-09 18:46&nbsp;&nbsp; [系统层次与总线中断 DMA](/0717_Hardware_System_Layers)&nbsp;&nbsp; :bookmark:Hardware :bookmark:System :bookmark:Layers
 - 2026-12-01 23:14&nbsp;&nbsp; [抖动缓冲](/0716_Network_Jitter_Buffer)&nbsp;&nbsp; :bookmark:Network :bookmark:Jitter :bookmark:Buffer
 - 2026-12-01 23:14&nbsp;&nbsp; [拥塞控制 GCC](/0715_Network_GCC)&nbsp;&nbsp; :bookmark:Network :bookmark:GCC
 - 2026-12-01 23:14&nbsp;&nbsp; [丢包恢复 FEC NACK](/0714_Network_FEC_NACK)&nbsp;&nbsp; :bookmark:Network :bookmark:FEC :bookmark:NACK
@@ -668,6 +675,13 @@
 
 #### **Updated**
 
+- 2026-12-09 18:47&nbsp;&nbsp; [进阶数值：十进制浮点 Posit Kahan 与浮点异常](/0723_Hardware_Precision_Advanced)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision :bookmark:Advanced
+- 2026-12-09 18:47&nbsp;&nbsp; [校验纠错 哈希与压缩编码](/0722_Hardware_Data_Integrity)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Data :bookmark:Integrity
+- 2026-12-09 18:47&nbsp;&nbsp; [多维数组布局与位运算](/0721_Hardware_Data_Layout)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Data :bookmark:Layout
+- 2026-12-09 18:46&nbsp;&nbsp; [规格表单位外形与术语](/0720_Hardware_Spec_Reading)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Spec :bookmark:Reading
+- 2026-12-09 18:46&nbsp;&nbsp; [电源机箱风道与时钟复位](/0719_Hardware_Board_PowerClock)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Board :bookmark:PowerClock
+- 2026-12-09 18:46&nbsp;&nbsp; [ACPI 设备树与安全启动](/0718_Hardware_Firmware_ACPI)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Firmware :bookmark:ACPI
+- 2026-12-09 18:46&nbsp;&nbsp; [系统层次与总线中断 DMA](/0717_Hardware_System_Layers)&nbsp;&nbsp; :bookmark:Hardware :bookmark:System :bookmark:Layers
 - 2026-12-02 17:42&nbsp;&nbsp; [assert](/0094_Programing_Python_assert)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:assert
 - 2026-12-02 17:41&nbsp;&nbsp; [Dockerfile](/0048_Hypervisor_Docker_Dockerfile)&nbsp;&nbsp; :bookmark:Hypervisor :bookmark:Docker :bookmark:Dockerfile
 - 2026-12-02 17:39&nbsp;&nbsp; [Host UI](/0051_Hypervisor_Docker_UI)&nbsp;&nbsp; :bookmark:Hypervisor :bookmark:Docker :bookmark:UI

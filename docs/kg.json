@@ -4870,6 +4870,69 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Hardware System Layers",
+      "group": 3,
+      "title": "系统层次与总线中断 DMA",
+      "url": "https://junxnone.github.io/xwiki/#/0717_Hardware_System_Layers",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Firmware ACPI",
+      "group": 3,
+      "title": "ACPI 设备树与安全启动",
+      "url": "https://junxnone.github.io/xwiki/#/0718_Hardware_Firmware_ACPI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Board PowerClock",
+      "group": 3,
+      "title": "电源机箱风道与时钟复位",
+      "url": "https://junxnone.github.io/xwiki/#/0719_Hardware_Board_PowerClock",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Spec Reading",
+      "group": 3,
+      "title": "规格表单位外形与术语",
+      "url": "https://junxnone.github.io/xwiki/#/0720_Hardware_Spec_Reading",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Data Layout",
+      "group": 3,
+      "title": "多维数组布局与位运算",
+      "url": "https://junxnone.github.io/xwiki/#/0721_Hardware_Data_Layout",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Data Integrity",
+      "group": 3,
+      "title": "校验纠错 哈希与压缩编码",
+      "url": "https://junxnone.github.io/xwiki/#/0722_Hardware_Data_Integrity",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Precision Advanced",
+      "group": 3,
+      "title": "进阶数值：十进制浮点 Posit Kahan 与浮点异常",
+      "url": "https://junxnone.github.io/xwiki/#/0723_Hardware_Precision_Advanced",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -8572,6 +8635,13 @@
       "expand": true
     },
     {
+      "source": "xwiki Hardware Precision",
+      "target": "xwiki Hardware Precision Advanced",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Hardware Storage",
       "target": "xwiki Hardware Storage HDDSSD",
       "value": 3,
@@ -8663,6 +8733,13 @@
       "expand": true
     },
     {
+      "source": "xwiki Hardware Board",
+      "target": "xwiki Hardware Board PowerClock",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Hardware Data",
       "target": "xwiki Hardware Data Binary",
       "value": 3,
@@ -8700,6 +8777,20 @@
     {
       "source": "xwiki Hardware Data",
       "target": "xwiki Hardware Data FixedPoint",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Data",
+      "target": "xwiki Hardware Data Layout",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Data",
+      "target": "xwiki Hardware Data Integrity",
       "value": 3,
       "visible": true,
       "expand": true
