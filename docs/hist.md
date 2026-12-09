@@ -729,8 +729,13 @@
 
 #### **Updated**
 
+- 2026-12-09 18:59&nbsp;&nbsp; [推理服务：Prefill Decode KV Cache 与连续批处理](/0764_Hardware_AI_Inference_Serving)&nbsp;&nbsp; :bookmark:Hardware :bookmark:AI :bookmark:Inference :bookmark:Serving
+- 2026-12-09 18:59&nbsp;&nbsp; [训练并行：数据 张量 流水并行 集合通信与稳定性](/0763_Hardware_AI_Training_Parallel)&nbsp;&nbsp; :bookmark:Hardware :bookmark:AI :bookmark:Training :bookmark:Parallel
+- 2026-12-09 18:59&nbsp;&nbsp; [训练显存：构成 混合精度与激活重计算](/0762_Hardware_AI_Training_Memory)&nbsp;&nbsp; :bookmark:Hardware :bookmark:AI :bookmark:Training :bookmark:Memory
+- 2026-12-09 18:59&nbsp;&nbsp; [数据中心成本：TCO 计算与采购生命周期](/0761_Hardware_Datacenter_Cost)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Datacenter :bookmark:Cost
 - 2026-12-09 18:59&nbsp;&nbsp; [数据中心可靠性：MTBF 静默错误预测维护与能效碳排](/0760_Hardware_Datacenter_Reliability)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Datacenter :bookmark:Reliability
 - 2026-12-09 18:59&nbsp;&nbsp; [数据中心基础设施：机架供电 PUE 制冷与服务器形态](/0759_Hardware_Datacenter_Infra)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Datacenter :bookmark:Infra
+- 2026-12-09 18:59&nbsp;&nbsp; [前沿：光互连与硅光 量子计算与神经形态](/0758_Hardware_Chip_Frontier)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Chip :bookmark:Frontier
 - 2026-12-09 18:59&nbsp;&nbsp; [制程与封装：FinFET GAA Chiplet 摩尔定律与背面供电](/0757_Hardware_Chip_Manufacturing)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Chip :bookmark:Manufacturing
 - 2026-12-09 18:58&nbsp;&nbsp; [芯片设计：数字电路 RTL EDA 流片与 SoC 总线](/0756_Hardware_Chip_Design)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Chip :bookmark:Design
 - 2026-12-09 18:58&nbsp;&nbsp; [部署实践：故障案例 嵌入式边缘与云上实例](/0755_Hardware_Practice_Deployment)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Practice :bookmark:Deployment
@@ -785,11 +790,6 @@
 - 2026-12-09 18:52&nbsp;&nbsp; [CPU 侧信道：Spectre Meltdown 缓解代价与缓存攻击](/0767_Hardware_Security_SideChannel)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Security :bookmark:SideChannel
 - 2026-12-09 18:52&nbsp;&nbsp; [AI 硬件参考：模型算力带宽需求估算与选型案例](/0766_Hardware_AI_Reference)&nbsp;&nbsp; :bookmark:Hardware :bookmark:AI :bookmark:Reference
 - 2026-12-09 18:52&nbsp;&nbsp; [推理效率：投机解码 量化硬件支持 端侧约束与每 token 成本](/0765_Hardware_AI_Inference_Efficiency)&nbsp;&nbsp; :bookmark:Hardware :bookmark:AI :bookmark:Inference :bookmark:Efficiency
-- 2026-12-09 18:52&nbsp;&nbsp; [推理服务：Prefill Decode KV Cache 与连续批处理](/0764_Hardware_AI_Inference_Serving)&nbsp;&nbsp; :bookmark:Hardware :bookmark:AI :bookmark:Inference :bookmark:Serving
-- 2026-12-09 18:52&nbsp;&nbsp; [训练并行：数据 张量 流水并行 集合通信与稳定性](/0763_Hardware_AI_Training_Parallel)&nbsp;&nbsp; :bookmark:Hardware :bookmark:AI :bookmark:Training :bookmark:Parallel
-- 2026-12-09 18:52&nbsp;&nbsp; [训练显存：构成 混合精度与激活重计算](/0762_Hardware_AI_Training_Memory)&nbsp;&nbsp; :bookmark:Hardware :bookmark:AI :bookmark:Training :bookmark:Memory
-- 2026-12-09 18:52&nbsp;&nbsp; [数据中心成本：TCO 计算与采购生命周期](/0761_Hardware_Datacenter_Cost)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Datacenter :bookmark:Cost
-- 2026-12-09 18:51&nbsp;&nbsp; [前沿：光互连与硅光 量子计算与神经形态](/0758_Hardware_Chip_Frontier)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Chip :bookmark:Frontier
 - 2026-12-02 17:42&nbsp;&nbsp; [assert](/0094_Programing_Python_assert)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:assert
 - 2026-12-02 17:41&nbsp;&nbsp; [Dockerfile](/0048_Hypervisor_Docker_Dockerfile)&nbsp;&nbsp; :bookmark:Hypervisor :bookmark:Docker :bookmark:Dockerfile
 - 2026-12-02 17:39&nbsp;&nbsp; [Host UI](/0051_Hypervisor_Docker_UI)&nbsp;&nbsp; :bookmark:Hypervisor :bookmark:Docker :bookmark:UI
