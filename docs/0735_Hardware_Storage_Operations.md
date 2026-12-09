@@ -2,7 +2,7 @@
 Title | Hardware Storage Operations
 -- | --
 Created @ | `2026-12-09T10:48:50Z`
-Updated @| `2026-12-09T10:48:50Z`
+Updated @| `2026-12-09T10:56:39Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/735)
 
@@ -42,7 +42,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/735)
 | `temperature`、`warning_temp_time` | 温度与过热累计时间 |
 | `error_log` | 错误日志条目 |
 
-表中两列：「字段」「含义」。**`nvme-cli` 常用命令**：`nvme list`（列设备）、`nvme id-ctrl`（控制器信息）、`nvme id-ns`（命名空间）、`nvme smart-log`、`nvme error-log`、`nvme format`（格式化，**会清数据**）、`nvme sanitize`、`nvme fw-download/fw-commit`（固件升级）、`nvme get-feature`、`nvme telemetry-log`。**运维建议**：监控 `percentage_used`、`media_errors`、温度并设阈值告警；对 SSD 估算**剩余寿命 = (1 − percentage_used) / 当前消耗速率**；周期性运行 SMART 短自检与长自检（`smartctl -t short|long`）；监控采集与告警用 `smartd`、**node_exporter 的 textfile**或 **smartctl_exporter**，见《[Prometheus 采集硬件指标](@AC)》；与预测性维护的关系见《[预测性维护](@AP)》。固件缺陷的已知问题要关注厂商公告，升级流程见《[固件升级与回滚流程](@AJ)》。
+表中两列：「字段」「含义」。**`nvme-cli` 常用命令**：`nvme list`（列设备）、`nvme id-ctrl`（控制器信息）、`nvme id-ns`（命名空间）、`nvme smart-log`、`nvme error-log`、`nvme format`（格式化，**会清数据**）、`nvme sanitize`、`nvme fw-download/fw-commit`（固件升级）、`nvme get-feature`、`nvme telemetry-log`。**运维建议**：监控 `percentage_used`、`media_errors`、温度并设阈值告警；对 SSD 估算**剩余寿命 = (1 − percentage_used) / 当前消耗速率**；周期性运行 SMART 短自检与长自检（`smartctl -t short|long`）；监控采集与告警用 `smartd`、**node_exporter 的 textfile**或 **smartctl_exporter**，见《[Prometheus 采集硬件指标](/0747_Hardware_Tools_Observability)》；与预测性维护的关系见《[预测性维护](/0760_Hardware_Datacenter_Reliability)》。固件缺陷的已知问题要关注厂商公告，升级流程见《[固件升级与回滚流程](/0754_Hardware_Practice_Operations)》。
 
 ## 分布式存储硬件选型
 
@@ -56,7 +56,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/735)
 | **冗余策略** | 副本（3 副本，容量利用率 33%，读写简单）与**纠删码**（EC，如 8+3，利用率约 73%，读写与重建放大更大，适合冷温数据）；对比 RAID，见《[RAID](/0379_Hardware_Storage_RAID)》 |
 | **故障域** | 盘、主机、机架、机房；副本或 EC 分片分布在不同域；容量规划要留出**一个故障域失效后重新平衡**的空间 |
 | **重建时间** | 盘越大、网络越慢，重建窗口越长，窗口内再故障的概率越高；这是**限制单盘容量与选择 EC 参数**的依据 |
-| **密度与功耗** | 每机架容量、每 TB 功耗与散热，见《[机架与供电 PDU](@AO)》 |
+| **密度与功耗** | 每机架容量、每 TB 功耗与散热，见《[机架与供电 PDU](/0759_Hardware_Datacenter_Infra)》 |
 | **控制器与 HBA** | 直通 HBA（IT 模式）优于带缓存的 RAID 卡，让软件看到真实盘与错误 |
 | **耐久度** | 写密集场景选高 DWPD 的 SSD；读密集场景选读密集型降低成本 |
 
@@ -74,11 +74,11 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/735)
 | **光盘归档（Blu-ray 库）** | 长寿命、离线，容量较小 |
 | **DNA 存储、玻璃存储** | 研究与早期阶段，面向超长期归档 |
 
-表中两列：「介质」「特点」。**设计要点**：**数据分级与生命周期策略**（热 → 温 → 冷自动迁移）；归档需要**元数据索引**在线，数据本体离线；定期**校验与迁移**（磁带约每代 LTO 向前兼容读取 1 到 2 代，需要规划迁移）；**3-2-1 备份原则**（3 份拷贝、2 种介质、1 份异地）；磁带适合 **WORM（一次写多次读）**满足合规要求；恢复演练要定期做，**没有验证过的备份不是备份**。成本评估见《[TCO 计算案例](@AQ)》。
+表中两列：「介质」「特点」。**设计要点**：**数据分级与生命周期策略**（热 → 温 → 冷自动迁移）；归档需要**元数据索引**在线，数据本体离线；定期**校验与迁移**（磁带约每代 LTO 向前兼容读取 1 到 2 代，需要规划迁移）；**3-2-1 备份原则**（3 份拷贝、2 种介质、1 份异地）；磁带适合 **WORM（一次写多次读）**满足合规要求；恢复演练要定期做，**没有验证过的备份不是备份**。成本评估见《[TCO 计算案例](/0761_Hardware_Datacenter_Cost)》。
 
 ## 相关文章
 
-- 存储进阶技术见《[存储进阶](@Q)》；排障见《[硬件问题排查](/0423_Hardware_Practice_Troubleshooting)》。
+- 存储进阶技术见《[存储进阶](/0734_Hardware_Storage_Advanced)》；排障见《[硬件问题排查](/0423_Hardware_Practice_Troubleshooting)》。
 
 ## Reference
 
