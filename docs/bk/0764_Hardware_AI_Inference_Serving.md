@@ -3,7 +3,7 @@
 | Title     | Hardware AI Inference Serving                        |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-09T10:52:27Z`                               |
-| Updated @ | `2026-12-09T10:52:27Z`                               |
+| Updated @ | `2026-12-09T10:59:44Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/764) |
 
@@ -14,7 +14,7 @@
 LLM 推理有两个阶段，硬件特征截然不同：**Prefill**（处理提示词，计算受限）与 **Decode**（逐 token
 生成，带宽受限）。围绕它们发展出 **KV Cache
 管理（PagedAttention）**与**连续批处理**。本文讲这三点。基准指标见《[LLM
-推理基准](/0449_Hardware_Perf_LLMBench)》，优化底层见《[FlashAttention](@X)》。
+推理基准](/0449_Hardware_Perf_LLMBench)》，优化底层见《[FlashAttention](/0742_Hardware_GPU_Software)》。
 
 ## Prefill 与 Decode 的硬件特征
 
@@ -38,17 +38,17 @@ $B$ 的请求共享**同一次权重读取**，每步仍约 6 ms 却产出 $B$ �
 带宽/容量受限**。见《[Roofline
 模型](/0406_Hardware_Perf_Roofline)》。**含义**：
 
-| 优化对象 | Prefill                                        | Decode                                                            |
-| ---- | ---------------------------------------------- | ----------------------------------------------------------------- |
-| 提升   | 算力、FP8 与 FP4 Tensor Core、注意力优化（FlashAttention） | **显存带宽**（HBM3e、更多通道）、**量化权重**（INT4/FP8）、增大批量、投机解码（《[投机解码](@AS2)》） |
-| 瓶颈位置 | 算力                                             | 带宽与 KV Cache 容量                                                   |
-| 解耦部署 | 专用 Prefill 节点                                  | 专用 Decode 节点（**PD 分离**）                                           |
+| 优化对象 | Prefill                                        | Decode                                                                                              |
+| ---- | ---------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| 提升   | 算力、FP8 与 FP4 Tensor Core、注意力优化（FlashAttention） | **显存带宽**（HBM3e、更多通道）、**量化权重**（INT4/FP8）、增大批量、投机解码（《[投机解码](/0765_Hardware_AI_Inference_Efficiency)》） |
+| 瓶颈位置 | 算力                                             | 带宽与 KV Cache 容量                                                                                     |
+| 解耦部署 | 专用 Prefill 节点                                  | 专用 Decode 节点（**PD 分离**）                                                                             |
 
 表中三列：「优化对象」「Prefill」「Decode」。**Prefill 与 Decode 混跑相互干扰**：长 prompt 的
 Prefill 会**阻塞**同批的 Decode，造成**延迟尖峰**；解决：\*\*分块预填充（chunked prefill）\*\*把长
 prompt 切成块与 decode 混批；\*\*Prefill/Decode
 分离（Splitwise、DistServe、Mooncake）\*\*用不同硬件池，通过高速互连传 KV
-Cache，见《[多 GPU](@W)》。
+Cache，见《[多 GPU](/0741_Hardware_GPU_MultiGPU)》。
 
 ## KV Cache 管理 PagedAttention
 
@@ -80,7 +80,7 @@ n\_{\\text{kv\_heads}} \\times d\_{\\text{head}} \\times L \\times
 量化**（FP8/INT8/INT4，容量与带宽减半，需验证精度）、**GQA/MQA/MLA**（模型结构层面减少 KV，如
 DeepSeek 的 MLA）、**滑动窗口与稀疏注意力**、**KV 压缩与驱逐（H2O、StreamingLLM）**、**KV
 卸载分层**（HBM → CPU 内存 →
-NVMe，见《[CXL](/0422_Hardware_Memory_CXL)》《[统一内存](@W)》）、**跨节点
+NVMe，见《[CXL](/0422_Hardware_Memory_CXL)》《[统一内存](/0741_Hardware_GPU_MultiGPU)》）、**跨节点
 KV 传输**（RDMA，见《[RDMA](/0443_Hardware_Network_RDMA)》）。
 
 ## Continuous Batching 与调度
@@ -95,18 +95,20 @@ KV 传输**（RDMA，见《[RDMA](/0443_Hardware_Network_RDMA)》）。
 | **优先级与公平**              | FCFS、按优先级、SLO 感知（TTFT/TPOT 目标）、抢占                                                             |
 | **Prefill 与 Decode 混合** | **分块预填充**设置每步的 **token 预算**（如 2048 token/步），让长 prompt 不饿死 decode                              |
 | **批内形状**                | 变长序列用 **Ragged/连续拼接**（无填充），注意力用变长 kernel（FlashAttention varlen）                               |
-| **CUDA Graph**          | decode 步形状固定时用图减少启动开销，见《[CUDA Stream 与 Graph](@X)》                                            |
+| **CUDA Graph**          | decode 步形状固定时用图减少启动开销，见《[CUDA Stream 与 Graph](/0742_Hardware_GPU_Software)》                   |
 | **多 LoRA 与多模型**         | 批内混合不同适配器（S-LoRA、Punica）                                                                      |
 | **负载均衡**                | 多副本之间按 KV 占用与队列长度路由；**前缀亲和**路由提高缓存命中                                                          |
 | **指标**                  | **吞吐（tokens/s）**、TTFT、TPOT、**P99 延迟**、**goodput（满足 SLO 的吞吐）**；吞吐与延迟存在折中，批量越大吞吐越高但每 token 延迟变大 |
 
 表中两列：「调度要素」「说明」。**主流引擎**：**vLLM**、**SGLang**、**TensorRT-LLM**、**TGI**、**LMDeploy**、**llama.cpp
-的 server**，见《[编译器与推理引擎](@AF)》。**硬件选型联系**：Decode 看**带宽与容量**（HBM 容量决定模型加
-KV 能容纳多大并发），Prefill 看算力；见《[典型模型的算力与带宽需求估算](@AT)》。
+的 server**，见《[编译器与推理引擎](/0750_Hardware_Lib_Compiler)》。**硬件选型联系**：Decode
+看**带宽与容量**（HBM 容量决定模型加 KV 能容纳多大并发），Prefill
+看算力；见《[典型模型的算力与带宽需求估算](/0766_Hardware_AI_Reference)》。
 
 ## 相关文章
 
-  - 效率优化见《[推理效率](@AS2)》；新架构见《[Hopper 与 Blackwell](@AA)》。
+  - 效率优化见《[推理效率](/0765_Hardware_AI_Inference_Efficiency)》；新架构见《[Hopper 与
+    Blackwell](/0745_Hardware_GPU_LLM_Architecture)》。
 
 ## Reference
 
