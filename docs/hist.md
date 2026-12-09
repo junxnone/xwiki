@@ -729,6 +729,9 @@
 
 #### **Updated**
 
+- 2026-12-09 18:58&nbsp;&nbsp; [编译器与推理引擎：深度学习编译器 引擎对比与 -march](/0750_Hardware_Lib_Compiler)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lib :bookmark:Compiler
+- 2026-12-09 18:58&nbsp;&nbsp; [计算库进阶：BLAS 原理 稀疏库与硬件加速库](/0749_Hardware_Lib_Math)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lib :bookmark:Math
+- 2026-12-09 18:58&nbsp;&nbsp; [观测与测量：rasdaemon 功率计 Windows 工具与温度](/0748_Hardware_Tools_Measurement)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Tools :bookmark:Measurement
 - 2026-12-09 18:57&nbsp;&nbsp; [观测进阶：pcm eBPF DCGM 与 Prometheus](/0747_Hardware_Tools_Observability)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Tools :bookmark:Observability
 - 2026-12-09 18:57&nbsp;&nbsp; [大模型 GPU 平台：Gaudi Arc DVFS 降频与 HGX DGX](/0746_Hardware_GPU_LLM_Platform)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:LLM :bookmark:Platform
 - 2026-12-09 18:57&nbsp;&nbsp; [大模型与 GPU：FP4 结构化稀疏与 Hopper Blackwell](/0745_Hardware_GPU_LLM_Architecture)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:LLM :bookmark:Architecture
@@ -787,9 +790,6 @@
 - 2026-12-09 18:51&nbsp;&nbsp; [网络进阶：Ultra Ethernet PTP 光模块与 SmartNIC DPU](/0753_Hardware_Network_Advanced)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Network :bookmark:Advanced
 - 2026-12-09 18:51&nbsp;&nbsp; [网络性能：TCP 栈 DPDK XDP 数据中心拓扑与 InfiniBand](/0752_Hardware_Network_Stack)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Network :bookmark:Stack
 - 2026-12-09 18:50&nbsp;&nbsp; [基准进阶：NPB MLPerf 消费级跑分与统计可复现](/0751_Hardware_Perf_Benchmarks)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Perf :bookmark:Benchmarks
-- 2026-12-09 18:50&nbsp;&nbsp; [编译器与推理引擎：深度学习编译器 引擎对比与 -march](/0750_Hardware_Lib_Compiler)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lib :bookmark:Compiler
-- 2026-12-09 18:50&nbsp;&nbsp; [计算库进阶：BLAS 原理 稀疏库与硬件加速库](/0749_Hardware_Lib_Math)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lib :bookmark:Math
-- 2026-12-09 18:50&nbsp;&nbsp; [观测与测量：rasdaemon 功率计 Windows 工具与温度](/0748_Hardware_Tools_Measurement)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Tools :bookmark:Measurement
 - 2026-12-02 17:42&nbsp;&nbsp; [assert](/0094_Programing_Python_assert)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:assert
 - 2026-12-02 17:41&nbsp;&nbsp; [Dockerfile](/0048_Hypervisor_Docker_Dockerfile)&nbsp;&nbsp; :bookmark:Hypervisor :bookmark:Docker :bookmark:Dockerfile
 - 2026-12-02 17:39&nbsp;&nbsp; [Host UI](/0051_Hypervisor_Docker_UI)&nbsp;&nbsp; :bookmark:Hypervisor :bookmark:Docker :bookmark:UI
