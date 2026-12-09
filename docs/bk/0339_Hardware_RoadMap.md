@@ -3,7 +3,7 @@
 | Title     | Hardware RoadMap                                     |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-28T14:28:34Z`                               |
-| Updated @ | `2026-11-30T16:12:39Z`                               |
+| Updated @ | `2026-12-09T11:01:37Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/339) |
 
@@ -11,9 +11,9 @@
 
 # [硬件 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0339_Hardware_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)
 
-> 本 RoadMap 按**知识结构**组织（标有「待补充」的分组是已规划、尚未成文的扩展方向）；如果你带着明确目标来（性能优化、AI
-> 部署、运维排障、GPU 编程、选型），请先看 [硬件阅读路径](/0453_Hardware_Paths)。相关领域的
-> RoadMap 见文末「相关 RoadMap」。
+> 本 RoadMap 按**知识结构**组织；如果你带着明确目标来（性能优化、AI 部署、运维排障、GPU 编程、选型），请先看
+> [硬件阅读路径](/0453_Hardware_Paths)。相关领域的 RoadMap 见文末「相关
+> RoadMap」。
 
 ## 1 入门
 
@@ -42,22 +42,22 @@
       - [x] [板级散热](/0426_Hardware_Board_Thermal)
       - [x] [BMC 与带外管理](/0445_Hardware_Management_BMC)
 
-  - 系统与固件（待补充）
+  - 系统与固件
     
-      - [ ] 计算机系统层次与抽象
-      - [ ] 总线 中断与 DMA
-      - [ ] ACPI 与设备树
-      - [ ] Secure Boot 与固件签名
-      - [ ] coreboot 与开源固件
-      - [ ] 电源 PSU 与机箱风道
-      - [ ] 时钟 复位与上电时序
+      - [x] [计算机系统层次与抽象](/0717_Hardware_System_Layers)
+      - [x] [总线 中断与 DMA](/0717_Hardware_System_Layers)
+      - [x] [ACPI 与设备树](/0718_Hardware_Firmware_ACPI)
+      - [x] [Secure Boot 与固件签名](/0718_Hardware_Firmware_ACPI)
+      - [x] [coreboot 与开源固件](/0718_Hardware_Firmware_ACPI)
+      - [x] [电源 PSU 与机箱风道](/0719_Hardware_Board_PowerClock)
+      - [x] [时钟 复位与上电时序](/0719_Hardware_Board_PowerClock)
 
-  - 外设与规格阅读（待补充）
+  - 外设与规格阅读
     
-      - [ ] 如何读懂 CPU 与 GPU 规格表
-      - [ ] 单位换算 GT/s GB/s GiB 与 Gbps
-      - [ ] 扩展卡外形 M.2 U.2 EDSFF OCP NIC
-      - [ ] 厂商术语与命名对照
+      - [x] [如何读懂 CPU 与 GPU 规格表](/0720_Hardware_Spec_Reading)
+      - [x] [单位换算 GT/s GB/s GiB 与 Gbps](/0720_Hardware_Spec_Reading)
+      - [x] [扩展卡外形 M.2 U.2 EDSFF OCP NIC](/0720_Hardware_Spec_Reading)
+      - [x] [厂商术语与命名对照](/0720_Hardware_Spec_Reading)
 
 ## 2 数据表示
 
@@ -85,17 +85,17 @@
       - [x] [舍入误差与非规格化数](/0354_Hardware_Precision_Rounding)
       - [x] [定点数](/0430_Hardware_Data_FixedPoint)
 
-  - 编码与数值（待补充）
+  - 编码与数值
     
-      - [ ] 多维数组内存布局 行主序与 stride
-      - [ ] 位运算技巧与 popcount
-      - [ ] 校验与纠错 CRC 与 Hamming
-      - [ ] 哈希与指纹
-      - [ ] 变长整数与压缩编码
-      - [ ] 十进制浮点与 BCD
-      - [ ] Posit 与块浮点
-      - [ ] 随机舍入与 Kahan 求和
-      - [ ] 浮点异常 FTZ 与 DAZ
+      - [x] [多维数组内存布局 行主序与 stride](/0721_Hardware_Data_Layout)
+      - [x] [位运算技巧与 popcount](/0721_Hardware_Data_Layout)
+      - [x] [校验与纠错 CRC 与 Hamming](/0722_Hardware_Data_Integrity)
+      - [x] [哈希与指纹](/0722_Hardware_Data_Integrity)
+      - [x] [变长整数与压缩编码](/0722_Hardware_Data_Integrity)
+      - [x] [十进制浮点与 BCD](/0723_Hardware_Precision_Advanced)
+      - [x] [Posit 与块浮点](/0723_Hardware_Precision_Advanced)
+      - [x] [随机舍入与 Kahan 求和](/0723_Hardware_Precision_Advanced)
+      - [x] [浮点异常 FTZ 与 DAZ](/0723_Hardware_Precision_Advanced)
 
 ## 3 CPU
 
@@ -146,42 +146,42 @@
       - [x] [AMD CPU Zen 与 Infinity Fabric](/0431_Hardware_CPU_AMD)
       - [x] [ARM CPU](/0432_Hardware_CPU_ARM)
 
-  - 微架构进阶（待补充）
+  - 微架构进阶
     
-      - [ ] 寄存器重命名与 ROB
-      - [ ] uop Cache 与循环流检测
-      - [ ] 分支预测器 TAGE 与 BTB
-      - [ ] 推测执行与恢复
-      - [ ] 访存单元 Load Store Buffer
-      - [ ] 中断 异常与特权级
-      - [ ] 系统调用与上下文切换开销
-      - [ ] MMU 与页表遍历硬件
-      - [ ] IOMMU
+      - [x] [寄存器重命名与 ROB](/0724_Hardware_CPU_Microarch_Core)
+      - [x] [uop Cache 与循环流检测](/0724_Hardware_CPU_Microarch_Core)
+      - [x] [分支预测器 TAGE 与 BTB](/0724_Hardware_CPU_Microarch_Core)
+      - [x] [推测执行与恢复](/0724_Hardware_CPU_Microarch_Core)
+      - [x] [访存单元 Load Store Buffer](/0724_Hardware_CPU_Microarch_Core)
+      - [x] [中断 异常与特权级](/0725_Hardware_CPU_Privilege)
+      - [x] [系统调用与上下文切换开销](/0725_Hardware_CPU_Privilege)
+      - [x] [MMU 与页表遍历硬件](/0725_Hardware_CPU_Privilege)
+      - [x] [IOMMU](/0725_Hardware_CPU_Privilege)
 
-  - 其他指令集与厂商（待补充）
+  - 其他指令集与厂商
     
-      - [ ] RISC-V
-      - [ ] 国产 CPU 鲲鹏 龙芯 海光 飞腾
-      - [ ] Intel 微架构演进
-      - [ ] AMD Zen 微架构演进
-      - [ ] 专用指令 AES-NI CLMUL SHA BMI
+      - [x] [RISC-V](/0726_Hardware_CPU_ISA_RISCV)
+      - [x] [国产 CPU 鲲鹏 龙芯 海光 飞腾](/0726_Hardware_CPU_ISA_RISCV)
+      - [x] [Intel 微架构演进](/0727_Hardware_CPU_Evolution)
+      - [x] [AMD Zen 微架构演进](/0727_Hardware_CPU_Evolution)
+      - [x] [专用指令 AES-NI CLMUL SHA BMI](/0727_Hardware_CPU_Evolution)
 
-  - 可靠性与调试（待补充）
+  - 可靠性与调试
     
-      - [ ] MCA 与 RAS
-      - [ ] CPU 勘误 Errata
-      - [ ] Intel PT 与 LBR
-      - [ ] 硬件调试 JTAG 与 DCI
-      - [ ] 机密计算 SGX TDX SEV
+      - [x] [MCA 与 RAS](/0728_Hardware_CPU_RAS)
+      - [x] [CPU 勘误 Errata](/0728_Hardware_CPU_RAS)
+      - [x] [Intel PT 与 LBR](/0728_Hardware_CPU_RAS)
+      - [x] [硬件调试 JTAG 与 DCI](/0729_Hardware_CPU_Debug)
+      - [x] [机密计算 SGX TDX SEV](/0729_Hardware_CPU_Debug)
 
-  - 系统与调度（待补充）
+  - 系统与调度
     
-      - [ ] 内核调度器与硬件拓扑感知
-      - [ ] 中断亲和与 IRQ 均衡
-      - [ ] 实时性 PREEMPT\_RT 与延迟抖动
-      - [ ] 核隔离 isolcpus 与 nohz\_full
-      - [ ] 虚拟化下的 vCPU 与 steal time
-      - [ ] CPI IPC 与 Amdahl 定律的硬件视角
+      - [x] [内核调度器与硬件拓扑感知](/0730_Hardware_CPU_Scheduling)
+      - [x] [中断亲和与 IRQ 均衡](/0730_Hardware_CPU_Scheduling)
+      - [x] [实时性 PREEMPT\_RT 与延迟抖动](/0730_Hardware_CPU_Scheduling)
+      - [x] [核隔离 isolcpus 与 nohz\_full](/0730_Hardware_CPU_Scheduling)
+      - [x] [虚拟化下的 vCPU 与 steal time](/0731_Hardware_CPU_Perf_Model)
+      - [x] [CPI IPC 与 Amdahl 定律的硬件视角](/0731_Hardware_CPU_Perf_Model)
 
 ## 4 内存与存储
 
@@ -216,35 +216,35 @@
       - [x] [文件系统](/0435_Hardware_Storage_Filesystem)
       - [x] [SSD FTL 与磨损均衡](/0436_Hardware_Storage_FTL)
 
-  - DRAM 与内存系统（待补充）
+  - DRAM 与内存系统
     
-      - [ ] DRAM 原理 Bank Row 与刷新
-      - [ ] 内存控制器与调度
-      - [ ] 内存训练与 SPD XMP
-      - [ ] RowHammer
-      - [ ] LPDDR 与 GDDR
-      - [ ] 持久内存与 NVDIMM
-      - [ ] 3D V-Cache 与大容量缓存
-      - [ ] 缓存与带宽分配 RDT CAT MBA
-      - [ ] 非临时存储与写合并
+      - [x] [DRAM 原理 Bank Row 与刷新](/0732_Hardware_Memory_DRAM)
+      - [x] [内存控制器与调度](/0732_Hardware_Memory_DRAM)
+      - [x] [内存训练与 SPD XMP](/0732_Hardware_Memory_DRAM)
+      - [x] [RowHammer](/0732_Hardware_Memory_DRAM)
+      - [x] [LPDDR 与 GDDR](/0733_Hardware_Memory_Types)
+      - [x] [持久内存与 NVDIMM](/0733_Hardware_Memory_Types)
+      - [x] [3D V-Cache 与大容量缓存](/0733_Hardware_Memory_Types)
+      - [x] [缓存与带宽分配 RDT CAT MBA](/0733_Hardware_Memory_Types)
+      - [x] [非临时存储与写合并](/0733_Hardware_Memory_Types)
 
-  - 存储进阶（待补充）
+  - 存储进阶
     
-      - [ ] SPDK 与 io\_uring
-      - [ ] NVMe-oF
-      - [ ] ZNS 与 KV SSD
-      - [ ] DAX 与直通访问
-      - [ ] SMART 与 nvme-cli 健康监测
-      - [ ] 分布式存储硬件选型
-      - [ ] 磁带与冷存储
+      - [x] [SPDK 与 io\_uring](/0734_Hardware_Storage_Advanced)
+      - [x] [NVMe-oF](/0734_Hardware_Storage_Advanced)
+      - [x] [ZNS 与 KV SSD](/0734_Hardware_Storage_Advanced)
+      - [x] [DAX 与直通访问](/0734_Hardware_Storage_Advanced)
+      - [x] [SMART 与 nvme-cli 健康监测](/0735_Hardware_Storage_Operations)
+      - [x] [分布式存储硬件选型](/0735_Hardware_Storage_Operations)
+      - [x] [磁带与冷存储](/0735_Hardware_Storage_Operations)
 
-  - 内存管理进阶（待补充）
+  - 内存管理进阶
     
-      - [ ] 内存碎片与 THP 压缩
-      - [ ] swap zswap 与 zram
-      - [ ] NUMA balancing 与页迁移
-      - [ ] 内存错误注入与测试 memtest
-      - [ ] 内存带宽与延迟的测量方法
+      - [x] [内存碎片与 THP 压缩](/0736_Hardware_Memory_Management)
+      - [x] [swap zswap 与 zram](/0736_Hardware_Memory_Management)
+      - [x] [NUMA balancing 与页迁移](/0736_Hardware_Memory_Management)
+      - [x] [内存错误注入与测试 memtest](/0737_Hardware_Memory_Measure)
+      - [x] [内存带宽与延迟的测量方法](/0737_Hardware_Memory_Measure)
 
 ## 5 SIMD
 
@@ -276,15 +276,15 @@
       - [x] [OpenMP
         SIMD](https://junxnone.github.io/opt/#/0025_PARA_OpenMP_SIMD)
 
-  - 向量扩展进阶（待补充）
+  - 向量扩展进阶
     
-      - [ ] AVX-512 子集与降频
-      - [ ] Gather Scatter 与掩码性能
-      - [ ] SVE2 与 SME
-      - [ ] RISC-V Vector
-      - [ ] WebAssembly SIMD
-      - [ ] 可移植 SIMD 库 Highway xsimd
-      - [ ] 手写汇编 Kernel 案例
+      - [x] [AVX-512 子集与降频](/0738_Hardware_SIMD_Advanced)
+      - [x] [Gather Scatter 与掩码性能](/0738_Hardware_SIMD_Advanced)
+      - [x] [SVE2 与 SME](/0738_Hardware_SIMD_Advanced)
+      - [x] [RISC-V Vector](/0738_Hardware_SIMD_Advanced)
+      - [x] [WebAssembly SIMD](/0739_Hardware_SIMD_Portable)
+      - [x] [可移植 SIMD 库 Highway xsimd](/0739_Hardware_SIMD_Portable)
+      - [x] [手写汇编 Kernel 案例](/0739_Hardware_SIMD_Portable)
 
 ## 6 GPU 与加速器
 
@@ -335,41 +335,41 @@
     
       - [x] [专用加速器概览 TPU NPU FPGA](/0441_Hardware_Accelerator)
 
-  - GPU 微架构进阶（待补充）
+  - GPU 微架构进阶
     
-      - [ ] Warp 调度与寄存器文件
-      - [ ] 共享内存 Bank 与 L2 缓存
-      - [ ] Tensor Core 代际对比
-      - [ ] 光线追踪单元
-      - [ ] 统一内存与页迁移
-      - [ ] NVSwitch 与多 GPU 拓扑
-      - [ ] MIG 与 MPS
+      - [x] [Warp 调度与寄存器文件](/0740_Hardware_GPU_Microarch)
+      - [x] [共享内存 Bank 与 L2 缓存](/0740_Hardware_GPU_Microarch)
+      - [x] [Tensor Core 代际对比](/0740_Hardware_GPU_Microarch)
+      - [x] [光线追踪单元](/0740_Hardware_GPU_Microarch)
+      - [x] [统一内存与页迁移](/0741_Hardware_GPU_MultiGPU)
+      - [x] [NVSwitch 与多 GPU 拓扑](/0741_Hardware_GPU_MultiGPU)
+      - [x] [MIG 与 MPS](/0741_Hardware_GPU_MultiGPU)
 
-  - GPU 软件与优化（待补充）
+  - GPU 软件与优化
     
-      - [ ] CUDA Stream 与 Graph
-      - [ ] FlashAttention 与硬件亲和算法
-      - [ ] Triton 与 CUTLASS 入门
-      - [ ] Metal 与 WebGPU
-      - [ ] Nsight 与 ROCm 剖析工具
-      - [ ] GPU 调试与错误排查
+      - [x] [CUDA Stream 与 Graph](/0742_Hardware_GPU_Software)
+      - [x] [FlashAttention 与硬件亲和算法](/0742_Hardware_GPU_Software)
+      - [x] [Triton 与 CUTLASS 入门](/0742_Hardware_GPU_Software)
+      - [x] [Metal 与 WebGPU](/0743_Hardware_GPU_DebugTools)
+      - [x] [Nsight 与 ROCm 剖析工具](/0743_Hardware_GPU_DebugTools)
+      - [x] [GPU 调试与错误排查](/0743_Hardware_GPU_DebugTools)
 
-  - 加速器进阶（待补充）
+  - 加速器进阶
     
-      - [ ] TPU 与 XLA
-      - [ ] 端侧 NPU 架构与编译
-      - [ ] FPGA 入门与 HLS
-      - [ ] 存算一体
-      - [ ] 晶圆级与数据流芯片
+      - [x] [TPU 与 XLA](/0744_Hardware_Accelerator_Advanced)
+      - [x] [端侧 NPU 架构与编译](/0744_Hardware_Accelerator_Advanced)
+      - [x] [FPGA 入门与 HLS](/0744_Hardware_Accelerator_Advanced)
+      - [x] [存算一体](/0744_Hardware_Accelerator_Advanced)
+      - [x] [晶圆级与数据流芯片](/0744_Hardware_Accelerator_Advanced)
 
-  - 大模型与 GPU 硬件（待补充）
+  - 大模型与 GPU 硬件
     
-      - [ ] FP4 与 NVFP4 MXFP4
-      - [ ] 结构化稀疏 2:4
-      - [ ] Hopper 与 Blackwell 架构
-      - [ ] Intel Gaudi 与 Arc 独显
-      - [ ] GPU 功耗 DVFS 与降频原因
-      - [ ] 参考服务器 HGX DGX 形态
+      - [x] [FP4 与 NVFP4 MXFP4](/0745_Hardware_GPU_LLM_Architecture)
+      - [x] [结构化稀疏 2:4](/0745_Hardware_GPU_LLM_Architecture)
+      - [x] [Hopper 与 Blackwell 架构](/0745_Hardware_GPU_LLM_Architecture)
+      - [x] [Intel Gaudi 与 Arc 独显](/0746_Hardware_GPU_LLM_Platform)
+      - [x] [GPU 功耗 DVFS 与降频原因](/0746_Hardware_GPU_LLM_Platform)
+      - [x] [参考服务器 HGX DGX 形态](/0746_Hardware_GPU_LLM_Platform)
 
 ## 7 平台工具与监测
 
@@ -403,16 +403,17 @@
       - [x] [VTune](https://junxnone.github.io/opt/#/0006_Tools_Vtune)
       - [x] [TMA](https://junxnone.github.io/opt/#/0047_OPT_TMA)
 
-  - 观测进阶（待补充）
+  - 观测进阶
     
-      - [ ] pcm 与 Intel VTune 平台视图
-      - [ ] eBPF 与 bpftrace 观测硬件事件
-      - [ ] DCGM 与 GPU 集群监控
-      - [ ] Prometheus 采集硬件指标
-      - [ ] rasdaemon 与 MCE 日志
-      - [ ] 整机功率计与测量方法
-      - [ ] Windows 工具 perfmon WPA ETW
-      - [ ] 温度 红外与热成像
+      - [x] [pcm 与 Intel VTune 平台视图](/0747_Hardware_Tools_Observability)
+      - [x] [eBPF 与 bpftrace 观测硬件事件](/0747_Hardware_Tools_Observability)
+      - [x] [DCGM 与 GPU 集群监控](/0747_Hardware_Tools_Observability)
+      - [x] [Prometheus 采集硬件指标](/0747_Hardware_Tools_Observability)
+      - [x] [rasdaemon 与 MCE 日志](/0748_Hardware_Tools_Measurement)
+      - [x] [整机功率计与测量方法](/0748_Hardware_Tools_Measurement)
+      - [x] [Windows 工具 perfmon WPA
+        ETW](/0748_Hardware_Tools_Measurement)
+      - [x] [温度 红外与热成像](/0748_Hardware_Tools_Measurement)
 
 ## 8 计算库与基准
 
@@ -437,21 +438,21 @@
     
       - [x] [iso3dfd](/0209_X_iso3dfd)
 
-  - 库与编译器进阶（待补充）
+  - 库与编译器进阶
     
-      - [ ] BLAS 实现原理 GotoBLAS
-      - [ ] 稀疏计算库
-      - [ ] 随机数与压缩加密库的硬件加速
-      - [ ] 深度学习编译器 TVM XLA MLIR
-      - [ ] 推理引擎对比
-      - [ ] 编译选项与 -march
+      - [x] [BLAS 实现原理 GotoBLAS](/0749_Hardware_Lib_Math)
+      - [x] [稀疏计算库](/0749_Hardware_Lib_Math)
+      - [x] [随机数与压缩加密库的硬件加速](/0749_Hardware_Lib_Math)
+      - [x] [深度学习编译器 TVM XLA MLIR](/0750_Hardware_Lib_Compiler)
+      - [x] [推理引擎对比](/0750_Hardware_Lib_Compiler)
+      - [x] [编译选项与 -march](/0750_Hardware_Lib_Compiler)
 
-  - 基准进阶（待补充）
+  - 基准进阶
     
-      - [ ] NAS Parallel Benchmarks
-      - [ ] MLPerf 子项详解
-      - [ ] Geekbench 与消费级跑分解读
-      - [ ] 基准结果统计与可复现性
+      - [x] [NAS Parallel Benchmarks](/0751_Hardware_Perf_Benchmarks)
+      - [x] [MLPerf 子项详解](/0751_Hardware_Perf_Benchmarks)
+      - [x] [Geekbench 与消费级跑分解读](/0751_Hardware_Perf_Benchmarks)
+      - [x] [基准结果统计与可复现性](/0751_Hardware_Perf_Benchmarks)
 
 ## 9 网络与互连
 
@@ -466,16 +467,16 @@
       - [x] [GPU 互连](/0421_Hardware_GPU_Interconnect)
       - [x] [CXL](/0422_Hardware_Memory_CXL)
 
-  - 网络进阶（待补充）
+  - 网络进阶
     
-      - [ ] TCP 协议栈性能与拥塞控制
-      - [ ] DPDK 与 XDP
-      - [ ] 数据中心网络拓扑 Fat-Tree
-      - [ ] InfiniBand 子网与路由
-      - [ ] Ultra Ethernet
-      - [ ] PTP 时钟同步
-      - [ ] 光模块与线缆
-      - [ ] SmartNIC 与 DPU 编程
+      - [x] [TCP 协议栈性能与拥塞控制](/0752_Hardware_Network_Stack)
+      - [x] [DPDK 与 XDP](/0752_Hardware_Network_Stack)
+      - [x] [数据中心网络拓扑 Fat-Tree](/0752_Hardware_Network_Stack)
+      - [x] [InfiniBand 子网与路由](/0752_Hardware_Network_Stack)
+      - [x] [Ultra Ethernet](/0753_Hardware_Network_Advanced)
+      - [x] [PTP 时钟同步](/0753_Hardware_Network_Advanced)
+      - [x] [光模块与线缆](/0753_Hardware_Network_Advanced)
+      - [x] [SmartNIC 与 DPU 编程](/0753_Hardware_Network_Advanced)
 
 ## 10 实战与选型
 
@@ -491,130 +492,136 @@
       - [x] [系统配置清单](/0451_Hardware_Practice_Config)
       - [x] [功耗与散热实战](/0452_Hardware_Practice_PowerThermal)
 
-  - 运维与工程（待补充）
+  - 运维与工程
     
-      - [ ] 容量规划与性能预算
-      - [ ] 虚拟化性能调优 vCPU 绑定与大页
-      - [ ] 容器 cgroup 与硬件隔离
-      - [ ] 固件升级与回滚流程
-      - [ ] 故障案例库
-      - [ ] 嵌入式与边缘 Jetson 树莓派
-      - [ ] 云上实例类型与裸金属
+      - [x] [容量规划与性能预算](/0754_Hardware_Practice_Operations)
+      - [x] [虚拟化性能调优 vCPU 绑定与大页](/0754_Hardware_Practice_Operations)
+      - [x] [容器 cgroup 与硬件隔离](/0754_Hardware_Practice_Operations)
+      - [x] [固件升级与回滚流程](/0754_Hardware_Practice_Operations)
+      - [x] [故障案例库](/0755_Hardware_Practice_Deployment)
+      - [x] [嵌入式与边缘 Jetson 树莓派](/0755_Hardware_Practice_Deployment)
+      - [x] [云上实例类型与裸金属](/0755_Hardware_Practice_Deployment)
 
-## 11 芯片与制造（待补充）
+## 11 芯片与制造
 
   - 芯片设计
-      - [ ] 数字电路基础 门 触发器 时序
-      - [ ] RTL 与 EDA 流程
-      - [ ] 流片 良率与 Binning
-      - [ ] SoC 与总线 AXI
+      - [x] [数字电路基础 门 触发器 时序](/0756_Hardware_Chip_Design)
+      - [x] [RTL 与 EDA 流程](/0756_Hardware_Chip_Design)
+      - [x] [流片 良率与 Binning](/0756_Hardware_Chip_Design)
+      - [x] [SoC 与总线 AXI](/0756_Hardware_Chip_Design)
   - 制造与封装
-      - [ ] 制程节点与晶体管 FinFET GAA
-      - [ ] Chiplet 与先进封装
-      - [ ] 摩尔定律与 Dennard 缩放
-      - [ ] 供电 背面供电
+      - [x] [制程节点与晶体管 FinFET GAA](/0757_Hardware_Chip_Manufacturing)
+      - [x] [Chiplet 与先进封装](/0757_Hardware_Chip_Manufacturing)
+      - [x] [摩尔定律与 Dennard 缩放](/0757_Hardware_Chip_Manufacturing)
+      - [x] [供电 背面供电](/0757_Hardware_Chip_Manufacturing)
   - 前沿
-      - [ ] 光互连与硅光
-      - [ ] 量子计算基础
-      - [ ] 神经形态计算
+      - [x] [光互连与硅光](/0758_Hardware_Chip_Frontier)
+      - [x] [量子计算基础](/0758_Hardware_Chip_Frontier)
+      - [x] [神经形态计算](/0758_Hardware_Chip_Frontier)
 
-## 12 数据中心与可靠性（待补充）
+## 12 数据中心与可靠性
 
   - 数据中心
-      - [ ] 机架与供电 PDU
-      - [ ] PUE 与制冷 风冷与液冷
-      - [ ] 服务器形态 1U 2U OAM
-      - [ ] 机队管理与固件合规
+      - [x] [机架与供电 PDU](/0759_Hardware_Datacenter_Infra)
+      - [x] [PUE 与制冷 风冷与液冷](/0759_Hardware_Datacenter_Infra)
+      - [x] [服务器形态 1U 2U OAM](/0759_Hardware_Datacenter_Infra)
+      - [x] [机队管理与固件合规](/0759_Hardware_Datacenter_Infra)
   - 可靠性
-      - [ ] MTBF 与故障率
-      - [ ] 静默数据错误
-      - [ ] 预测性维护
-      - [ ] 能效与碳排放
+      - [x] [MTBF 与故障率](/0760_Hardware_Datacenter_Reliability)
+      - [x] [静默数据错误](/0760_Hardware_Datacenter_Reliability)
+      - [x] [预测性维护](/0760_Hardware_Datacenter_Reliability)
+      - [x] [能效与碳排放](/0760_Hardware_Datacenter_Reliability)
   - 成本
-      - [ ] TCO 计算案例
-      - [ ] 采购与生命周期
+      - [x] [TCO 计算案例](/0761_Hardware_Datacenter_Cost)
+      - [x] [采购与生命周期](/0761_Hardware_Datacenter_Cost)
 
-## 13 AI 系统与硬件（待补充）
+## 13 AI 系统与硬件
 
   - 训练
-      - [ ] 训练显存构成 参数 梯度 优化器 激活
-      - [ ] 混合精度训练与硬件支持
-      - [ ] 数据并行 张量并行 流水并行 与互连需求
-      - [ ] 集合通信 AllReduce 与带宽模型
-      - [ ] 激活重计算与显存换算力
-      - [ ] 训练稳定性 掉卡 慢节点与检查点
+      - [x] [训练显存构成 参数 梯度 优化器 激活](/0762_Hardware_AI_Training_Memory)
+      - [x] [混合精度训练与硬件支持](/0762_Hardware_AI_Training_Memory)
+      - [x] [数据并行 张量并行 流水并行 与互连需求](/0763_Hardware_AI_Training_Parallel)
+      - [x] [集合通信 AllReduce 与带宽模型](/0763_Hardware_AI_Training_Parallel)
+      - [x] [激活重计算与显存换算力](/0762_Hardware_AI_Training_Memory)
+      - [x] [训练稳定性 掉卡 慢节点与检查点](/0763_Hardware_AI_Training_Parallel)
   - 推理
-      - [ ] Prefill 与 Decode 的硬件特征
-      - [ ] KV Cache 管理 PagedAttention
-      - [ ] Continuous Batching 与调度
-      - [ ] 投机解码的硬件视角
-      - [ ] 量化的硬件支持矩阵
-      - [ ] 端侧与边缘推理的内存与功耗约束
-      - [ ] 每 token 能耗与成本模型
+      - [x] [Prefill 与 Decode
+        的硬件特征](/0764_Hardware_AI_Inference_Serving)
+      - [x] [KV Cache 管理
+        PagedAttention](/0764_Hardware_AI_Inference_Serving)
+      - [x] [Continuous Batching
+        与调度](/0764_Hardware_AI_Inference_Serving)
+      - [x] [投机解码的硬件视角](/0765_Hardware_AI_Inference_Efficiency)
+      - [x] [量化的硬件支持矩阵](/0765_Hardware_AI_Inference_Efficiency)
+      - [x] [端侧与边缘推理的内存与功耗约束](/0765_Hardware_AI_Inference_Efficiency)
+      - [x] [每 token 能耗与成本模型](/0765_Hardware_AI_Inference_Efficiency)
   - 参考
-      - [ ] 典型模型的算力与带宽需求估算表
-      - [ ] 推理硬件选型案例
+      - [x] [典型模型的算力与带宽需求估算表](/0766_Hardware_AI_Reference)
+      - [x] [推理硬件选型案例](/0766_Hardware_AI_Reference)
 
-## 14 安全与可信（待补充）
+## 14 安全与可信
 
   - CPU 侧信道
-      - [ ] Spectre 与 Meltdown 原理
-      - [ ] 缓解措施与性能代价
-      - [ ] 缓存侧信道 Prime+Probe
+      - [x] [Spectre 与 Meltdown 原理](/0767_Hardware_Security_SideChannel)
+      - [x] [缓解措施与性能代价](/0767_Hardware_Security_SideChannel)
+      - [x] [缓存侧信道 Prime+Probe](/0767_Hardware_Security_SideChannel)
   - 可信与固件
-      - [ ] TPM 与可信启动
-      - [ ] 硬件信任根
-      - [ ] 固件安全与 BMC 加固
-      - [ ] 内存加密与完整性
-      - [ ] 供应链安全与硬件木马
+      - [x] [TPM 与可信启动](/0768_Hardware_Security_Trust)
+      - [x] [硬件信任根](/0768_Hardware_Security_Trust)
+      - [x] [固件安全与 BMC 加固](/0768_Hardware_Security_Trust)
+      - [x] [内存加密与完整性](/0768_Hardware_Security_Trust)
+      - [x] [供应链安全与硬件木马](/0768_Hardware_Security_Trust)
   - 数据安全
-      - [ ] 磁盘加密与硬件加速
-      - [ ] 安全擦除与数据残留
+      - [x] [磁盘加密与硬件加速](/0769_Hardware_Security_Data)
+      - [x] [安全擦除与数据残留](/0769_Hardware_Security_Data)
 
-## 15 外设与移动平台（待补充）
+## 15 外设与移动平台
 
   - 外设接口
-      - [ ] USB 与 Thunderbolt
-      - [ ] SATA 与 SAS
-      - [ ] 显示接口 HDMI 与 DisplayPort
-      - [ ] 无线 WiFi 与蓝牙
+      - [x] [USB 与 Thunderbolt](/0770_Hardware_Peripheral_Interface)
+      - [x] [SATA 与 SAS](/0770_Hardware_Peripheral_Interface)
+      - [x] [显示接口 HDMI 与
+        DisplayPort](/0770_Hardware_Peripheral_Interface)
+      - [x] [无线 WiFi 与蓝牙](/0770_Hardware_Peripheral_Interface)
   - 移动与笔记本
-      - [ ] 笔记本 EC 与电池管理
-      - [ ] ACPI 睡眠状态 S0ix 与 Modern Standby
-      - [ ] 手机 SoC 与大小核
-      - [ ] 嵌入式 SoC 启动与 BSP
+      - [x] [笔记本 EC 与电池管理](/0771_Hardware_Mobile_Platform)
+      - [x] [ACPI 睡眠状态 S0ix 与 Modern
+        Standby](/0771_Hardware_Mobile_Platform)
+      - [x] [手机 SoC 与大小核](/0771_Hardware_Mobile_Platform)
+      - [x] [嵌入式 SoC 启动与 BSP](/0771_Hardware_Mobile_Platform)
   - 操作系统视角
-      - [ ] 设备驱动模型
-      - [ ] Windows 设备管理器 与 WHEA
-      - [ ] Windows 电源计划与调度
+      - [x] [设备驱动模型](/0772_Hardware_OS_Driver)
+      - [x] [Windows 设备管理器 与 WHEA](/0772_Hardware_OS_Driver)
+      - [x] [Windows 电源计划与调度](/0772_Hardware_OS_Driver)
 
-## 16 动手实验与方法（待补充）
+## 16 动手实验与方法
 
   - 微基准实验
-      - [ ] 测量缓存大小与延迟 指针追逐
-      - [ ] 测量 TLB 容量
-      - [ ] 测量分支预测代价
-      - [ ] 测量 SIMD 与 FMA 吞吐
-      - [ ] 测量内存带宽随线程数的曲线
-      - [ ] 观察 False Sharing
-      - [ ] 观察 NUMA 远端访问代价
-      - [ ] 观察降频与 Turbo 曲线
+      - [x] [测量缓存大小与延迟 指针追逐](/0773_Hardware_Lab_Cache)
+      - [x] [测量 TLB 容量](/0773_Hardware_Lab_Cache)
+      - [x] [测量分支预测代价](/0773_Hardware_Lab_Cache)
+      - [x] [测量 SIMD 与 FMA 吞吐](/0773_Hardware_Lab_Cache)
+      - [x] [测量内存带宽随线程数的曲线](/0774_Hardware_Lab_System)
+      - [x] [观察 False Sharing](/0774_Hardware_Lab_System)
+      - [x] [观察 NUMA 远端访问代价](/0774_Hardware_Lab_System)
+      - [x] [观察降频与 Turbo 曲线](/0774_Hardware_Lab_System)
   - 方法
-      - [ ] 排队论 Little 定律与尾延迟
-      - [ ] 微基准的常见陷阱
-      - [ ] 实验报告与可复现性模板
+      - [x] [排队论 Little 定律与尾延迟](/0775_Hardware_Lab_Method)
+      - [x] [微基准的常见陷阱](/0775_Hardware_Lab_Method)
+      - [x] [实验报告与可复现性模板](/0775_Hardware_Lab_Method)
 
-## 17 附录（待补充）
+## 17 附录
 
   - 速查
-      - [ ] 术语表
-      - [ ] 常用延迟数量级表
-      - [ ] 常用命令速查
-      - [ ] 常见误区
+      - [x] [术语表](/0776_Hardware_Appendix_Cheatsheet)
+      - [x] [常用延迟数量级表](/0776_Hardware_Appendix_Cheatsheet)
+      - [x] [常用命令速查](/0776_Hardware_Appendix_Cheatsheet)
+      - [x] [常见误区](/0776_Hardware_Appendix_Cheatsheet)
   - 资料
-      - [ ] 推荐书籍与课程
-      - [ ] 关键论文清单
-      - [ ] 厂商文档导航 Intel AMD NVIDIA ARM
+      - [x] [推荐书籍与课程](/0777_Hardware_Appendix_Resources)
+      - [x] [关键论文清单](/0777_Hardware_Appendix_Resources)
+      - [x] [厂商文档导航 Intel AMD NVIDIA
+        ARM](/0777_Hardware_Appendix_Resources)
 
 ## 18 按目标阅读
 
