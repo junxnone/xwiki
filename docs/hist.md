@@ -729,6 +729,10 @@
 
 #### **Updated**
 
+- 2026-12-09 19:01&nbsp;&nbsp; [资料导航：书籍课程 论文与厂商文档](/0777_Hardware_Appendix_Resources)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Appendix :bookmark:Resources
+- 2026-12-09 19:01&nbsp;&nbsp; [速查附录：术语 延迟数量级 命令与常见误区](/0776_Hardware_Appendix_Cheatsheet)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Appendix :bookmark:Cheatsheet
+- 2026-12-09 19:00&nbsp;&nbsp; [实验方法：排队论 微基准陷阱与实验报告](/0775_Hardware_Lab_Method)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lab :bookmark:Method
+- 2026-12-09 19:00&nbsp;&nbsp; [实验：内存带宽 False Sharing NUMA 与降频](/0774_Hardware_Lab_System)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lab :bookmark:System
 - 2026-12-09 19:00&nbsp;&nbsp; [实验：缓存 TLB 分支与 SIMD 的微基准测量](/0773_Hardware_Lab_Cache)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lab :bookmark:Cache
 - 2026-12-09 19:00&nbsp;&nbsp; [操作系统驱动：设备驱动模型 WHEA 与电源计划](/0772_Hardware_OS_Driver)&nbsp;&nbsp; :bookmark:Hardware :bookmark:OS :bookmark:Driver
 - 2026-12-09 19:00&nbsp;&nbsp; [移动平台：笔记本 EC 手机 SoC 与嵌入式 BSP](/0771_Hardware_Mobile_Platform)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Mobile :bookmark:Platform
@@ -786,10 +790,6 @@
 - 2026-12-09 18:54&nbsp;&nbsp; [电源机箱风道与时钟复位](/0719_Hardware_Board_PowerClock)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Board :bookmark:PowerClock
 - 2026-12-09 18:54&nbsp;&nbsp; [ACPI 设备树与安全启动](/0718_Hardware_Firmware_ACPI)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Firmware :bookmark:ACPI
 - 2026-12-09 18:54&nbsp;&nbsp; [系统层次与总线中断 DMA](/0717_Hardware_System_Layers)&nbsp;&nbsp; :bookmark:Hardware :bookmark:System :bookmark:Layers
-- 2026-12-09 18:53&nbsp;&nbsp; [资料导航：书籍课程 论文与厂商文档](/0777_Hardware_Appendix_Resources)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Appendix :bookmark:Resources
-- 2026-12-09 18:53&nbsp;&nbsp; [速查附录：术语 延迟数量级 命令与常见误区](/0776_Hardware_Appendix_Cheatsheet)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Appendix :bookmark:Cheatsheet
-- 2026-12-09 18:53&nbsp;&nbsp; [实验方法：排队论 微基准陷阱与实验报告](/0775_Hardware_Lab_Method)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lab :bookmark:Method
-- 2026-12-09 18:53&nbsp;&nbsp; [实验：内存带宽 False Sharing NUMA 与降频](/0774_Hardware_Lab_System)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lab :bookmark:System
 - 2026-12-02 17:42&nbsp;&nbsp; [assert](/0094_Programing_Python_assert)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:assert
 - 2026-12-02 17:41&nbsp;&nbsp; [Dockerfile](/0048_Hypervisor_Docker_Dockerfile)&nbsp;&nbsp; :bookmark:Hypervisor :bookmark:Docker :bookmark:Dockerfile
 - 2026-12-02 17:39&nbsp;&nbsp; [Host UI](/0051_Hypervisor_Docker_UI)&nbsp;&nbsp; :bookmark:Hypervisor :bookmark:Docker :bookmark:UI
