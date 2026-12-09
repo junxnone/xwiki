@@ -3,7 +3,7 @@
 | Title     | Hardware GPU LLM Architecture                        |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-09T10:50:10Z`                               |
-| Updated @ | `2026-12-09T10:50:10Z`                               |
+| Updated @ | `2026-12-09T10:57:42Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/745) |
 
@@ -15,7 +15,7 @@
 2:4）、**新一代架构**（Hopper、Blackwell）。本文讲这三条。前置见《[FP8](/0352_Hardware_Precision_FP8)》《[MX
 与低比特格式](/0428_Hardware_Precision_MX)》《[Tensor
 Core](/0420_Hardware_GPU_NVIDIA_TensorCore)》《[GPU
-微架构](@V)》。具体产品参数以厂商发布为准，本文只给机制与量级判断。
+微架构](/0740_Hardware_GPU_Microarch)》。具体产品参数以厂商发布为准，本文只给机制与量级判断。
 
 ## FP4 与 NVFP4 MXFP4
 
@@ -45,7 +45,7 @@ FP8，**权重与激活的存储与带宽减半**、峰值吞吐约翻倍；**�
 softmax、输出层保持在高精度。支持：NVIDIA Blackwell 的
 Tensor Core 原生支持 FP4/FP6；AMD CDNA4（MI350 系列）支持
 MXFP4/FP6；各框架（TensorRT-LLM、vLLM）已在支持。数值格式的背景见《[Posit
-与块浮点](@G)》。
+与块浮点](/0723_Hardware_Precision_Advanced)》。
 
 ## 结构化稀疏 2:4
 
@@ -65,7 +65,8 @@ MXFP4/FP6；各框架（TensorRT-LLM、vLLM）已在支持。数值格式的背�
 | 局限   | 仅对矩阵乘（线性层、1×1 卷积）有效；需要微调的流程；与 FP4/FP8 的叠加会放大精度风险                                                                                                           |
 
 表中两列：「方面」「说明」。**规格阅读提醒**：宣传的 PFLOPS 常常写的是 **FP4 或 FP8 且带稀疏**的峰值，是**稠密
-FP16 峰值的数倍**，对比不同产品或不同代际要**统一精度与是否含稀疏**，见《[规格表单位外形与术语](@D)》。
+FP16
+峰值的数倍**，对比不同产品或不同代际要**统一精度与是否含稀疏**，见《[规格表单位外形与术语](/0720_Hardware_Spec_Reading)》。
 
 ## Hopper 与 Blackwell 架构
 
@@ -77,28 +78,31 @@ FP16 峰值的数倍**，对比不同产品或不同代际要**统一精度与�
 | 互连               | **第四代 NVLink**（每 GPU 900 GB/s 量级）、NVSwitch                                                                | **第五代 NVLink**（每 GPU 约 1.8 TB/s 量级）；机柜级 **NVL72**：72 个 GPU 在一个 NVLink 域内 |
 | 关键特性             | **Transformer Engine**、**TMA**（张量内存加速器）、**线程块集群与分布式共享内存**、**WGMMA** 异步矩阵指令、DPX 指令（动态规划加速）、机密计算（GPU 的 TEE） | **TMEM**（Tensor Memory）、更大的 MMA 指令、解压缩引擎、**RAS 引擎**（预测性诊断）、安全 AI（机密计算增强） |
 | CPU 配对           | **Grace Hopper（GH200）**：Grace CPU 与 H100 通过 **NVLink-C2C**（900 GB/s，缓存一致）连接                               | **GB200**：1 个 Grace CPU 加 2 个 Blackwell GPU；**GB200 NVL72** 机柜           |
-| 功耗               | 单卡约 700 W（SXM）                                                                                            | 单卡约 1000 W 级，需要**液冷**，见《[PUE 与制冷](@AO)》                                  |
+| 功耗               | 单卡约 700 W（SXM）                                                                                            | 单卡约 1000 W 级，需要**液冷**，见《[PUE 与制冷](/0759_Hardware_Datacenter_Infra)》      |
 
 表中三列：「项」「Hopper」「Blackwell」。**这些变化的意义**：
 
-1.  **带宽与容量**增长使**解码阶段**（带宽受限）受益，见《[Prefill 与 Decode 的硬件特征](@AS1)》；
+1.  **带宽与容量**增长使**解码阶段**（带宽受限）受益，见《[Prefill 与 Decode
+    的硬件特征](/0764_Hardware_AI_Inference_Serving)》；
 2.  **低精度**使同样显存能放更大模型、同样带宽能出更多 token；
 3.  **机柜级 NVLink 域**让**张量并行**与**专家并行**跨越更多 GPU，通信不再被 InfiniBand
-    限制，见《[数据并行 张量并行 流水并行 与互连需求](@AR2)》；
+    限制，见《[数据并行 张量并行 流水并行
+    与互连需求](/0763_Hardware_AI_Training_Parallel)》；
 4.  **功耗与散热**成为数据中心的首要约束；
 5.  **异步化**（TMA、WGMMA、TMEM）要求软件（CUTLASS、Triton、FlashAttention-3）适配新指令，见《[GPU
-    软件优化](@X)》。
+    软件优化](/0742_Hardware_GPU_Software)》。
 
 读取新架构信息的方法：看厂商的**架构白皮书**与**CUDA 编程指南的新特性章节**，关注**每个 SM
 的资源（寄存器、共享内存）、Tensor Core
 的数据类型矩阵、内存层次**，再对照《[Roofline
 模型](/0406_Hardware_Perf_Roofline)》估算自己负载的瓶颈。其他厂商的对标产品见《[Intel Gaudi
-与 Arc 独显、功耗与服务器形态](@AB)》与《[AMD GPU](/0437_Hardware_GPU_AMD)》。
+与 Arc 独显、功耗与服务器形态](/0746_Hardware_GPU_LLM_Platform)》与《[AMD
+GPU](/0437_Hardware_GPU_AMD)》。
 
 ## 相关文章
 
   - 低精度基础见《[INT8
-    与量化](/0353_Hardware_Precision_INT8)》；推理量化的硬件支持见《[量化的硬件支持矩阵](@AS2)》。
+    与量化](/0353_Hardware_Precision_INT8)》；推理量化的硬件支持见《[量化的硬件支持矩阵](/0765_Hardware_AI_Inference_Efficiency)》。
 
 ## Reference
 
