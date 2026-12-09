@@ -3,7 +3,7 @@
 | Title     | Hardware Tools Observability                         |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-09T10:50:26Z`                               |
-| Updated @ | `2026-12-09T10:50:26Z`                               |
+| Updated @ | `2026-12-09T10:57:55Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/747) |
 
@@ -51,9 +51,10 @@ NUMA 绑定，见《[NUMA](/0158_Hardware_NUMA)》。
 | **libbpf / CO-RE** | 编写可移植的 eBPF 程序                                                                                             |
 
 表中两列：「工具」「说明」。**观测硬件相关问题的例子**：调度延迟（`runqlat`）看 CPU 是否过载；`biolatency`
-看磁盘延迟分布并核对 SSD 状态，见《[SMART 与 nvme-cli 健康监测](@R)》；对
-`LLC-load-misses` 采样定位缓存缺失热点函数；统计每个进程的**页错误**与 **NUMA
-迁移**，见《[内存管理进阶](@S1)》。**注意**：开销与探针位置有关，高频事件（每次内存访问）不要直接挂；需要
+看磁盘延迟分布并核对 SSD 状态，见《[SMART 与 nvme-cli
+健康监测](/0735_Hardware_Storage_Operations)》；对 `LLC-load-misses`
+采样定位缓存缺失热点函数；统计每个进程的**页错误**与 **NUMA
+迁移**，见《[内存管理进阶](/0736_Hardware_Memory_Management)》。**注意**：开销与探针位置有关，高频事件（每次内存访问）不要直接挂；需要
 root（或 `CAP_BPF`/`CAP_PERFMON`）；内核版本要求与 BTF 支持；输出聚合在内核态以减少数据量。
 
 ## DCGM 与 GPU 集群监控
@@ -66,12 +67,12 @@ root（或 `CAP_BPF`/`CAP_PERFMON`）；内核版本要求与 BTF 支持；输�
 | **dcgm-exporter** | 以 **Prometheus 格式**暴露指标，Kubernetes 中常以 DaemonSet 部署                                                                                                                                                                                          |
 | 字段                | `DCGM_FI_DEV_GPU_UTIL`、`DCGM_FI_PROF_PIPE_TENSOR_ACTIVE`（Tensor Core 活动度）、`DCGM_FI_DEV_FB_USED`（显存）、`DCGM_FI_DEV_POWER_USAGE`、`DCGM_FI_DEV_GPU_TEMP`、`DCGM_FI_DEV_XID_ERRORS`、`DCGM_FI_DEV_CLOCK_THROTTLE_REASONS`、NVLink 与 PCIe 吞吐、ECC 错误计数 |
 | 健康检查与策略           | 监视 Xid 与 ECC 错误，**自动告警或隔离**                                                                                                                                                                                                                  |
-| MIG 支持            | 按 MIG 实例报告，见《[多 GPU](@W)》                                                                                                                                                                                                                    |
+| MIG 支持            | 按 MIG 实例报告，见《[多 GPU](/0741_Hardware_GPU_MultiGPU)》                                                                                                                                                                                           |
 
 表中两列：「组件」「作用」。**要点**：`GPU_UTIL` 只表示**有 kernel 在运行的时间比例**，不代表算力用满，**要看
 `TENSOR_ACTIVE`、SM 活动度与显存带宽活动度**；集群层面监控**每卡温度、功耗、降频原因、Xid**，见《[GPU 功耗
-DVFS 与降频原因](@AB)》。**AMD** 有 `amd-smi`、ROCm 的指标导出，**Intel** 有
-`xpumanager`（见《[XPU
+DVFS 与降频原因](/0746_Hardware_GPU_LLM_Platform)》。**AMD** 有 `amd-smi`、ROCm
+的指标导出，**Intel** 有 `xpumanager`（见《[XPU
 Manager](/0397_Hardware_GPU_iGPU_Tools_XPUManager)》）。
 
 ## Prometheus 采集硬件指标
@@ -95,12 +96,14 @@ Prometheus 以**拉取**方式定期抓取各目标 `/metrics`，存为时间序
     > 阈值`、磁盘 `percentage_used` 超过 80、`GPU_UTIL` 低而节点在跑任务（资源浪费）；
 2.  **标签设计**：带上主机、机架、GPU 序号、任务 ID，便于聚合与定位；
 3.  **采样间隔与存储**：15 秒到 1 分钟；高基数（每核每事件）指标会撑爆存储，需要控制；
-4.  **与日志联动**：MCE/rasdaemon 日志（见《[rasdaemon 与 MCE 日志](@AD)》）与指标对照；
-5.  **长期趋势**：可用于预测性维护，见《[预测性维护](@AP)》。
+4.  **与日志联动**：MCE/rasdaemon 日志（见《[rasdaemon 与 MCE
+    日志](/0748_Hardware_Tools_Measurement)》）与指标对照；
+5.  **长期趋势**：可用于预测性维护，见《[预测性维护](/0760_Hardware_Datacenter_Reliability)》。
 
 ## 相关文章
 
-  - 测量方法与工具见《[观测与测量](@AD)》；GPU 工具见《[GPU 开发工具](@Y)》。
+  - 测量方法与工具见《[观测与测量](/0748_Hardware_Tools_Measurement)》；GPU 工具见《[GPU
+    开发工具](/0743_Hardware_GPU_DebugTools)》。
 
 ## Reference
 
