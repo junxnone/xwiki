@@ -2,14 +2,14 @@
 Title | Hardware Mobile Platform
 -- | --
 Created @ | `2026-12-09T10:53:17Z`
-Updated @| `2026-12-09T10:53:17Z`
+Updated @| `2026-12-09T11:00:35Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/771)
 
 ---
 # 移动平台：笔记本 EC 手机 SoC 与嵌入式 BSP
 
-移动与嵌入式平台的核心约束是**功耗与电池**。本文讲笔记本的嵌入式控制器与电池管理、现代睡眠状态、手机 SoC 的大小核、嵌入式 SoC 启动与 BSP。固件基础见《[固件与 ACPI](@B)》《[板级电源与时钟](@C)》。
+移动与嵌入式平台的核心约束是**功耗与电池**。本文讲笔记本的嵌入式控制器与电池管理、现代睡眠状态、手机 SoC 的大小核、嵌入式 SoC 启动与 BSP。固件基础见《[固件与 ACPI](/0718_Hardware_Firmware_ACPI)》《[板级电源与时钟](/0719_Hardware_Board_PowerClock)》。
 
 ## 笔记本 EC 与电池管理
 
@@ -46,7 +46,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/771)
 | **中核** | 折中 | 持续中等负载 |
 | **小核（Efficiency）** | 窄、低频、极省电 | 后台、待机、轻负载 |
 
-表中三列：「核类型」「特点」「用途」。**调度**：OS 的**能耗感知调度（EAS，Linux；Android 的 uclamp）**依据能量模型把任务放到「刚好够用」的核，高优先级前台任务上大核。**共享 L3 与 DSU 簇**管理频率域。**散热限制**：手机无风扇，**持续性能由热设计功耗约束**（几瓦），爆发后快速降频；跑分与持续性能差距大。见《[CPU 调度](@M)》《[功耗与散热实战](/0452_Hardware_Practice_PowerThermal)》。**其他**：统一内存带宽低（LPDDR5X），NPU 能效高，**ISP** 负责影像处理，基带与调制解调器独立功耗。
+表中三列：「核类型」「特点」「用途」。**调度**：OS 的**能耗感知调度（EAS，Linux；Android 的 uclamp）**依据能量模型把任务放到「刚好够用」的核，高优先级前台任务上大核。**共享 L3 与 DSU 簇**管理频率域。**散热限制**：手机无风扇，**持续性能由热设计功耗约束**（几瓦），爆发后快速降频；跑分与持续性能差距大。见《[CPU 调度](/0730_Hardware_CPU_Scheduling)》《[功耗与散热实战](/0452_Hardware_Practice_PowerThermal)》。**其他**：统一内存带宽低（LPDDR5X），NPU 能效高，**ISP** 负责影像处理，基带与调制解调器独立功耗。
 
 ## 嵌入式 SoC 启动与 BSP
 
@@ -60,7 +60,7 @@ flowchart LR
     UBOOT --> KERNEL["Linux 内核与根文件系统"]
 ```
 
-图中：**Boot ROM** 从 eMMC、SD、SPI NOR、USB 等**按引脚或熔丝配置**的介质加载下一级；**SPL**（U-Boot 的精简阶段）因 SRAM 很小，先初始化 DRAM；**TF-A** 提供安全监控（PSCI 电源管理）；**U-Boot** 读取**设备树（DTB）**与内核。**安全启动**：每级验证下一级签名，根公钥哈希写入**熔丝**，见《[硬件信任根](@AV)》。
+图中：**Boot ROM** 从 eMMC、SD、SPI NOR、USB 等**按引脚或熔丝配置**的介质加载下一级；**SPL**（U-Boot 的精简阶段）因 SRAM 很小，先初始化 DRAM；**TF-A** 提供安全监控（PSCI 电源管理）；**U-Boot** 读取**设备树（DTB）**与内核。**安全启动**：每级验证下一级签名，根公钥哈希写入**熔丝**，见《[硬件信任根](/0768_Hardware_Security_Trust)》。
 
 **BSP（Board Support Package）**：为某块板子提供的软件包，包含：
 
@@ -72,11 +72,11 @@ flowchart LR
 | **根文件系统与构建系统** | **Yocto/OpenEmbedded、Buildroot** 生成镜像 |
 | **烧录与升级** | 烧写工具（USB/UART）、OTA A/B 分区 |
 
-表中两列：「组成」「内容」。**实践建议**：先用**串口（UART）控制台**看启动日志；DRAM 训练参数错误是新板最常见的启动失败；**尽量上游化**（主线内核与 U-Boot），减少厂商分支的维护负担；设备树的引脚复用和电源时序错误会导致外设不工作，见《[设备驱动模型](@AZ)》。
+表中两列：「组成」「内容」。**实践建议**：先用**串口（UART）控制台**看启动日志；DRAM 训练参数错误是新板最常见的启动失败；**尽量上游化**（主线内核与 U-Boot），减少厂商分支的维护负担；设备树的引脚复用和电源时序错误会导致外设不工作，见《[设备驱动模型](/0772_Hardware_OS_Driver)》。
 
 ## 相关文章
 
-- 外设接口见《[外设接口](@AX)》；固件基础见《[固件与 ACPI](@B)》。
+- 外设接口见《[外设接口](/0770_Hardware_Peripheral_Interface)》；固件基础见《[固件与 ACPI](/0718_Hardware_Firmware_ACPI)》。
 
 ## Reference
 
