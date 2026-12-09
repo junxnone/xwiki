@@ -2,7 +2,7 @@
 Title | Hardware Firmware ACPI
 -- | --
 Created @ | `2026-12-09T10:46:43Z`
-Updated @| `2026-12-09T10:46:43Z`
+Updated @| `2026-12-09T10:54:43Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/718)
 
@@ -33,7 +33,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/718)
 | SRAT / SLIT | NUMA 拓扑与距离，见《[NUMA](/0158_Hardware_NUMA)》 |
 | HMAT | 异构内存属性（延迟、带宽），见《[CXL](/0422_Hardware_Memory_CXL)》 |
 | MCFG | PCIe 配置空间的内存映射基址 |
-| DMAR / IVRS | IOMMU 的描述，见《[IOMMU](@I)》 |
+| DMAR / IVRS | IOMMU 的描述，见《[IOMMU](/0725_Hardware_CPU_Privilege)》 |
 
 表中两列：「表」是缩写，「作用」是承载的信息。ACPI 同时定义了**睡眠状态**（S0 到 S5）与**设备/CPU 电源状态**（D、C、P 状态，见《[功耗管理](/0415_Hardware_CPU_PowerMgmt)》），所以电源管理的很多行为由固件的 AML 决定。排查问题可用 `acpidump` 导出、`iasl -d` 反编译，在 Linux 的 `/sys/firmware/acpi/` 也能看到。
 
@@ -61,7 +61,7 @@ flowchart LR
 | db | 允许的签名者证书或映像哈希 |
 | dbx | 吊销列表，禁止已知有漏洞的映像 |
 
-表中两列：「数据库」是名称，「作用」是用途。Linux 发行版常用微软签名的 **shim** 作为第一级，再用发行版自己的密钥验证后续组件；用户自编译内核或驱动时需要**自己签名并登记 MOK**（Machine Owner Key）。常见问题：启用 Secure Boot 后第三方内核模块（如某些显卡驱动）无法加载，需签名；`dbx` 更新不及时会遗留已知漏洞的引导程序。与度量启动、TPM 的配合见《[TPM 与可信启动](@AV)》。
+表中两列：「数据库」是名称，「作用」是用途。Linux 发行版常用微软签名的 **shim** 作为第一级，再用发行版自己的密钥验证后续组件；用户自编译内核或驱动时需要**自己签名并登记 MOK**（Machine Owner Key）。常见问题：启用 Secure Boot 后第三方内核模块（如某些显卡驱动）无法加载，需签名；`dbx` 更新不及时会遗留已知漏洞的引导程序。与度量启动、TPM 的配合见《[TPM 与可信启动](/0768_Hardware_Security_Trust)》。
 
 ## coreboot 与开源固件
 
@@ -78,7 +78,7 @@ flowchart LR
 
 ## 相关文章
 
-- 更广义的固件与硬件安全见《[硬件信任根与固件安全](@AV)》。
+- 更广义的固件与硬件安全见《[硬件信任根与固件安全](/0768_Hardware_Security_Trust)》。
 
 ## Reference
 
