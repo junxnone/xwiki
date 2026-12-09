@@ -4,6 +4,7 @@
 
 #### **Created**
 
+- 2026-12-09 18:53&nbsp;&nbsp; [外设接口：USB SATA SAS 显示接口与无线](/0770_Hardware_Peripheral_Interface)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Peripheral :bookmark:Interface
 - 2026-12-09 18:53&nbsp;&nbsp; [数据安全：磁盘加密与安全擦除](/0769_Hardware_Security_Data)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Security :bookmark:Data
 - 2026-12-09 18:52&nbsp;&nbsp; [硬件可信：TPM 信任根 固件安全 内存加密与供应链](/0768_Hardware_Security_Trust)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Security :bookmark:Trust
 - 2026-12-09 18:52&nbsp;&nbsp; [CPU 侧信道：Spectre Meltdown 缓解代价与缓存攻击](/0767_Hardware_Security_SideChannel)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Security :bookmark:SideChannel
@@ -721,6 +722,7 @@
 
 #### **Updated**
 
+- 2026-12-09 18:53&nbsp;&nbsp; [外设接口：USB SATA SAS 显示接口与无线](/0770_Hardware_Peripheral_Interface)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Peripheral :bookmark:Interface
 - 2026-12-09 18:53&nbsp;&nbsp; [数据安全：磁盘加密与安全擦除](/0769_Hardware_Security_Data)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Security :bookmark:Data
 - 2026-12-09 18:52&nbsp;&nbsp; [硬件可信：TPM 信任根 固件安全 内存加密与供应链](/0768_Hardware_Security_Trust)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Security :bookmark:Trust
 - 2026-12-09 18:52&nbsp;&nbsp; [CPU 侧信道：Spectre Meltdown 缓解代价与缓存攻击](/0767_Hardware_Security_SideChannel)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Security :bookmark:SideChannel

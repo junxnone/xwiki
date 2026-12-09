@@ -5266,6 +5266,15 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Hardware Peripheral Interface",
+      "group": 3,
+      "title": "外设接口：USB SATA SAS 显示接口与无线",
+      "url": "https://junxnone.github.io/xwiki/#/0770_Hardware_Peripheral_Interface",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",

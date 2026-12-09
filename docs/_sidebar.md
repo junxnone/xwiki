@@ -724,6 +724,8 @@
   - Network
     - [网络进阶：Ultra Ethernet PTP 光模块与 SmartNIC DPU](/0753_Hardware_Network_Advanced)
     - [网络性能：TCP 栈 DPDK XDP 数据中心拓扑与 InfiniBand](/0752_Hardware_Network_Stack)
+  - Peripheral
+    - [外设接口：USB SATA SAS 显示接口与无线](/0770_Hardware_Peripheral_Interface)
   - Security
     - [数据安全：磁盘加密与安全擦除](/0769_Hardware_Security_Data)
     - [CPU 侧信道：Spectre Meltdown 缓解代价与缓存攻击](/0767_Hardware_Security_SideChannel)
@@ -791,4 +793,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1853441209</sub></kbd>
+<kbd><sub>@1853561209</sub></kbd>
