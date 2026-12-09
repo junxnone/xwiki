@@ -2,7 +2,7 @@
 Title | Hardware Accelerator Advanced
 -- | --
 Created @ | `2026-12-09T10:50:03Z`
-Updated @| `2026-12-09T10:50:03Z`
+Updated @| `2026-12-09T10:57:36Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/744)
 
@@ -24,7 +24,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/744)
 | **ICI（芯片间互连）** | 专用高速互连，**3D 环面（torus）**拓扑，可组成**Pod**（数千芯片），光路交换（OCS）动态重配拓扑 |
 | **SparseCore** | 加速嵌入查找（推荐模型） |
 
-表中两列：「组成」「说明」。**XLA（Accelerated Linear Algebra）**是编译器：接收 HLO（高层优化 IR），做**算子融合、布局分配、内存规划、并行化（分片）**，生成目标代码。JAX 与 TensorFlow（及 PyTorch/XLA）通过 XLA 使用 TPU，也可以生成 GPU/CPU 代码。关键概念：**静态形状**（动态形状需要分桶与填充）、**SPMD 分片**（用 `jit` 与分片注解，GSPMD 自动传播并插入集合通信）、**融合**让中间结果留在片上。与 GPU 的差异：TPU 靠**编译期的确定性调度**取得高利用率，灵活性（任意控制流、不规则访问）较弱，因此对**形状与算子集合**更挑剔。深度学习编译器的整体比较见《[深度学习编译器 TVM XLA MLIR](@AF)》。
+表中两列：「组成」「说明」。**XLA（Accelerated Linear Algebra）**是编译器：接收 HLO（高层优化 IR），做**算子融合、布局分配、内存规划、并行化（分片）**，生成目标代码。JAX 与 TensorFlow（及 PyTorch/XLA）通过 XLA 使用 TPU，也可以生成 GPU/CPU 代码。关键概念：**静态形状**（动态形状需要分桶与填充）、**SPMD 分片**（用 `jit` 与分片注解，GSPMD 自动传播并插入集合通信）、**融合**让中间结果留在片上。与 GPU 的差异：TPU 靠**编译期的确定性调度**取得高利用率，灵活性（任意控制流、不规则访问）较弱，因此对**形状与算子集合**更挑剔。深度学习编译器的整体比较见《[深度学习编译器 TVM XLA MLIR](/0750_Hardware_Lib_Compiler)》。
 
 ## 端侧 NPU 架构与编译
 
@@ -35,7 +35,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/744)
 | **MAC 阵列** | 大量 INT8（或 INT4/FP16）乘加单元，以 **TOPS** 标称算力（通常是 INT8 稠密） |
 | **片上 SRAM** | 较大的本地存储（MB 量级）以减少访问 DRAM；**数据流/权重驻留**策略 |
 | **专用算子单元** | 激活、池化、归一化、量化与反量化、DMA 引擎 |
-| **共享系统内存** | 与 CPU/GPU 共享 DRAM，带宽有限，所以**内存带宽往往是瓶颈**，大模型推理尤其如此，见《[端侧与边缘推理的内存与功耗约束](@AS2)》 |
+| **共享系统内存** | 与 CPU/GPU 共享 DRAM，带宽有限，所以**内存带宽往往是瓶颈**，大模型推理尤其如此，见《[端侧与边缘推理的内存与功耗约束](/0765_Hardware_AI_Inference_Efficiency)》 |
 | 异构协同 | 与 CPU、GPU 配合；不支持的算子回退到 CPU/GPU |
 
 表中两列：「架构特征」「说明」。**编译流程**：模型（ONNX、TFLite、PyTorch）→ **图优化**（算子融合、常量折叠、布局转换）→ **量化**（训练后或量化感知，校准）→ **算子映射**（把算子映射到 NPU 支持的指令；不支持的切分到其他核）→ **调度与内存规划**（分块、双缓冲、DMA 与计算重叠）→ 生成**二进制命令流**；使用厂商 SDK（Qualcomm QNN/SNPE、MediaTek NeuroPilot、Apple Core ML 与 ANE、华为 CANN、Intel OpenVINO 与 NPU 插件、Arm Ethos 与 Vela 编译器）。**实践要点**：看**算子覆盖率**（回退会掉性能）、**量化精度**、**静态形状**、**首次加载的编译时间**（可缓存）、功耗与温度限制。OpenCV DNN 的 NPU 后端见 OpenCV RoadMap「其他加速后端」一节。
@@ -61,7 +61,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/744)
 | 接口 | AXI4 主从、AXI-Stream，对接 DDR 与主机 |
 | 开发流程 | C 仿真 → HLS 综合与 C/RTL 协同仿真 → 打包 IP → 系统集成 → 比特流 → 板上验证 |
 
-表中两列：「关键概念」「说明」。**AI 推理在 FPGA**：面向低延迟、批量为 1、定制位宽的场景（金融交易、网络内智能、工业）。**学习路径**：数字电路基础（见《[数字电路基础](@AL)》）→ Verilog/VHDL 或 HLS → 用 Vitis/Quartus 做小项目（LED、UART、FIR 滤波器、矩阵乘）→ 调优 II 与资源。
+表中两列：「关键概念」「说明」。**AI 推理在 FPGA**：面向低延迟、批量为 1、定制位宽的场景（金融交易、网络内智能、工业）。**学习路径**：数字电路基础（见《[数字电路基础](/0756_Hardware_Chip_Design)》）→ Verilog/VHDL 或 HLS → 用 Vitis/Quartus 做小项目（LED、UART、FIR 滤波器、矩阵乘）→ 调优 II 与资源。
 
 ## 存算一体
 
@@ -87,11 +87,11 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/744)
 | **Tenstorrent** | RISC-V 核与 NoC（片上网络）加数据搬运，基于开放生态 |
 | **Tesla Dojo** | 训练瓦片（tile）架构，曾公开介绍 |
 
-表中两列：「方案」「特点」。**共同的设计思想**：**用大容量片上 SRAM 与高带宽片上网络减少访问片外存储**，**让编译器静态调度数据流**，使利用率接近峰值。**取舍**：片上 SRAM 容量决定**能放下多大的模型**（大模型要多芯片或流式权重）；专用架构的**软件栈**与生态远不如 CUDA 成熟；在训练、推理、延迟、吞吐上各有擅长；选型要对照具体模型与服务目标，见《[推理硬件选型案例](@AT)》与《[硬件选型指南](/0450_Hardware_Practice_Selection)》。
+表中两列：「方案」「特点」。**共同的设计思想**：**用大容量片上 SRAM 与高带宽片上网络减少访问片外存储**，**让编译器静态调度数据流**，使利用率接近峰值。**取舍**：片上 SRAM 容量决定**能放下多大的模型**（大模型要多芯片或流式权重）；专用架构的**软件栈**与生态远不如 CUDA 成熟；在训练、推理、延迟、吞吐上各有擅长；选型要对照具体模型与服务目标，见《[推理硬件选型案例](/0766_Hardware_AI_Reference)》与《[硬件选型指南](/0450_Hardware_Practice_Selection)》。
 
 ## 相关文章
 
-- GPU 方向的大模型硬件见《[大模型与 GPU：FP4 稀疏与新架构](@AA)》；芯片制造见《[制程与封装](@AM)》。
+- GPU 方向的大模型硬件见《[大模型与 GPU：FP4 稀疏与新架构](/0745_Hardware_GPU_LLM_Architecture)》；芯片制造见《[制程与封装](/0757_Hardware_Chip_Manufacturing)》。
 
 ## Reference
 
