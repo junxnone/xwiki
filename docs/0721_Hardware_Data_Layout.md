@@ -2,7 +2,7 @@
 Title | Hardware Data Layout
 -- | --
 Created @ | `2026-12-09T10:47:05Z`
-Updated @| `2026-12-09T10:47:05Z`
+Updated @| `2026-12-09T10:55:09Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/721)
 
@@ -59,9 +59,9 @@ $$ \text{offset} = \sum_{k=0}^{n-1} i_k \cdot s_k $$
 | 汉明距离 | 两个位串异或后 popcount，用于图像哈希、二进制描述子（如 ORB）匹配、近似最近邻 |
 | 位图集合运算 | 位图交并后统计大小，倒排索引与数据库位图索引 |
 | Bloom filter 与稀疏掩码 | 统计已设置位数 |
-| 编码与纠错 | 校验权重，见《[校验与纠错 哈希 压缩编码](@F)》 |
+| 编码与纠错 | 校验权重，见《[校验与纠错 哈希 压缩编码](/0722_Hardware_Data_Integrity)》 |
 
-表中三列：「场景」是应用，「说明」是做法。没有硬件指令的平台，编译器会用位并行算法（逐步合并相邻位计数）做软件实现，速度慢数倍，编译时要给 `-mpopcnt` 或 `-march=native` 才会生成 `POPCNT`，见《[编译选项与 -march](@AF)》。`clz`/`ctz` 对应 `LZCNT`/`TZCNT`（BMI），见《[专用指令 AES-NI CLMUL SHA BMI](@K)》。
+表中三列：「场景」是应用，「说明」是做法。没有硬件指令的平台，编译器会用位并行算法（逐步合并相邻位计数）做软件实现，速度慢数倍，编译时要给 `-mpopcnt` 或 `-march=native` 才会生成 `POPCNT`，见《[编译选项与 -march](/0750_Hardware_Lib_Compiler)》。`clz`/`ctz` 对应 `LZCNT`/`TZCNT`（BMI），见《[专用指令 AES-NI CLMUL SHA BMI](/0727_Hardware_CPU_Evolution)》。
 
 ## 相关文章
 
