@@ -532,6 +532,8 @@
     - [BIOS 常用设置](/0344_X_BIOS_Settings)
     - [VMD](/0319_X_BIOS_VMD)
     - [启动流程](/0424_Hardware_Boot)
+    - [系统层次与总线中断 DMA](/0717_Hardware_System_Layers)
+    - [ACPI 设备树与安全启动](/0718_Hardware_Firmware_ACPI)
   - [数据表示](/0345_Hardware_Data)
     - [二进制与十六进制](/0346_Hardware_Data_Binary)
     - [整数与补码](/0347_Hardware_Data_Integer)
@@ -547,12 +549,11 @@
       - [MX 微缩放格式与 FP4](/0428_Hardware_Precision_MX)
       - [舍入误差与非规格化数](/0354_Hardware_Precision_Rounding)
       - [进阶数值：十进制浮点 Posit Kahan 与浮点异常](/0723_Hardware_Precision_Advanced)
-    - [校验纠错 哈希与压缩编码](/0722_Hardware_Data_Integrity)
     - [多维数组布局与位运算](/0721_Hardware_Data_Layout)
+    - [校验纠错 哈希与压缩编码](/0722_Hardware_Data_Integrity)
   - [CPU](/0002_Hardware_CPU)
     - [CPU History](/0289_Hardware_CPU_History)
     - [指令集 x86 与 ARM](/0355_Hardware_CPU_ISA)
-      - [RISC-V 与国产 CPU](/0726_Hardware_CPU_ISA_RISCV)
     - [寄存器](/0356_Hardware_CPU_Registers)
     - [汇编入门](/0357_Hardware_CPU_Assembly)
     - [主频 睿频与功耗](/0358_Hardware_CPU_Frequency)
@@ -579,15 +580,14 @@
       - [NPU](/0367_Hardware_CPU_Intel_NPU)
     - [AMD Zen 架构](/0431_Hardware_CPU_AMD)
     - [Arm 服务器与 Apple Silicon](/0432_Hardware_CPU_ARM)
-    - [硬件调试 JTAG DCI 与机密计算](/0729_Hardware_CPU_Debug)
-    - [Intel 与 AMD 微架构演进与专用指令](/0727_Hardware_CPU_Evolution)
-    - Microarch
-      - [微架构核心机制：重命名 ROB 预测 与访存单元](/0724_Hardware_CPU_Microarch_Core)
-    - Perf
-      - [虚拟化性能与 CPI IPC Amdahl 定律](/0731_Hardware_CPU_Perf_Model)
+    - [微架构核心机制：重命名 ROB 预测 与访存单元](/0724_Hardware_CPU_Microarch_Core)
     - [特权级 上下文切换 MMU 与 IOMMU](/0725_Hardware_CPU_Privilege)
+    - [RISC-V 与国产 CPU](/0726_Hardware_CPU_ISA_RISCV)
+    - [Intel 与 AMD 微架构演进与专用指令](/0727_Hardware_CPU_Evolution)
     - [CPU 可靠性：MCA RAS 勘误与 PT LBR](/0728_Hardware_CPU_RAS)
+    - [硬件调试 JTAG DCI 与机密计算](/0729_Hardware_CPU_Debug)
     - [调度 中断亲和 实时性与核隔离](/0730_Hardware_CPU_Scheduling)
+    - [虚拟化性能与 CPI IPC Amdahl 定律](/0731_Hardware_CPU_Perf_Model)
   - [Memory](/0004_Hardware_Memory)
     - [Cache Memory](/0016_Hardware_CPU_Cache)
       - [L1 L2 L3 缓存层次](/0368_Hardware_CPU_Cache_Hierarchy)
@@ -603,9 +603,9 @@
     - [ECC 与 RAS](/0414_Hardware_Memory_ECC)
     - [CXL 与内存扩展](/0422_Hardware_Memory_CXL)
     - [DRAM 原理 内存控制器 训练与 RowHammer](/0732_Hardware_Memory_DRAM)
+    - [内存类型：LPDDR GDDR 持久内存 V-Cache 与带宽分配](/0733_Hardware_Memory_Types)
     - [内存管理进阶：碎片 THP swap NUMA balancing](/0736_Hardware_Memory_Management)
     - [内存测量：错误测试与带宽延迟方法](/0737_Hardware_Memory_Measure)
-    - [内存类型：LPDDR GDDR 持久内存 V-Cache 与带宽分配](/0733_Hardware_Memory_Types)
   - [NUMA 架构](/0158_Hardware_NUMA)
   - [存储](/0312_Hardware_Storage)
     - [HDD 与 SSD](/0377_Hardware_Storage_HDDSSD)
@@ -662,30 +662,36 @@
         - [XPU Manager](/0397_Hardware_GPU_iGPU_Tools_XPUManager)
       - [Intel GPU 常见问题](/0154_Hardware_GPU_iGPU_Issues)
     - [Vulkan Compute](/0396_Hardware_GPU_Vulkan)
-    - [GPU 开发工具：Metal WebGPU Nsight ROCm 剖析与调试](/0743_Hardware_GPU_DebugTools)
-    - LLM
-      - [大模型与 GPU：FP4 结构化稀疏与 Hopper Blackwell](/0745_Hardware_GPU_LLM_Architecture)
-      - [大模型 GPU 平台：Gaudi Arc DVFS 降频与 HGX DGX](/0746_Hardware_GPU_LLM_Platform)
     - [GPU 微架构：Warp 调度 共享内存 Tensor Core 与光追](/0740_Hardware_GPU_Microarch)
     - [多 GPU：统一内存 NVSwitch 拓扑与 MIG MPS](/0741_Hardware_GPU_MultiGPU)
     - [GPU 软件优化：Stream Graph FlashAttention 与 Triton CUTLASS](/0742_Hardware_GPU_Software)
+    - [GPU 开发工具：Metal WebGPU Nsight ROCm 剖析与调试](/0743_Hardware_GPU_DebugTools)
+    - [大模型与 GPU：FP4 结构化稀疏与 Hopper Blackwell](/0745_Hardware_GPU_LLM_Architecture)
+    - [大模型 GPU 平台：Gaudi Arc DVFS 降频与 HGX DGX](/0746_Hardware_GPU_LLM_Platform)
   - [专用加速器概览](/0441_Hardware_Accelerator)
     - [加速器进阶：TPU NPU FPGA 存算一体与晶圆级](/0744_Hardware_Accelerator_Advanced)
   - 网络与管理
     - [网卡 NIC](/0442_Hardware_Network_NIC)
     - [RDMA 与 InfiniBand](/0443_Hardware_Network_RDMA)
     - [BMC 与带外管理](/0445_Hardware_Management_BMC)
+    - [网络性能：TCP 栈 DPDK XDP 数据中心拓扑与 InfiniBand](/0752_Hardware_Network_Stack)
+    - [网络进阶：Ultra Ethernet PTP 光模块与 SmartNIC DPU](/0753_Hardware_Network_Advanced)
   - [PMUs](/0243_Hardware_PMUs)
     - [perf 使用实战](/0410_Hardware_PMUs_Perf)
     - [RAPL 功耗](/0398_Hardware_PMUs_RAPL)
     - [turbostat](/0399_Hardware_PMUs_Turbostat)
+    - [观测进阶：pcm eBPF DCGM 与 Prometheus](/0747_Hardware_Tools_Observability)
+    - [观测与测量：rasdaemon 功率计 Windows 工具与温度](/0748_Hardware_Tools_Measurement)
   - [PTAT](/0328_Hardware_PTAT)
   - [硬件信息](/0400_Hardware_Info)
     - [lscpu 与 lspci](/0401_Hardware_Info_Lscpu)
     - [CPU-Z 与 HWiNFO](/0402_Hardware_Info_CPUZ)
+    - [规格表单位外形与术语](/0720_Hardware_Spec_Reading)
   - 计算库
     - [GPU 计算库与编程模型](/0446_Hardware_Lib_GPU)
     - [FFT 库](/0447_Hardware_Lib_FFT)
+    - [计算库进阶：BLAS 原理 稀疏库与硬件加速库](/0749_Hardware_Lib_Math)
+    - [编译器与推理引擎：深度学习编译器 引擎对比与 -march](/0750_Hardware_Lib_Compiler)
   - [性能分析与基准](/0405_Hardware_Perf)
     - [Roofline 模型](/0406_Hardware_Perf_Roofline)
     - [STREAM 带宽测试](/0407_Hardware_Perf_STREAM)
@@ -698,56 +704,37 @@
     - [硬件选型指南](/0450_Hardware_Practice_Selection)
     - [系统配置清单](/0451_Hardware_Practice_Config)
     - [功耗与散热实战](/0452_Hardware_Practice_PowerThermal)
-    - [部署实践：故障案例 嵌入式边缘与云上实例](/0755_Hardware_Practice_Deployment)
     - [运维工程：容量规划 虚拟化调优 容器隔离与固件升级](/0754_Hardware_Practice_Operations)
-  - AI
-    - Inference
-      - [推理效率：投机解码 量化硬件支持 端侧约束与每 token 成本](/0765_Hardware_AI_Inference_Efficiency)
-      - [推理服务：Prefill Decode KV Cache 与连续批处理](/0764_Hardware_AI_Inference_Serving)
-    - [AI 硬件参考：模型算力带宽需求估算与选型案例](/0766_Hardware_AI_Reference)
-    - Training
-      - [训练显存：构成 混合精度与激活重计算](/0762_Hardware_AI_Training_Memory)
-      - [训练并行：数据 张量 流水并行 集合通信与稳定性](/0763_Hardware_AI_Training_Parallel)
-  - Appendix
-    - [速查附录：术语 延迟数量级 命令与常见误区](/0776_Hardware_Appendix_Cheatsheet)
-    - [资料导航：书籍课程 论文与厂商文档](/0777_Hardware_Appendix_Resources)
-  - Chip
+    - [部署实践：故障案例 嵌入式边缘与云上实例](/0755_Hardware_Practice_Deployment)
+  - 芯片与制造
     - [芯片设计：数字电路 RTL EDA 流片与 SoC 总线](/0756_Hardware_Chip_Design)
-    - [前沿：光互连与硅光 量子计算与神经形态](/0758_Hardware_Chip_Frontier)
     - [制程与封装：FinFET GAA Chiplet 摩尔定律与背面供电](/0757_Hardware_Chip_Manufacturing)
-  - Datacenter
-    - [数据中心成本：TCO 计算与采购生命周期](/0761_Hardware_Datacenter_Cost)
+    - [前沿：光互连与硅光 量子计算与神经形态](/0758_Hardware_Chip_Frontier)
+  - 数据中心
     - [数据中心基础设施：机架供电 PUE 制冷与服务器形态](/0759_Hardware_Datacenter_Infra)
     - [数据中心可靠性：MTBF 静默错误预测维护与能效碳排](/0760_Hardware_Datacenter_Reliability)
-  - Firmware
-    - [ACPI 设备树与安全启动](/0718_Hardware_Firmware_ACPI)
-  - Lab
-    - [实验：缓存 TLB 分支与 SIMD 的微基准测量](/0773_Hardware_Lab_Cache)
-    - [实验方法：排队论 微基准陷阱与实验报告](/0775_Hardware_Lab_Method)
-    - [实验：内存带宽 False Sharing NUMA 与降频](/0774_Hardware_Lab_System)
-  - Lib
-    - [编译器与推理引擎：深度学习编译器 引擎对比与 -march](/0750_Hardware_Lib_Compiler)
-    - [计算库进阶：BLAS 原理 稀疏库与硬件加速库](/0749_Hardware_Lib_Math)
-  - Mobile
-    - [移动平台：笔记本 EC 手机 SoC 与嵌入式 BSP](/0771_Hardware_Mobile_Platform)
-  - Network
-    - [网络进阶：Ultra Ethernet PTP 光模块与 SmartNIC DPU](/0753_Hardware_Network_Advanced)
-    - [网络性能：TCP 栈 DPDK XDP 数据中心拓扑与 InfiniBand](/0752_Hardware_Network_Stack)
-  - OS
-    - [操作系统驱动：设备驱动模型 WHEA 与电源计划](/0772_Hardware_OS_Driver)
-  - Peripheral
-    - [外设接口：USB SATA SAS 显示接口与无线](/0770_Hardware_Peripheral_Interface)
-  - Security
-    - [数据安全：磁盘加密与安全擦除](/0769_Hardware_Security_Data)
+    - [数据中心成本：TCO 计算与采购生命周期](/0761_Hardware_Datacenter_Cost)
+  - AI 系统
+    - [训练显存：构成 混合精度与激活重计算](/0762_Hardware_AI_Training_Memory)
+    - [训练并行：数据 张量 流水并行 集合通信与稳定性](/0763_Hardware_AI_Training_Parallel)
+    - [推理服务：Prefill Decode KV Cache 与连续批处理](/0764_Hardware_AI_Inference_Serving)
+    - [推理效率：投机解码 量化硬件支持 端侧约束与每 token 成本](/0765_Hardware_AI_Inference_Efficiency)
+    - [AI 硬件参考：模型算力带宽需求估算与选型案例](/0766_Hardware_AI_Reference)
+  - 安全与可信
     - [CPU 侧信道：Spectre Meltdown 缓解代价与缓存攻击](/0767_Hardware_Security_SideChannel)
     - [硬件可信：TPM 信任根 固件安全 内存加密与供应链](/0768_Hardware_Security_Trust)
-  - Spec
-    - [规格表单位外形与术语](/0720_Hardware_Spec_Reading)
-  - System
-    - [系统层次与总线中断 DMA](/0717_Hardware_System_Layers)
-  - Tools
-    - [观测与测量：rasdaemon 功率计 Windows 工具与温度](/0748_Hardware_Tools_Measurement)
-    - [观测进阶：pcm eBPF DCGM 与 Prometheus](/0747_Hardware_Tools_Observability)
+    - [数据安全：磁盘加密与安全擦除](/0769_Hardware_Security_Data)
+  - 外设与移动平台
+    - [外设接口：USB SATA SAS 显示接口与无线](/0770_Hardware_Peripheral_Interface)
+    - [移动平台：笔记本 EC 手机 SoC 与嵌入式 BSP](/0771_Hardware_Mobile_Platform)
+    - [操作系统驱动：设备驱动模型 WHEA 与电源计划](/0772_Hardware_OS_Driver)
+  - 动手实验
+    - [实验：缓存 TLB 分支与 SIMD 的微基准测量](/0773_Hardware_Lab_Cache)
+    - [实验：内存带宽 False Sharing NUMA 与降频](/0774_Hardware_Lab_System)
+    - [实验方法：排队论 微基准陷阱与实验报告](/0775_Hardware_Lab_Method)
+  - 附录
+    - [速查附录：术语 延迟数量级 命令与常见误区](/0776_Hardware_Appendix_Cheatsheet)
+    - [资料导航：书籍课程 论文与厂商文档](/0777_Hardware_Appendix_Resources)
 - [文档文本](/0191_Doc)
   - [Markdown](/0135_Doc_Markdown)
     - [Text Format](/0136_Doc_Markdown_Text)
@@ -804,4 +791,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1901491209</sub></kbd>
+<kbd><sub>@1903041209</sub></kbd>
