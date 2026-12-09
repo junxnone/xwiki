@@ -3,7 +3,7 @@
 | Title     | Hardware GPU Microarch                               |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-09T10:49:27Z`                               |
-| Updated @ | `2026-12-09T10:49:27Z`                               |
+| Updated @ | `2026-12-09T10:57:11Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/740) |
 
@@ -80,7 +80,7 @@ Core](/0420_Hardware_GPU_NVIDIA_TensorCore)》。各代新增的数据类型与�
 FP4）以换吞吐与能效；**异步化**（数据搬运与计算重叠）；**矩阵形状越来越大**；与内存层次紧耦合。其他厂商：AMD
 **Matrix Core**（MFMA 指令，CDNA 与 RDNA 的 WMMA）、Intel **XMX**（见《[Xe 核与
 XMX](/0394_Hardware_GPU_iGPU_Xe)》）、Arm 与高通 NPU。详细的低比特格式见《[FP4
-与结构化稀疏](@AA)》。
+与结构化稀疏](/0745_Hardware_GPU_LLM_Architecture)》。
 
 ## 光线追踪单元
 
@@ -100,7 +100,7 @@ RTU）是加速**光线与场景求交**的固定功能硬件：
 
 ## 相关文章
 
-  - 多 GPU 与统一内存见《[GPU 多卡](@W)》；编程模型见《[CUDA
+  - 多 GPU 与统一内存见《[GPU 多卡](/0741_Hardware_GPU_MultiGPU)》；编程模型见《[CUDA
     编程模型](/0392_Hardware_GPU_NVIDIA_CUDA)》。
 
 ## Reference

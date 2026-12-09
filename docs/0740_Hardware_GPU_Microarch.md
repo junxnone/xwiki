@@ -2,7 +2,7 @@
 Title | Hardware GPU Microarch
 -- | --
 Created @ | `2026-12-09T10:49:27Z`
-Updated @| `2026-12-09T10:49:27Z`
+Updated @| `2026-12-09T10:57:11Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/740)
 
@@ -55,7 +55,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/740)
 | Hopper（H100） | **FP8**（E4M3、E5M2）；**Transformer Engine**（逐层自动选择 FP8/FP16）；**warp group 级 MMA（WGMMA）**异步矩阵指令；**TMA**（张量内存加速器）；线程块集群与分布式共享内存 |
 | Blackwell | **FP4/FP6**、微缩放（MX、NVFP4）格式；第二代 Transformer Engine；TMEM（Tensor Memory）；更大的 MMA 指令 |
 
-表中两列：「架构（代）」「新增的 Tensor Core 能力」。**趋势**：**数据类型越来越窄**（FP16 → FP8 → FP4）以换吞吐与能效；**异步化**（数据搬运与计算重叠）；**矩阵形状越来越大**；与内存层次紧耦合。其他厂商：AMD **Matrix Core**（MFMA 指令，CDNA 与 RDNA 的 WMMA）、Intel **XMX**（见《[Xe 核与 XMX](/0394_Hardware_GPU_iGPU_Xe)》）、Arm 与高通 NPU。详细的低比特格式见《[FP4 与结构化稀疏](@AA)》。
+表中两列：「架构（代）」「新增的 Tensor Core 能力」。**趋势**：**数据类型越来越窄**（FP16 → FP8 → FP4）以换吞吐与能效；**异步化**（数据搬运与计算重叠）；**矩阵形状越来越大**；与内存层次紧耦合。其他厂商：AMD **Matrix Core**（MFMA 指令，CDNA 与 RDNA 的 WMMA）、Intel **XMX**（见《[Xe 核与 XMX](/0394_Hardware_GPU_iGPU_Xe)》）、Arm 与高通 NPU。详细的低比特格式见《[FP4 与结构化稀疏](/0745_Hardware_GPU_LLM_Architecture)》。
 
 ## 光线追踪单元
 
@@ -73,7 +73,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/740)
 
 ## 相关文章
 
-- 多 GPU 与统一内存见《[GPU 多卡](@W)》；编程模型见《[CUDA 编程模型](/0392_Hardware_GPU_NVIDIA_CUDA)》。
+- 多 GPU 与统一内存见《[GPU 多卡](/0741_Hardware_GPU_MultiGPU)》；编程模型见《[CUDA 编程模型](/0392_Hardware_GPU_NVIDIA_CUDA)》。
 
 ## Reference
 
