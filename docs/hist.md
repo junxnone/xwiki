@@ -4,11 +4,11 @@
 
 #### **Created**
 
-- 2026-12-15 17:59&nbsp;&nbsp; [SVNMigrate](/0885_Tools_Git_SVNMigrate)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SVNMigrate
-- 2026-12-15 17:59&nbsp;&nbsp; [OtherVCS](/0884_Tools_Git_OtherVCS)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:OtherVCS
-- 2026-12-15 17:59&nbsp;&nbsp; [DVC](/0883_Tools_Git_DVC)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:DVC
-- 2026-12-15 17:59&nbsp;&nbsp; [Dotfiles](/0882_Tools_Git_Dotfiles)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Dotfiles
-- 2026-12-15 17:59&nbsp;&nbsp; [DocsCollab](/0881_Tools_Git_DocsCollab)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:DocsCollab
+- 2026-12-15 17:59&nbsp;&nbsp; [从 SVN 迁移到 Git](/0885_Tools_Git_SVNMigrate)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SVNMigrate
+- 2026-12-15 17:59&nbsp;&nbsp; [其他版本控制 SVN Mercurial](/0884_Tools_Git_OtherVCS)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:OtherVCS
+- 2026-12-15 17:59&nbsp;&nbsp; [Git 版本管理 ML 数据 DVC](/0883_Tools_Git_DVC)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:DVC
+- 2026-12-15 17:59&nbsp;&nbsp; [Git 管理配置文件 dotfiles](/0882_Tools_Git_Dotfiles)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Dotfiles
+- 2026-12-15 17:59&nbsp;&nbsp; [Git 与 Markdown 文档协作](/0881_Tools_Git_DocsCollab)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:DocsCollab
 - 2026-12-15 17:59&nbsp;&nbsp; [终端提示符显示 Git 状态](/0880_Tools_Git_Prompt)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Prompt
 - 2026-12-15 17:59&nbsp;&nbsp; [lazygit 与 tig](/0879_Tools_Git_lazygit)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:lazygit
 - 2026-12-15 17:59&nbsp;&nbsp; [VS Code 的 Git 集成](/0878_Tools_Git_VSCode)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:VSCode
@@ -837,6 +837,11 @@
 
 #### **Updated**
 
+- 2026-12-15 18:03&nbsp;&nbsp; [从 SVN 迁移到 Git](/0885_Tools_Git_SVNMigrate)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SVNMigrate
+- 2026-12-15 18:03&nbsp;&nbsp; [其他版本控制 SVN Mercurial](/0884_Tools_Git_OtherVCS)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:OtherVCS
+- 2026-12-15 18:03&nbsp;&nbsp; [Git 版本管理 ML 数据 DVC](/0883_Tools_Git_DVC)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:DVC
+- 2026-12-15 18:03&nbsp;&nbsp; [Git 管理配置文件 dotfiles](/0882_Tools_Git_Dotfiles)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Dotfiles
+- 2026-12-15 18:02&nbsp;&nbsp; [Git 与 Markdown 文档协作](/0881_Tools_Git_DocsCollab)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:DocsCollab
 - 2026-12-15 18:02&nbsp;&nbsp; [终端提示符显示 Git 状态](/0880_Tools_Git_Prompt)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Prompt
 - 2026-12-15 18:02&nbsp;&nbsp; [lazygit 与 tig](/0879_Tools_Git_lazygit)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:lazygit
 - 2026-12-15 18:02&nbsp;&nbsp; [VS Code 的 Git 集成](/0878_Tools_Git_VSCode)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:VSCode
@@ -939,11 +944,6 @@
 - 2026-12-15 17:59&nbsp;&nbsp; [用户名与邮箱配置](/0780_Tools_Git_UserConfig)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:UserConfig
 - 2026-12-15 17:59&nbsp;&nbsp; [安装 Git 与图形客户端](/0779_Tools_Git_Install)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Install
 - 2026-12-15 17:59&nbsp;&nbsp; [快照而非差异](/0778_Tools_Git_Snapshot)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Snapshot
-- 2026-12-15 17:59&nbsp;&nbsp; [SVNMigrate](/0885_Tools_Git_SVNMigrate)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SVNMigrate
-- 2026-12-15 17:59&nbsp;&nbsp; [OtherVCS](/0884_Tools_Git_OtherVCS)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:OtherVCS
-- 2026-12-15 17:59&nbsp;&nbsp; [DVC](/0883_Tools_Git_DVC)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:DVC
-- 2026-12-15 17:59&nbsp;&nbsp; [Dotfiles](/0882_Tools_Git_Dotfiles)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Dotfiles
-- 2026-12-15 17:59&nbsp;&nbsp; [DocsCollab](/0881_Tools_Git_DocsCollab)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:DocsCollab
 - 2026-12-15 17:54&nbsp;&nbsp; [Gitee](/0867_Tools_Git_Gitee)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Gitee
 - 2026-12-09 19:01&nbsp;&nbsp; [[硬件 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0339_Hardware_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
 - 2026-12-09 19:01&nbsp;&nbsp; [资料导航：书籍课程 论文与厂商文档](/0777_Hardware_Appendix_Resources)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Appendix :bookmark:Resources

@@ -6222,7 +6222,7 @@
     {
       "id": "xwiki Tools Git DocsCollab",
       "group": 3,
-      "title": "DocsCollab",
+      "title": "Git 与 Markdown 文档协作",
       "url": "https://junxnone.github.io/xwiki/#/0881_Tools_Git_DocsCollab",
       "visible": true,
       "expand": true,
@@ -6231,7 +6231,7 @@
     {
       "id": "xwiki Tools Git Dotfiles",
       "group": 3,
-      "title": "Dotfiles",
+      "title": "Git 管理配置文件 dotfiles",
       "url": "https://junxnone.github.io/xwiki/#/0882_Tools_Git_Dotfiles",
       "visible": true,
       "expand": true,
@@ -6240,7 +6240,7 @@
     {
       "id": "xwiki Tools Git DVC",
       "group": 3,
-      "title": "DVC",
+      "title": "Git 版本管理 ML 数据 DVC",
       "url": "https://junxnone.github.io/xwiki/#/0883_Tools_Git_DVC",
       "visible": true,
       "expand": true,
@@ -6249,7 +6249,7 @@
     {
       "id": "xwiki Tools Git OtherVCS",
       "group": 3,
-      "title": "OtherVCS",
+      "title": "其他版本控制 SVN Mercurial",
       "url": "https://junxnone.github.io/xwiki/#/0884_Tools_Git_OtherVCS",
       "visible": true,
       "expand": true,
@@ -6258,7 +6258,7 @@
     {
       "id": "xwiki Tools Git SVNMigrate",
       "group": 3,
-      "title": "SVNMigrate",
+      "title": "从 SVN 迁移到 Git",
       "url": "https://junxnone.github.io/xwiki/#/0885_Tools_Git_SVNMigrate",
       "visible": true,
       "expand": true,
