@@ -9,18 +9,18 @@
 - 2026-12-15 17:59&nbsp;&nbsp; [DVC](/0883_Tools_Git_DVC)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:DVC
 - 2026-12-15 17:59&nbsp;&nbsp; [Dotfiles](/0882_Tools_Git_Dotfiles)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Dotfiles
 - 2026-12-15 17:59&nbsp;&nbsp; [DocsCollab](/0881_Tools_Git_DocsCollab)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:DocsCollab
-- 2026-12-15 17:59&nbsp;&nbsp; [Prompt](/0880_Tools_Git_Prompt)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Prompt
-- 2026-12-15 17:59&nbsp;&nbsp; [lazygit](/0879_Tools_Git_lazygit)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:lazygit
-- 2026-12-15 17:59&nbsp;&nbsp; [VSCode](/0878_Tools_Git_VSCode)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:VSCode
-- 2026-12-15 17:59&nbsp;&nbsp; [GUI](/0877_Tools_Git_GUI)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:GUI
-- 2026-12-15 17:58&nbsp;&nbsp; [CICost](/0876_Tools_Git_CICost)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:CICost
-- 2026-12-15 17:58&nbsp;&nbsp; [BotCommit](/0875_Tools_Git_BotCommit)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:BotCommit
-- 2026-12-15 17:58&nbsp;&nbsp; [AutoRelease](/0874_Tools_Git_AutoRelease)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:AutoRelease
-- 2026-12-15 17:58&nbsp;&nbsp; [CIDesign](/0873_Tools_Git_CIDesign)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:CIDesign
-- 2026-12-15 17:58&nbsp;&nbsp; [Debug](/0872_Tools_Github_actions_Debug)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Debug
-- 2026-12-15 17:58&nbsp;&nbsp; [Secrets](/0871_Tools_Github_actions_Secrets)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Secrets
-- 2026-12-15 17:58&nbsp;&nbsp; [Reusable](/0870_Tools_Github_actions_Reusable)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Reusable
-- 2026-12-15 17:58&nbsp;&nbsp; [Triggers](/0869_Tools_Github_actions_Triggers)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Triggers
+- 2026-12-15 17:59&nbsp;&nbsp; [终端提示符显示 Git 状态](/0880_Tools_Git_Prompt)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Prompt
+- 2026-12-15 17:59&nbsp;&nbsp; [lazygit 与 tig](/0879_Tools_Git_lazygit)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:lazygit
+- 2026-12-15 17:59&nbsp;&nbsp; [VS Code 的 Git 集成](/0878_Tools_Git_VSCode)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:VSCode
+- 2026-12-15 17:59&nbsp;&nbsp; [Git 图形客户端对比](/0877_Tools_Git_GUI)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:GUI
+- 2026-12-15 17:58&nbsp;&nbsp; [监控与 CI 成本](/0876_Tools_Git_CICost)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:CICost
+- 2026-12-15 17:58&nbsp;&nbsp; [自动同步与机器人提交](/0875_Tools_Git_BotCommit)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:BotCommit
+- 2026-12-15 17:58&nbsp;&nbsp; [自动化发布与版本号](/0874_Tools_Git_AutoRelease)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:AutoRelease
+- 2026-12-15 17:58&nbsp;&nbsp; [CI 流水线设计原则](/0873_Tools_Git_CIDesign)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:CIDesign
+- 2026-12-15 17:58&nbsp;&nbsp; [Actions 调试与排错](/0872_Tools_Github_actions_Debug)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Debug
+- 2026-12-15 17:58&nbsp;&nbsp; [Secrets 与环境](/0871_Tools_Github_actions_Secrets)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Secrets
+- 2026-12-15 17:58&nbsp;&nbsp; [复用 workflow 与自定义 Action](/0870_Tools_Github_actions_Reusable)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Reusable
+- 2026-12-15 17:58&nbsp;&nbsp; [触发条件与事件](/0869_Tools_Github_actions_Triggers)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Triggers
 - 2026-12-15 17:54&nbsp;&nbsp; [代码托管平台对比](/0868_Tools_Git_Platforms)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Platforms
 - 2026-12-15 17:54&nbsp;&nbsp; [Gitee](/0867_Tools_Git_Gitee)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Gitee
 - 2026-12-15 17:54&nbsp;&nbsp; [Bitbucket 与 Azure DevOps](/0866_Tools_Git_BitbucketAzure)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:BitbucketAzure
@@ -837,6 +837,18 @@
 
 #### **Updated**
 
+- 2026-12-15 18:02&nbsp;&nbsp; [终端提示符显示 Git 状态](/0880_Tools_Git_Prompt)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Prompt
+- 2026-12-15 18:02&nbsp;&nbsp; [lazygit 与 tig](/0879_Tools_Git_lazygit)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:lazygit
+- 2026-12-15 18:02&nbsp;&nbsp; [VS Code 的 Git 集成](/0878_Tools_Git_VSCode)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:VSCode
+- 2026-12-15 18:02&nbsp;&nbsp; [Git 图形客户端对比](/0877_Tools_Git_GUI)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:GUI
+- 2026-12-15 18:02&nbsp;&nbsp; [监控与 CI 成本](/0876_Tools_Git_CICost)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:CICost
+- 2026-12-15 18:02&nbsp;&nbsp; [自动同步与机器人提交](/0875_Tools_Git_BotCommit)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:BotCommit
+- 2026-12-15 18:02&nbsp;&nbsp; [自动化发布与版本号](/0874_Tools_Git_AutoRelease)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:AutoRelease
+- 2026-12-15 18:02&nbsp;&nbsp; [CI 流水线设计原则](/0873_Tools_Git_CIDesign)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:CIDesign
+- 2026-12-15 18:02&nbsp;&nbsp; [Actions 调试与排错](/0872_Tools_Github_actions_Debug)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Debug
+- 2026-12-15 18:02&nbsp;&nbsp; [Secrets 与环境](/0871_Tools_Github_actions_Secrets)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Secrets
+- 2026-12-15 18:02&nbsp;&nbsp; [复用 workflow 与自定义 Action](/0870_Tools_Github_actions_Reusable)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Reusable
+- 2026-12-15 18:02&nbsp;&nbsp; [触发条件与事件](/0869_Tools_Github_actions_Triggers)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Triggers
 - 2026-12-15 18:02&nbsp;&nbsp; [代码托管平台对比](/0868_Tools_Git_Platforms)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Platforms
 - 2026-12-15 18:02&nbsp;&nbsp; [Bitbucket 与 Azure DevOps](/0866_Tools_Git_BitbucketAzure)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:BitbucketAzure
 - 2026-12-15 18:02&nbsp;&nbsp; [Gerrit 代码评审](/0865_Tools_Git_Gerrit)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Gerrit
@@ -932,18 +944,6 @@
 - 2026-12-15 17:59&nbsp;&nbsp; [DVC](/0883_Tools_Git_DVC)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:DVC
 - 2026-12-15 17:59&nbsp;&nbsp; [Dotfiles](/0882_Tools_Git_Dotfiles)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Dotfiles
 - 2026-12-15 17:59&nbsp;&nbsp; [DocsCollab](/0881_Tools_Git_DocsCollab)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:DocsCollab
-- 2026-12-15 17:59&nbsp;&nbsp; [Prompt](/0880_Tools_Git_Prompt)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Prompt
-- 2026-12-15 17:59&nbsp;&nbsp; [lazygit](/0879_Tools_Git_lazygit)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:lazygit
-- 2026-12-15 17:59&nbsp;&nbsp; [VSCode](/0878_Tools_Git_VSCode)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:VSCode
-- 2026-12-15 17:59&nbsp;&nbsp; [GUI](/0877_Tools_Git_GUI)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:GUI
-- 2026-12-15 17:58&nbsp;&nbsp; [CICost](/0876_Tools_Git_CICost)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:CICost
-- 2026-12-15 17:58&nbsp;&nbsp; [BotCommit](/0875_Tools_Git_BotCommit)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:BotCommit
-- 2026-12-15 17:58&nbsp;&nbsp; [AutoRelease](/0874_Tools_Git_AutoRelease)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:AutoRelease
-- 2026-12-15 17:58&nbsp;&nbsp; [CIDesign](/0873_Tools_Git_CIDesign)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:CIDesign
-- 2026-12-15 17:58&nbsp;&nbsp; [Debug](/0872_Tools_Github_actions_Debug)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Debug
-- 2026-12-15 17:58&nbsp;&nbsp; [Secrets](/0871_Tools_Github_actions_Secrets)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Secrets
-- 2026-12-15 17:58&nbsp;&nbsp; [Reusable](/0870_Tools_Github_actions_Reusable)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Reusable
-- 2026-12-15 17:58&nbsp;&nbsp; [Triggers](/0869_Tools_Github_actions_Triggers)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Triggers
 - 2026-12-15 17:54&nbsp;&nbsp; [Gitee](/0867_Tools_Git_Gitee)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Gitee
 - 2026-12-09 19:01&nbsp;&nbsp; [[硬件 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0339_Hardware_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
 - 2026-12-09 19:01&nbsp;&nbsp; [资料导航：书籍课程 论文与厂商文档](/0777_Hardware_Appendix_Resources)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Appendix :bookmark:Resources

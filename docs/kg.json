@@ -6150,7 +6150,7 @@
     {
       "id": "xwiki Tools Git CIDesign",
       "group": 3,
-      "title": "CIDesign",
+      "title": "CI 流水线设计原则",
       "url": "https://junxnone.github.io/xwiki/#/0873_Tools_Git_CIDesign",
       "visible": true,
       "expand": true,
@@ -6159,7 +6159,7 @@
     {
       "id": "xwiki Tools Git AutoRelease",
       "group": 3,
-      "title": "AutoRelease",
+      "title": "自动化发布与版本号",
       "url": "https://junxnone.github.io/xwiki/#/0874_Tools_Git_AutoRelease",
       "visible": true,
       "expand": true,
@@ -6168,7 +6168,7 @@
     {
       "id": "xwiki Tools Git BotCommit",
       "group": 3,
-      "title": "BotCommit",
+      "title": "自动同步与机器人提交",
       "url": "https://junxnone.github.io/xwiki/#/0875_Tools_Git_BotCommit",
       "visible": true,
       "expand": true,
@@ -6177,7 +6177,7 @@
     {
       "id": "xwiki Tools Git CICost",
       "group": 3,
-      "title": "CICost",
+      "title": "监控与 CI 成本",
       "url": "https://junxnone.github.io/xwiki/#/0876_Tools_Git_CICost",
       "visible": true,
       "expand": true,
@@ -6186,7 +6186,7 @@
     {
       "id": "xwiki Tools Git GUI",
       "group": 3,
-      "title": "GUI",
+      "title": "Git 图形客户端对比",
       "url": "https://junxnone.github.io/xwiki/#/0877_Tools_Git_GUI",
       "visible": true,
       "expand": true,
@@ -6195,7 +6195,7 @@
     {
       "id": "xwiki Tools Git VSCode",
       "group": 3,
-      "title": "VSCode",
+      "title": "VS Code 的 Git 集成",
       "url": "https://junxnone.github.io/xwiki/#/0878_Tools_Git_VSCode",
       "visible": true,
       "expand": true,
@@ -6204,7 +6204,7 @@
     {
       "id": "xwiki Tools Git lazygit",
       "group": 3,
-      "title": "lazygit",
+      "title": "lazygit 与 tig",
       "url": "https://junxnone.github.io/xwiki/#/0879_Tools_Git_lazygit",
       "visible": true,
       "expand": true,
@@ -6213,7 +6213,7 @@
     {
       "id": "xwiki Tools Git Prompt",
       "group": 3,
-      "title": "Prompt",
+      "title": "终端提示符显示 Git 状态",
       "url": "https://junxnone.github.io/xwiki/#/0880_Tools_Git_Prompt",
       "visible": true,
       "expand": true,
@@ -7392,7 +7392,7 @@
     {
       "id": "xwiki Tools Github actions Triggers",
       "group": 4,
-      "title": "Triggers",
+      "title": "触发条件与事件",
       "url": "https://junxnone.github.io/xwiki/#/0869_Tools_Github_actions_Triggers",
       "visible": true,
       "expand": true,
@@ -7401,7 +7401,7 @@
     {
       "id": "xwiki Tools Github actions Reusable",
       "group": 4,
-      "title": "Reusable",
+      "title": "复用 workflow 与自定义 Action",
       "url": "https://junxnone.github.io/xwiki/#/0870_Tools_Github_actions_Reusable",
       "visible": true,
       "expand": true,
@@ -7410,7 +7410,7 @@
     {
       "id": "xwiki Tools Github actions Secrets",
       "group": 4,
-      "title": "Secrets",
+      "title": "Secrets 与环境",
       "url": "https://junxnone.github.io/xwiki/#/0871_Tools_Github_actions_Secrets",
       "visible": true,
       "expand": true,
@@ -7419,7 +7419,7 @@
     {
       "id": "xwiki Tools Github actions Debug",
       "group": 4,
-      "title": "Debug",
+      "title": "Actions 调试与排错",
       "url": "https://junxnone.github.io/xwiki/#/0872_Tools_Github_actions_Debug",
       "visible": true,
       "expand": true,
