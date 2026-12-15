@@ -5340,7 +5340,7 @@
     {
       "id": "xwiki Tools Git Snapshot",
       "group": 3,
-      "title": "Snapshot",
+      "title": "快照而非差异",
       "url": "https://junxnone.github.io/xwiki/#/0778_Tools_Git_Snapshot",
       "visible": true,
       "expand": true,
@@ -5349,7 +5349,7 @@
     {
       "id": "xwiki Tools Git Install",
       "group": 3,
-      "title": "Install",
+      "title": "安装 Git 与图形客户端",
       "url": "https://junxnone.github.io/xwiki/#/0779_Tools_Git_Install",
       "visible": true,
       "expand": true,
@@ -5358,7 +5358,7 @@
     {
       "id": "xwiki Tools Git UserConfig",
       "group": 3,
-      "title": "UserConfig",
+      "title": "用户名与邮箱配置",
       "url": "https://junxnone.github.io/xwiki/#/0780_Tools_Git_UserConfig",
       "visible": true,
       "expand": true,
@@ -5367,7 +5367,7 @@
     {
       "id": "xwiki Tools Git Alias",
       "group": 3,
-      "title": "Alias",
+      "title": "别名 alias",
       "url": "https://junxnone.github.io/xwiki/#/0781_Tools_Git_Alias",
       "visible": true,
       "expand": true,
@@ -5376,7 +5376,7 @@
     {
       "id": "xwiki Tools Git DiffMergeTool",
       "group": 3,
-      "title": "DiffMergeTool",
+      "title": "差异与合并工具配置",
       "url": "https://junxnone.github.io/xwiki/#/0782_Tools_Git_DiffMergeTool",
       "visible": true,
       "expand": true,
@@ -5385,7 +5385,7 @@
     {
       "id": "xwiki Tools Git Credential",
       "group": 3,
-      "title": "Credential",
+      "title": "凭据管理 credential helper",
       "url": "https://junxnone.github.io/xwiki/#/0783_Tools_Git_Credential",
       "visible": true,
       "expand": true,
@@ -5394,7 +5394,7 @@
     {
       "id": "xwiki Tools Git IncludeIf",
       "group": 3,
-      "title": "IncludeIf",
+      "title": "includeIf 多身份配置",
       "url": "https://junxnone.github.io/xwiki/#/0784_Tools_Git_IncludeIf",
       "visible": true,
       "expand": true,
@@ -5403,7 +5403,7 @@
     {
       "id": "xwiki Tools Git CommitMessage",
       "group": 3,
-      "title": "CommitMessage",
+      "title": "提交信息写法",
       "url": "https://junxnone.github.io/xwiki/#/0785_Tools_Git_CommitMessage",
       "visible": true,
       "expand": true,
@@ -5412,7 +5412,7 @@
     {
       "id": "xwiki Tools Git Remote",
       "group": 3,
-      "title": "Remote",
+      "title": "远程仓库 remote 与 push pull fetch",
       "url": "https://junxnone.github.io/xwiki/#/0786_Tools_Git_Remote",
       "visible": true,
       "expand": true,
@@ -5421,7 +5421,7 @@
     {
       "id": "xwiki Tools Git ShallowClone",
       "group": 3,
-      "title": "ShallowClone",
+      "title": "浅克隆 shallow clone",
       "url": "https://junxnone.github.io/xwiki/#/0787_Tools_Git_ShallowClone",
       "visible": true,
       "expand": true,
@@ -5430,7 +5430,7 @@
     {
       "id": "xwiki Tools Git show",
       "group": 3,
-      "title": "show",
+      "title": "git show",
       "url": "https://junxnone.github.io/xwiki/#/0788_Tools_Git_show",
       "visible": true,
       "expand": true,
@@ -5439,7 +5439,7 @@
     {
       "id": "xwiki Tools Git blame",
       "group": 3,
-      "title": "blame",
+      "title": "git blame 追溯代码来源",
       "url": "https://junxnone.github.io/xwiki/#/0789_Tools_Git_blame",
       "visible": true,
       "expand": true,
@@ -5448,7 +5448,7 @@
     {
       "id": "xwiki Tools Git Pickaxe",
       "group": 3,
-      "title": "Pickaxe",
+      "title": "日志搜索 pickaxe",
       "url": "https://junxnone.github.io/xwiki/#/0790_Tools_Git_Pickaxe",
       "visible": true,
       "expand": true,
@@ -5457,7 +5457,7 @@
     {
       "id": "xwiki Tools Git grep",
       "group": 3,
-      "title": "grep",
+      "title": "git grep",
       "url": "https://junxnone.github.io/xwiki/#/0791_Tools_Git_grep",
       "visible": true,
       "expand": true,
@@ -5466,7 +5466,7 @@
     {
       "id": "xwiki Tools Git Compare",
       "group": 3,
-      "title": "Compare",
+      "title": "比较两个分支或两个提交",
       "url": "https://junxnone.github.io/xwiki/#/0792_Tools_Git_Compare",
       "visible": true,
       "expand": true,
@@ -5475,7 +5475,7 @@
     {
       "id": "xwiki Tools Git amend",
       "group": 3,
-      "title": "amend",
+      "title": "commit --amend",
       "url": "https://junxnone.github.io/xwiki/#/0793_Tools_Git_amend",
       "visible": true,
       "expand": true,
@@ -5484,7 +5484,7 @@
     {
       "id": "xwiki Tools Git clean",
       "group": 3,
-      "title": "clean",
+      "title": "git clean",
       "url": "https://junxnone.github.io/xwiki/#/0794_Tools_Git_clean",
       "visible": true,
       "expand": true,
@@ -5493,7 +5493,7 @@
     {
       "id": "xwiki Tools Git UndoPushed",
       "group": 3,
-      "title": "UndoPushed",
+      "title": "撤销已推送的提交",
       "url": "https://junxnone.github.io/xwiki/#/0795_Tools_Git_UndoPushed",
       "visible": true,
       "expand": true,
@@ -5502,7 +5502,7 @@
     {
       "id": "xwiki Tools Git CaseRename",
       "group": 3,
-      "title": "CaseRename",
+      "title": "大小写敏感与文件重命名",
       "url": "https://junxnone.github.io/xwiki/#/0796_Tools_Git_CaseRename",
       "visible": true,
       "expand": true,
@@ -5511,7 +5511,7 @@
     {
       "id": "xwiki Tools Git filemode",
       "group": 3,
-      "title": "filemode",
+      "title": "文件权限与 filemode",
       "url": "https://junxnone.github.io/xwiki/#/0797_Tools_Git_filemode",
       "visible": true,
       "expand": true,
@@ -5520,7 +5520,7 @@
     {
       "id": "xwiki Tools Git Encoding",
       "group": 3,
-      "title": "Encoding",
+      "title": "中文路径与编码",
       "url": "https://junxnone.github.io/xwiki/#/0798_Tools_Git_Encoding",
       "visible": true,
       "expand": true,
@@ -5529,7 +5529,7 @@
     {
       "id": "xwiki Tools Git BranchNaming",
       "group": 3,
-      "title": "BranchNaming",
+      "title": "分支命名与管理",
       "url": "https://junxnone.github.io/xwiki/#/0799_Tools_Git_BranchNaming",
       "visible": true,
       "expand": true,
@@ -5538,7 +5538,7 @@
     {
       "id": "xwiki Tools Git RemoteBranch",
       "group": 3,
-      "title": "RemoteBranch",
+      "title": "远程分支与跟踪分支",
       "url": "https://junxnone.github.io/xwiki/#/0800_Tools_Git_RemoteBranch",
       "visible": true,
       "expand": true,
@@ -5547,7 +5547,7 @@
     {
       "id": "xwiki Tools Git BranchCleanup",
       "group": 3,
-      "title": "BranchCleanup",
+      "title": "删除与清理分支",
       "url": "https://junxnone.github.io/xwiki/#/0801_Tools_Git_BranchCleanup",
       "visible": true,
       "expand": true,
@@ -5556,7 +5556,7 @@
     {
       "id": "xwiki Tools Git MergeStrategy",
       "group": 3,
-      "title": "MergeStrategy",
+      "title": "merge 策略 ours theirs",
       "url": "https://junxnone.github.io/xwiki/#/0802_Tools_Git_MergeStrategy",
       "visible": true,
       "expand": true,
@@ -5565,7 +5565,7 @@
     {
       "id": "xwiki Tools Git UndoMerge",
       "group": 3,
-      "title": "UndoMerge",
+      "title": "撤销合并",
       "url": "https://junxnone.github.io/xwiki/#/0803_Tools_Git_UndoMerge",
       "visible": true,
       "expand": true,
@@ -5574,7 +5574,7 @@
     {
       "id": "xwiki Tools Git rerere",
       "group": 3,
-      "title": "rerere",
+      "title": "rerere 重用冲突解决",
       "url": "https://junxnone.github.io/xwiki/#/0804_Tools_Git_rerere",
       "visible": true,
       "expand": true,
@@ -5583,7 +5583,7 @@
     {
       "id": "xwiki Tools Git RebaseVsMerge",
       "group": 3,
-      "title": "RebaseVsMerge",
+      "title": "rebase 与 merge 的选择",
       "url": "https://junxnone.github.io/xwiki/#/0805_Tools_Git_RebaseVsMerge",
       "visible": true,
       "expand": true,
@@ -5592,7 +5592,7 @@
     {
       "id": "xwiki Tools Git RewriteCommits",
       "group": 3,
-      "title": "RewriteCommits",
+      "title": "拆分 合并 重排提交",
       "url": "https://junxnone.github.io/xwiki/#/0806_Tools_Git_RewriteCommits",
       "visible": true,
       "expand": true,
@@ -5601,7 +5601,7 @@
     {
       "id": "xwiki Tools Git FilterRepo",
       "group": 3,
-      "title": "FilterRepo",
+      "title": "filter-repo 改写历史",
       "url": "https://junxnone.github.io/xwiki/#/0807_Tools_Git_FilterRepo",
       "visible": true,
       "expand": true,
@@ -5610,7 +5610,7 @@
     {
       "id": "xwiki Tools Git CentralizedWorkflow",
       "group": 3,
-      "title": "CentralizedWorkflow",
+      "title": "集中式工作流",
       "url": "https://junxnone.github.io/xwiki/#/0808_Tools_Git_CentralizedWorkflow",
       "visible": true,
       "expand": true,
