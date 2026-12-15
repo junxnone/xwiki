@@ -837,6 +837,7 @@
 
 #### **Updated**
 
+- 2026-12-15 18:04&nbsp;&nbsp; [Git RoadMap](/0454_Tools_Git_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:RoadMap
 - 2026-12-15 18:03&nbsp;&nbsp; [从 SVN 迁移到 Git](/0885_Tools_Git_SVNMigrate)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SVNMigrate
 - 2026-12-15 18:03&nbsp;&nbsp; [其他版本控制 SVN Mercurial](/0884_Tools_Git_OtherVCS)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:OtherVCS
 - 2026-12-15 18:03&nbsp;&nbsp; [Git 版本管理 ML 数据 DVC](/0883_Tools_Git_DVC)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:DVC
@@ -1166,7 +1167,6 @@
 - 2026-12-01 15:55&nbsp;&nbsp; [Socket 辅助函数](/0110_Programing_Socket_Function)&nbsp;&nbsp; :bookmark:Programing :bookmark:Socket :bookmark:Function
 - 2026-12-01 15:55&nbsp;&nbsp; [Socket](/0109_Programing_Socket)&nbsp;&nbsp; :bookmark:Programing :bookmark:Socket
 - 2026-12-01 09:36&nbsp;&nbsp; [[开发工具 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0337_Programing_DevTools_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0337_Programing_DevTools_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DevTools :bookmark:RoadMap
-- 2026-12-01 09:35&nbsp;&nbsp; [Git RoadMap](/0454_Tools_Git_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:RoadMap
 - 2026-12-01 09:33&nbsp;&nbsp; [VitePress](/0568_Tools_Github_Pages_VitePress)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:VitePress
 - 2026-12-01 09:33&nbsp;&nbsp; [Hugo](/0567_Tools_Github_Pages_Hugo)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:Hugo
 - 2026-12-01 09:33&nbsp;&nbsp; [自定义域名](/0566_Tools_Github_Pages_CustomDomain)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:CustomDomain
