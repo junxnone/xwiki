@@ -5428,6 +5428,105 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Tools Git show",
+      "group": 3,
+      "title": "show",
+      "url": "https://junxnone.github.io/xwiki/#/0788_Tools_Git_show",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git blame",
+      "group": 3,
+      "title": "blame",
+      "url": "https://junxnone.github.io/xwiki/#/0789_Tools_Git_blame",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git Pickaxe",
+      "group": 3,
+      "title": "Pickaxe",
+      "url": "https://junxnone.github.io/xwiki/#/0790_Tools_Git_Pickaxe",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git grep",
+      "group": 3,
+      "title": "grep",
+      "url": "https://junxnone.github.io/xwiki/#/0791_Tools_Git_grep",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git Compare",
+      "group": 3,
+      "title": "Compare",
+      "url": "https://junxnone.github.io/xwiki/#/0792_Tools_Git_Compare",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git amend",
+      "group": 3,
+      "title": "amend",
+      "url": "https://junxnone.github.io/xwiki/#/0793_Tools_Git_amend",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git clean",
+      "group": 3,
+      "title": "clean",
+      "url": "https://junxnone.github.io/xwiki/#/0794_Tools_Git_clean",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git UndoPushed",
+      "group": 3,
+      "title": "UndoPushed",
+      "url": "https://junxnone.github.io/xwiki/#/0795_Tools_Git_UndoPushed",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git CaseRename",
+      "group": 3,
+      "title": "CaseRename",
+      "url": "https://junxnone.github.io/xwiki/#/0796_Tools_Git_CaseRename",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git filemode",
+      "group": 3,
+      "title": "filemode",
+      "url": "https://junxnone.github.io/xwiki/#/0797_Tools_Git_filemode",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git Encoding",
+      "group": 3,
+      "title": "Encoding",
+      "url": "https://junxnone.github.io/xwiki/#/0798_Tools_Git_Encoding",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -8723,6 +8822,83 @@
     {
       "source": "xwiki Tools Git",
       "target": "xwiki Tools Git ShallowClone",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git show",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git blame",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git Pickaxe",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git grep",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git Compare",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git amend",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git clean",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git UndoPushed",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git CaseRename",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git filemode",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git Encoding",
       "value": 3,
       "visible": true,
       "expand": true

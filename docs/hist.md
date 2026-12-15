@@ -4,6 +4,17 @@
 
 #### **Created**
 
+- 2026-12-15 17:39&nbsp;&nbsp; [Encoding](/0798_Tools_Git_Encoding)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Encoding
+- 2026-12-15 17:39&nbsp;&nbsp; [filemode](/0797_Tools_Git_filemode)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:filemode
+- 2026-12-15 17:39&nbsp;&nbsp; [CaseRename](/0796_Tools_Git_CaseRename)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:CaseRename
+- 2026-12-15 17:39&nbsp;&nbsp; [UndoPushed](/0795_Tools_Git_UndoPushed)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:UndoPushed
+- 2026-12-15 17:39&nbsp;&nbsp; [clean](/0794_Tools_Git_clean)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:clean
+- 2026-12-15 17:39&nbsp;&nbsp; [amend](/0793_Tools_Git_amend)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:amend
+- 2026-12-15 17:38&nbsp;&nbsp; [Compare](/0792_Tools_Git_Compare)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Compare
+- 2026-12-15 17:38&nbsp;&nbsp; [grep](/0791_Tools_Git_grep)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:grep
+- 2026-12-15 17:38&nbsp;&nbsp; [Pickaxe](/0790_Tools_Git_Pickaxe)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Pickaxe
+- 2026-12-15 17:38&nbsp;&nbsp; [blame](/0789_Tools_Git_blame)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:blame
+- 2026-12-15 17:38&nbsp;&nbsp; [show](/0788_Tools_Git_show)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:show
 - 2026-12-15 17:37&nbsp;&nbsp; [ShallowClone](/0787_Tools_Git_ShallowClone)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ShallowClone
 - 2026-12-15 17:37&nbsp;&nbsp; [Remote](/0786_Tools_Git_Remote)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Remote
 - 2026-12-15 17:37&nbsp;&nbsp; [CommitMessage](/0785_Tools_Git_CommitMessage)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:CommitMessage
@@ -739,6 +750,17 @@
 
 #### **Updated**
 
+- 2026-12-15 17:39&nbsp;&nbsp; [Encoding](/0798_Tools_Git_Encoding)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Encoding
+- 2026-12-15 17:39&nbsp;&nbsp; [filemode](/0797_Tools_Git_filemode)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:filemode
+- 2026-12-15 17:39&nbsp;&nbsp; [CaseRename](/0796_Tools_Git_CaseRename)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:CaseRename
+- 2026-12-15 17:39&nbsp;&nbsp; [UndoPushed](/0795_Tools_Git_UndoPushed)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:UndoPushed
+- 2026-12-15 17:39&nbsp;&nbsp; [clean](/0794_Tools_Git_clean)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:clean
+- 2026-12-15 17:39&nbsp;&nbsp; [amend](/0793_Tools_Git_amend)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:amend
+- 2026-12-15 17:38&nbsp;&nbsp; [Compare](/0792_Tools_Git_Compare)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Compare
+- 2026-12-15 17:38&nbsp;&nbsp; [grep](/0791_Tools_Git_grep)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:grep
+- 2026-12-15 17:38&nbsp;&nbsp; [Pickaxe](/0790_Tools_Git_Pickaxe)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Pickaxe
+- 2026-12-15 17:38&nbsp;&nbsp; [blame](/0789_Tools_Git_blame)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:blame
+- 2026-12-15 17:38&nbsp;&nbsp; [show](/0788_Tools_Git_show)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:show
 - 2026-12-15 17:37&nbsp;&nbsp; [ShallowClone](/0787_Tools_Git_ShallowClone)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ShallowClone
 - 2026-12-15 17:37&nbsp;&nbsp; [Remote](/0786_Tools_Git_Remote)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Remote
 - 2026-12-15 17:37&nbsp;&nbsp; [CommitMessage](/0785_Tools_Git_CommitMessage)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:CommitMessage
