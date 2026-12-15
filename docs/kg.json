@@ -5977,6 +5977,15 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Tools Git FixAuthor",
+      "group": 3,
+      "title": "FixAuthor",
+      "url": "https://junxnone.github.io/xwiki/#/0849_Tools_Git_FixAuthor",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Tools Git Performance",
       "group": 3,
       "title": "Performance",
@@ -5990,6 +5999,15 @@
       "group": 3,
       "title": "FSMonitor",
       "url": "https://junxnone.github.io/xwiki/#/0851_Tools_Git_FSMonitor",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git CIClone",
+      "group": 3,
+      "title": "CIClone",
+      "url": "https://junxnone.github.io/xwiki/#/0852_Tools_Git_CIClone",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -9723,6 +9741,13 @@
     },
     {
       "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git FixAuthor",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
       "target": "xwiki Tools Git Performance",
       "value": 3,
       "visible": true,
@@ -9731,6 +9756,13 @@
     {
       "source": "xwiki Tools Git",
       "target": "xwiki Tools Git FSMonitor",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git CIClone",
       "value": 3,
       "visible": true,
       "expand": true

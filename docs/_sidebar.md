@@ -205,6 +205,7 @@
     - [init clone add commit](/0457_Tools_Git_Basic)
     - [BranchCleanup](/0801_Tools_Git_BranchCleanup)
     - [BranchNaming](/0799_Tools_Git_BranchNaming)
+    - [CIClone](/0852_Tools_Git_CIClone)
     - [CaseRename](/0796_Tools_Git_CaseRename)
     - [CentralizedWorkflow](/0808_Tools_Git_CentralizedWorkflow)
     - [Changelog](/0815_Tools_Git_Changelog)
@@ -223,6 +224,7 @@
     - [FalseDiff](/0848_Tools_Git_FalseDiff)
     - [FeatureBranch](/0809_Tools_Git_FeatureBranch)
     - [FilterRepo](/0807_Tools_Git_FilterRepo)
+    - [FixAuthor](/0849_Tools_Git_FixAuthor)
     - [Git Flow](/0467_Tools_Git_Flow)
     - [ForkPR](/0811_Tools_Git_ForkPR)
     - [FormatPatch](/0824_Tools_Git_FormatPatch)
@@ -864,4 +866,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1750471215</sub></kbd>
+<kbd><sub>@1750581215</sub></kbd>
