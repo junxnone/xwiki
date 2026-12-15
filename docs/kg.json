@@ -6148,6 +6148,123 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Tools Git CIDesign",
+      "group": 3,
+      "title": "CIDesign",
+      "url": "https://junxnone.github.io/xwiki/#/0873_Tools_Git_CIDesign",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git AutoRelease",
+      "group": 3,
+      "title": "AutoRelease",
+      "url": "https://junxnone.github.io/xwiki/#/0874_Tools_Git_AutoRelease",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git BotCommit",
+      "group": 3,
+      "title": "BotCommit",
+      "url": "https://junxnone.github.io/xwiki/#/0875_Tools_Git_BotCommit",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git CICost",
+      "group": 3,
+      "title": "CICost",
+      "url": "https://junxnone.github.io/xwiki/#/0876_Tools_Git_CICost",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git GUI",
+      "group": 3,
+      "title": "GUI",
+      "url": "https://junxnone.github.io/xwiki/#/0877_Tools_Git_GUI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git VSCode",
+      "group": 3,
+      "title": "VSCode",
+      "url": "https://junxnone.github.io/xwiki/#/0878_Tools_Git_VSCode",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git lazygit",
+      "group": 3,
+      "title": "lazygit",
+      "url": "https://junxnone.github.io/xwiki/#/0879_Tools_Git_lazygit",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git Prompt",
+      "group": 3,
+      "title": "Prompt",
+      "url": "https://junxnone.github.io/xwiki/#/0880_Tools_Git_Prompt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git DocsCollab",
+      "group": 3,
+      "title": "DocsCollab",
+      "url": "https://junxnone.github.io/xwiki/#/0881_Tools_Git_DocsCollab",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git Dotfiles",
+      "group": 3,
+      "title": "Dotfiles",
+      "url": "https://junxnone.github.io/xwiki/#/0882_Tools_Git_Dotfiles",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git DVC",
+      "group": 3,
+      "title": "DVC",
+      "url": "https://junxnone.github.io/xwiki/#/0883_Tools_Git_DVC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git OtherVCS",
+      "group": 3,
+      "title": "OtherVCS",
+      "url": "https://junxnone.github.io/xwiki/#/0884_Tools_Git_OtherVCS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git SVNMigrate",
+      "group": 3,
+      "title": "SVNMigrate",
+      "url": "https://junxnone.github.io/xwiki/#/0885_Tools_Git_SVNMigrate",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -7268,6 +7385,42 @@
       "group": 4,
       "title": "Actions",
       "url": "https://junxnone.github.io/xwiki/#/0861_Tools_Github_Pages_Actions",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github actions Triggers",
+      "group": 4,
+      "title": "Triggers",
+      "url": "https://junxnone.github.io/xwiki/#/0869_Tools_Github_actions_Triggers",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github actions Reusable",
+      "group": 4,
+      "title": "Reusable",
+      "url": "https://junxnone.github.io/xwiki/#/0870_Tools_Github_actions_Reusable",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github actions Secrets",
+      "group": 4,
+      "title": "Secrets",
+      "url": "https://junxnone.github.io/xwiki/#/0871_Tools_Github_actions_Secrets",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github actions Debug",
+      "group": 4,
+      "title": "Debug",
+      "url": "https://junxnone.github.io/xwiki/#/0872_Tools_Github_actions_Debug",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -10017,6 +10170,97 @@
       "expand": true
     },
     {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git CIDesign",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git AutoRelease",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git BotCommit",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git CICost",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git GUI",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git VSCode",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git lazygit",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git Prompt",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git DocsCollab",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git Dotfiles",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git DVC",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git OtherVCS",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git SVNMigrate",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Tools Gitlab",
       "target": "xwiki Tools Gitlab CICD",
       "value": 3,
@@ -11426,6 +11670,34 @@
     {
       "source": "xwiki Tools Github actions",
       "target": "xwiki Tools Github actions SelfHosted",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github actions",
+      "target": "xwiki Tools Github actions Triggers",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github actions",
+      "target": "xwiki Tools Github actions Reusable",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github actions",
+      "target": "xwiki Tools Github actions Secrets",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github actions",
+      "target": "xwiki Tools Github actions Debug",
       "value": 4,
       "visible": true,
       "expand": true

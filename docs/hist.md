@@ -4,6 +4,23 @@
 
 #### **Created**
 
+- 2026-12-15 17:59&nbsp;&nbsp; [SVNMigrate](/0885_Tools_Git_SVNMigrate)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SVNMigrate
+- 2026-12-15 17:59&nbsp;&nbsp; [OtherVCS](/0884_Tools_Git_OtherVCS)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:OtherVCS
+- 2026-12-15 17:59&nbsp;&nbsp; [DVC](/0883_Tools_Git_DVC)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:DVC
+- 2026-12-15 17:59&nbsp;&nbsp; [Dotfiles](/0882_Tools_Git_Dotfiles)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Dotfiles
+- 2026-12-15 17:59&nbsp;&nbsp; [DocsCollab](/0881_Tools_Git_DocsCollab)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:DocsCollab
+- 2026-12-15 17:59&nbsp;&nbsp; [Prompt](/0880_Tools_Git_Prompt)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Prompt
+- 2026-12-15 17:59&nbsp;&nbsp; [lazygit](/0879_Tools_Git_lazygit)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:lazygit
+- 2026-12-15 17:59&nbsp;&nbsp; [VSCode](/0878_Tools_Git_VSCode)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:VSCode
+- 2026-12-15 17:59&nbsp;&nbsp; [GUI](/0877_Tools_Git_GUI)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:GUI
+- 2026-12-15 17:58&nbsp;&nbsp; [CICost](/0876_Tools_Git_CICost)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:CICost
+- 2026-12-15 17:58&nbsp;&nbsp; [BotCommit](/0875_Tools_Git_BotCommit)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:BotCommit
+- 2026-12-15 17:58&nbsp;&nbsp; [AutoRelease](/0874_Tools_Git_AutoRelease)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:AutoRelease
+- 2026-12-15 17:58&nbsp;&nbsp; [CIDesign](/0873_Tools_Git_CIDesign)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:CIDesign
+- 2026-12-15 17:58&nbsp;&nbsp; [Debug](/0872_Tools_Github_actions_Debug)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Debug
+- 2026-12-15 17:58&nbsp;&nbsp; [Secrets](/0871_Tools_Github_actions_Secrets)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Secrets
+- 2026-12-15 17:58&nbsp;&nbsp; [Reusable](/0870_Tools_Github_actions_Reusable)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Reusable
+- 2026-12-15 17:58&nbsp;&nbsp; [Triggers](/0869_Tools_Github_actions_Triggers)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Triggers
 - 2026-12-15 17:54&nbsp;&nbsp; [Platforms](/0868_Tools_Git_Platforms)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Platforms
 - 2026-12-15 17:54&nbsp;&nbsp; [Gitee](/0867_Tools_Git_Gitee)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Gitee
 - 2026-12-15 17:54&nbsp;&nbsp; [BitbucketAzure](/0866_Tools_Git_BitbucketAzure)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:BitbucketAzure
@@ -820,6 +837,23 @@
 
 #### **Updated**
 
+- 2026-12-15 17:59&nbsp;&nbsp; [SVNMigrate](/0885_Tools_Git_SVNMigrate)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SVNMigrate
+- 2026-12-15 17:59&nbsp;&nbsp; [OtherVCS](/0884_Tools_Git_OtherVCS)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:OtherVCS
+- 2026-12-15 17:59&nbsp;&nbsp; [DVC](/0883_Tools_Git_DVC)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:DVC
+- 2026-12-15 17:59&nbsp;&nbsp; [Dotfiles](/0882_Tools_Git_Dotfiles)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Dotfiles
+- 2026-12-15 17:59&nbsp;&nbsp; [DocsCollab](/0881_Tools_Git_DocsCollab)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:DocsCollab
+- 2026-12-15 17:59&nbsp;&nbsp; [Prompt](/0880_Tools_Git_Prompt)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Prompt
+- 2026-12-15 17:59&nbsp;&nbsp; [lazygit](/0879_Tools_Git_lazygit)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:lazygit
+- 2026-12-15 17:59&nbsp;&nbsp; [VSCode](/0878_Tools_Git_VSCode)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:VSCode
+- 2026-12-15 17:59&nbsp;&nbsp; [GUI](/0877_Tools_Git_GUI)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:GUI
+- 2026-12-15 17:58&nbsp;&nbsp; [CICost](/0876_Tools_Git_CICost)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:CICost
+- 2026-12-15 17:58&nbsp;&nbsp; [BotCommit](/0875_Tools_Git_BotCommit)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:BotCommit
+- 2026-12-15 17:58&nbsp;&nbsp; [AutoRelease](/0874_Tools_Git_AutoRelease)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:AutoRelease
+- 2026-12-15 17:58&nbsp;&nbsp; [CIDesign](/0873_Tools_Git_CIDesign)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:CIDesign
+- 2026-12-15 17:58&nbsp;&nbsp; [Debug](/0872_Tools_Github_actions_Debug)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Debug
+- 2026-12-15 17:58&nbsp;&nbsp; [Secrets](/0871_Tools_Github_actions_Secrets)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Secrets
+- 2026-12-15 17:58&nbsp;&nbsp; [Reusable](/0870_Tools_Github_actions_Reusable)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Reusable
+- 2026-12-15 17:58&nbsp;&nbsp; [Triggers](/0869_Tools_Github_actions_Triggers)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Triggers
 - 2026-12-15 17:54&nbsp;&nbsp; [Platforms](/0868_Tools_Git_Platforms)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Platforms
 - 2026-12-15 17:54&nbsp;&nbsp; [Gitee](/0867_Tools_Git_Gitee)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Gitee
 - 2026-12-15 17:54&nbsp;&nbsp; [BitbucketAzure](/0866_Tools_Git_BitbucketAzure)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:BitbucketAzure
