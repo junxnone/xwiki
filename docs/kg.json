@@ -5725,6 +5725,69 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Tools Git subtree",
+      "group": 3,
+      "title": "subtree",
+      "url": "https://junxnone.github.io/xwiki/#/0821_Tools_Git_subtree",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git PartialClone",
+      "group": 3,
+      "title": "PartialClone",
+      "url": "https://junxnone.github.io/xwiki/#/0822_Tools_Git_PartialClone",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git Monorepo",
+      "group": 3,
+      "title": "Monorepo",
+      "url": "https://junxnone.github.io/xwiki/#/0823_Tools_Git_Monorepo",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git FormatPatch",
+      "group": 3,
+      "title": "FormatPatch",
+      "url": "https://junxnone.github.io/xwiki/#/0824_Tools_Git_FormatPatch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git bundle",
+      "group": 3,
+      "title": "bundle",
+      "url": "https://junxnone.github.io/xwiki/#/0825_Tools_Git_bundle",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git Husky",
+      "group": 3,
+      "title": "Husky",
+      "url": "https://junxnone.github.io/xwiki/#/0826_Tools_Git_Husky",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git PreCommitChecks",
+      "group": 3,
+      "title": "PreCommitChecks",
+      "url": "https://junxnone.github.io/xwiki/#/0827_Tools_Git_PreCommitChecks",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -9251,6 +9314,55 @@
     {
       "source": "xwiki Tools Git",
       "target": "xwiki Tools Git SquashMerge",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git subtree",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git PartialClone",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git Monorepo",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git FormatPatch",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git bundle",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git Husky",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git PreCommitChecks",
       "value": 3,
       "visible": true,
       "expand": true

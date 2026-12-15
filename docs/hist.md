@@ -4,6 +4,13 @@
 
 #### **Created**
 
+- 2026-12-15 17:46&nbsp;&nbsp; [PreCommitChecks](/0827_Tools_Git_PreCommitChecks)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:PreCommitChecks
+- 2026-12-15 17:46&nbsp;&nbsp; [Husky](/0826_Tools_Git_Husky)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Husky
+- 2026-12-15 17:46&nbsp;&nbsp; [bundle](/0825_Tools_Git_bundle)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:bundle
+- 2026-12-15 17:46&nbsp;&nbsp; [FormatPatch](/0824_Tools_Git_FormatPatch)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:FormatPatch
+- 2026-12-15 17:46&nbsp;&nbsp; [Monorepo](/0823_Tools_Git_Monorepo)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Monorepo
+- 2026-12-15 17:46&nbsp;&nbsp; [PartialClone](/0822_Tools_Git_PartialClone)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:PartialClone
+- 2026-12-15 17:46&nbsp;&nbsp; [subtree](/0821_Tools_Git_subtree)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:subtree
 - 2026-12-15 17:43&nbsp;&nbsp; [SquashMerge](/0820_Tools_Git_SquashMerge)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SquashMerge
 - 2026-12-15 17:43&nbsp;&nbsp; [SmallCommits](/0819_Tools_Git_SmallCommits)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SmallCommits
 - 2026-12-15 17:43&nbsp;&nbsp; [ReviewChecklist](/0818_Tools_Git_ReviewChecklist)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ReviewChecklist
@@ -772,6 +779,13 @@
 
 #### **Updated**
 
+- 2026-12-15 17:46&nbsp;&nbsp; [PreCommitChecks](/0827_Tools_Git_PreCommitChecks)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:PreCommitChecks
+- 2026-12-15 17:46&nbsp;&nbsp; [Husky](/0826_Tools_Git_Husky)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Husky
+- 2026-12-15 17:46&nbsp;&nbsp; [bundle](/0825_Tools_Git_bundle)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:bundle
+- 2026-12-15 17:46&nbsp;&nbsp; [FormatPatch](/0824_Tools_Git_FormatPatch)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:FormatPatch
+- 2026-12-15 17:46&nbsp;&nbsp; [Monorepo](/0823_Tools_Git_Monorepo)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Monorepo
+- 2026-12-15 17:46&nbsp;&nbsp; [PartialClone](/0822_Tools_Git_PartialClone)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:PartialClone
+- 2026-12-15 17:46&nbsp;&nbsp; [subtree](/0821_Tools_Git_subtree)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:subtree
 - 2026-12-15 17:43&nbsp;&nbsp; [SquashMerge](/0820_Tools_Git_SquashMerge)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SquashMerge
 - 2026-12-15 17:43&nbsp;&nbsp; [SmallCommits](/0819_Tools_Git_SmallCommits)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SmallCommits
 - 2026-12-15 17:43&nbsp;&nbsp; [ReviewChecklist](/0818_Tools_Git_ReviewChecklist)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ReviewChecklist
