@@ -321,16 +321,25 @@
         - [部署到 Gitee](/0172_Tools_Github_Pages_BaiduMap_Issues)
       - [Geojson Map](/0177_Tools_Github_Pages_GeojsonMap)
       - [Markline](/0131_Tools_Github_Pages_Markline)
+      - [Actions](/0861_Tools_Github_Pages_Actions)
       - [自定义域名](/0566_Tools_Github_Pages_CustomDomain)
       - [Hugo](/0567_Tools_Github_Pages_Hugo)
       - [VitePress](/0568_Tools_Github_Pages_VitePress)
     - [backup](/0121_Tools_Github_backup)
     - [ChromeExtensions](/0124_Tools_Github_ChromeExtensions)
       - [Sourcegraph](/0125_Tools_Github_ChromeExtensions_Sourcegraph)
+    - [API](/0855_Tools_Github_API)
+    - [Apps](/0857_Tools_Github_Apps)
     - [gh CLI](/0478_Tools_Github_CLI)
     - [Code Review](/0480_Tools_Github_CodeReview)
+    - [Codespaces](/0859_Tools_Github_Codespaces)
+    - [Dependabot](/0858_Tools_Github_Dependabot)
+    - [Discussions](/0853_Tools_Github_Discussions)
     - [Issues 与 Projects](/0479_Tools_Github_Issues)
+    - [Packages](/0860_Tools_Github_Packages)
+    - [Permissions](/0854_Tools_Github_Permissions)
     - [Releases](/0481_Tools_Github_Releases)
+    - [Webhooks](/0856_Tools_Github_Webhooks)
   - [Gitlab](/0133_Tools_Gitlab)
     - [CICD](/0134_Tools_Gitlab_CICD)
     - [GitLab Runner](/0482_Tools_Gitlab_Runner)
@@ -866,4 +875,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1750581215</sub></kbd>
+<kbd><sub>@1753121215</sub></kbd>

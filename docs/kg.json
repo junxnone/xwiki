@@ -6013,6 +6013,78 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Tools Github Discussions",
+      "group": 3,
+      "title": "Discussions",
+      "url": "https://junxnone.github.io/xwiki/#/0853_Tools_Github_Discussions",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github Permissions",
+      "group": 3,
+      "title": "Permissions",
+      "url": "https://junxnone.github.io/xwiki/#/0854_Tools_Github_Permissions",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github API",
+      "group": 3,
+      "title": "API",
+      "url": "https://junxnone.github.io/xwiki/#/0855_Tools_Github_API",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github Webhooks",
+      "group": 3,
+      "title": "Webhooks",
+      "url": "https://junxnone.github.io/xwiki/#/0856_Tools_Github_Webhooks",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github Apps",
+      "group": 3,
+      "title": "Apps",
+      "url": "https://junxnone.github.io/xwiki/#/0857_Tools_Github_Apps",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github Dependabot",
+      "group": 3,
+      "title": "Dependabot",
+      "url": "https://junxnone.github.io/xwiki/#/0858_Tools_Github_Dependabot",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github Codespaces",
+      "group": 3,
+      "title": "Codespaces",
+      "url": "https://junxnone.github.io/xwiki/#/0859_Tools_Github_Codespaces",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github Packages",
+      "group": 3,
+      "title": "Packages",
+      "url": "https://junxnone.github.io/xwiki/#/0860_Tools_Github_Packages",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -7124,6 +7196,15 @@
       "group": 4,
       "title": "推理效率：投机解码 量化硬件支持 端侧约束与每 token 成本",
       "url": "https://junxnone.github.io/xwiki/#/0765_Hardware_AI_Inference_Efficiency",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github Pages Actions",
+      "group": 4,
+      "title": "Actions",
+      "url": "https://junxnone.github.io/xwiki/#/0861_Tools_Github_Pages_Actions",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -9768,6 +9849,62 @@
       "expand": true
     },
     {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Github Discussions",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Github Permissions",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Github API",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Github Webhooks",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Github Apps",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Github Dependabot",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Github Codespaces",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Github Packages",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Tools Gitlab",
       "target": "xwiki Tools Gitlab CICD",
       "value": 3,
@@ -10218,6 +10355,62 @@
     {
       "source": "xwiki Tools Github",
       "target": "xwiki Tools Github Releases",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github",
+      "target": "xwiki Tools Github Discussions",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github",
+      "target": "xwiki Tools Github Permissions",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github",
+      "target": "xwiki Tools Github API",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github",
+      "target": "xwiki Tools Github Webhooks",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github",
+      "target": "xwiki Tools Github Apps",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github",
+      "target": "xwiki Tools Github Dependabot",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github",
+      "target": "xwiki Tools Github Codespaces",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github",
+      "target": "xwiki Tools Github Packages",
       "value": 3,
       "visible": true,
       "expand": true
@@ -11191,6 +11384,13 @@
     {
       "source": "xwiki Tools Github Pages",
       "target": "xwiki Tools Github Pages VitePress",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github Pages",
+      "target": "xwiki Tools Github Pages Actions",
       "value": 4,
       "visible": true,
       "expand": true
