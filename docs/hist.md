@@ -31,56 +31,56 @@
 - 2026-12-15 17:52&nbsp;&nbsp; [Actions](/0861_Tools_Github_Pages_Actions)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:Actions
 - 2026-12-15 17:52&nbsp;&nbsp; [Packages](/0860_Tools_Github_Packages)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Packages
 - 2026-12-15 17:52&nbsp;&nbsp; [Codespaces](/0859_Tools_Github_Codespaces)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Codespaces
-- 2026-12-15 17:52&nbsp;&nbsp; [Dependabot](/0858_Tools_Github_Dependabot)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Dependabot
-- 2026-12-15 17:52&nbsp;&nbsp; [Apps](/0857_Tools_Github_Apps)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Apps
+- 2026-12-15 17:52&nbsp;&nbsp; [Dependabot 与密钥扫描](/0858_Tools_Github_Dependabot)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Dependabot
+- 2026-12-15 17:52&nbsp;&nbsp; [GitHub Apps 与 OAuth](/0857_Tools_Github_Apps)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Apps
 - 2026-12-15 17:52&nbsp;&nbsp; [Webhooks](/0856_Tools_Github_Webhooks)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Webhooks
-- 2026-12-15 17:52&nbsp;&nbsp; [API](/0855_Tools_Github_API)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:API
-- 2026-12-15 17:52&nbsp;&nbsp; [Permissions](/0854_Tools_Github_Permissions)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Permissions
-- 2026-12-15 17:52&nbsp;&nbsp; [Discussions](/0853_Tools_Github_Discussions)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Discussions
-- 2026-12-15 17:50&nbsp;&nbsp; [CIClone](/0852_Tools_Git_CIClone)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:CIClone
-- 2026-12-15 17:50&nbsp;&nbsp; [FSMonitor](/0851_Tools_Git_FSMonitor)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:FSMonitor
-- 2026-12-15 17:50&nbsp;&nbsp; [Performance](/0850_Tools_Git_Performance)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Performance
-- 2026-12-15 17:50&nbsp;&nbsp; [FixAuthor](/0849_Tools_Git_FixAuthor)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:FixAuthor
-- 2026-12-15 17:50&nbsp;&nbsp; [FalseDiff](/0848_Tools_Git_FalseDiff)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:FalseDiff
-- 2026-12-15 17:49&nbsp;&nbsp; [Recover](/0847_Tools_Git_Recover)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Recover
-- 2026-12-15 17:49&nbsp;&nbsp; [LostChanges](/0846_Tools_Git_LostChanges)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:LostChanges
-- 2026-12-15 17:49&nbsp;&nbsp; [DetachedHEAD](/0845_Tools_Git_DetachedHEAD)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:DetachedHEAD
-- 2026-12-15 17:49&nbsp;&nbsp; [PushAuth](/0844_Tools_Git_PushAuth)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:PushAuth
-- 2026-12-15 17:49&nbsp;&nbsp; [RejectedPush](/0843_Tools_Git_RejectedPush)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:RejectedPush
-- 2026-12-15 17:49&nbsp;&nbsp; [Mirror](/0842_Tools_Git_Mirror)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Mirror
-- 2026-12-15 17:49&nbsp;&nbsp; [Migrate](/0841_Tools_Git_Migrate)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Migrate
-- 2026-12-15 17:49&nbsp;&nbsp; [LeakedSecrets](/0840_Tools_Git_LeakedSecrets)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:LeakedSecrets
-- 2026-12-15 17:49&nbsp;&nbsp; [fsck](/0839_Tools_Git_fsck)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:fsck
-- 2026-12-15 17:49&nbsp;&nbsp; [LargeFiles](/0838_Tools_Git_LargeFiles)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:LargeFiles
-- 2026-12-15 17:49&nbsp;&nbsp; [RepoSize](/0837_Tools_Git_RepoSize)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:RepoSize
-- 2026-12-15 17:49&nbsp;&nbsp; [CommitGraph](/0836_Tools_Git_CommitGraph)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:CommitGraph
-- 2026-12-15 17:49&nbsp;&nbsp; [Refspec](/0835_Tools_Git_Refspec)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Refspec
-- 2026-12-15 17:49&nbsp;&nbsp; [Protocol](/0834_Tools_Git_Protocol)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Protocol
-- 2026-12-15 17:49&nbsp;&nbsp; [ManualCommit](/0833_Tools_Git_ManualCommit)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ManualCommit
-- 2026-12-15 17:49&nbsp;&nbsp; [PlumbingCmds](/0832_Tools_Git_PlumbingCmds)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:PlumbingCmds
-- 2026-12-15 17:49&nbsp;&nbsp; [Plumbing](/0831_Tools_Git_Plumbing)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Plumbing
-- 2026-12-15 17:49&nbsp;&nbsp; [gc](/0830_Tools_Git_gc)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:gc
-- 2026-12-15 17:49&nbsp;&nbsp; [Index](/0829_Tools_Git_Index)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Index
-- 2026-12-15 17:49&nbsp;&nbsp; [SHA](/0828_Tools_Git_SHA)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SHA
-- 2026-12-15 17:46&nbsp;&nbsp; [PreCommitChecks](/0827_Tools_Git_PreCommitChecks)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:PreCommitChecks
-- 2026-12-15 17:46&nbsp;&nbsp; [Husky](/0826_Tools_Git_Husky)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Husky
-- 2026-12-15 17:46&nbsp;&nbsp; [bundle](/0825_Tools_Git_bundle)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:bundle
-- 2026-12-15 17:46&nbsp;&nbsp; [FormatPatch](/0824_Tools_Git_FormatPatch)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:FormatPatch
-- 2026-12-15 17:46&nbsp;&nbsp; [Monorepo](/0823_Tools_Git_Monorepo)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Monorepo
-- 2026-12-15 17:46&nbsp;&nbsp; [PartialClone](/0822_Tools_Git_PartialClone)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:PartialClone
-- 2026-12-15 17:46&nbsp;&nbsp; [subtree](/0821_Tools_Git_subtree)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:subtree
-- 2026-12-15 17:43&nbsp;&nbsp; [SquashMerge](/0820_Tools_Git_SquashMerge)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SquashMerge
-- 2026-12-15 17:43&nbsp;&nbsp; [SmallCommits](/0819_Tools_Git_SmallCommits)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SmallCommits
-- 2026-12-15 17:43&nbsp;&nbsp; [ReviewChecklist](/0818_Tools_Git_ReviewChecklist)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ReviewChecklist
-- 2026-12-15 17:43&nbsp;&nbsp; [PRPractice](/0817_Tools_Git_PRPractice)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:PRPractice
-- 2026-12-15 17:43&nbsp;&nbsp; [Signing](/0816_Tools_Git_Signing)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Signing
-- 2026-12-15 17:43&nbsp;&nbsp; [Changelog](/0815_Tools_Git_Changelog)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Changelog
-- 2026-12-15 17:43&nbsp;&nbsp; [SemVer](/0814_Tools_Git_SemVer)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SemVer
-- 2026-12-15 17:43&nbsp;&nbsp; [Codeowners](/0813_Tools_Git_Codeowners)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Codeowners
-- 2026-12-15 17:43&nbsp;&nbsp; [ReleaseBranch](/0812_Tools_Git_ReleaseBranch)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ReleaseBranch
-- 2026-12-15 17:43&nbsp;&nbsp; [ForkPR](/0811_Tools_Git_ForkPR)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ForkPR
-- 2026-12-15 17:43&nbsp;&nbsp; [GithubFlow](/0810_Tools_Git_GithubFlow)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:GithubFlow
-- 2026-12-15 17:43&nbsp;&nbsp; [FeatureBranch](/0809_Tools_Git_FeatureBranch)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:FeatureBranch
+- 2026-12-15 17:52&nbsp;&nbsp; [GitHub REST API 与 GraphQL](/0855_Tools_Github_API)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:API
+- 2026-12-15 17:52&nbsp;&nbsp; [仓库权限与团队](/0854_Tools_Github_Permissions)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Permissions
+- 2026-12-15 17:52&nbsp;&nbsp; [Discussions 与 Wiki](/0853_Tools_Github_Discussions)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Discussions
+- 2026-12-15 17:50&nbsp;&nbsp; [浅克隆与稀疏检出加速 CI](/0852_Tools_Git_CIClone)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:CIClone
+- 2026-12-15 17:50&nbsp;&nbsp; [fsmonitor 与 untracked cache](/0851_Tools_Git_FSMonitor)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:FSMonitor
+- 2026-12-15 17:50&nbsp;&nbsp; [大仓库性能优化](/0850_Tools_Git_Performance)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Performance
+- 2026-12-15 17:50&nbsp;&nbsp; [提交者信息批量修正](/0849_Tools_Git_FixAuthor)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:FixAuthor
+- 2026-12-15 17:50&nbsp;&nbsp; [换行符与权限造成的假改动](/0848_Tools_Git_FalseDiff)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:FalseDiff
+- 2026-12-15 17:49&nbsp;&nbsp; [误删分支或提交后恢复](/0847_Tools_Git_Recover)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Recover
+- 2026-12-15 17:49&nbsp;&nbsp; [合并后丢失改动](/0846_Tools_Git_LostChanges)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:LostChanges
+- 2026-12-15 17:49&nbsp;&nbsp; [detached HEAD 状态](/0845_Tools_Git_DetachedHEAD)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:DetachedHEAD
+- 2026-12-15 17:49&nbsp;&nbsp; [推送失败与认证问题](/0844_Tools_Git_PushAuth)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:PushAuth
+- 2026-12-15 17:49&nbsp;&nbsp; [拒绝推送 non-fast-forward](/0843_Tools_Git_RejectedPush)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:RejectedPush
+- 2026-12-15 17:49&nbsp;&nbsp; [备份与镜像](/0842_Tools_Git_Mirror)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Mirror
+- 2026-12-15 17:49&nbsp;&nbsp; [迁移仓库与保留历史](/0841_Tools_Git_Migrate)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Migrate
+- 2026-12-15 17:49&nbsp;&nbsp; [清理泄露的密钥](/0840_Tools_Git_LeakedSecrets)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:LeakedSecrets
+- 2026-12-15 17:49&nbsp;&nbsp; [gc 与 fsck 检查](/0839_Tools_Git_fsck)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:fsck
+- 2026-12-15 17:49&nbsp;&nbsp; [清理大文件 BFG filter-repo](/0838_Tools_Git_LargeFiles)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:LargeFiles
+- 2026-12-15 17:49&nbsp;&nbsp; [仓库体积过大的原因与瘦身](/0837_Tools_Git_RepoSize)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:RepoSize
+- 2026-12-15 17:49&nbsp;&nbsp; [提交图与提交图缓存 commit-graph](/0836_Tools_Git_CommitGraph)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:CommitGraph
+- 2026-12-15 17:49&nbsp;&nbsp; [fetch refspec 详解](/0835_Tools_Git_Refspec)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Refspec
+- 2026-12-15 17:49&nbsp;&nbsp; [传输协议 http ssh git](/0834_Tools_Git_Protocol)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Protocol
+- 2026-12-15 17:49&nbsp;&nbsp; [手工构造一个提交](/0833_Tools_Git_ManualCommit)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ManualCommit
+- 2026-12-15 17:49&nbsp;&nbsp; [cat-file hash-object update-index](/0832_Tools_Git_PlumbingCmds)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:PlumbingCmds
+- 2026-12-15 17:49&nbsp;&nbsp; [plumbing 与 porcelain 命令](/0831_Tools_Git_Plumbing)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Plumbing
+- 2026-12-15 17:49&nbsp;&nbsp; [垃圾回收 gc 与 prune](/0830_Tools_Git_gc)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:gc
+- 2026-12-15 17:49&nbsp;&nbsp; [index 暂存区的结构](/0829_Tools_Git_Index)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Index
+- 2026-12-15 17:49&nbsp;&nbsp; [SHA-1 与 SHA-256](/0828_Tools_Git_SHA)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SHA
+- 2026-12-15 17:46&nbsp;&nbsp; [提交前检查 格式化 与 密钥扫描](/0827_Tools_Git_PreCommitChecks)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:PreCommitChecks
+- 2026-12-15 17:46&nbsp;&nbsp; [husky 与 lint-staged](/0826_Tools_Git_Husky)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Husky
+- 2026-12-15 17:46&nbsp;&nbsp; [git bundle](/0825_Tools_Git_bundle)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:bundle
+- 2026-12-15 17:46&nbsp;&nbsp; [format-patch 与 am](/0824_Tools_Git_FormatPatch)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:FormatPatch
+- 2026-12-15 17:46&nbsp;&nbsp; [monorepo 与 polyrepo](/0823_Tools_Git_Monorepo)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Monorepo
+- 2026-12-15 17:46&nbsp;&nbsp; [部分克隆 partial clone](/0822_Tools_Git_PartialClone)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:PartialClone
+- 2026-12-15 17:46&nbsp;&nbsp; [git subtree](/0821_Tools_Git_subtree)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:subtree
+- 2026-12-15 17:43&nbsp;&nbsp; [Squash merge 与 Rebase merge](/0820_Tools_Git_SquashMerge)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SquashMerge
+- 2026-12-15 17:43&nbsp;&nbsp; [小步提交与大型变更拆分](/0819_Tools_Git_SmallCommits)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SmallCommits
+- 2026-12-15 17:43&nbsp;&nbsp; [代码评审流程与清单](/0818_Tools_Git_ReviewChecklist)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ReviewChecklist
+- 2026-12-15 17:43&nbsp;&nbsp; [Pull Request 最佳实践](/0817_Tools_Git_PRPractice)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:PRPractice
+- 2026-12-15 17:43&nbsp;&nbsp; [签名提交 GPG SSH](/0816_Tools_Git_Signing)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Signing
+- 2026-12-15 17:43&nbsp;&nbsp; [变更日志 CHANGELOG 生成](/0815_Tools_Git_Changelog)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Changelog
+- 2026-12-15 17:43&nbsp;&nbsp; [语义化版本与 Tag 策略](/0814_Tools_Git_SemVer)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SemVer
+- 2026-12-15 17:43&nbsp;&nbsp; [分支保护与代码所有者 CODEOWNERS](/0813_Tools_Git_Codeowners)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Codeowners
+- 2026-12-15 17:43&nbsp;&nbsp; [发布分支与热修复](/0812_Tools_Git_ReleaseBranch)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ReleaseBranch
+- 2026-12-15 17:43&nbsp;&nbsp; [Fork 与 Pull Request 模型](/0811_Tools_Git_ForkPR)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ForkPR
+- 2026-12-15 17:43&nbsp;&nbsp; [GitHub Flow](/0810_Tools_Git_GithubFlow)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:GithubFlow
+- 2026-12-15 17:43&nbsp;&nbsp; [功能分支工作流](/0809_Tools_Git_FeatureBranch)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:FeatureBranch
 - 2026-12-15 17:43&nbsp;&nbsp; [集中式工作流](/0808_Tools_Git_CentralizedWorkflow)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:CentralizedWorkflow
 - 2026-12-15 17:40&nbsp;&nbsp; [filter-repo 改写历史](/0807_Tools_Git_FilterRepo)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:FilterRepo
 - 2026-12-15 17:40&nbsp;&nbsp; [拆分 合并 重排提交](/0806_Tools_Git_RewriteCommits)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:RewriteCommits
@@ -837,6 +837,56 @@
 
 #### **Updated**
 
+- 2026-12-15 18:02&nbsp;&nbsp; [Dependabot 与密钥扫描](/0858_Tools_Github_Dependabot)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Dependabot
+- 2026-12-15 18:02&nbsp;&nbsp; [GitHub Apps 与 OAuth](/0857_Tools_Github_Apps)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Apps
+- 2026-12-15 18:02&nbsp;&nbsp; [Webhooks](/0856_Tools_Github_Webhooks)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Webhooks
+- 2026-12-15 18:02&nbsp;&nbsp; [GitHub REST API 与 GraphQL](/0855_Tools_Github_API)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:API
+- 2026-12-15 18:02&nbsp;&nbsp; [仓库权限与团队](/0854_Tools_Github_Permissions)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Permissions
+- 2026-12-15 18:02&nbsp;&nbsp; [Discussions 与 Wiki](/0853_Tools_Github_Discussions)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Discussions
+- 2026-12-15 18:02&nbsp;&nbsp; [浅克隆与稀疏检出加速 CI](/0852_Tools_Git_CIClone)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:CIClone
+- 2026-12-15 18:02&nbsp;&nbsp; [fsmonitor 与 untracked cache](/0851_Tools_Git_FSMonitor)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:FSMonitor
+- 2026-12-15 18:02&nbsp;&nbsp; [大仓库性能优化](/0850_Tools_Git_Performance)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Performance
+- 2026-12-15 18:01&nbsp;&nbsp; [提交者信息批量修正](/0849_Tools_Git_FixAuthor)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:FixAuthor
+- 2026-12-15 18:01&nbsp;&nbsp; [换行符与权限造成的假改动](/0848_Tools_Git_FalseDiff)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:FalseDiff
+- 2026-12-15 18:01&nbsp;&nbsp; [误删分支或提交后恢复](/0847_Tools_Git_Recover)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Recover
+- 2026-12-15 18:01&nbsp;&nbsp; [合并后丢失改动](/0846_Tools_Git_LostChanges)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:LostChanges
+- 2026-12-15 18:01&nbsp;&nbsp; [detached HEAD 状态](/0845_Tools_Git_DetachedHEAD)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:DetachedHEAD
+- 2026-12-15 18:01&nbsp;&nbsp; [推送失败与认证问题](/0844_Tools_Git_PushAuth)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:PushAuth
+- 2026-12-15 18:01&nbsp;&nbsp; [拒绝推送 non-fast-forward](/0843_Tools_Git_RejectedPush)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:RejectedPush
+- 2026-12-15 18:01&nbsp;&nbsp; [备份与镜像](/0842_Tools_Git_Mirror)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Mirror
+- 2026-12-15 18:01&nbsp;&nbsp; [迁移仓库与保留历史](/0841_Tools_Git_Migrate)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Migrate
+- 2026-12-15 18:01&nbsp;&nbsp; [清理泄露的密钥](/0840_Tools_Git_LeakedSecrets)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:LeakedSecrets
+- 2026-12-15 18:01&nbsp;&nbsp; [gc 与 fsck 检查](/0839_Tools_Git_fsck)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:fsck
+- 2026-12-15 18:01&nbsp;&nbsp; [清理大文件 BFG filter-repo](/0838_Tools_Git_LargeFiles)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:LargeFiles
+- 2026-12-15 18:01&nbsp;&nbsp; [仓库体积过大的原因与瘦身](/0837_Tools_Git_RepoSize)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:RepoSize
+- 2026-12-15 18:01&nbsp;&nbsp; [提交图与提交图缓存 commit-graph](/0836_Tools_Git_CommitGraph)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:CommitGraph
+- 2026-12-15 18:01&nbsp;&nbsp; [fetch refspec 详解](/0835_Tools_Git_Refspec)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Refspec
+- 2026-12-15 18:01&nbsp;&nbsp; [传输协议 http ssh git](/0834_Tools_Git_Protocol)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Protocol
+- 2026-12-15 18:01&nbsp;&nbsp; [手工构造一个提交](/0833_Tools_Git_ManualCommit)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ManualCommit
+- 2026-12-15 18:01&nbsp;&nbsp; [cat-file hash-object update-index](/0832_Tools_Git_PlumbingCmds)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:PlumbingCmds
+- 2026-12-15 18:01&nbsp;&nbsp; [plumbing 与 porcelain 命令](/0831_Tools_Git_Plumbing)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Plumbing
+- 2026-12-15 18:01&nbsp;&nbsp; [垃圾回收 gc 与 prune](/0830_Tools_Git_gc)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:gc
+- 2026-12-15 18:01&nbsp;&nbsp; [index 暂存区的结构](/0829_Tools_Git_Index)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Index
+- 2026-12-15 18:01&nbsp;&nbsp; [SHA-1 与 SHA-256](/0828_Tools_Git_SHA)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SHA
+- 2026-12-15 18:01&nbsp;&nbsp; [提交前检查 格式化 与 密钥扫描](/0827_Tools_Git_PreCommitChecks)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:PreCommitChecks
+- 2026-12-15 18:01&nbsp;&nbsp; [husky 与 lint-staged](/0826_Tools_Git_Husky)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Husky
+- 2026-12-15 18:01&nbsp;&nbsp; [git bundle](/0825_Tools_Git_bundle)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:bundle
+- 2026-12-15 18:01&nbsp;&nbsp; [format-patch 与 am](/0824_Tools_Git_FormatPatch)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:FormatPatch
+- 2026-12-15 18:01&nbsp;&nbsp; [monorepo 与 polyrepo](/0823_Tools_Git_Monorepo)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Monorepo
+- 2026-12-15 18:01&nbsp;&nbsp; [部分克隆 partial clone](/0822_Tools_Git_PartialClone)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:PartialClone
+- 2026-12-15 18:01&nbsp;&nbsp; [git subtree](/0821_Tools_Git_subtree)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:subtree
+- 2026-12-15 18:01&nbsp;&nbsp; [Squash merge 与 Rebase merge](/0820_Tools_Git_SquashMerge)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SquashMerge
+- 2026-12-15 18:01&nbsp;&nbsp; [小步提交与大型变更拆分](/0819_Tools_Git_SmallCommits)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SmallCommits
+- 2026-12-15 18:00&nbsp;&nbsp; [代码评审流程与清单](/0818_Tools_Git_ReviewChecklist)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ReviewChecklist
+- 2026-12-15 18:00&nbsp;&nbsp; [Pull Request 最佳实践](/0817_Tools_Git_PRPractice)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:PRPractice
+- 2026-12-15 18:00&nbsp;&nbsp; [签名提交 GPG SSH](/0816_Tools_Git_Signing)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Signing
+- 2026-12-15 18:00&nbsp;&nbsp; [变更日志 CHANGELOG 生成](/0815_Tools_Git_Changelog)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Changelog
+- 2026-12-15 18:00&nbsp;&nbsp; [语义化版本与 Tag 策略](/0814_Tools_Git_SemVer)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SemVer
+- 2026-12-15 18:00&nbsp;&nbsp; [分支保护与代码所有者 CODEOWNERS](/0813_Tools_Git_Codeowners)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Codeowners
+- 2026-12-15 18:00&nbsp;&nbsp; [发布分支与热修复](/0812_Tools_Git_ReleaseBranch)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ReleaseBranch
+- 2026-12-15 18:00&nbsp;&nbsp; [Fork 与 Pull Request 模型](/0811_Tools_Git_ForkPR)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ForkPR
+- 2026-12-15 18:00&nbsp;&nbsp; [GitHub Flow](/0810_Tools_Git_GithubFlow)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:GithubFlow
+- 2026-12-15 18:00&nbsp;&nbsp; [功能分支工作流](/0809_Tools_Git_FeatureBranch)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:FeatureBranch
 - 2026-12-15 18:00&nbsp;&nbsp; [集中式工作流](/0808_Tools_Git_CentralizedWorkflow)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:CentralizedWorkflow
 - 2026-12-15 18:00&nbsp;&nbsp; [filter-repo 改写历史](/0807_Tools_Git_FilterRepo)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:FilterRepo
 - 2026-12-15 18:00&nbsp;&nbsp; [拆分 合并 重排提交](/0806_Tools_Git_RewriteCommits)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:RewriteCommits
@@ -895,56 +945,6 @@
 - 2026-12-15 17:52&nbsp;&nbsp; [Actions](/0861_Tools_Github_Pages_Actions)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:Actions
 - 2026-12-15 17:52&nbsp;&nbsp; [Packages](/0860_Tools_Github_Packages)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Packages
 - 2026-12-15 17:52&nbsp;&nbsp; [Codespaces](/0859_Tools_Github_Codespaces)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Codespaces
-- 2026-12-15 17:52&nbsp;&nbsp; [Dependabot](/0858_Tools_Github_Dependabot)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Dependabot
-- 2026-12-15 17:52&nbsp;&nbsp; [Apps](/0857_Tools_Github_Apps)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Apps
-- 2026-12-15 17:52&nbsp;&nbsp; [Webhooks](/0856_Tools_Github_Webhooks)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Webhooks
-- 2026-12-15 17:52&nbsp;&nbsp; [API](/0855_Tools_Github_API)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:API
-- 2026-12-15 17:52&nbsp;&nbsp; [Permissions](/0854_Tools_Github_Permissions)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Permissions
-- 2026-12-15 17:52&nbsp;&nbsp; [Discussions](/0853_Tools_Github_Discussions)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Discussions
-- 2026-12-15 17:50&nbsp;&nbsp; [CIClone](/0852_Tools_Git_CIClone)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:CIClone
-- 2026-12-15 17:50&nbsp;&nbsp; [FSMonitor](/0851_Tools_Git_FSMonitor)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:FSMonitor
-- 2026-12-15 17:50&nbsp;&nbsp; [Performance](/0850_Tools_Git_Performance)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Performance
-- 2026-12-15 17:50&nbsp;&nbsp; [FixAuthor](/0849_Tools_Git_FixAuthor)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:FixAuthor
-- 2026-12-15 17:50&nbsp;&nbsp; [FalseDiff](/0848_Tools_Git_FalseDiff)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:FalseDiff
-- 2026-12-15 17:49&nbsp;&nbsp; [Recover](/0847_Tools_Git_Recover)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Recover
-- 2026-12-15 17:49&nbsp;&nbsp; [LostChanges](/0846_Tools_Git_LostChanges)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:LostChanges
-- 2026-12-15 17:49&nbsp;&nbsp; [DetachedHEAD](/0845_Tools_Git_DetachedHEAD)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:DetachedHEAD
-- 2026-12-15 17:49&nbsp;&nbsp; [PushAuth](/0844_Tools_Git_PushAuth)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:PushAuth
-- 2026-12-15 17:49&nbsp;&nbsp; [RejectedPush](/0843_Tools_Git_RejectedPush)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:RejectedPush
-- 2026-12-15 17:49&nbsp;&nbsp; [Mirror](/0842_Tools_Git_Mirror)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Mirror
-- 2026-12-15 17:49&nbsp;&nbsp; [Migrate](/0841_Tools_Git_Migrate)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Migrate
-- 2026-12-15 17:49&nbsp;&nbsp; [LeakedSecrets](/0840_Tools_Git_LeakedSecrets)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:LeakedSecrets
-- 2026-12-15 17:49&nbsp;&nbsp; [fsck](/0839_Tools_Git_fsck)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:fsck
-- 2026-12-15 17:49&nbsp;&nbsp; [LargeFiles](/0838_Tools_Git_LargeFiles)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:LargeFiles
-- 2026-12-15 17:49&nbsp;&nbsp; [RepoSize](/0837_Tools_Git_RepoSize)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:RepoSize
-- 2026-12-15 17:49&nbsp;&nbsp; [CommitGraph](/0836_Tools_Git_CommitGraph)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:CommitGraph
-- 2026-12-15 17:49&nbsp;&nbsp; [Refspec](/0835_Tools_Git_Refspec)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Refspec
-- 2026-12-15 17:49&nbsp;&nbsp; [Protocol](/0834_Tools_Git_Protocol)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Protocol
-- 2026-12-15 17:49&nbsp;&nbsp; [ManualCommit](/0833_Tools_Git_ManualCommit)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ManualCommit
-- 2026-12-15 17:49&nbsp;&nbsp; [PlumbingCmds](/0832_Tools_Git_PlumbingCmds)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:PlumbingCmds
-- 2026-12-15 17:49&nbsp;&nbsp; [Plumbing](/0831_Tools_Git_Plumbing)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Plumbing
-- 2026-12-15 17:49&nbsp;&nbsp; [gc](/0830_Tools_Git_gc)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:gc
-- 2026-12-15 17:49&nbsp;&nbsp; [Index](/0829_Tools_Git_Index)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Index
-- 2026-12-15 17:49&nbsp;&nbsp; [SHA](/0828_Tools_Git_SHA)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SHA
-- 2026-12-15 17:46&nbsp;&nbsp; [PreCommitChecks](/0827_Tools_Git_PreCommitChecks)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:PreCommitChecks
-- 2026-12-15 17:46&nbsp;&nbsp; [Husky](/0826_Tools_Git_Husky)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Husky
-- 2026-12-15 17:46&nbsp;&nbsp; [bundle](/0825_Tools_Git_bundle)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:bundle
-- 2026-12-15 17:46&nbsp;&nbsp; [FormatPatch](/0824_Tools_Git_FormatPatch)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:FormatPatch
-- 2026-12-15 17:46&nbsp;&nbsp; [Monorepo](/0823_Tools_Git_Monorepo)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Monorepo
-- 2026-12-15 17:46&nbsp;&nbsp; [PartialClone](/0822_Tools_Git_PartialClone)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:PartialClone
-- 2026-12-15 17:46&nbsp;&nbsp; [subtree](/0821_Tools_Git_subtree)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:subtree
-- 2026-12-15 17:43&nbsp;&nbsp; [SquashMerge](/0820_Tools_Git_SquashMerge)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SquashMerge
-- 2026-12-15 17:43&nbsp;&nbsp; [SmallCommits](/0819_Tools_Git_SmallCommits)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SmallCommits
-- 2026-12-15 17:43&nbsp;&nbsp; [ReviewChecklist](/0818_Tools_Git_ReviewChecklist)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ReviewChecklist
-- 2026-12-15 17:43&nbsp;&nbsp; [PRPractice](/0817_Tools_Git_PRPractice)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:PRPractice
-- 2026-12-15 17:43&nbsp;&nbsp; [Signing](/0816_Tools_Git_Signing)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Signing
-- 2026-12-15 17:43&nbsp;&nbsp; [Changelog](/0815_Tools_Git_Changelog)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Changelog
-- 2026-12-15 17:43&nbsp;&nbsp; [SemVer](/0814_Tools_Git_SemVer)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SemVer
-- 2026-12-15 17:43&nbsp;&nbsp; [Codeowners](/0813_Tools_Git_Codeowners)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Codeowners
-- 2026-12-15 17:43&nbsp;&nbsp; [ReleaseBranch](/0812_Tools_Git_ReleaseBranch)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ReleaseBranch
-- 2026-12-15 17:43&nbsp;&nbsp; [ForkPR](/0811_Tools_Git_ForkPR)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ForkPR
-- 2026-12-15 17:43&nbsp;&nbsp; [GithubFlow](/0810_Tools_Git_GithubFlow)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:GithubFlow
-- 2026-12-15 17:43&nbsp;&nbsp; [FeatureBranch](/0809_Tools_Git_FeatureBranch)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:FeatureBranch
 - 2026-12-09 19:01&nbsp;&nbsp; [[硬件 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0339_Hardware_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
 - 2026-12-09 19:01&nbsp;&nbsp; [资料导航：书籍课程 论文与厂商文档](/0777_Hardware_Appendix_Resources)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Appendix :bookmark:Resources
 - 2026-12-09 19:01&nbsp;&nbsp; [速查附录：术语 延迟数量级 命令与常见误区](/0776_Hardware_Appendix_Cheatsheet)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Appendix :bookmark:Cheatsheet

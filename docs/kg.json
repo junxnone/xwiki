@@ -5619,7 +5619,7 @@
     {
       "id": "xwiki Tools Git FeatureBranch",
       "group": 3,
-      "title": "FeatureBranch",
+      "title": "功能分支工作流",
       "url": "https://junxnone.github.io/xwiki/#/0809_Tools_Git_FeatureBranch",
       "visible": true,
       "expand": true,
@@ -5628,7 +5628,7 @@
     {
       "id": "xwiki Tools Git GithubFlow",
       "group": 3,
-      "title": "GithubFlow",
+      "title": "GitHub Flow",
       "url": "https://junxnone.github.io/xwiki/#/0810_Tools_Git_GithubFlow",
       "visible": true,
       "expand": true,
@@ -5637,7 +5637,7 @@
     {
       "id": "xwiki Tools Git ForkPR",
       "group": 3,
-      "title": "ForkPR",
+      "title": "Fork 与 Pull Request 模型",
       "url": "https://junxnone.github.io/xwiki/#/0811_Tools_Git_ForkPR",
       "visible": true,
       "expand": true,
@@ -5646,7 +5646,7 @@
     {
       "id": "xwiki Tools Git ReleaseBranch",
       "group": 3,
-      "title": "ReleaseBranch",
+      "title": "发布分支与热修复",
       "url": "https://junxnone.github.io/xwiki/#/0812_Tools_Git_ReleaseBranch",
       "visible": true,
       "expand": true,
@@ -5655,7 +5655,7 @@
     {
       "id": "xwiki Tools Git Codeowners",
       "group": 3,
-      "title": "Codeowners",
+      "title": "分支保护与代码所有者 CODEOWNERS",
       "url": "https://junxnone.github.io/xwiki/#/0813_Tools_Git_Codeowners",
       "visible": true,
       "expand": true,
@@ -5664,7 +5664,7 @@
     {
       "id": "xwiki Tools Git SemVer",
       "group": 3,
-      "title": "SemVer",
+      "title": "语义化版本与 Tag 策略",
       "url": "https://junxnone.github.io/xwiki/#/0814_Tools_Git_SemVer",
       "visible": true,
       "expand": true,
@@ -5673,7 +5673,7 @@
     {
       "id": "xwiki Tools Git Changelog",
       "group": 3,
-      "title": "Changelog",
+      "title": "变更日志 CHANGELOG 生成",
       "url": "https://junxnone.github.io/xwiki/#/0815_Tools_Git_Changelog",
       "visible": true,
       "expand": true,
@@ -5682,7 +5682,7 @@
     {
       "id": "xwiki Tools Git Signing",
       "group": 3,
-      "title": "Signing",
+      "title": "签名提交 GPG SSH",
       "url": "https://junxnone.github.io/xwiki/#/0816_Tools_Git_Signing",
       "visible": true,
       "expand": true,
@@ -5691,7 +5691,7 @@
     {
       "id": "xwiki Tools Git PRPractice",
       "group": 3,
-      "title": "PRPractice",
+      "title": "Pull Request 最佳实践",
       "url": "https://junxnone.github.io/xwiki/#/0817_Tools_Git_PRPractice",
       "visible": true,
       "expand": true,
@@ -5700,7 +5700,7 @@
     {
       "id": "xwiki Tools Git ReviewChecklist",
       "group": 3,
-      "title": "ReviewChecklist",
+      "title": "代码评审流程与清单",
       "url": "https://junxnone.github.io/xwiki/#/0818_Tools_Git_ReviewChecklist",
       "visible": true,
       "expand": true,
@@ -5709,7 +5709,7 @@
     {
       "id": "xwiki Tools Git SmallCommits",
       "group": 3,
-      "title": "SmallCommits",
+      "title": "小步提交与大型变更拆分",
       "url": "https://junxnone.github.io/xwiki/#/0819_Tools_Git_SmallCommits",
       "visible": true,
       "expand": true,
@@ -5718,7 +5718,7 @@
     {
       "id": "xwiki Tools Git SquashMerge",
       "group": 3,
-      "title": "SquashMerge",
+      "title": "Squash merge 与 Rebase merge",
       "url": "https://junxnone.github.io/xwiki/#/0820_Tools_Git_SquashMerge",
       "visible": true,
       "expand": true,
@@ -5727,7 +5727,7 @@
     {
       "id": "xwiki Tools Git subtree",
       "group": 3,
-      "title": "subtree",
+      "title": "git subtree",
       "url": "https://junxnone.github.io/xwiki/#/0821_Tools_Git_subtree",
       "visible": true,
       "expand": true,
@@ -5736,7 +5736,7 @@
     {
       "id": "xwiki Tools Git PartialClone",
       "group": 3,
-      "title": "PartialClone",
+      "title": "部分克隆 partial clone",
       "url": "https://junxnone.github.io/xwiki/#/0822_Tools_Git_PartialClone",
       "visible": true,
       "expand": true,
@@ -5745,7 +5745,7 @@
     {
       "id": "xwiki Tools Git Monorepo",
       "group": 3,
-      "title": "Monorepo",
+      "title": "monorepo 与 polyrepo",
       "url": "https://junxnone.github.io/xwiki/#/0823_Tools_Git_Monorepo",
       "visible": true,
       "expand": true,
@@ -5754,7 +5754,7 @@
     {
       "id": "xwiki Tools Git FormatPatch",
       "group": 3,
-      "title": "FormatPatch",
+      "title": "format-patch 与 am",
       "url": "https://junxnone.github.io/xwiki/#/0824_Tools_Git_FormatPatch",
       "visible": true,
       "expand": true,
@@ -5763,7 +5763,7 @@
     {
       "id": "xwiki Tools Git bundle",
       "group": 3,
-      "title": "bundle",
+      "title": "git bundle",
       "url": "https://junxnone.github.io/xwiki/#/0825_Tools_Git_bundle",
       "visible": true,
       "expand": true,
@@ -5772,7 +5772,7 @@
     {
       "id": "xwiki Tools Git Husky",
       "group": 3,
-      "title": "Husky",
+      "title": "husky 与 lint-staged",
       "url": "https://junxnone.github.io/xwiki/#/0826_Tools_Git_Husky",
       "visible": true,
       "expand": true,
@@ -5781,7 +5781,7 @@
     {
       "id": "xwiki Tools Git PreCommitChecks",
       "group": 3,
-      "title": "PreCommitChecks",
+      "title": "提交前检查 格式化 与 密钥扫描",
       "url": "https://junxnone.github.io/xwiki/#/0827_Tools_Git_PreCommitChecks",
       "visible": true,
       "expand": true,
@@ -5790,7 +5790,7 @@
     {
       "id": "xwiki Tools Git SHA",
       "group": 3,
-      "title": "SHA",
+      "title": "SHA-1 与 SHA-256",
       "url": "https://junxnone.github.io/xwiki/#/0828_Tools_Git_SHA",
       "visible": true,
       "expand": true,
@@ -5799,7 +5799,7 @@
     {
       "id": "xwiki Tools Git Index",
       "group": 3,
-      "title": "Index",
+      "title": "index 暂存区的结构",
       "url": "https://junxnone.github.io/xwiki/#/0829_Tools_Git_Index",
       "visible": true,
       "expand": true,
@@ -5808,7 +5808,7 @@
     {
       "id": "xwiki Tools Git gc",
       "group": 3,
-      "title": "gc",
+      "title": "垃圾回收 gc 与 prune",
       "url": "https://junxnone.github.io/xwiki/#/0830_Tools_Git_gc",
       "visible": true,
       "expand": true,
@@ -5817,7 +5817,7 @@
     {
       "id": "xwiki Tools Git Plumbing",
       "group": 3,
-      "title": "Plumbing",
+      "title": "plumbing 与 porcelain 命令",
       "url": "https://junxnone.github.io/xwiki/#/0831_Tools_Git_Plumbing",
       "visible": true,
       "expand": true,
@@ -5826,7 +5826,7 @@
     {
       "id": "xwiki Tools Git PlumbingCmds",
       "group": 3,
-      "title": "PlumbingCmds",
+      "title": "cat-file hash-object update-index",
       "url": "https://junxnone.github.io/xwiki/#/0832_Tools_Git_PlumbingCmds",
       "visible": true,
       "expand": true,
@@ -5835,7 +5835,7 @@
     {
       "id": "xwiki Tools Git ManualCommit",
       "group": 3,
-      "title": "ManualCommit",
+      "title": "手工构造一个提交",
       "url": "https://junxnone.github.io/xwiki/#/0833_Tools_Git_ManualCommit",
       "visible": true,
       "expand": true,
@@ -5844,7 +5844,7 @@
     {
       "id": "xwiki Tools Git Protocol",
       "group": 3,
-      "title": "Protocol",
+      "title": "传输协议 http ssh git",
       "url": "https://junxnone.github.io/xwiki/#/0834_Tools_Git_Protocol",
       "visible": true,
       "expand": true,
@@ -5853,7 +5853,7 @@
     {
       "id": "xwiki Tools Git Refspec",
       "group": 3,
-      "title": "Refspec",
+      "title": "fetch refspec 详解",
       "url": "https://junxnone.github.io/xwiki/#/0835_Tools_Git_Refspec",
       "visible": true,
       "expand": true,
@@ -5862,7 +5862,7 @@
     {
       "id": "xwiki Tools Git CommitGraph",
       "group": 3,
-      "title": "CommitGraph",
+      "title": "提交图与提交图缓存 commit-graph",
       "url": "https://junxnone.github.io/xwiki/#/0836_Tools_Git_CommitGraph",
       "visible": true,
       "expand": true,
@@ -5871,7 +5871,7 @@
     {
       "id": "xwiki Tools Git RepoSize",
       "group": 3,
-      "title": "RepoSize",
+      "title": "仓库体积过大的原因与瘦身",
       "url": "https://junxnone.github.io/xwiki/#/0837_Tools_Git_RepoSize",
       "visible": true,
       "expand": true,
@@ -5880,7 +5880,7 @@
     {
       "id": "xwiki Tools Git LargeFiles",
       "group": 3,
-      "title": "LargeFiles",
+      "title": "清理大文件 BFG filter-repo",
       "url": "https://junxnone.github.io/xwiki/#/0838_Tools_Git_LargeFiles",
       "visible": true,
       "expand": true,
@@ -5889,7 +5889,7 @@
     {
       "id": "xwiki Tools Git fsck",
       "group": 3,
-      "title": "fsck",
+      "title": "gc 与 fsck 检查",
       "url": "https://junxnone.github.io/xwiki/#/0839_Tools_Git_fsck",
       "visible": true,
       "expand": true,
@@ -5898,7 +5898,7 @@
     {
       "id": "xwiki Tools Git LeakedSecrets",
       "group": 3,
-      "title": "LeakedSecrets",
+      "title": "清理泄露的密钥",
       "url": "https://junxnone.github.io/xwiki/#/0840_Tools_Git_LeakedSecrets",
       "visible": true,
       "expand": true,
@@ -5907,7 +5907,7 @@
     {
       "id": "xwiki Tools Git Migrate",
       "group": 3,
-      "title": "Migrate",
+      "title": "迁移仓库与保留历史",
       "url": "https://junxnone.github.io/xwiki/#/0841_Tools_Git_Migrate",
       "visible": true,
       "expand": true,
@@ -5916,7 +5916,7 @@
     {
       "id": "xwiki Tools Git Mirror",
       "group": 3,
-      "title": "Mirror",
+      "title": "备份与镜像",
       "url": "https://junxnone.github.io/xwiki/#/0842_Tools_Git_Mirror",
       "visible": true,
       "expand": true,
@@ -5925,7 +5925,7 @@
     {
       "id": "xwiki Tools Git RejectedPush",
       "group": 3,
-      "title": "RejectedPush",
+      "title": "拒绝推送 non-fast-forward",
       "url": "https://junxnone.github.io/xwiki/#/0843_Tools_Git_RejectedPush",
       "visible": true,
       "expand": true,
@@ -5934,7 +5934,7 @@
     {
       "id": "xwiki Tools Git PushAuth",
       "group": 3,
-      "title": "PushAuth",
+      "title": "推送失败与认证问题",
       "url": "https://junxnone.github.io/xwiki/#/0844_Tools_Git_PushAuth",
       "visible": true,
       "expand": true,
@@ -5943,7 +5943,7 @@
     {
       "id": "xwiki Tools Git DetachedHEAD",
       "group": 3,
-      "title": "DetachedHEAD",
+      "title": "detached HEAD 状态",
       "url": "https://junxnone.github.io/xwiki/#/0845_Tools_Git_DetachedHEAD",
       "visible": true,
       "expand": true,
@@ -5952,7 +5952,7 @@
     {
       "id": "xwiki Tools Git LostChanges",
       "group": 3,
-      "title": "LostChanges",
+      "title": "合并后丢失改动",
       "url": "https://junxnone.github.io/xwiki/#/0846_Tools_Git_LostChanges",
       "visible": true,
       "expand": true,
@@ -5961,7 +5961,7 @@
     {
       "id": "xwiki Tools Git Recover",
       "group": 3,
-      "title": "Recover",
+      "title": "误删分支或提交后恢复",
       "url": "https://junxnone.github.io/xwiki/#/0847_Tools_Git_Recover",
       "visible": true,
       "expand": true,
@@ -5970,7 +5970,7 @@
     {
       "id": "xwiki Tools Git FalseDiff",
       "group": 3,
-      "title": "FalseDiff",
+      "title": "换行符与权限造成的假改动",
       "url": "https://junxnone.github.io/xwiki/#/0848_Tools_Git_FalseDiff",
       "visible": true,
       "expand": true,
@@ -5979,7 +5979,7 @@
     {
       "id": "xwiki Tools Git FixAuthor",
       "group": 3,
-      "title": "FixAuthor",
+      "title": "提交者信息批量修正",
       "url": "https://junxnone.github.io/xwiki/#/0849_Tools_Git_FixAuthor",
       "visible": true,
       "expand": true,
@@ -5988,7 +5988,7 @@
     {
       "id": "xwiki Tools Git Performance",
       "group": 3,
-      "title": "Performance",
+      "title": "大仓库性能优化",
       "url": "https://junxnone.github.io/xwiki/#/0850_Tools_Git_Performance",
       "visible": true,
       "expand": true,
@@ -5997,7 +5997,7 @@
     {
       "id": "xwiki Tools Git FSMonitor",
       "group": 3,
-      "title": "FSMonitor",
+      "title": "fsmonitor 与 untracked cache",
       "url": "https://junxnone.github.io/xwiki/#/0851_Tools_Git_FSMonitor",
       "visible": true,
       "expand": true,
@@ -6006,7 +6006,7 @@
     {
       "id": "xwiki Tools Git CIClone",
       "group": 3,
-      "title": "CIClone",
+      "title": "浅克隆与稀疏检出加速 CI",
       "url": "https://junxnone.github.io/xwiki/#/0852_Tools_Git_CIClone",
       "visible": true,
       "expand": true,
@@ -6015,7 +6015,7 @@
     {
       "id": "xwiki Tools Github Discussions",
       "group": 3,
-      "title": "Discussions",
+      "title": "Discussions 与 Wiki",
       "url": "https://junxnone.github.io/xwiki/#/0853_Tools_Github_Discussions",
       "visible": true,
       "expand": true,
@@ -6024,7 +6024,7 @@
     {
       "id": "xwiki Tools Github Permissions",
       "group": 3,
-      "title": "Permissions",
+      "title": "仓库权限与团队",
       "url": "https://junxnone.github.io/xwiki/#/0854_Tools_Github_Permissions",
       "visible": true,
       "expand": true,
@@ -6033,7 +6033,7 @@
     {
       "id": "xwiki Tools Github API",
       "group": 3,
-      "title": "API",
+      "title": "GitHub REST API 与 GraphQL",
       "url": "https://junxnone.github.io/xwiki/#/0855_Tools_Github_API",
       "visible": true,
       "expand": true,
@@ -6051,7 +6051,7 @@
     {
       "id": "xwiki Tools Github Apps",
       "group": 3,
-      "title": "Apps",
+      "title": "GitHub Apps 与 OAuth",
       "url": "https://junxnone.github.io/xwiki/#/0857_Tools_Github_Apps",
       "visible": true,
       "expand": true,
@@ -6060,7 +6060,7 @@
     {
       "id": "xwiki Tools Github Dependabot",
       "group": 3,
-      "title": "Dependabot",
+      "title": "Dependabot 与密钥扫描",
       "url": "https://junxnone.github.io/xwiki/#/0858_Tools_Github_Dependabot",
       "visible": true,
       "expand": true,
