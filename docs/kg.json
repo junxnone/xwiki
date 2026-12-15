@@ -5608,6 +5608,123 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Tools Git CentralizedWorkflow",
+      "group": 3,
+      "title": "CentralizedWorkflow",
+      "url": "https://junxnone.github.io/xwiki/#/0808_Tools_Git_CentralizedWorkflow",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git FeatureBranch",
+      "group": 3,
+      "title": "FeatureBranch",
+      "url": "https://junxnone.github.io/xwiki/#/0809_Tools_Git_FeatureBranch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git GithubFlow",
+      "group": 3,
+      "title": "GithubFlow",
+      "url": "https://junxnone.github.io/xwiki/#/0810_Tools_Git_GithubFlow",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git ForkPR",
+      "group": 3,
+      "title": "ForkPR",
+      "url": "https://junxnone.github.io/xwiki/#/0811_Tools_Git_ForkPR",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git ReleaseBranch",
+      "group": 3,
+      "title": "ReleaseBranch",
+      "url": "https://junxnone.github.io/xwiki/#/0812_Tools_Git_ReleaseBranch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git Codeowners",
+      "group": 3,
+      "title": "Codeowners",
+      "url": "https://junxnone.github.io/xwiki/#/0813_Tools_Git_Codeowners",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git SemVer",
+      "group": 3,
+      "title": "SemVer",
+      "url": "https://junxnone.github.io/xwiki/#/0814_Tools_Git_SemVer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git Changelog",
+      "group": 3,
+      "title": "Changelog",
+      "url": "https://junxnone.github.io/xwiki/#/0815_Tools_Git_Changelog",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git Signing",
+      "group": 3,
+      "title": "Signing",
+      "url": "https://junxnone.github.io/xwiki/#/0816_Tools_Git_Signing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git PRPractice",
+      "group": 3,
+      "title": "PRPractice",
+      "url": "https://junxnone.github.io/xwiki/#/0817_Tools_Git_PRPractice",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git ReviewChecklist",
+      "group": 3,
+      "title": "ReviewChecklist",
+      "url": "https://junxnone.github.io/xwiki/#/0818_Tools_Git_ReviewChecklist",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git SmallCommits",
+      "group": 3,
+      "title": "SmallCommits",
+      "url": "https://junxnone.github.io/xwiki/#/0819_Tools_Git_SmallCommits",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git SquashMerge",
+      "group": 3,
+      "title": "SquashMerge",
+      "url": "https://junxnone.github.io/xwiki/#/0820_Tools_Git_SquashMerge",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -9043,6 +9160,97 @@
     {
       "source": "xwiki Tools Git",
       "target": "xwiki Tools Git FilterRepo",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git CentralizedWorkflow",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git FeatureBranch",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git GithubFlow",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git ForkPR",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git ReleaseBranch",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git Codeowners",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git SemVer",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git Changelog",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git Signing",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git PRPractice",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git ReviewChecklist",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git SmallCommits",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git SquashMerge",
       "value": 3,
       "visible": true,
       "expand": true

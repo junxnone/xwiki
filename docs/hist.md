@@ -4,6 +4,19 @@
 
 #### **Created**
 
+- 2026-12-15 17:43&nbsp;&nbsp; [SquashMerge](/0820_Tools_Git_SquashMerge)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SquashMerge
+- 2026-12-15 17:43&nbsp;&nbsp; [SmallCommits](/0819_Tools_Git_SmallCommits)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SmallCommits
+- 2026-12-15 17:43&nbsp;&nbsp; [ReviewChecklist](/0818_Tools_Git_ReviewChecklist)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ReviewChecklist
+- 2026-12-15 17:43&nbsp;&nbsp; [PRPractice](/0817_Tools_Git_PRPractice)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:PRPractice
+- 2026-12-15 17:43&nbsp;&nbsp; [Signing](/0816_Tools_Git_Signing)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Signing
+- 2026-12-15 17:43&nbsp;&nbsp; [Changelog](/0815_Tools_Git_Changelog)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Changelog
+- 2026-12-15 17:43&nbsp;&nbsp; [SemVer](/0814_Tools_Git_SemVer)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SemVer
+- 2026-12-15 17:43&nbsp;&nbsp; [Codeowners](/0813_Tools_Git_Codeowners)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Codeowners
+- 2026-12-15 17:43&nbsp;&nbsp; [ReleaseBranch](/0812_Tools_Git_ReleaseBranch)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ReleaseBranch
+- 2026-12-15 17:43&nbsp;&nbsp; [ForkPR](/0811_Tools_Git_ForkPR)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ForkPR
+- 2026-12-15 17:43&nbsp;&nbsp; [GithubFlow](/0810_Tools_Git_GithubFlow)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:GithubFlow
+- 2026-12-15 17:43&nbsp;&nbsp; [FeatureBranch](/0809_Tools_Git_FeatureBranch)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:FeatureBranch
+- 2026-12-15 17:43&nbsp;&nbsp; [CentralizedWorkflow](/0808_Tools_Git_CentralizedWorkflow)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:CentralizedWorkflow
 - 2026-12-15 17:40&nbsp;&nbsp; [FilterRepo](/0807_Tools_Git_FilterRepo)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:FilterRepo
 - 2026-12-15 17:40&nbsp;&nbsp; [RewriteCommits](/0806_Tools_Git_RewriteCommits)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:RewriteCommits
 - 2026-12-15 17:40&nbsp;&nbsp; [RebaseVsMerge](/0805_Tools_Git_RebaseVsMerge)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:RebaseVsMerge
@@ -759,6 +772,19 @@
 
 #### **Updated**
 
+- 2026-12-15 17:43&nbsp;&nbsp; [SquashMerge](/0820_Tools_Git_SquashMerge)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SquashMerge
+- 2026-12-15 17:43&nbsp;&nbsp; [SmallCommits](/0819_Tools_Git_SmallCommits)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SmallCommits
+- 2026-12-15 17:43&nbsp;&nbsp; [ReviewChecklist](/0818_Tools_Git_ReviewChecklist)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ReviewChecklist
+- 2026-12-15 17:43&nbsp;&nbsp; [PRPractice](/0817_Tools_Git_PRPractice)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:PRPractice
+- 2026-12-15 17:43&nbsp;&nbsp; [Signing](/0816_Tools_Git_Signing)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Signing
+- 2026-12-15 17:43&nbsp;&nbsp; [Changelog](/0815_Tools_Git_Changelog)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Changelog
+- 2026-12-15 17:43&nbsp;&nbsp; [SemVer](/0814_Tools_Git_SemVer)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SemVer
+- 2026-12-15 17:43&nbsp;&nbsp; [Codeowners](/0813_Tools_Git_Codeowners)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Codeowners
+- 2026-12-15 17:43&nbsp;&nbsp; [ReleaseBranch](/0812_Tools_Git_ReleaseBranch)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ReleaseBranch
+- 2026-12-15 17:43&nbsp;&nbsp; [ForkPR](/0811_Tools_Git_ForkPR)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ForkPR
+- 2026-12-15 17:43&nbsp;&nbsp; [GithubFlow](/0810_Tools_Git_GithubFlow)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:GithubFlow
+- 2026-12-15 17:43&nbsp;&nbsp; [FeatureBranch](/0809_Tools_Git_FeatureBranch)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:FeatureBranch
+- 2026-12-15 17:43&nbsp;&nbsp; [CentralizedWorkflow](/0808_Tools_Git_CentralizedWorkflow)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:CentralizedWorkflow
 - 2026-12-15 17:40&nbsp;&nbsp; [FilterRepo](/0807_Tools_Git_FilterRepo)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:FilterRepo
 - 2026-12-15 17:40&nbsp;&nbsp; [RewriteCommits](/0806_Tools_Git_RewriteCommits)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:RewriteCommits
 - 2026-12-15 17:40&nbsp;&nbsp; [RebaseVsMerge](/0805_Tools_Git_RebaseVsMerge)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:RebaseVsMerge
