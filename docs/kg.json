@@ -6085,6 +6085,69 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Tools Gitlab MR",
+      "group": 3,
+      "title": "MR",
+      "url": "https://junxnone.github.io/xwiki/#/0862_Tools_Gitlab_MR",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Gitlab SelfHosted",
+      "group": 3,
+      "title": "SelfHosted",
+      "url": "https://junxnone.github.io/xwiki/#/0863_Tools_Gitlab_SelfHosted",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git Gitea",
+      "group": 3,
+      "title": "Gitea",
+      "url": "https://junxnone.github.io/xwiki/#/0864_Tools_Git_Gitea",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git Gerrit",
+      "group": 3,
+      "title": "Gerrit",
+      "url": "https://junxnone.github.io/xwiki/#/0865_Tools_Git_Gerrit",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git BitbucketAzure",
+      "group": 3,
+      "title": "BitbucketAzure",
+      "url": "https://junxnone.github.io/xwiki/#/0866_Tools_Git_BitbucketAzure",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git Gitee",
+      "group": 3,
+      "title": "Gitee",
+      "url": "https://junxnone.github.io/xwiki/#/0867_Tools_Git_Gitee",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git Platforms",
+      "group": 3,
+      "title": "Platforms",
+      "url": "https://junxnone.github.io/xwiki/#/0868_Tools_Git_Platforms",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -9905,6 +9968,55 @@
       "expand": true
     },
     {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Gitlab MR",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Gitlab SelfHosted",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git Gitea",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git Gerrit",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git BitbucketAzure",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git Gitee",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git Platforms",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Tools Gitlab",
       "target": "xwiki Tools Gitlab CICD",
       "value": 3,
@@ -9914,6 +10026,20 @@
     {
       "source": "xwiki Tools Gitlab",
       "target": "xwiki Tools Gitlab Runner",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Gitlab",
+      "target": "xwiki Tools Gitlab MR",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Gitlab",
+      "target": "xwiki Tools Gitlab SelfHosted",
       "value": 3,
       "visible": true,
       "expand": true

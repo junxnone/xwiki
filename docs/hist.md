@@ -4,6 +4,13 @@
 
 #### **Created**
 
+- 2026-12-15 17:54&nbsp;&nbsp; [Platforms](/0868_Tools_Git_Platforms)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Platforms
+- 2026-12-15 17:54&nbsp;&nbsp; [Gitee](/0867_Tools_Git_Gitee)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Gitee
+- 2026-12-15 17:54&nbsp;&nbsp; [BitbucketAzure](/0866_Tools_Git_BitbucketAzure)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:BitbucketAzure
+- 2026-12-15 17:54&nbsp;&nbsp; [Gerrit](/0865_Tools_Git_Gerrit)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Gerrit
+- 2026-12-15 17:54&nbsp;&nbsp; [Gitea](/0864_Tools_Git_Gitea)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Gitea
+- 2026-12-15 17:54&nbsp;&nbsp; [SelfHosted](/0863_Tools_Gitlab_SelfHosted)&nbsp;&nbsp; :bookmark:Tools :bookmark:Gitlab :bookmark:SelfHosted
+- 2026-12-15 17:54&nbsp;&nbsp; [MR](/0862_Tools_Gitlab_MR)&nbsp;&nbsp; :bookmark:Tools :bookmark:Gitlab :bookmark:MR
 - 2026-12-15 17:52&nbsp;&nbsp; [Actions](/0861_Tools_Github_Pages_Actions)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:Actions
 - 2026-12-15 17:52&nbsp;&nbsp; [Packages](/0860_Tools_Github_Packages)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Packages
 - 2026-12-15 17:52&nbsp;&nbsp; [Codespaces](/0859_Tools_Github_Codespaces)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Codespaces
@@ -813,6 +820,13 @@
 
 #### **Updated**
 
+- 2026-12-15 17:54&nbsp;&nbsp; [Platforms](/0868_Tools_Git_Platforms)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Platforms
+- 2026-12-15 17:54&nbsp;&nbsp; [Gitee](/0867_Tools_Git_Gitee)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Gitee
+- 2026-12-15 17:54&nbsp;&nbsp; [BitbucketAzure](/0866_Tools_Git_BitbucketAzure)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:BitbucketAzure
+- 2026-12-15 17:54&nbsp;&nbsp; [Gerrit](/0865_Tools_Git_Gerrit)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Gerrit
+- 2026-12-15 17:54&nbsp;&nbsp; [Gitea](/0864_Tools_Git_Gitea)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Gitea
+- 2026-12-15 17:54&nbsp;&nbsp; [SelfHosted](/0863_Tools_Gitlab_SelfHosted)&nbsp;&nbsp; :bookmark:Tools :bookmark:Gitlab :bookmark:SelfHosted
+- 2026-12-15 17:54&nbsp;&nbsp; [MR](/0862_Tools_Gitlab_MR)&nbsp;&nbsp; :bookmark:Tools :bookmark:Gitlab :bookmark:MR
 - 2026-12-15 17:52&nbsp;&nbsp; [Actions](/0861_Tools_Github_Pages_Actions)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:Actions
 - 2026-12-15 17:52&nbsp;&nbsp; [Packages](/0860_Tools_Github_Packages)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Packages
 - 2026-12-15 17:52&nbsp;&nbsp; [Codespaces](/0859_Tools_Github_Codespaces)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Codespaces

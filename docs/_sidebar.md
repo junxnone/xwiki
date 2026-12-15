@@ -203,6 +203,7 @@
     - [Alias](/0781_Tools_Git_Alias)
     - [工作区 暂存区 仓库](/0456_Tools_Git_Areas)
     - [init clone add commit](/0457_Tools_Git_Basic)
+    - [BitbucketAzure](/0866_Tools_Git_BitbucketAzure)
     - [BranchCleanup](/0801_Tools_Git_BranchCleanup)
     - [BranchNaming](/0799_Tools_Git_BranchNaming)
     - [CIClone](/0852_Tools_Git_CIClone)
@@ -228,6 +229,9 @@
     - [Git Flow](/0467_Tools_Git_Flow)
     - [ForkPR](/0811_Tools_Git_ForkPR)
     - [FormatPatch](/0824_Tools_Git_FormatPatch)
+    - [Gerrit](/0865_Tools_Git_Gerrit)
+    - [Gitea](/0864_Tools_Git_Gitea)
+    - [Gitee](/0867_Tools_Git_Gitee)
     - [GithubFlow](/0810_Tools_Git_GithubFlow)
     - [Husky](/0826_Tools_Git_Husky)
     - [IncludeIf](/0784_Tools_Git_IncludeIf)
@@ -248,6 +252,7 @@
     - [PartialClone](/0822_Tools_Git_PartialClone)
     - [Performance](/0850_Tools_Git_Performance)
     - [Pickaxe](/0790_Tools_Git_Pickaxe)
+    - [Platforms](/0868_Tools_Git_Platforms)
     - [Plumbing](/0831_Tools_Git_Plumbing)
     - [PlumbingCmds](/0832_Tools_Git_PlumbingCmds)
     - [PreCommitChecks](/0827_Tools_Git_PreCommitChecks)
@@ -342,7 +347,9 @@
     - [Webhooks](/0856_Tools_Github_Webhooks)
   - [Gitlab](/0133_Tools_Gitlab)
     - [CICD](/0134_Tools_Gitlab_CICD)
+    - [MR](/0862_Tools_Gitlab_MR)
     - [GitLab Runner](/0482_Tools_Gitlab_Runner)
+    - [SelfHosted](/0863_Tools_Gitlab_SelfHosted)
   - [Conda](/0073_Tools_Conda)
     - [Anaconda -> Miniforge](/0309_Tools_Conda_anaconda2miniforge)
   - [Jupyter](/0163_Tools_Jupyter)
@@ -875,4 +882,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1753121215</sub></kbd>
+<kbd><sub>@1755191215</sub></kbd>
