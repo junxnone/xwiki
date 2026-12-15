@@ -5527,6 +5527,87 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Tools Git BranchNaming",
+      "group": 3,
+      "title": "BranchNaming",
+      "url": "https://junxnone.github.io/xwiki/#/0799_Tools_Git_BranchNaming",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git RemoteBranch",
+      "group": 3,
+      "title": "RemoteBranch",
+      "url": "https://junxnone.github.io/xwiki/#/0800_Tools_Git_RemoteBranch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git BranchCleanup",
+      "group": 3,
+      "title": "BranchCleanup",
+      "url": "https://junxnone.github.io/xwiki/#/0801_Tools_Git_BranchCleanup",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git MergeStrategy",
+      "group": 3,
+      "title": "MergeStrategy",
+      "url": "https://junxnone.github.io/xwiki/#/0802_Tools_Git_MergeStrategy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git UndoMerge",
+      "group": 3,
+      "title": "UndoMerge",
+      "url": "https://junxnone.github.io/xwiki/#/0803_Tools_Git_UndoMerge",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git rerere",
+      "group": 3,
+      "title": "rerere",
+      "url": "https://junxnone.github.io/xwiki/#/0804_Tools_Git_rerere",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git RebaseVsMerge",
+      "group": 3,
+      "title": "RebaseVsMerge",
+      "url": "https://junxnone.github.io/xwiki/#/0805_Tools_Git_RebaseVsMerge",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git RewriteCommits",
+      "group": 3,
+      "title": "RewriteCommits",
+      "url": "https://junxnone.github.io/xwiki/#/0806_Tools_Git_RewriteCommits",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git FilterRepo",
+      "group": 3,
+      "title": "FilterRepo",
+      "url": "https://junxnone.github.io/xwiki/#/0807_Tools_Git_FilterRepo",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -8899,6 +8980,69 @@
     {
       "source": "xwiki Tools Git",
       "target": "xwiki Tools Git Encoding",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git BranchNaming",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git RemoteBranch",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git BranchCleanup",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git MergeStrategy",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git UndoMerge",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git rerere",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git RebaseVsMerge",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git RewriteCommits",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git FilterRepo",
       "value": 3,
       "visible": true,
       "expand": true
