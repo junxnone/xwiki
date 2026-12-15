@@ -21,15 +21,15 @@
 - 2026-12-15 17:58&nbsp;&nbsp; [Secrets](/0871_Tools_Github_actions_Secrets)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Secrets
 - 2026-12-15 17:58&nbsp;&nbsp; [Reusable](/0870_Tools_Github_actions_Reusable)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Reusable
 - 2026-12-15 17:58&nbsp;&nbsp; [Triggers](/0869_Tools_Github_actions_Triggers)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Triggers
-- 2026-12-15 17:54&nbsp;&nbsp; [Platforms](/0868_Tools_Git_Platforms)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Platforms
+- 2026-12-15 17:54&nbsp;&nbsp; [代码托管平台对比](/0868_Tools_Git_Platforms)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Platforms
 - 2026-12-15 17:54&nbsp;&nbsp; [Gitee](/0867_Tools_Git_Gitee)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Gitee
-- 2026-12-15 17:54&nbsp;&nbsp; [BitbucketAzure](/0866_Tools_Git_BitbucketAzure)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:BitbucketAzure
-- 2026-12-15 17:54&nbsp;&nbsp; [Gerrit](/0865_Tools_Git_Gerrit)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Gerrit
-- 2026-12-15 17:54&nbsp;&nbsp; [Gitea](/0864_Tools_Git_Gitea)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Gitea
-- 2026-12-15 17:54&nbsp;&nbsp; [SelfHosted](/0863_Tools_Gitlab_SelfHosted)&nbsp;&nbsp; :bookmark:Tools :bookmark:Gitlab :bookmark:SelfHosted
-- 2026-12-15 17:54&nbsp;&nbsp; [MR](/0862_Tools_Gitlab_MR)&nbsp;&nbsp; :bookmark:Tools :bookmark:Gitlab :bookmark:MR
-- 2026-12-15 17:52&nbsp;&nbsp; [Actions](/0861_Tools_Github_Pages_Actions)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:Actions
-- 2026-12-15 17:52&nbsp;&nbsp; [Packages](/0860_Tools_Github_Packages)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Packages
+- 2026-12-15 17:54&nbsp;&nbsp; [Bitbucket 与 Azure DevOps](/0866_Tools_Git_BitbucketAzure)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:BitbucketAzure
+- 2026-12-15 17:54&nbsp;&nbsp; [Gerrit 代码评审](/0865_Tools_Git_Gerrit)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Gerrit
+- 2026-12-15 17:54&nbsp;&nbsp; [Gitea 与 Gogs 自托管](/0864_Tools_Git_Gitea)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Gitea
+- 2026-12-15 17:54&nbsp;&nbsp; [自托管 GitLab](/0863_Tools_Gitlab_SelfHosted)&nbsp;&nbsp; :bookmark:Tools :bookmark:Gitlab :bookmark:SelfHosted
+- 2026-12-15 17:54&nbsp;&nbsp; [Merge Request 流程](/0862_Tools_Gitlab_MR)&nbsp;&nbsp; :bookmark:Tools :bookmark:Gitlab :bookmark:MR
+- 2026-12-15 17:52&nbsp;&nbsp; [Actions 部署 Pages](/0861_Tools_Github_Pages_Actions)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:Actions
+- 2026-12-15 17:52&nbsp;&nbsp; [GitHub Packages](/0860_Tools_Github_Packages)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Packages
 - 2026-12-15 17:52&nbsp;&nbsp; [Codespaces](/0859_Tools_Github_Codespaces)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Codespaces
 - 2026-12-15 17:52&nbsp;&nbsp; [Dependabot 与密钥扫描](/0858_Tools_Github_Dependabot)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Dependabot
 - 2026-12-15 17:52&nbsp;&nbsp; [GitHub Apps 与 OAuth](/0857_Tools_Github_Apps)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Apps
@@ -837,6 +837,15 @@
 
 #### **Updated**
 
+- 2026-12-15 18:02&nbsp;&nbsp; [代码托管平台对比](/0868_Tools_Git_Platforms)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Platforms
+- 2026-12-15 18:02&nbsp;&nbsp; [Bitbucket 与 Azure DevOps](/0866_Tools_Git_BitbucketAzure)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:BitbucketAzure
+- 2026-12-15 18:02&nbsp;&nbsp; [Gerrit 代码评审](/0865_Tools_Git_Gerrit)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Gerrit
+- 2026-12-15 18:02&nbsp;&nbsp; [Gitea 与 Gogs 自托管](/0864_Tools_Git_Gitea)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Gitea
+- 2026-12-15 18:02&nbsp;&nbsp; [自托管 GitLab](/0863_Tools_Gitlab_SelfHosted)&nbsp;&nbsp; :bookmark:Tools :bookmark:Gitlab :bookmark:SelfHosted
+- 2026-12-15 18:02&nbsp;&nbsp; [Merge Request 流程](/0862_Tools_Gitlab_MR)&nbsp;&nbsp; :bookmark:Tools :bookmark:Gitlab :bookmark:MR
+- 2026-12-15 18:02&nbsp;&nbsp; [Actions 部署 Pages](/0861_Tools_Github_Pages_Actions)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:Actions
+- 2026-12-15 18:02&nbsp;&nbsp; [GitHub Packages](/0860_Tools_Github_Packages)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Packages
+- 2026-12-15 18:02&nbsp;&nbsp; [Codespaces](/0859_Tools_Github_Codespaces)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Codespaces
 - 2026-12-15 18:02&nbsp;&nbsp; [Dependabot 与密钥扫描](/0858_Tools_Github_Dependabot)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Dependabot
 - 2026-12-15 18:02&nbsp;&nbsp; [GitHub Apps 与 OAuth](/0857_Tools_Github_Apps)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Apps
 - 2026-12-15 18:02&nbsp;&nbsp; [Webhooks](/0856_Tools_Github_Webhooks)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Webhooks
@@ -935,16 +944,7 @@
 - 2026-12-15 17:58&nbsp;&nbsp; [Secrets](/0871_Tools_Github_actions_Secrets)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Secrets
 - 2026-12-15 17:58&nbsp;&nbsp; [Reusable](/0870_Tools_Github_actions_Reusable)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Reusable
 - 2026-12-15 17:58&nbsp;&nbsp; [Triggers](/0869_Tools_Github_actions_Triggers)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Triggers
-- 2026-12-15 17:54&nbsp;&nbsp; [Platforms](/0868_Tools_Git_Platforms)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Platforms
 - 2026-12-15 17:54&nbsp;&nbsp; [Gitee](/0867_Tools_Git_Gitee)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Gitee
-- 2026-12-15 17:54&nbsp;&nbsp; [BitbucketAzure](/0866_Tools_Git_BitbucketAzure)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:BitbucketAzure
-- 2026-12-15 17:54&nbsp;&nbsp; [Gerrit](/0865_Tools_Git_Gerrit)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Gerrit
-- 2026-12-15 17:54&nbsp;&nbsp; [Gitea](/0864_Tools_Git_Gitea)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Gitea
-- 2026-12-15 17:54&nbsp;&nbsp; [SelfHosted](/0863_Tools_Gitlab_SelfHosted)&nbsp;&nbsp; :bookmark:Tools :bookmark:Gitlab :bookmark:SelfHosted
-- 2026-12-15 17:54&nbsp;&nbsp; [MR](/0862_Tools_Gitlab_MR)&nbsp;&nbsp; :bookmark:Tools :bookmark:Gitlab :bookmark:MR
-- 2026-12-15 17:52&nbsp;&nbsp; [Actions](/0861_Tools_Github_Pages_Actions)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:Actions
-- 2026-12-15 17:52&nbsp;&nbsp; [Packages](/0860_Tools_Github_Packages)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Packages
-- 2026-12-15 17:52&nbsp;&nbsp; [Codespaces](/0859_Tools_Github_Codespaces)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Codespaces
 - 2026-12-09 19:01&nbsp;&nbsp; [[硬件 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0339_Hardware_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
 - 2026-12-09 19:01&nbsp;&nbsp; [资料导航：书籍课程 论文与厂商文档](/0777_Hardware_Appendix_Resources)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Appendix :bookmark:Resources
 - 2026-12-09 19:01&nbsp;&nbsp; [速查附录：术语 延迟数量级 命令与常见误区](/0776_Hardware_Appendix_Cheatsheet)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Appendix :bookmark:Cheatsheet

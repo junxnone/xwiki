@@ -6078,7 +6078,7 @@
     {
       "id": "xwiki Tools Github Packages",
       "group": 3,
-      "title": "Packages",
+      "title": "GitHub Packages",
       "url": "https://junxnone.github.io/xwiki/#/0860_Tools_Github_Packages",
       "visible": true,
       "expand": true,
@@ -6087,7 +6087,7 @@
     {
       "id": "xwiki Tools Gitlab MR",
       "group": 3,
-      "title": "MR",
+      "title": "Merge Request 流程",
       "url": "https://junxnone.github.io/xwiki/#/0862_Tools_Gitlab_MR",
       "visible": true,
       "expand": true,
@@ -6096,7 +6096,7 @@
     {
       "id": "xwiki Tools Gitlab SelfHosted",
       "group": 3,
-      "title": "SelfHosted",
+      "title": "自托管 GitLab",
       "url": "https://junxnone.github.io/xwiki/#/0863_Tools_Gitlab_SelfHosted",
       "visible": true,
       "expand": true,
@@ -6105,7 +6105,7 @@
     {
       "id": "xwiki Tools Git Gitea",
       "group": 3,
-      "title": "Gitea",
+      "title": "Gitea 与 Gogs 自托管",
       "url": "https://junxnone.github.io/xwiki/#/0864_Tools_Git_Gitea",
       "visible": true,
       "expand": true,
@@ -6114,7 +6114,7 @@
     {
       "id": "xwiki Tools Git Gerrit",
       "group": 3,
-      "title": "Gerrit",
+      "title": "Gerrit 代码评审",
       "url": "https://junxnone.github.io/xwiki/#/0865_Tools_Git_Gerrit",
       "visible": true,
       "expand": true,
@@ -6123,7 +6123,7 @@
     {
       "id": "xwiki Tools Git BitbucketAzure",
       "group": 3,
-      "title": "BitbucketAzure",
+      "title": "Bitbucket 与 Azure DevOps",
       "url": "https://junxnone.github.io/xwiki/#/0866_Tools_Git_BitbucketAzure",
       "visible": true,
       "expand": true,
@@ -6141,7 +6141,7 @@
     {
       "id": "xwiki Tools Git Platforms",
       "group": 3,
-      "title": "Platforms",
+      "title": "代码托管平台对比",
       "url": "https://junxnone.github.io/xwiki/#/0868_Tools_Git_Platforms",
       "visible": true,
       "expand": true,
@@ -7383,7 +7383,7 @@
     {
       "id": "xwiki Tools Github Pages Actions",
       "group": 4,
-      "title": "Actions",
+      "title": "Actions 部署 Pages",
       "url": "https://junxnone.github.io/xwiki/#/0861_Tools_Github_Pages_Actions",
       "visible": true,
       "expand": true,
