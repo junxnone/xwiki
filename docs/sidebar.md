@@ -121,44 +121,234 @@ mode: tree
   - @0337  # 开发工具 RoadMap
   - @0111  # Git
     - @0454  # Git RoadMap
-    - @0275  # VCS 版本控制系统
-    - @0112  # Git Configs
-      - @0113  # Git Proxy Setup
-    - @0256  # git bash
-    - @0115  # Git Branch
-    - @0116  # Git tag
-    - @0331  # git stash
-    - @0277  # Git diff
-    - @0274  # Git Rebase
-    - @0226  # Git Patch
-    - @0114  # Git Submodule
-    - @0117  # Git pre-commit
-    - @0118  # Git archive
-    - @0119  # 移除 stage 文件
-    - @0120  # No newline at end of file
-  - @0259  # Github
-    - @0123  # Github Access with ssh key
-    - @0307  # Develop with Github `personal access token`
-    - @0329  # GitHub / Git CLI 多账号切换
-    - @0301  # Github Pull Requests
-    - @0267  # Github fork other fork
-    - @0236  # 比较 branch/commit
-    - @0122  # Github Actions
-    - @0126  # Github Pages
-      - @0130  # docsify
-      - @0129  # jekyll
-      - @0128  # Mirror
-      - @0127  # README Stats
-      - @0266  # Debug Github Pages
-      - @0132  # BaiduMap
-        - @0172  # 部署到 Gitee
-      - @0177  # Geojson Map
-      - @0131  # Markline Timeline
-    - @0121  # backup
-    - @0124  # ChromeExtensions
-      - @0125  # Sourcegraph
-  - @0133  # Gitlab
-    - @0134  # CICD
+      - 1 入门
+        - 概念
+          - @0275  # VCS 版本控制
+          - @0455  # 集中式与分布式版本控制
+          - @0778  # Git 的设计思想 快照而非差异
+          - @0779  # 安装 Git 与图形客户端
+        - 配置
+          - @0112  # Git 配置
+          - @0113  # Git 代理
+          - @0256  # Git Bash
+          - @0780  # 用户名与邮箱 全局与仓库级配置
+          - @0781  # 别名 alias
+          - @0782  # 编辑器 差异工具 合并工具配置
+          - @0783  # 凭据管理 credential helper
+          - @0784  # includeIf 多身份配置
+        - 基本操作
+          - @0456  # 工作区 暂存区 仓库
+          - @0457  # init 与 clone
+          - @0459  # status 与 log
+          - @0458  # .gitignore 与 .gitattributes
+          - @0785  # 提交信息写法
+          - @0786  # 远程仓库 remote 与 push pull fetch
+          - @0787  # 浅克隆与部分克隆
+      - 2 查看与撤销
+        - 查看
+          - @0277  # git diff
+          - @0788  # git show
+          - @0789  # git blame 与 git log -S -L
+          - @0791  # git grep
+          - @0792  # 比较两个分支 两个提交
+        - 撤销与恢复
+          - @0119  # 移除暂存文件
+          - @0462  # restore 与 switch
+          - @0460  # reset 的三种模式
+          - @0461  # revert
+          - @0793  # commit --amend
+          - @0794  # clean
+          - @0463  # reflog 找回丢失的提交
+          - @0795  # 撤销已推送的提交
+        - 文件与换行
+          - @0120  # 行尾无换行
+          - @0796  # 大小写敏感与文件重命名
+          - @0797  # 文件权限与 filemode
+          - @0798  # 中文路径与编码
+      - 3 分支与合并
+        - 分支
+          - @0115  # branch
+          - @0116  # tag
+          - @0331  # stash
+          - @0799  # 分支命名与管理
+          - @0800  # 远程分支与跟踪分支
+          - @0801  # 删除与清理分支
+        - 合并
+          - @0464  # merge 的原理 fast-forward 与三方合并
+          - @0802  # merge 策略 ours theirs
+          - @0803  # 撤销合并
+          - @0804  # rerere 重用冲突解决
+        - 变基与整理
+          - @0274  # rebase
+          - @0466  # 交互式 rebase 整理提交
+          - @0805  # rebase 与 merge 的选择
+          - @0465  # cherry-pick
+          - @0806  # 拆分 合并 重排提交
+          - @0807  # filter-repo 改写历史
+      - 4 协作工作流
+        - 工作流模型
+          - @0808  # 集中式工作流
+          - @0809  # 功能分支工作流
+          - @0467  # Git Flow
+          - @0810  # GitHub Flow
+          - @0468  # Trunk Based Development
+          - @0811  # Fork 与 Pull Request 模型
+          - @0812  # 发布分支与热修复
+        - 规范
+          - @0469  # 提交信息规范 Conventional Commits
+          - @0813  # 分支保护与代码所有者 CODEOWNERS
+          - @0814  # 语义化版本与 Tag 策略
+          - @0815  # 变更日志 CHANGELOG 生成
+          - @0816  # 签名提交 GPG SSH
+        - 代码评审
+          - @0817  # Pull Request 最佳实践
+          - @0818  # 代码评审流程与清单
+          - @0819  # 小步提交与大型变更拆分
+          - @0820  # Squash merge 与 Rebase merge
+      - 5 高级功能
+        - 子仓库与大仓库
+          - @0114  # submodule
+          - @0821  # subtree
+          - @0472  # worktree
+          - @0474  # sparse-checkout
+          - @0822  # 部分克隆 partial clone
+          - @0473  # Git LFS
+          - @0823  # monorepo 与 polyrepo
+        - 导出与补丁
+          - @0226  # patch
+          - @0118  # archive
+          - @0824  # format-patch 与 am
+          - @0825  # bundle
+        - 自动化与钩子
+          - @0117  # pre-commit
+          - @0470  # hooks 客户端与服务端
+          - @0826  # husky 与 lint-staged
+          - @0827  # 提交前检查 格式化 与 密钥扫描
+        - 调试
+          - @0471  # bisect 二分定位问题提交
+          - @0790  # 日志搜索 pickaxe
+      - 6 原理
+        - 对象模型
+          - @0475  # 对象模型 blob tree commit tag
+          - @0828  # SHA-1 与 SHA-256
+          - @0476  # refs HEAD 与 detached HEAD
+          - @0829  # index 暂存区的结构
+          - @0477  # packfile 与 delta 压缩
+          - @0830  # 垃圾回收 gc 与 prune
+        - 内部命令
+          - @0831  # plumbing 与 porcelain 命令
+          - @0832  # cat-file hash-object update-index
+          - @0833  # 手工构造一个提交
+        - 传输与存储
+          - @0834  # 传输协议 http ssh git
+          - @0835  # fetch refspec 详解
+          - @0836  # 提交图与提交图缓存 commit-graph
+      - 7 维护与排障
+        - 仓库维护
+          - @0837  # 仓库体积过大的原因与瘦身
+          - @0838  # 清理大文件 BFG filter-repo
+          - @0839  # gc 与 fsck 检查
+          - @0840  # 清理泄露的密钥
+          - @0841  # 迁移仓库与保留历史
+          - @0842  # 备份与镜像
+        - 常见问题
+          - @0843  # 拒绝推送 non-fast-forward
+          - @0844  # 推送失败 与认证问题
+          - @0845  # detached HEAD 状态
+          - @0846  # 合并后丢失改动
+          - @0847  # 误删分支或提交后恢复
+          - @0848  # 换行符与权限造成的假改动
+          - @0849  # 提交者信息错误的批量修正
+        - 性能
+          - @0850  # 大仓库性能优化
+          - @0851  # fsmonitor 与 untracked cache
+          - @0852  # 浅克隆与稀疏检出加速 CI
+      - 8 GitHub
+        - 基础
+          - @0259  # GitHub 概览
+          - @0123  # SSH Key
+          - @0307  # Personal Access Token
+          - @0329  # 多账号切换
+        - 协作
+          - @0301  # Pull Requests
+          - @0236  # 比较 branch 与 commit
+          - @0267  # fork 别人的 fork
+          - @0479  # Issues 与标签
+          - @0480  # Code Review 与评论建议
+          - @0481  # Releases 与 Assets
+          - @0853  # Discussions 与 Wiki
+          - @0854  # 仓库权限与团队
+        - 命令行与 API
+          - @0478  # gh CLI
+          - @0855  # GitHub REST API 与 GraphQL
+          - @0856  # Webhooks
+          - @0857  # GitHub Apps 与 OAuth
+        - 其他
+          - @0121  # 仓库备份
+          - @0124  # GitHub Chrome 扩展
+          - @0125  # Sourcegraph
+          - @0858  # Dependabot 与密钥扫描
+          - @0859  # Codespaces
+          - @0860  # GitHub Packages
+      - 9 GitHub Pages
+        - 站点
+          - @0126  # GitHub Pages
+          - @0130  # docsify
+          - @0129  # Jekyll
+          - @0567  # Hugo
+          - @0568  # VitePress
+          - @0128  # 镜像
+          - @0266  # Debug
+          - @0127  # README 统计
+          - @0566  # 自定义域名与 HTTPS
+          - @0861  # Actions 部署 Pages
+        - 个人站点
+          - @0131  # Markline
+          - @0132  # 百度地图
+            - @0172  # 部署到 Gitee
+          - @0177  # GeoJSON 地图
+      - 10 GitLab 与其他平台
+        - GitLab
+          - @0133  # GitLab
+          - @0134  # GitLab CI/CD
+          - @0482  # GitLab Runner
+          - @0862  # Merge Request 流程
+          - @0863  # 自托管 GitLab
+        - 其他
+          - @0864  # Gitea 与 Gogs 自托管
+          - @0865  # Gerrit 代码评审
+          - @0866  # Bitbucket 与 Azure DevOps
+          - @0867  # Gitee 与国内镜像
+          - @0868  # 代码托管平台对比
+      - 11 CI/CD 与自动化
+        - GitHub Actions
+          - @0122  # GitHub Actions
+          - @0483  # workflow 语法
+          - @0869  # 触发条件与事件
+          - @0484  # 矩阵构建
+          - @0485  # 缓存依赖
+          - @0486  # 构建产物 artifacts 与发布
+          - @0870  # 复用 workflow 与自定义 Action
+          - @0871  # Secrets 与环境
+          - @0487  # 自托管 Runner
+          - @0872  # Actions 调试与排错
+        - 通用
+          - @0873  # CI 流水线设计原则
+          - @0874  # 自动化发布与版本号
+          - @0875  # 自动同步与机器人提交
+          - @0876  # 监控与 CI 成本
+      - 12 工具与生态
+        - 图形与终端
+          - @0877  # Git 图形客户端对比
+          - @0878  # VS Code 的 Git 集成
+          - @0879  # lazygit 与 tig
+          - @0880  # 终端提示符显示 Git 状态
+        - 周边
+          - @0881  # Git 与 Markdown 文档协作
+          - @0882  # Git 管理配置文件 dotfiles
+          - @0883  # Git 版本管理 ML 数据 DVC
+          - @0884  # 其他版本控制 SVN Mercurial
+          - @0885  # 从 SVN 迁移到 Git
   - @0073  # Conda
     - @0309  # Anaconda -> Miniforge
   - @0163  # Jupyter
