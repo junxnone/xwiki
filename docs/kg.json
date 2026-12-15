@@ -5338,6 +5338,96 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Tools Git Snapshot",
+      "group": 3,
+      "title": "Snapshot",
+      "url": "https://junxnone.github.io/xwiki/#/0778_Tools_Git_Snapshot",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git Install",
+      "group": 3,
+      "title": "Install",
+      "url": "https://junxnone.github.io/xwiki/#/0779_Tools_Git_Install",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git UserConfig",
+      "group": 3,
+      "title": "UserConfig",
+      "url": "https://junxnone.github.io/xwiki/#/0780_Tools_Git_UserConfig",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git Alias",
+      "group": 3,
+      "title": "Alias",
+      "url": "https://junxnone.github.io/xwiki/#/0781_Tools_Git_Alias",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git DiffMergeTool",
+      "group": 3,
+      "title": "DiffMergeTool",
+      "url": "https://junxnone.github.io/xwiki/#/0782_Tools_Git_DiffMergeTool",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git Credential",
+      "group": 3,
+      "title": "Credential",
+      "url": "https://junxnone.github.io/xwiki/#/0783_Tools_Git_Credential",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git IncludeIf",
+      "group": 3,
+      "title": "IncludeIf",
+      "url": "https://junxnone.github.io/xwiki/#/0784_Tools_Git_IncludeIf",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git CommitMessage",
+      "group": 3,
+      "title": "CommitMessage",
+      "url": "https://junxnone.github.io/xwiki/#/0785_Tools_Git_CommitMessage",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git Remote",
+      "group": 3,
+      "title": "Remote",
+      "url": "https://junxnone.github.io/xwiki/#/0786_Tools_Git_Remote",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git ShallowClone",
+      "group": 3,
+      "title": "ShallowClone",
+      "url": "https://junxnone.github.io/xwiki/#/0787_Tools_Git_ShallowClone",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -8563,6 +8653,76 @@
     {
       "source": "xwiki Tools Git",
       "target": "xwiki Tools Gitlab Runner",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git Snapshot",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git Install",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git UserConfig",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git Alias",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git DiffMergeTool",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git Credential",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git IncludeIf",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git CommitMessage",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git Remote",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git ShallowClone",
       "value": 3,
       "visible": true,
       "expand": true

@@ -4,6 +4,16 @@
 
 #### **Created**
 
+- 2026-12-15 17:37&nbsp;&nbsp; [ShallowClone](/0787_Tools_Git_ShallowClone)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ShallowClone
+- 2026-12-15 17:37&nbsp;&nbsp; [Remote](/0786_Tools_Git_Remote)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Remote
+- 2026-12-15 17:37&nbsp;&nbsp; [CommitMessage](/0785_Tools_Git_CommitMessage)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:CommitMessage
+- 2026-12-15 17:37&nbsp;&nbsp; [IncludeIf](/0784_Tools_Git_IncludeIf)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:IncludeIf
+- 2026-12-15 17:37&nbsp;&nbsp; [Credential](/0783_Tools_Git_Credential)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Credential
+- 2026-12-15 17:37&nbsp;&nbsp; [DiffMergeTool](/0782_Tools_Git_DiffMergeTool)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:DiffMergeTool
+- 2026-12-15 17:37&nbsp;&nbsp; [Alias](/0781_Tools_Git_Alias)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Alias
+- 2026-12-15 17:37&nbsp;&nbsp; [UserConfig](/0780_Tools_Git_UserConfig)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:UserConfig
+- 2026-12-15 17:37&nbsp;&nbsp; [Install](/0779_Tools_Git_Install)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Install
+- 2026-12-15 17:37&nbsp;&nbsp; [Snapshot](/0778_Tools_Git_Snapshot)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Snapshot
 - 2026-12-09 18:53&nbsp;&nbsp; [资料导航：书籍课程 论文与厂商文档](/0777_Hardware_Appendix_Resources)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Appendix :bookmark:Resources
 - 2026-12-09 18:53&nbsp;&nbsp; [速查附录：术语 延迟数量级 命令与常见误区](/0776_Hardware_Appendix_Cheatsheet)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Appendix :bookmark:Cheatsheet
 - 2026-12-09 18:53&nbsp;&nbsp; [实验方法：排队论 微基准陷阱与实验报告](/0775_Hardware_Lab_Method)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lab :bookmark:Method
@@ -729,6 +739,16 @@
 
 #### **Updated**
 
+- 2026-12-15 17:37&nbsp;&nbsp; [ShallowClone](/0787_Tools_Git_ShallowClone)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ShallowClone
+- 2026-12-15 17:37&nbsp;&nbsp; [Remote](/0786_Tools_Git_Remote)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Remote
+- 2026-12-15 17:37&nbsp;&nbsp; [CommitMessage](/0785_Tools_Git_CommitMessage)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:CommitMessage
+- 2026-12-15 17:37&nbsp;&nbsp; [IncludeIf](/0784_Tools_Git_IncludeIf)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:IncludeIf
+- 2026-12-15 17:37&nbsp;&nbsp; [Credential](/0783_Tools_Git_Credential)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Credential
+- 2026-12-15 17:37&nbsp;&nbsp; [DiffMergeTool](/0782_Tools_Git_DiffMergeTool)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:DiffMergeTool
+- 2026-12-15 17:37&nbsp;&nbsp; [Alias](/0781_Tools_Git_Alias)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Alias
+- 2026-12-15 17:37&nbsp;&nbsp; [UserConfig](/0780_Tools_Git_UserConfig)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:UserConfig
+- 2026-12-15 17:37&nbsp;&nbsp; [Install](/0779_Tools_Git_Install)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Install
+- 2026-12-15 17:37&nbsp;&nbsp; [Snapshot](/0778_Tools_Git_Snapshot)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Snapshot
 - 2026-12-09 19:01&nbsp;&nbsp; [[硬件 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0339_Hardware_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
 - 2026-12-09 19:01&nbsp;&nbsp; [资料导航：书籍课程 论文与厂商文档](/0777_Hardware_Appendix_Resources)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Appendix :bookmark:Resources
 - 2026-12-09 19:01&nbsp;&nbsp; [速查附录：术语 延迟数量级 命令与常见误区](/0776_Hardware_Appendix_Cheatsheet)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Appendix :bookmark:Cheatsheet
