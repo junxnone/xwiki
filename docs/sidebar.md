@@ -438,13 +438,25 @@ mode: tree
       - @0925  # nlargest 与 nsmallest
       - @0926  # rank
     - @0187  # 特殊值
+      - @0927  # fillna 与 dropna
+      - @0928  # 去重 drop_duplicates
+      - @0929  # 异常值处理
+      - @0930  # 正则清洗文本
     - @0203  # 抽样
     - @0205  # 合并
+      - @0931  # concat
+      - @0932  # merge 与 join 类型
     - @0183  # list 保存为 csv
+  - 数据重塑
+    - @0933  # pivot 与 pivot_table
+    - @0934  # melt
+    - @0935  # stack 与 unstack
+    - @0936  # explode
   - @0189  # 可视化
   - @0262  # Pandas Issues
     - @0185  # SettingWithCopyWarning
     - @0213  # 存储为 csv 再读入后, 单元格值 `list` 类型会变成 `str` 类型
+    - @0937  # 链式赋值与 Copy-on-Write
 - @0569  # 网络 RoadMap
   - 1 基础与分层
     - 总览
