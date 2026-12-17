@@ -530,6 +530,16 @@
       - [concat](/0931_Pandas_UseCase_concat)
       - [merge 与 join 类型](/0932_Pandas_UseCase_MergeJoin)
     - [list 保存为 csv](/0183_Pandas_UseCase_list2csv)
+  - 性能与扩展
+    - [向量化与避免 iterrows](/0970_Pandas_Performance_iterrows)
+    - [category 类型节省内存](/0971_Pandas_Performance_category)
+    - [分块读取 chunksize](/0972_Pandas_Performance_chunksize)
+    - [eval 与 query](/0973_Pandas_Performance_eval)
+    - [Polars](/0974_Tools_Polars)
+    - [Dask](/0975_Tools_Dask)
+    - [Modin](/0976_Tools_Modin)
+    - [SciPy](/0977_Tools_SciPy)
+    - [scikit-learn](/0978_Tools_Sklearn)
   - 分组聚合
     - [groupby](/0938_Pandas_UseCase_groupby)
     - [agg 多聚合](/0939_Pandas_UseCase_agg)
@@ -1035,4 +1045,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1821561217</sub></kbd>
+<kbd><sub>@1825531217</sub></kbd>

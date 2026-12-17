@@ -1369,6 +1369,51 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Tools Polars",
+      "group": 2,
+      "title": "Polars",
+      "url": "https://junxnone.github.io/xwiki/#/0974_Tools_Polars",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Dask",
+      "group": 2,
+      "title": "Dask",
+      "url": "https://junxnone.github.io/xwiki/#/0975_Tools_Dask",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Modin",
+      "group": 2,
+      "title": "Modin",
+      "url": "https://junxnone.github.io/xwiki/#/0976_Tools_Modin",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools SciPy",
+      "group": 2,
+      "title": "SciPy",
+      "url": "https://junxnone.github.io/xwiki/#/0977_Tools_SciPy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Sklearn",
+      "group": 2,
+      "title": "scikit-learn",
+      "url": "https://junxnone.github.io/xwiki/#/0978_Tools_Sklearn",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Hardware CPU Intel",
       "group": 3,
       "title": "Intel CPU",
@@ -6832,6 +6877,42 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Pandas Performance iterrows",
+      "group": 3,
+      "title": "向量化与避免 iterrows",
+      "url": "https://junxnone.github.io/xwiki/#/0970_Pandas_Performance_iterrows",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Pandas Performance category",
+      "group": 3,
+      "title": "category 类型节省内存",
+      "url": "https://junxnone.github.io/xwiki/#/0971_Pandas_Performance_category",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Pandas Performance chunksize",
+      "group": 3,
+      "title": "分块读取 chunksize",
+      "url": "https://junxnone.github.io/xwiki/#/0972_Pandas_Performance_chunksize",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Pandas Performance eval",
+      "group": 3,
+      "title": "eval 与 query",
+      "url": "https://junxnone.github.io/xwiki/#/0973_Pandas_Performance_eval",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -8840,6 +8921,41 @@
     {
       "source": "xwiki Tools",
       "target": "xwiki Tools Dash",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools",
+      "target": "xwiki Tools Polars",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools",
+      "target": "xwiki Tools Dask",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools",
+      "target": "xwiki Tools Modin",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools",
+      "target": "xwiki Tools SciPy",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools",
+      "target": "xwiki Tools Sklearn",
       "value": 2,
       "visible": true,
       "expand": true
@@ -12284,6 +12400,13 @@
     {
       "source": "xwiki Hardware Accelerator",
       "target": "xwiki Hardware Accelerator Advanced",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools SciPy",
+      "target": "xwiki Tools SciPy stats",
       "value": 3,
       "visible": true,
       "expand": true

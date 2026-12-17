@@ -4,6 +4,15 @@
 
 #### **Created**
 
+- 2026-12-17 18:25&nbsp;&nbsp; [scikit-learn](/0978_Tools_Sklearn)&nbsp;&nbsp; :bookmark:Tools :bookmark:Sklearn
+- 2026-12-17 18:25&nbsp;&nbsp; [SciPy](/0977_Tools_SciPy)&nbsp;&nbsp; :bookmark:Tools :bookmark:SciPy
+- 2026-12-17 18:25&nbsp;&nbsp; [Modin](/0976_Tools_Modin)&nbsp;&nbsp; :bookmark:Tools :bookmark:Modin
+- 2026-12-17 18:25&nbsp;&nbsp; [Dask](/0975_Tools_Dask)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dask
+- 2026-12-17 18:25&nbsp;&nbsp; [Polars](/0974_Tools_Polars)&nbsp;&nbsp; :bookmark:Tools :bookmark:Polars
+- 2026-12-17 18:25&nbsp;&nbsp; [eval 与 query](/0973_Pandas_Performance_eval)&nbsp;&nbsp; :bookmark:Pandas :bookmark:Performance :bookmark:eval
+- 2026-12-17 18:24&nbsp;&nbsp; [分块读取 chunksize](/0972_Pandas_Performance_chunksize)&nbsp;&nbsp; :bookmark:Pandas :bookmark:Performance :bookmark:chunksize
+- 2026-12-17 18:24&nbsp;&nbsp; [category 类型节省内存](/0971_Pandas_Performance_category)&nbsp;&nbsp; :bookmark:Pandas :bookmark:Performance :bookmark:category
+- 2026-12-17 18:24&nbsp;&nbsp; [向量化与避免 iterrows](/0970_Pandas_Performance_iterrows)&nbsp;&nbsp; :bookmark:Pandas :bookmark:Performance :bookmark:iterrows
 - 2026-12-17 18:21&nbsp;&nbsp; [HDF5](/0969_Programing_Python_FileFormat_HDF5)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:FileFormat :bookmark:HDF5
 - 2026-12-17 18:21&nbsp;&nbsp; [Parquet 与 Arrow](/0968_Programing_Python_FileFormat_ParquetArrow)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:FileFormat :bookmark:ParquetArrow
 - 2026-12-17 18:21&nbsp;&nbsp; [CSV 与编码问题](/0967_Programing_Python_FileFormat_CSV)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:FileFormat :bookmark:CSV
@@ -920,7 +929,16 @@
 
 #### **Updated**
 
-- 2026-12-17 18:21&nbsp;&nbsp; [[数据处理 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0338_Pandas_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0338_Pandas_RoadMap)&nbsp;&nbsp; :bookmark:Pandas :bookmark:RoadMap
+- 2026-12-17 18:25&nbsp;&nbsp; [[数据处理 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0338_Pandas_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0338_Pandas_RoadMap)&nbsp;&nbsp; :bookmark:Pandas :bookmark:RoadMap
+- 2026-12-17 18:25&nbsp;&nbsp; [scikit-learn](/0978_Tools_Sklearn)&nbsp;&nbsp; :bookmark:Tools :bookmark:Sklearn
+- 2026-12-17 18:25&nbsp;&nbsp; [SciPy](/0977_Tools_SciPy)&nbsp;&nbsp; :bookmark:Tools :bookmark:SciPy
+- 2026-12-17 18:25&nbsp;&nbsp; [Modin](/0976_Tools_Modin)&nbsp;&nbsp; :bookmark:Tools :bookmark:Modin
+- 2026-12-17 18:25&nbsp;&nbsp; [Dask](/0975_Tools_Dask)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dask
+- 2026-12-17 18:25&nbsp;&nbsp; [Polars](/0974_Tools_Polars)&nbsp;&nbsp; :bookmark:Tools :bookmark:Polars
+- 2026-12-17 18:25&nbsp;&nbsp; [eval 与 query](/0973_Pandas_Performance_eval)&nbsp;&nbsp; :bookmark:Pandas :bookmark:Performance :bookmark:eval
+- 2026-12-17 18:24&nbsp;&nbsp; [分块读取 chunksize](/0972_Pandas_Performance_chunksize)&nbsp;&nbsp; :bookmark:Pandas :bookmark:Performance :bookmark:chunksize
+- 2026-12-17 18:24&nbsp;&nbsp; [category 类型节省内存](/0971_Pandas_Performance_category)&nbsp;&nbsp; :bookmark:Pandas :bookmark:Performance :bookmark:category
+- 2026-12-17 18:24&nbsp;&nbsp; [向量化与避免 iterrows](/0970_Pandas_Performance_iterrows)&nbsp;&nbsp; :bookmark:Pandas :bookmark:Performance :bookmark:iterrows
 - 2026-12-17 18:21&nbsp;&nbsp; [HDF5](/0969_Programing_Python_FileFormat_HDF5)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:FileFormat :bookmark:HDF5
 - 2026-12-17 18:21&nbsp;&nbsp; [Parquet 与 Arrow](/0968_Programing_Python_FileFormat_ParquetArrow)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:FileFormat :bookmark:ParquetArrow
 - 2026-12-17 18:21&nbsp;&nbsp; [CSV 与编码问题](/0967_Programing_Python_FileFormat_CSV)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:FileFormat :bookmark:CSV
