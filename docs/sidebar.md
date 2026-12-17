@@ -409,9 +409,17 @@ mode: tree
   - @0338  # 数据处理 RoadMap
   - @0184  # Series
   - @0182  # DataFrame
+  - @0909  # dtype 与类型系统
   - @0260  # Pandas UseCase
     - @0188  # Format Output 读写文件
+      - @0910  # read_csv 常用参数
+      - @0911  # 读写 Excel
+      - @0912  # 读写 JSON
+      - @0913  # 读写 Parquet
+      - @0914  # 读写数据库 SQL
     - @0197  # 简单查看数据
+      - @0915  # head tail info describe
+      - @0916  # value_counts
     - @0198  # 列操作
     - @0199  # 行操作
     - @0200  # 单元格操作
