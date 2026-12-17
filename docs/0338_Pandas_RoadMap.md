@@ -2,7 +2,7 @@
 Title | Pandas RoadMap
 -- | --
 Created @ | `2026-11-28T14:28:31Z`
-Updated @| `2026-12-17T09:52:56Z`
+Updated @| `2026-12-17T09:58:00Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/338)
 
@@ -41,23 +41,23 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/338)
 
 - 基础
   - [x] [NumPy](https://junxnone.github.io/aiwiki/#/0328_Tools_Numpy)
-  - [ ] ndarray 与 dtype
-  - [ ] 创建数组 arange linspace zeros
-  - [ ] shape 与 reshape
-  - [ ] 索引与切片
-  - [ ] 布尔索引与花式索引
+  - [x] [ndarray 与 dtype](/0894_Tools_Numpy_ndarray)
+  - [x] [创建数组 arange linspace zeros](/0895_Tools_Numpy_CreateArray)
+  - [x] [shape 与 reshape](/0896_Tools_Numpy_Reshape)
+  - [x] [索引与切片](/0897_Tools_Numpy_Indexing)
+  - [x] [布尔索引与花式索引](/0898_Tools_Numpy_AdvancedIndexing)
 - 运算
-  - [ ] 广播
-  - [ ] 通用函数 ufunc
-  - [ ] 聚合与 axis
-  - [ ] 线性代数 linalg
-  - [ ] 随机数 random
+  - [x] [广播](/0899_Tools_Numpy_Broadcasting)
+  - [x] [通用函数 ufunc](/0900_Tools_Numpy_ufunc)
+  - [x] [聚合与 axis](/0901_Tools_Numpy_Aggregation)
+  - [x] [线性代数 linalg](/0902_Tools_Numpy_Linalg)
+  - [x] [随机数 random](/0903_Tools_Numpy_Random)
 - 进阶
-  - [ ] 视图与拷贝
-  - [ ] 内存布局与 strides
-  - [ ] 向量化代替循环
-  - [ ] 结构化数组
-  - [ ] 保存与加载 npy npz
+  - [x] [视图与拷贝](/0904_Tools_Numpy_ViewCopy)
+  - [x] [内存布局与 strides](/0905_Tools_Numpy_Strides)
+  - [x] [向量化代替循环](/0906_Tools_Numpy_Vectorize)
+  - [x] [结构化数组](/0907_Tools_Numpy_StructuredArray)
+  - [x] [保存与加载 npy npz](/0908_Tools_Numpy_IO)
 
 ## 3 Pandas 基础
 
@@ -206,6 +206,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/338)
   - [ ] SciPy
   - [ ] scikit-learn
   - [x] [PyTorch](https://junxnone.github.io/aiwiki/#/0168_Tools_Pytorch)
+
 
 
 
