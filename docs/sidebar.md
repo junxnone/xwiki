@@ -26,6 +26,7 @@ mode: tree
     - @0232  # googletest
 - @0078  # Python
   - @0333  # Python RoadMap
+  - @0886  # 数据科学常用包清单
   - @0087  # 格式化字符串
   - @0085  # 列表
   - @0086  # Python slice 切片 操作
@@ -361,6 +362,13 @@ mode: tree
     - @0072  # 动态显示图片
     - @0070  # Docker Image
     - @0162  # Issues
+    - @0887  # Notebook 基本操作
+    - @0888  # Kernel
+    - @0889  # VS Code Notebook
+    - @0890  # ipywidgets
+    - @0891  # nbconvert
+    - @0892  # jupytext
+    - @0893  # 远程访问 Jupyter
   - @0144  # VisualStudio
   - @0299  # Visual Studio Code
   - @0253  # Compiler Explorer
