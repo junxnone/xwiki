@@ -77,6 +77,7 @@
     - [代码评审清单](/0553_Programing_Review_Checklist)
 - [Python](/0078_Programing_Python)
   - [[Python RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0333_Programing_Python_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0333_Programing_Python_RoadMap)
+  - [数据科学常用包清单](/0886_Programing_Python_DataScience_Packages)
   - [格式化字符串](/0087_Programing_Python_FormatString)
   - [列表](/0085_Programing_Python_List)
   - [Python slice 切片 操作](/0086_Programing_Python_Slice)
@@ -121,8 +122,6 @@
       - [calendar 日历](/0211_Programing_Python_Tools_calendar)
       - [datetime](/0212_Programing_Python_Tools_datetime)
       - [Streamlit](/0294_Programing_Python_Tools_Streamlit)
-  - DataScience
-    - [数据科学常用包清单](/0886_Programing_Python_DataScience_Packages)
 - [C++](/0077_Programing_CPP)
   - [[C/C++ RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0335_Programing_CPP_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0335_Programing_CPP_RoadMap)
   - [switch](/0081_Programing_CPP_switch)
@@ -427,14 +426,13 @@
     - [动态显示图片](/0072_Tools_Jupyter_ShowImageDynamic)
     - [Docker Image](/0070_Tools_Jupyter_DockerImage)
     - [Issues](/0162_Tools_Jupyter_Issues)
+    - [Notebook 基本操作](/0887_Tools_Jupyter_Notebook_Basics)
     - [Kernel](/0888_Tools_Jupyter_Kernel)
-    - Notebook
-      - [Notebook 基本操作](/0887_Tools_Jupyter_Notebook_Basics)
-    - [远程访问 Jupyter](/0893_Tools_Jupyter_RemoteAccess)
     - [VS Code Notebook](/0889_Tools_Jupyter_VSCode)
     - [ipywidgets](/0890_Tools_Jupyter_ipywidgets)
-    - [jupytext](/0892_Tools_Jupyter_jupytext)
     - [nbconvert](/0891_Tools_Jupyter_nbconvert)
+    - [jupytext](/0892_Tools_Jupyter_jupytext)
+    - [远程访问 Jupyter](/0893_Tools_Jupyter_RemoteAccess)
   - [VisualStudio](/0144_Tools_VisualStudio)
   - [Visual Studio Code](/0299_Windows_VSCode)
   - [Compiler Explorer](/0253_Tools_CompilerExplorer)
@@ -955,4 +953,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1753281217</sub></kbd>
+<kbd><sub>@1754311217</sub></kbd>
