@@ -483,9 +483,17 @@
   - [[数据处理 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0338_Pandas_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0338_Pandas_RoadMap)
   - [Series](/0184_Pandas_Series)
   - [DataFrame](/0182_Pandas_DataFrame)
+  - [dtype 与类型系统](/0909_Pandas_dtype)
   - [Pandas UseCase](/0260_Pandas_UseCase)
     - [Format Output 读写文件](/0188_Pandas_UseCase_IO)
+      - [read_csv 常用参数](/0910_Pandas_UseCase_read_csv)
+      - [读写 Excel](/0911_Pandas_UseCase_IO_Excel)
+      - [读写 JSON](/0912_Pandas_UseCase_IO_JSON)
+      - [读写 Parquet](/0913_Pandas_UseCase_IO_Parquet)
+      - [读写数据库 SQL](/0914_Pandas_UseCase_IO_SQL)
     - [简单查看数据](/0197_Pandas_UseCase_ShowSummaryInfo)
+      - [head tail info describe](/0915_Pandas_UseCase_HeadInfoDescribe)
+      - [value_counts](/0916_Pandas_UseCase_value_counts)
     - [列操作](/0198_Pandas_UseCase_columns)
     - [行操作](/0199_Pandas_UseCase_row)
     - [单元格操作](/0200_Pandas_UseCase_xy)
@@ -969,4 +977,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1758301217</sub></kbd>
+<kbd><sub>@1801371217</sub></kbd>
