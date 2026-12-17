@@ -3,7 +3,7 @@
 | Title     | Pandas RoadMap                                       |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-28T14:28:31Z`                               |
-| Updated @ | `2026-12-17T10:21:26Z`                               |
+| Updated @ | `2026-12-17T10:25:25Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/338) |
 
@@ -202,17 +202,17 @@
 ## 9 性能与扩展
 
   - Pandas 性能
-      - [ ] 向量化与避免 iterrows
-      - [ ] category 类型节省内存
-      - [ ] 分块读取 chunksize
-      - [ ] eval 与 query
+      - [x] [向量化与避免 iterrows](/0970_Pandas_Performance_iterrows)
+      - [x] [category 类型节省内存](/0971_Pandas_Performance_category)
+      - [x] [分块读取 chunksize](/0972_Pandas_Performance_chunksize)
+      - [x] [eval 与 query](/0973_Pandas_Performance_eval)
   - 替代方案
-      - [ ] Polars
+      - [x] [Polars](/0974_Tools_Polars)
       - [x] [DuckDB](/0966_Programing_database_DuckDB)
-      - [ ] Dask
-      - [ ] Modin
+      - [x] [Dask](/0975_Tools_Dask)
+      - [x] [Modin](/0976_Tools_Modin)
   - 下一步
-      - [ ] SciPy
-      - [ ] scikit-learn
+      - [x] [SciPy](/0977_Tools_SciPy)
+      - [x] [scikit-learn](/0978_Tools_Sklearn)
       - [x]
         [PyTorch](https://junxnone.github.io/aiwiki/#/0168_Tools_Pytorch)
