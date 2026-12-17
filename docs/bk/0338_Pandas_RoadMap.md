@@ -3,7 +3,7 @@
 | Title     | Pandas RoadMap                                       |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-28T14:28:31Z`                               |
-| Updated @ | `2026-12-17T10:01:08Z`                               |
+| Updated @ | `2026-12-17T10:04:35Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/338) |
 
@@ -92,23 +92,23 @@
       - [x] [行操作](/0199_Pandas_UseCase_row)
       - [x] [单元格操作](/0200_Pandas_UseCase_xy)
       - [x] [条件筛选](/0201_Pandas_UseCase_condition)
-      - [ ] loc 与 iloc
-      - [ ] query
+      - [x] [loc 与 iloc](/0917_Pandas_UseCase_loc_iloc)
+      - [x] [query](/0918_Pandas_UseCase_query)
   - 索引
       - [x] [Index 操作](/0202_Pandas_UseCase_Index)
-      - [ ] set\_index 与 reset\_index
-      - [ ] MultiIndex
+      - [x] [set\_index 与 reset\_index](/0919_Pandas_UseCase_set_index)
+      - [x] [MultiIndex](/0920_Pandas_UseCase_MultiIndex)
   - 变换
-      - [ ] apply map applymap
-      - [ ] 向量化字符串 str
+      - [x] [apply map applymap](/0921_Pandas_UseCase_apply)
+      - [x] [向量化字符串 str](/0922_Pandas_UseCase_str)
       - [x] [字符串处理](/0204_Pandas_UseCase_string)
-      - [ ] 类型转换 astype
-      - [ ] 分箱 cut qcut
+      - [x] [类型转换 astype](/0923_Pandas_UseCase_astype)
+      - [x] [分箱 cut qcut](/0924_Pandas_UseCase_cut_qcut)
   - 排序与抽样
       - [x] [排序](/0186_Pandas_UseCase_sort)
       - [x] [抽样](/0203_Pandas_UseCase_sampling)
-      - [ ] nlargest 与 nsmallest
-      - [ ] rank
+      - [x] [nlargest 与 nsmallest](/0925_Pandas_UseCase_nlargest)
+      - [x] [rank](/0926_Pandas_UseCase_rank)
 
 ## 5 数据清洗与整理
 
