@@ -3,7 +3,7 @@
 | Title     | Pandas RoadMap                                       |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-28T14:28:31Z`                               |
-| Updated @ | `2026-12-17T09:58:00Z`                               |
+| Updated @ | `2026-12-17T10:01:08Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/338) |
 
@@ -69,19 +69,20 @@
       - [x] [Pandas 概览](/0181_Pandas)
       - [x] [Series](/0184_Pandas_Series)
       - [x] [DataFrame](/0182_Pandas_DataFrame)
-      - [ ] dtype 与类型系统
+      - [x] [dtype 与类型系统](/0909_Pandas_dtype)
   - 读写
       - [x] [读写文件](/0188_Pandas_UseCase_IO)
       - [x] [list 保存为 csv](/0183_Pandas_UseCase_list2csv)
-      - [ ] read\_csv 常用参数
-      - [ ] 读写 Excel
-      - [ ] 读写 JSON
-      - [ ] 读写 Parquet
-      - [ ] 读写数据库 SQL
+      - [x] [read\_csv 常用参数](/0910_Pandas_UseCase_read_csv)
+      - [x] [读写 Excel](/0911_Pandas_UseCase_IO_Excel)
+      - [x] [读写 JSON](/0912_Pandas_UseCase_IO_JSON)
+      - [x] [读写 Parquet](/0913_Pandas_UseCase_IO_Parquet)
+      - [x] [读写数据库 SQL](/0914_Pandas_UseCase_IO_SQL)
   - 查看
       - [x] [查看数据概要](/0197_Pandas_UseCase_ShowSummaryInfo)
-      - [ ] head tail info describe
-      - [ ] value\_counts
+      - [x] [head tail info
+        describe](/0915_Pandas_UseCase_HeadInfoDescribe)
+      - [x] [value\_counts](/0916_Pandas_UseCase_value_counts)
 
 ## 4 Pandas 数据操作
 
