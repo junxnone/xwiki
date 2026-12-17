@@ -21,12 +21,21 @@ mode: tree
     - @0110  # Function
   - @0254  # 数据库 Database
     - @0255  # InfluxDB
+    - @0964  # SQL 基础
+    - @0965  # SQLite
+    - @0966  # DuckDB
   - @0206  # Regex 正则表达式
   - @0231  # Test
     - @0232  # googletest
 - @0078  # Python
   - @0333  # Python RoadMap
   - @0886  # 数据科学常用包清单
+  - @0962  # 网页抓取 requests 与 BeautifulSoup
+  - @0963  # API 数据获取
+  - 文件格式
+    - @0967  # CSV 与编码问题
+    - @0968  # Parquet 与 Arrow
+    - @0969  # HDF5
   - NumPy
     - @0894  # ndarray 与 dtype
     - @0895  # 创建数组
