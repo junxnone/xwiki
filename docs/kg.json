@@ -6715,6 +6715,15 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Pandas UseCase crosstab",
+      "group": 3,
+      "title": "crosstab",
+      "url": "https://junxnone.github.io/xwiki/#/0941_Pandas_UseCase_crosstab",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Pandas TimeSeries DatetimeIndex",
       "group": 3,
       "title": "DatetimeIndex",
@@ -11980,6 +11989,13 @@
     {
       "source": "xwiki Pandas UseCase",
       "target": "xwiki Pandas UseCase agg",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Pandas UseCase",
+      "target": "xwiki Pandas UseCase crosstab",
       "value": 3,
       "visible": true,
       "expand": true

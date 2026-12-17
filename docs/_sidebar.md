@@ -544,6 +544,7 @@
     - [groupby](/0938_Pandas_UseCase_groupby)
     - [agg 多聚合](/0939_Pandas_UseCase_agg)
     - [transform 与 filter](/0940_Pandas_UseCase_transform_filter)
+    - [crosstab](/0941_Pandas_UseCase_crosstab)
   - 时间序列
     - [datetime 解析 to_datetime](/0942_Pandas_TimeSeries_to_datetime)
     - [DatetimeIndex](/0943_Pandas_TimeSeries_DatetimeIndex)
@@ -1045,4 +1046,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1825531217</sub></kbd>
+<kbd><sub>@1827561217</sub></kbd>

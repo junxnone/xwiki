@@ -41,6 +41,7 @@
 - 2026-12-17 18:12&nbsp;&nbsp; [resample](/0944_Pandas_TimeSeries_resample)&nbsp;&nbsp; :bookmark:Pandas :bookmark:TimeSeries :bookmark:resample
 - 2026-12-17 18:12&nbsp;&nbsp; [DatetimeIndex](/0943_Pandas_TimeSeries_DatetimeIndex)&nbsp;&nbsp; :bookmark:Pandas :bookmark:TimeSeries :bookmark:DatetimeIndex
 - 2026-12-17 18:12&nbsp;&nbsp; [datetime 解析 to_datetime](/0942_Pandas_TimeSeries_to_datetime)&nbsp;&nbsp; :bookmark:Pandas :bookmark:TimeSeries :bookmark:to :bookmark:datetime
+- 2026-12-17 18:12&nbsp;&nbsp; [crosstab](/0941_Pandas_UseCase_crosstab)&nbsp;&nbsp; :bookmark:Pandas :bookmark:UseCase :bookmark:crosstab
 - 2026-12-17 18:12&nbsp;&nbsp; [transform 与 filter](/0940_Pandas_UseCase_transform_filter)&nbsp;&nbsp; :bookmark:Pandas :bookmark:UseCase :bookmark:transform :bookmark:filter
 - 2026-12-17 18:12&nbsp;&nbsp; [agg 多聚合](/0939_Pandas_UseCase_agg)&nbsp;&nbsp; :bookmark:Pandas :bookmark:UseCase :bookmark:agg
 - 2026-12-17 18:12&nbsp;&nbsp; [groupby](/0938_Pandas_UseCase_groupby)&nbsp;&nbsp; :bookmark:Pandas :bookmark:UseCase :bookmark:groupby
@@ -929,6 +930,7 @@
 
 #### **Updated**
 
+- 2026-12-17 18:27&nbsp;&nbsp; [crosstab](/0941_Pandas_UseCase_crosstab)&nbsp;&nbsp; :bookmark:Pandas :bookmark:UseCase :bookmark:crosstab
 - 2026-12-17 18:25&nbsp;&nbsp; [[数据处理 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0338_Pandas_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0338_Pandas_RoadMap)&nbsp;&nbsp; :bookmark:Pandas :bookmark:RoadMap
 - 2026-12-17 18:25&nbsp;&nbsp; [scikit-learn](/0978_Tools_Sklearn)&nbsp;&nbsp; :bookmark:Tools :bookmark:Sklearn
 - 2026-12-17 18:25&nbsp;&nbsp; [SciPy](/0977_Tools_SciPy)&nbsp;&nbsp; :bookmark:Tools :bookmark:SciPy
