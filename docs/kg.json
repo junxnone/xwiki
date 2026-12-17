@@ -6535,6 +6535,78 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Pandas UseCase Outliers",
+      "group": 3,
+      "title": "异常值处理",
+      "url": "https://junxnone.github.io/xwiki/#/0929_Pandas_UseCase_Outliers",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Pandas UseCase RegexClean",
+      "group": 3,
+      "title": "正则清洗文本",
+      "url": "https://junxnone.github.io/xwiki/#/0930_Pandas_UseCase_RegexClean",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Pandas UseCase concat",
+      "group": 3,
+      "title": "concat",
+      "url": "https://junxnone.github.io/xwiki/#/0931_Pandas_UseCase_concat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Pandas UseCase MergeJoin",
+      "group": 3,
+      "title": "merge 与 join 类型",
+      "url": "https://junxnone.github.io/xwiki/#/0932_Pandas_UseCase_MergeJoin",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Pandas UseCase pivot",
+      "group": 3,
+      "title": "pivot 与 pivot_table",
+      "url": "https://junxnone.github.io/xwiki/#/0933_Pandas_UseCase_pivot",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Pandas UseCase melt",
+      "group": 3,
+      "title": "melt",
+      "url": "https://junxnone.github.io/xwiki/#/0934_Pandas_UseCase_melt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Pandas UseCase explode",
+      "group": 3,
+      "title": "explode",
+      "url": "https://junxnone.github.io/xwiki/#/0936_Pandas_UseCase_explode",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Pandas Issues CopyOnWrite",
+      "group": 3,
+      "title": "链式赋值与 Copy-on-Write",
+      "url": "https://junxnone.github.io/xwiki/#/0937_Pandas_Issues_CopyOnWrite",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -7790,6 +7862,33 @@
       "group": 4,
       "title": "分箱 cut qcut",
       "url": "https://junxnone.github.io/xwiki/#/0924_Pandas_UseCase_cut_qcut",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Pandas UseCase fillna dropna",
+      "group": 4,
+      "title": "fillna 与 dropna",
+      "url": "https://junxnone.github.io/xwiki/#/0927_Pandas_UseCase_fillna_dropna",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Pandas UseCase drop duplicates",
+      "group": 4,
+      "title": "去重 drop_duplicates",
+      "url": "https://junxnone.github.io/xwiki/#/0928_Pandas_UseCase_drop_duplicates",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Pandas UseCase stack unstack",
+      "group": 4,
+      "title": "stack 与 unstack",
+      "url": "https://junxnone.github.io/xwiki/#/0935_Pandas_UseCase_stack_unstack",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -11351,6 +11450,55 @@
       "expand": true
     },
     {
+      "source": "xwiki Pandas UseCase",
+      "target": "xwiki Pandas UseCase Outliers",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Pandas UseCase",
+      "target": "xwiki Pandas UseCase RegexClean",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Pandas UseCase",
+      "target": "xwiki Pandas UseCase concat",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Pandas UseCase",
+      "target": "xwiki Pandas UseCase MergeJoin",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Pandas UseCase",
+      "target": "xwiki Pandas UseCase pivot",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Pandas UseCase",
+      "target": "xwiki Pandas UseCase melt",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Pandas UseCase",
+      "target": "xwiki Pandas UseCase explode",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Pandas Issues",
       "target": "xwiki Pandas Issues SettingWithCopyWarning",
       "value": 3,
@@ -11360,6 +11508,13 @@
     {
       "source": "xwiki Pandas Issues",
       "target": "xwiki Pandas Issues csvliststr",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Pandas Issues",
+      "target": "xwiki Pandas Issues CopyOnWrite",
       "value": 3,
       "visible": true,
       "expand": true

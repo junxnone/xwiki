@@ -512,13 +512,25 @@
       - [nlargest 与 nsmallest](/0925_Pandas_UseCase_nlargest)
       - [rank](/0926_Pandas_UseCase_rank)
     - [特殊值](/0187_Pandas_UseCase_SpecialValue)
+      - [fillna 与 dropna](/0927_Pandas_UseCase_fillna_dropna)
+      - [去重 drop_duplicates](/0928_Pandas_UseCase_drop_duplicates)
+      - [异常值处理](/0929_Pandas_UseCase_Outliers)
+      - [正则清洗文本](/0930_Pandas_UseCase_RegexClean)
     - [抽样](/0203_Pandas_UseCase_sampling)
     - [合并](/0205_Pandas_UseCase_Merge)
+      - [concat](/0931_Pandas_UseCase_concat)
+      - [merge 与 join 类型](/0932_Pandas_UseCase_MergeJoin)
     - [list 保存为 csv](/0183_Pandas_UseCase_list2csv)
+  - 数据重塑
+    - [pivot 与 pivot_table](/0933_Pandas_UseCase_pivot)
+    - [melt](/0934_Pandas_UseCase_melt)
+    - [stack 与 unstack](/0935_Pandas_UseCase_stack_unstack)
+    - [explode](/0936_Pandas_UseCase_explode)
   - [可视化](/0189_Pandas_Visualization)
   - [Pandas Issues](/0262_Pandas_Issues)
     - [SettingWithCopyWarning](/0185_Pandas_Issues_SettingWithCopyWarning)
     - [存储为 csv 再读入后, 单元格值 `list` 类型会变成 `str` 类型](/0213_Pandas_Issues_csvliststr)
+    - [链式赋值与 Copy-on-Write](/0937_Pandas_Issues_CopyOnWrite)
 - [网络 RoadMap](/0569_Network_RoadMap)
   - 1 基础与分层
     - 总览
@@ -987,4 +999,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1805031217</sub></kbd>
+<kbd><sub>@1808481217</sub></kbd>
