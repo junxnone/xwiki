@@ -469,6 +469,18 @@ mode: tree
     - @0935  # stack 与 unstack
     - @0936  # explode
   - @0189  # 可视化
+    - @0951  # plot 折线 柱状 散点
+    - Matplotlib
+      - @0952  # Figure 与 Axes
+      - @0953  # 常用图表
+      - @0954  # 子图 subplots
+      - @0955  # 样式与中文字体
+      - @0956  # 保存图片
+    - @0957  # Seaborn
+    - @0958  # Plotly
+    - @0959  # Bokeh
+    - @0960  # Gradio
+    - @0961  # Dash
   - @0262  # Pandas Issues
     - @0185  # SettingWithCopyWarning
     - @0213  # 存储为 csv 再读入后, 单元格值 `list` 类型会变成 `str` 类型
