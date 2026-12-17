@@ -1333,6 +1333,15 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Tools Plotly",
+      "group": 2,
+      "title": "Plotly",
+      "url": "https://junxnone.github.io/xwiki/#/0958_Tools_Plotly",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Tools Bokeh",
       "group": 2,
       "title": "Bokeh",
@@ -8731,6 +8740,13 @@
     {
       "source": "xwiki Tools",
       "target": "xwiki Tools Seaborn",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools",
+      "target": "xwiki Tools Plotly",
       "value": 2,
       "visible": true,
       "expand": true

@@ -550,6 +550,7 @@
       - [样式与中文字体](/0955_Tools_Matplotlib_StyleFont)
       - [保存图片](/0956_Tools_Matplotlib_SaveFig)
     - [Seaborn](/0957_Tools_Seaborn)
+    - [Plotly](/0958_Tools_Plotly)
     - [Bokeh](/0959_Tools_Bokeh)
     - [Gradio](/0960_Tools_Gradio)
     - [Dash](/0961_Tools_Dash)
@@ -1025,4 +1026,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1817591217</sub></kbd>
+<kbd><sub>@1818201217</sub></kbd>
