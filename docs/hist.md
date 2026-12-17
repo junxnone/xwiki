@@ -845,6 +845,7 @@
 
 #### **Updated**
 
+- 2026-12-17 17:52&nbsp;&nbsp; [[数据处理 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0338_Pandas_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0338_Pandas_RoadMap)&nbsp;&nbsp; :bookmark:Pandas :bookmark:RoadMap
 - 2026-12-17 17:52&nbsp;&nbsp; [远程访问 Jupyter](/0893_Tools_Jupyter_RemoteAccess)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:RemoteAccess
 - 2026-12-17 17:52&nbsp;&nbsp; [jupytext](/0892_Tools_Jupyter_jupytext)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:jupytext
 - 2026-12-17 17:52&nbsp;&nbsp; [nbconvert](/0891_Tools_Jupyter_nbconvert)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:nbconvert
@@ -1298,7 +1299,6 @@
 - 2026-12-01 03:19&nbsp;&nbsp; [集中式与分布式](/0455_Tools_Git_Distributed)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Distributed
 - 2026-12-01 00:12&nbsp;&nbsp; [[C/C++ RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0335_Programing_CPP_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0335_Programing_CPP_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:RoadMap
 - 2026-11-30 17:57&nbsp;&nbsp; [GCC](/0159_Programing_Compiler_GCC)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:GCC
-- 2026-11-30 00:06&nbsp;&nbsp; [[数据处理 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0338_Pandas_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0338_Pandas_RoadMap)&nbsp;&nbsp; :bookmark:Pandas :bookmark:RoadMap
 - 2026-11-30 00:06&nbsp;&nbsp; [[数据结构与算法 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0336_Programing_DS_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0336_Programing_DS_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DS :bookmark:RoadMap
 - 2026-11-30 00:05&nbsp;&nbsp; [[Shell RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0334_Programing_Shell_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0334_Programing_Shell_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:Shell :bookmark:RoadMap
 - 2026-11-30 00:05&nbsp;&nbsp; [[Python RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0333_Programing_Python_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0333_Programing_Python_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:RoadMap
