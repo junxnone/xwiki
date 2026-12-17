@@ -3,7 +3,7 @@
 | Title     | Pandas RoadMap                                       |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-28T14:28:31Z`                               |
-| Updated @ | `2026-12-17T10:04:35Z`                               |
+| Updated @ | `2026-12-17T10:08:25Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/338) |
 
@@ -114,26 +114,26 @@
 
   - 清洗
       - [x] [缺失值与特殊值](/0187_Pandas_UseCase_SpecialValue)
-      - [ ] fillna 与 dropna
-      - [ ] 去重 drop\_duplicates
-      - [ ] 异常值处理
-      - [ ] 正则清洗文本
+      - [x] [fillna 与 dropna](/0927_Pandas_UseCase_fillna_dropna)
+      - [x] [去重 drop\_duplicates](/0928_Pandas_UseCase_drop_duplicates)
+      - [x] [异常值处理](/0929_Pandas_UseCase_Outliers)
+      - [x] [正则清洗文本](/0930_Pandas_UseCase_RegexClean)
       - [x] [正则表达式](/0206_Programing_regex)
   - 合并
       - [x] [合并](/0205_Pandas_UseCase_Merge)
-      - [ ] concat
-      - [ ] merge 与 join 类型
+      - [x] [concat](/0931_Pandas_UseCase_concat)
+      - [x] [merge 与 join 类型](/0932_Pandas_UseCase_MergeJoin)
   - 重塑
-      - [ ] pivot 与 pivot\_table
-      - [ ] melt
-      - [ ] stack 与 unstack
-      - [ ] explode
+      - [x] [pivot 与 pivot\_table](/0933_Pandas_UseCase_pivot)
+      - [x] [melt](/0934_Pandas_UseCase_melt)
+      - [x] [stack 与 unstack](/0935_Pandas_UseCase_stack_unstack)
+      - [x] [explode](/0936_Pandas_UseCase_explode)
   - 常见问题
       - [x] [Pandas 问题](/0262_Pandas_Issues)
       - [x]
         [SettingWithCopyWarning](/0185_Pandas_Issues_SettingWithCopyWarning)
       - [x] [csv 中 list 变 str](/0213_Pandas_Issues_csvliststr)
-      - [ ] 链式赋值与 Copy-on-Write
+      - [x] [链式赋值与 Copy-on-Write](/0937_Pandas_Issues_CopyOnWrite)
 
 ## 6 数据分析
 
