@@ -521,6 +521,21 @@
       - [concat](/0931_Pandas_UseCase_concat)
       - [merge 与 join 类型](/0932_Pandas_UseCase_MergeJoin)
     - [list 保存为 csv](/0183_Pandas_UseCase_list2csv)
+  - 分组聚合
+    - [groupby](/0938_Pandas_UseCase_groupby)
+    - [agg 多聚合](/0939_Pandas_UseCase_agg)
+    - [transform 与 filter](/0940_Pandas_UseCase_transform_filter)
+  - 时间序列
+    - [datetime 解析 to_datetime](/0942_Pandas_TimeSeries_to_datetime)
+    - [DatetimeIndex](/0943_Pandas_TimeSeries_DatetimeIndex)
+    - [resample](/0944_Pandas_TimeSeries_resample)
+    - [rolling 与 expanding](/0945_Pandas_TimeSeries_rolling)
+    - [shift 与差分](/0946_Pandas_TimeSeries_shift_diff)
+    - [时区处理](/0947_Pandas_TimeSeries_Timezone)
+  - 统计
+    - [描述统计](/0948_Pandas_Stats_Describe)
+    - [相关性 corr](/0949_Pandas_Stats_corr)
+    - [SciPy stats](/0950_Tools_SciPy_stats)
   - 数据重塑
     - [pivot 与 pivot_table](/0933_Pandas_UseCase_pivot)
     - [melt](/0934_Pandas_UseCase_melt)
@@ -999,4 +1014,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1809001217</sub></kbd>
+<kbd><sub>@1813321217</sub></kbd>

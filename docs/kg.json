@@ -6607,6 +6607,87 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Pandas UseCase groupby",
+      "group": 3,
+      "title": "groupby",
+      "url": "https://junxnone.github.io/xwiki/#/0938_Pandas_UseCase_groupby",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Pandas UseCase agg",
+      "group": 3,
+      "title": "agg 多聚合",
+      "url": "https://junxnone.github.io/xwiki/#/0939_Pandas_UseCase_agg",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Pandas TimeSeries DatetimeIndex",
+      "group": 3,
+      "title": "DatetimeIndex",
+      "url": "https://junxnone.github.io/xwiki/#/0943_Pandas_TimeSeries_DatetimeIndex",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Pandas TimeSeries resample",
+      "group": 3,
+      "title": "resample",
+      "url": "https://junxnone.github.io/xwiki/#/0944_Pandas_TimeSeries_resample",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Pandas TimeSeries rolling",
+      "group": 3,
+      "title": "rolling 与 expanding",
+      "url": "https://junxnone.github.io/xwiki/#/0945_Pandas_TimeSeries_rolling",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Pandas TimeSeries Timezone",
+      "group": 3,
+      "title": "时区处理",
+      "url": "https://junxnone.github.io/xwiki/#/0947_Pandas_TimeSeries_Timezone",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Pandas Stats Describe",
+      "group": 3,
+      "title": "描述统计",
+      "url": "https://junxnone.github.io/xwiki/#/0948_Pandas_Stats_Describe",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Pandas Stats corr",
+      "group": 3,
+      "title": "相关性 corr",
+      "url": "https://junxnone.github.io/xwiki/#/0949_Pandas_Stats_corr",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools SciPy stats",
+      "group": 3,
+      "title": "SciPy stats",
+      "url": "https://junxnone.github.io/xwiki/#/0950_Tools_SciPy_stats",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -7889,6 +7970,33 @@
       "group": 4,
       "title": "stack 与 unstack",
       "url": "https://junxnone.github.io/xwiki/#/0935_Pandas_UseCase_stack_unstack",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Pandas UseCase transform filter",
+      "group": 4,
+      "title": "transform 与 filter",
+      "url": "https://junxnone.github.io/xwiki/#/0940_Pandas_UseCase_transform_filter",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Pandas TimeSeries to datetime",
+      "group": 4,
+      "title": "datetime 解析 to_datetime",
+      "url": "https://junxnone.github.io/xwiki/#/0942_Pandas_TimeSeries_to_datetime",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Pandas TimeSeries shift diff",
+      "group": 4,
+      "title": "shift 与差分",
+      "url": "https://junxnone.github.io/xwiki/#/0946_Pandas_TimeSeries_shift_diff",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -11494,6 +11602,20 @@
     {
       "source": "xwiki Pandas UseCase",
       "target": "xwiki Pandas UseCase explode",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Pandas UseCase",
+      "target": "xwiki Pandas UseCase groupby",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Pandas UseCase",
+      "target": "xwiki Pandas UseCase agg",
       "value": 3,
       "visible": true,
       "expand": true
