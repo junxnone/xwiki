@@ -497,10 +497,20 @@
     - [列操作](/0198_Pandas_UseCase_columns)
     - [行操作](/0199_Pandas_UseCase_row)
     - [单元格操作](/0200_Pandas_UseCase_xy)
+    - [loc 与 iloc](/0917_Pandas_UseCase_loc_iloc)
     - [Index 操作](/0202_Pandas_UseCase_Index)
+      - [set_index 与 reset_index](/0919_Pandas_UseCase_set_index)
+      - [MultiIndex](/0920_Pandas_UseCase_MultiIndex)
     - [条件操作](/0201_Pandas_UseCase_condition)
+    - [query](/0918_Pandas_UseCase_query)
     - [字符串处理](/0204_Pandas_UseCase_string)
+      - [str 向量化字符串](/0922_Pandas_UseCase_str)
+    - [apply map applymap](/0921_Pandas_UseCase_apply)
+    - [类型转换 astype](/0923_Pandas_UseCase_astype)
+    - [分箱 cut qcut](/0924_Pandas_UseCase_cut_qcut)
     - [排序](/0186_Pandas_UseCase_sort)
+      - [nlargest 与 nsmallest](/0925_Pandas_UseCase_nlargest)
+      - [rank](/0926_Pandas_UseCase_rank)
     - [特殊值](/0187_Pandas_UseCase_SpecialValue)
     - [抽样](/0203_Pandas_UseCase_sampling)
     - [合并](/0205_Pandas_UseCase_Merge)
@@ -977,4 +987,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1801371217</sub></kbd>
+<kbd><sub>@1805031217</sub></kbd>

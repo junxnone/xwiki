@@ -6472,6 +6472,69 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Pandas UseCase query",
+      "group": 3,
+      "title": "query",
+      "url": "https://junxnone.github.io/xwiki/#/0918_Pandas_UseCase_query",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Pandas UseCase MultiIndex",
+      "group": 3,
+      "title": "MultiIndex",
+      "url": "https://junxnone.github.io/xwiki/#/0920_Pandas_UseCase_MultiIndex",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Pandas UseCase apply",
+      "group": 3,
+      "title": "apply map applymap",
+      "url": "https://junxnone.github.io/xwiki/#/0921_Pandas_UseCase_apply",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Pandas UseCase str",
+      "group": 3,
+      "title": "str 向量化字符串",
+      "url": "https://junxnone.github.io/xwiki/#/0922_Pandas_UseCase_str",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Pandas UseCase astype",
+      "group": 3,
+      "title": "类型转换 astype",
+      "url": "https://junxnone.github.io/xwiki/#/0923_Pandas_UseCase_astype",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Pandas UseCase nlargest",
+      "group": 3,
+      "title": "nlargest 与 nsmallest",
+      "url": "https://junxnone.github.io/xwiki/#/0925_Pandas_UseCase_nlargest",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Pandas UseCase rank",
+      "group": 3,
+      "title": "rank",
+      "url": "https://junxnone.github.io/xwiki/#/0926_Pandas_UseCase_rank",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -7700,6 +7763,33 @@
       "group": 4,
       "title": "value_counts",
       "url": "https://junxnone.github.io/xwiki/#/0916_Pandas_UseCase_value_counts",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Pandas UseCase loc iloc",
+      "group": 4,
+      "title": "loc 与 iloc",
+      "url": "https://junxnone.github.io/xwiki/#/0917_Pandas_UseCase_loc_iloc",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Pandas UseCase set index",
+      "group": 4,
+      "title": "set_index 与 reset_index",
+      "url": "https://junxnone.github.io/xwiki/#/0919_Pandas_UseCase_set_index",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Pandas UseCase cut qcut",
+      "group": 4,
+      "title": "分箱 cut qcut",
+      "url": "https://junxnone.github.io/xwiki/#/0924_Pandas_UseCase_cut_qcut",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -11207,6 +11297,55 @@
     {
       "source": "xwiki Pandas UseCase",
       "target": "xwiki Pandas UseCase HeadInfoDescribe",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Pandas UseCase",
+      "target": "xwiki Pandas UseCase query",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Pandas UseCase",
+      "target": "xwiki Pandas UseCase MultiIndex",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Pandas UseCase",
+      "target": "xwiki Pandas UseCase apply",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Pandas UseCase",
+      "target": "xwiki Pandas UseCase str",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Pandas UseCase",
+      "target": "xwiki Pandas UseCase astype",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Pandas UseCase",
+      "target": "xwiki Pandas UseCase nlargest",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Pandas UseCase",
+      "target": "xwiki Pandas UseCase rank",
       "value": 3,
       "visible": true,
       "expand": true

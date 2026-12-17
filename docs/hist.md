@@ -4,6 +4,16 @@
 
 #### **Created**
 
+- 2026-12-17 18:04&nbsp;&nbsp; [rank](/0926_Pandas_UseCase_rank)&nbsp;&nbsp; :bookmark:Pandas :bookmark:UseCase :bookmark:rank
+- 2026-12-17 18:04&nbsp;&nbsp; [nlargest 与 nsmallest](/0925_Pandas_UseCase_nlargest)&nbsp;&nbsp; :bookmark:Pandas :bookmark:UseCase :bookmark:nlargest
+- 2026-12-17 18:04&nbsp;&nbsp; [分箱 cut qcut](/0924_Pandas_UseCase_cut_qcut)&nbsp;&nbsp; :bookmark:Pandas :bookmark:UseCase :bookmark:cut :bookmark:qcut
+- 2026-12-17 18:04&nbsp;&nbsp; [类型转换 astype](/0923_Pandas_UseCase_astype)&nbsp;&nbsp; :bookmark:Pandas :bookmark:UseCase :bookmark:astype
+- 2026-12-17 18:04&nbsp;&nbsp; [str 向量化字符串](/0922_Pandas_UseCase_str)&nbsp;&nbsp; :bookmark:Pandas :bookmark:UseCase :bookmark:str
+- 2026-12-17 18:04&nbsp;&nbsp; [apply map applymap](/0921_Pandas_UseCase_apply)&nbsp;&nbsp; :bookmark:Pandas :bookmark:UseCase :bookmark:apply
+- 2026-12-17 18:04&nbsp;&nbsp; [MultiIndex](/0920_Pandas_UseCase_MultiIndex)&nbsp;&nbsp; :bookmark:Pandas :bookmark:UseCase :bookmark:MultiIndex
+- 2026-12-17 18:04&nbsp;&nbsp; [set_index 与 reset_index](/0919_Pandas_UseCase_set_index)&nbsp;&nbsp; :bookmark:Pandas :bookmark:UseCase :bookmark:set :bookmark:index
+- 2026-12-17 18:04&nbsp;&nbsp; [query](/0918_Pandas_UseCase_query)&nbsp;&nbsp; :bookmark:Pandas :bookmark:UseCase :bookmark:query
+- 2026-12-17 18:03&nbsp;&nbsp; [loc 与 iloc](/0917_Pandas_UseCase_loc_iloc)&nbsp;&nbsp; :bookmark:Pandas :bookmark:UseCase :bookmark:loc :bookmark:iloc
 - 2026-12-17 18:00&nbsp;&nbsp; [value_counts](/0916_Pandas_UseCase_value_counts)&nbsp;&nbsp; :bookmark:Pandas :bookmark:UseCase :bookmark:value :bookmark:counts
 - 2026-12-17 18:00&nbsp;&nbsp; [head tail info describe](/0915_Pandas_UseCase_HeadInfoDescribe)&nbsp;&nbsp; :bookmark:Pandas :bookmark:UseCase :bookmark:HeadInfoDescribe
 - 2026-12-17 18:00&nbsp;&nbsp; [读写数据库 SQL](/0914_Pandas_UseCase_IO_SQL)&nbsp;&nbsp; :bookmark:Pandas :bookmark:UseCase :bookmark:IO :bookmark:SQL
@@ -868,7 +878,17 @@
 
 #### **Updated**
 
-- 2026-12-17 18:01&nbsp;&nbsp; [[数据处理 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0338_Pandas_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0338_Pandas_RoadMap)&nbsp;&nbsp; :bookmark:Pandas :bookmark:RoadMap
+- 2026-12-17 18:04&nbsp;&nbsp; [[数据处理 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0338_Pandas_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0338_Pandas_RoadMap)&nbsp;&nbsp; :bookmark:Pandas :bookmark:RoadMap
+- 2026-12-17 18:04&nbsp;&nbsp; [rank](/0926_Pandas_UseCase_rank)&nbsp;&nbsp; :bookmark:Pandas :bookmark:UseCase :bookmark:rank
+- 2026-12-17 18:04&nbsp;&nbsp; [nlargest 与 nsmallest](/0925_Pandas_UseCase_nlargest)&nbsp;&nbsp; :bookmark:Pandas :bookmark:UseCase :bookmark:nlargest
+- 2026-12-17 18:04&nbsp;&nbsp; [分箱 cut qcut](/0924_Pandas_UseCase_cut_qcut)&nbsp;&nbsp; :bookmark:Pandas :bookmark:UseCase :bookmark:cut :bookmark:qcut
+- 2026-12-17 18:04&nbsp;&nbsp; [类型转换 astype](/0923_Pandas_UseCase_astype)&nbsp;&nbsp; :bookmark:Pandas :bookmark:UseCase :bookmark:astype
+- 2026-12-17 18:04&nbsp;&nbsp; [str 向量化字符串](/0922_Pandas_UseCase_str)&nbsp;&nbsp; :bookmark:Pandas :bookmark:UseCase :bookmark:str
+- 2026-12-17 18:04&nbsp;&nbsp; [apply map applymap](/0921_Pandas_UseCase_apply)&nbsp;&nbsp; :bookmark:Pandas :bookmark:UseCase :bookmark:apply
+- 2026-12-17 18:04&nbsp;&nbsp; [MultiIndex](/0920_Pandas_UseCase_MultiIndex)&nbsp;&nbsp; :bookmark:Pandas :bookmark:UseCase :bookmark:MultiIndex
+- 2026-12-17 18:04&nbsp;&nbsp; [set_index 与 reset_index](/0919_Pandas_UseCase_set_index)&nbsp;&nbsp; :bookmark:Pandas :bookmark:UseCase :bookmark:set :bookmark:index
+- 2026-12-17 18:04&nbsp;&nbsp; [query](/0918_Pandas_UseCase_query)&nbsp;&nbsp; :bookmark:Pandas :bookmark:UseCase :bookmark:query
+- 2026-12-17 18:03&nbsp;&nbsp; [loc 与 iloc](/0917_Pandas_UseCase_loc_iloc)&nbsp;&nbsp; :bookmark:Pandas :bookmark:UseCase :bookmark:loc :bookmark:iloc
 - 2026-12-17 18:00&nbsp;&nbsp; [value_counts](/0916_Pandas_UseCase_value_counts)&nbsp;&nbsp; :bookmark:Pandas :bookmark:UseCase :bookmark:value :bookmark:counts
 - 2026-12-17 18:00&nbsp;&nbsp; [head tail info describe](/0915_Pandas_UseCase_HeadInfoDescribe)&nbsp;&nbsp; :bookmark:Pandas :bookmark:UseCase :bookmark:HeadInfoDescribe
 - 2026-12-17 18:00&nbsp;&nbsp; [读写数据库 SQL](/0914_Pandas_UseCase_IO_SQL)&nbsp;&nbsp; :bookmark:Pandas :bookmark:UseCase :bookmark:IO :bookmark:SQL
