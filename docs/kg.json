@@ -6787,6 +6787,51 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Programing Python WebScraping",
+      "group": 3,
+      "title": "网页抓取 requests 与 BeautifulSoup",
+      "url": "https://junxnone.github.io/xwiki/#/0962_Programing_Python_WebScraping",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Python APIData",
+      "group": 3,
+      "title": "API 数据获取",
+      "url": "https://junxnone.github.io/xwiki/#/0963_Programing_Python_APIData",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing database SQL",
+      "group": 3,
+      "title": "SQL 基础",
+      "url": "https://junxnone.github.io/xwiki/#/0964_Programing_database_SQL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing database SQLite",
+      "group": 3,
+      "title": "SQLite",
+      "url": "https://junxnone.github.io/xwiki/#/0965_Programing_database_SQLite",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing database DuckDB",
+      "group": 3,
+      "title": "DuckDB",
+      "url": "https://junxnone.github.io/xwiki/#/0966_Programing_database_DuckDB",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -8096,6 +8141,33 @@
       "group": 4,
       "title": "shift 与差分",
       "url": "https://junxnone.github.io/xwiki/#/0946_Pandas_TimeSeries_shift_diff",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Python FileFormat CSV",
+      "group": 4,
+      "title": "CSV 与编码问题",
+      "url": "https://junxnone.github.io/xwiki/#/0967_Programing_Python_FileFormat_CSV",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Python FileFormat ParquetArrow",
+      "group": 4,
+      "title": "Parquet 与 Arrow",
+      "url": "https://junxnone.github.io/xwiki/#/0968_Programing_Python_FileFormat_ParquetArrow",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Python FileFormat HDF5",
+      "group": 4,
+      "title": "HDF5",
+      "url": "https://junxnone.github.io/xwiki/#/0969_Programing_Python_FileFormat_HDF5",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -9802,6 +9874,20 @@
       "expand": true
     },
     {
+      "source": "xwiki Programing Python",
+      "target": "xwiki Programing Python WebScraping",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing Python",
+      "target": "xwiki Programing Python APIData",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Programing Shell",
       "target": "xwiki Programing Shell Function",
       "value": 3,
@@ -11398,6 +11484,27 @@
       "expand": true
     },
     {
+      "source": "xwiki Programing database",
+      "target": "xwiki Programing database SQL",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing database",
+      "target": "xwiki Programing database SQLite",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing database",
+      "target": "xwiki Programing database DuckDB",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Tools Github",
       "target": "xwiki Tools Github backup",
       "value": 3,
@@ -12779,6 +12886,27 @@
     {
       "source": "xwiki Doc Tools pandoc",
       "target": "xwiki Doc Tools pandoc mdtoc",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing Python File",
+      "target": "xwiki Programing Python FileFormat CSV",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing Python File",
+      "target": "xwiki Programing Python FileFormat ParquetArrow",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing Python File",
+      "target": "xwiki Programing Python FileFormat HDF5",
       "value": 4,
       "visible": true,
       "expand": true

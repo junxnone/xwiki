@@ -4,6 +4,14 @@
 
 #### **Created**
 
+- 2026-12-17 18:21&nbsp;&nbsp; [HDF5](/0969_Programing_Python_FileFormat_HDF5)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:FileFormat :bookmark:HDF5
+- 2026-12-17 18:21&nbsp;&nbsp; [Parquet 与 Arrow](/0968_Programing_Python_FileFormat_ParquetArrow)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:FileFormat :bookmark:ParquetArrow
+- 2026-12-17 18:21&nbsp;&nbsp; [CSV 与编码问题](/0967_Programing_Python_FileFormat_CSV)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:FileFormat :bookmark:CSV
+- 2026-12-17 18:21&nbsp;&nbsp; [DuckDB](/0966_Programing_database_DuckDB)&nbsp;&nbsp; :bookmark:Programing :bookmark:database :bookmark:DuckDB
+- 2026-12-17 18:21&nbsp;&nbsp; [SQLite](/0965_Programing_database_SQLite)&nbsp;&nbsp; :bookmark:Programing :bookmark:database :bookmark:SQLite
+- 2026-12-17 18:20&nbsp;&nbsp; [SQL 基础](/0964_Programing_database_SQL)&nbsp;&nbsp; :bookmark:Programing :bookmark:database :bookmark:SQL
+- 2026-12-17 18:20&nbsp;&nbsp; [API 数据获取](/0963_Programing_Python_APIData)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:APIData
+- 2026-12-17 18:20&nbsp;&nbsp; [网页抓取 requests 与 BeautifulSoup](/0962_Programing_Python_WebScraping)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:WebScraping
 - 2026-12-17 18:17&nbsp;&nbsp; [Dash](/0961_Tools_Dash)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dash
 - 2026-12-17 18:17&nbsp;&nbsp; [Gradio](/0960_Tools_Gradio)&nbsp;&nbsp; :bookmark:Tools :bookmark:Gradio
 - 2026-12-17 18:17&nbsp;&nbsp; [Bokeh](/0959_Tools_Bokeh)&nbsp;&nbsp; :bookmark:Tools :bookmark:Bokeh
@@ -912,7 +920,15 @@
 
 #### **Updated**
 
-- 2026-12-17 18:17&nbsp;&nbsp; [[数据处理 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0338_Pandas_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0338_Pandas_RoadMap)&nbsp;&nbsp; :bookmark:Pandas :bookmark:RoadMap
+- 2026-12-17 18:21&nbsp;&nbsp; [[数据处理 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0338_Pandas_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0338_Pandas_RoadMap)&nbsp;&nbsp; :bookmark:Pandas :bookmark:RoadMap
+- 2026-12-17 18:21&nbsp;&nbsp; [HDF5](/0969_Programing_Python_FileFormat_HDF5)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:FileFormat :bookmark:HDF5
+- 2026-12-17 18:21&nbsp;&nbsp; [Parquet 与 Arrow](/0968_Programing_Python_FileFormat_ParquetArrow)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:FileFormat :bookmark:ParquetArrow
+- 2026-12-17 18:21&nbsp;&nbsp; [CSV 与编码问题](/0967_Programing_Python_FileFormat_CSV)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:FileFormat :bookmark:CSV
+- 2026-12-17 18:21&nbsp;&nbsp; [DuckDB](/0966_Programing_database_DuckDB)&nbsp;&nbsp; :bookmark:Programing :bookmark:database :bookmark:DuckDB
+- 2026-12-17 18:21&nbsp;&nbsp; [SQLite](/0965_Programing_database_SQLite)&nbsp;&nbsp; :bookmark:Programing :bookmark:database :bookmark:SQLite
+- 2026-12-17 18:20&nbsp;&nbsp; [SQL 基础](/0964_Programing_database_SQL)&nbsp;&nbsp; :bookmark:Programing :bookmark:database :bookmark:SQL
+- 2026-12-17 18:20&nbsp;&nbsp; [API 数据获取](/0963_Programing_Python_APIData)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:APIData
+- 2026-12-17 18:20&nbsp;&nbsp; [网页抓取 requests 与 BeautifulSoup](/0962_Programing_Python_WebScraping)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:WebScraping
 - 2026-12-17 18:17&nbsp;&nbsp; [Dash](/0961_Tools_Dash)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dash
 - 2026-12-17 18:17&nbsp;&nbsp; [Gradio](/0960_Tools_Gradio)&nbsp;&nbsp; :bookmark:Tools :bookmark:Gradio
 - 2026-12-17 18:17&nbsp;&nbsp; [Bokeh](/0959_Tools_Bokeh)&nbsp;&nbsp; :bookmark:Tools :bookmark:Bokeh

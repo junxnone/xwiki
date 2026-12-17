@@ -30,6 +30,9 @@
     - [Socket 辅助函数](/0110_Programing_Socket_Function)
   - [数据库 Database](/0254_Programing_database)
     - [InfluxDB](/0255_Programing_database_InfluxDB)
+    - [SQL 基础](/0964_Programing_database_SQL)
+    - [SQLite](/0965_Programing_database_SQLite)
+    - [DuckDB](/0966_Programing_database_DuckDB)
   - [Regex 正则表达式](/0206_Programing_regex)
   - [Test](/0231_Programing_test)
     - [googletest](/0232_Programing_test_googletest)
@@ -78,6 +81,12 @@
 - [Python](/0078_Programing_Python)
   - [[Python RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0333_Programing_Python_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0333_Programing_Python_RoadMap)
   - [数据科学常用包清单](/0886_Programing_Python_DataScience_Packages)
+  - [网页抓取 requests 与 BeautifulSoup](/0962_Programing_Python_WebScraping)
+  - [API 数据获取](/0963_Programing_Python_APIData)
+  - 文件格式
+    - [CSV 与编码问题](/0967_Programing_Python_FileFormat_CSV)
+    - [Parquet 与 Arrow](/0968_Programing_Python_FileFormat_ParquetArrow)
+    - [HDF5](/0969_Programing_Python_FileFormat_HDF5)
   - NumPy
     - [ndarray 与 dtype](/0894_Tools_Numpy_ndarray)
     - [创建数组](/0895_Tools_Numpy_CreateArray)
@@ -1026,4 +1035,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1818201217</sub></kbd>
+<kbd><sub>@1821561217</sub></kbd>
