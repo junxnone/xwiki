@@ -6265,6 +6265,60 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Tools Jupyter Kernel",
+      "group": 3,
+      "title": "Kernel",
+      "url": "https://junxnone.github.io/xwiki/#/0888_Tools_Jupyter_Kernel",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Jupyter VSCode",
+      "group": 3,
+      "title": "VS Code Notebook",
+      "url": "https://junxnone.github.io/xwiki/#/0889_Tools_Jupyter_VSCode",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Jupyter ipywidgets",
+      "group": 3,
+      "title": "ipywidgets",
+      "url": "https://junxnone.github.io/xwiki/#/0890_Tools_Jupyter_ipywidgets",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Jupyter nbconvert",
+      "group": 3,
+      "title": "nbconvert",
+      "url": "https://junxnone.github.io/xwiki/#/0891_Tools_Jupyter_nbconvert",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Jupyter jupytext",
+      "group": 3,
+      "title": "jupytext",
+      "url": "https://junxnone.github.io/xwiki/#/0892_Tools_Jupyter_jupytext",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Jupyter RemoteAccess",
+      "group": 3,
+      "title": "远程访问 Jupyter",
+      "url": "https://junxnone.github.io/xwiki/#/0893_Tools_Jupyter_RemoteAccess",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -7421,6 +7475,24 @@
       "group": 4,
       "title": "Actions 调试与排错",
       "url": "https://junxnone.github.io/xwiki/#/0872_Tools_Github_actions_Debug",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Python DataScience Packages",
+      "group": 4,
+      "title": "数据科学常用包清单",
+      "url": "https://junxnone.github.io/xwiki/#/0886_Programing_Python_DataScience_Packages",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Jupyter Notebook Basics",
+      "group": 4,
+      "title": "Notebook 基本操作",
+      "url": "https://junxnone.github.io/xwiki/#/0887_Tools_Jupyter_Notebook_Basics",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -10410,6 +10482,48 @@
     {
       "source": "xwiki Tools Jupyter",
       "target": "xwiki Tools Jupyter Issues",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Jupyter",
+      "target": "xwiki Tools Jupyter Kernel",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Jupyter",
+      "target": "xwiki Tools Jupyter VSCode",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Jupyter",
+      "target": "xwiki Tools Jupyter ipywidgets",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Jupyter",
+      "target": "xwiki Tools Jupyter nbconvert",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Jupyter",
+      "target": "xwiki Tools Jupyter jupytext",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Jupyter",
+      "target": "xwiki Tools Jupyter RemoteAccess",
       "value": 3,
       "visible": true,
       "expand": true

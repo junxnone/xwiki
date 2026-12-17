@@ -4,6 +4,14 @@
 
 #### **Created**
 
+- 2026-12-17 17:52&nbsp;&nbsp; [远程访问 Jupyter](/0893_Tools_Jupyter_RemoteAccess)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:RemoteAccess
+- 2026-12-17 17:52&nbsp;&nbsp; [jupytext](/0892_Tools_Jupyter_jupytext)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:jupytext
+- 2026-12-17 17:52&nbsp;&nbsp; [nbconvert](/0891_Tools_Jupyter_nbconvert)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:nbconvert
+- 2026-12-17 17:52&nbsp;&nbsp; [ipywidgets](/0890_Tools_Jupyter_ipywidgets)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:ipywidgets
+- 2026-12-17 17:52&nbsp;&nbsp; [VS Code Notebook](/0889_Tools_Jupyter_VSCode)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:VSCode
+- 2026-12-17 17:52&nbsp;&nbsp; [Kernel](/0888_Tools_Jupyter_Kernel)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:Kernel
+- 2026-12-17 17:52&nbsp;&nbsp; [Notebook 基本操作](/0887_Tools_Jupyter_Notebook_Basics)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:Notebook :bookmark:Basics
+- 2026-12-17 17:52&nbsp;&nbsp; [数据科学常用包清单](/0886_Programing_Python_DataScience_Packages)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:DataScience :bookmark:Packages
 - 2026-12-15 17:59&nbsp;&nbsp; [从 SVN 迁移到 Git](/0885_Tools_Git_SVNMigrate)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SVNMigrate
 - 2026-12-15 17:59&nbsp;&nbsp; [其他版本控制 SVN Mercurial](/0884_Tools_Git_OtherVCS)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:OtherVCS
 - 2026-12-15 17:59&nbsp;&nbsp; [Git 版本管理 ML 数据 DVC](/0883_Tools_Git_DVC)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:DVC
@@ -837,6 +845,14 @@
 
 #### **Updated**
 
+- 2026-12-17 17:52&nbsp;&nbsp; [远程访问 Jupyter](/0893_Tools_Jupyter_RemoteAccess)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:RemoteAccess
+- 2026-12-17 17:52&nbsp;&nbsp; [jupytext](/0892_Tools_Jupyter_jupytext)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:jupytext
+- 2026-12-17 17:52&nbsp;&nbsp; [nbconvert](/0891_Tools_Jupyter_nbconvert)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:nbconvert
+- 2026-12-17 17:52&nbsp;&nbsp; [ipywidgets](/0890_Tools_Jupyter_ipywidgets)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:ipywidgets
+- 2026-12-17 17:52&nbsp;&nbsp; [VS Code Notebook](/0889_Tools_Jupyter_VSCode)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:VSCode
+- 2026-12-17 17:52&nbsp;&nbsp; [Kernel](/0888_Tools_Jupyter_Kernel)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:Kernel
+- 2026-12-17 17:52&nbsp;&nbsp; [Notebook 基本操作](/0887_Tools_Jupyter_Notebook_Basics)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:Notebook :bookmark:Basics
+- 2026-12-17 17:52&nbsp;&nbsp; [数据科学常用包清单](/0886_Programing_Python_DataScience_Packages)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:DataScience :bookmark:Packages
 - 2026-12-15 18:04&nbsp;&nbsp; [Git RoadMap](/0454_Tools_Git_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:RoadMap
 - 2026-12-15 18:03&nbsp;&nbsp; [从 SVN 迁移到 Git](/0885_Tools_Git_SVNMigrate)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SVNMigrate
 - 2026-12-15 18:03&nbsp;&nbsp; [其他版本控制 SVN Mercurial](/0884_Tools_Git_OtherVCS)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:OtherVCS

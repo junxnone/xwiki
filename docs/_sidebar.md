@@ -121,6 +121,8 @@
       - [calendar 日历](/0211_Programing_Python_Tools_calendar)
       - [datetime](/0212_Programing_Python_Tools_datetime)
       - [Streamlit](/0294_Programing_Python_Tools_Streamlit)
+  - DataScience
+    - [数据科学常用包清单](/0886_Programing_Python_DataScience_Packages)
 - [C++](/0077_Programing_CPP)
   - [[C/C++ RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0335_Programing_CPP_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0335_Programing_CPP_RoadMap)
   - [switch](/0081_Programing_CPP_switch)
@@ -425,6 +427,14 @@
     - [动态显示图片](/0072_Tools_Jupyter_ShowImageDynamic)
     - [Docker Image](/0070_Tools_Jupyter_DockerImage)
     - [Issues](/0162_Tools_Jupyter_Issues)
+    - [Kernel](/0888_Tools_Jupyter_Kernel)
+    - Notebook
+      - [Notebook 基本操作](/0887_Tools_Jupyter_Notebook_Basics)
+    - [远程访问 Jupyter](/0893_Tools_Jupyter_RemoteAccess)
+    - [VS Code Notebook](/0889_Tools_Jupyter_VSCode)
+    - [ipywidgets](/0890_Tools_Jupyter_ipywidgets)
+    - [jupytext](/0892_Tools_Jupyter_jupytext)
+    - [nbconvert](/0891_Tools_Jupyter_nbconvert)
   - [VisualStudio](/0144_Tools_VisualStudio)
   - [Visual Studio Code](/0299_Windows_VSCode)
   - [Compiler Explorer](/0253_Tools_CompilerExplorer)
@@ -945,4 +955,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1807271215</sub></kbd>
+<kbd><sub>@1753091217</sub></kbd>
