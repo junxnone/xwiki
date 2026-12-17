@@ -2,7 +2,7 @@
 Title | Pandas RoadMap
 -- | --
 Created @ | `2026-11-28T14:28:31Z`
-Updated @| `2026-12-17T10:08:25Z`
+Updated @| `2026-12-17T10:13:10Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/338)
 
@@ -132,21 +132,21 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/338)
 ## 6 数据分析
 
 - 分组聚合
-  - [ ] groupby
-  - [ ] agg 多聚合
-  - [ ] transform 与 filter
-  - [ ] crosstab
+  - [x] [groupby](/0938_Pandas_UseCase_groupby)
+  - [x] [agg 多聚合](/0939_Pandas_UseCase_agg)
+  - [x] [transform 与 filter](/0940_Pandas_UseCase_transform_filter)
+  - [x] [crosstab](/0941_Pandas_UseCase_crosstab)
 - 时间序列
-  - [ ] datetime 解析 to_datetime
-  - [ ] DatetimeIndex
-  - [ ] resample
-  - [ ] rolling 与 expanding
-  - [ ] shift 与差分
-  - [ ] 时区处理
+  - [x] [datetime 解析 to_datetime](/0942_Pandas_TimeSeries_to_datetime)
+  - [x] [DatetimeIndex](/0943_Pandas_TimeSeries_DatetimeIndex)
+  - [x] [resample](/0944_Pandas_TimeSeries_resample)
+  - [x] [rolling 与 expanding](/0945_Pandas_TimeSeries_rolling)
+  - [x] [shift 与差分](/0946_Pandas_TimeSeries_shift_diff)
+  - [x] [时区处理](/0947_Pandas_TimeSeries_Timezone)
 - 统计
-  - [ ] 描述统计
-  - [ ] 相关性 corr
-  - [ ] SciPy stats
+  - [x] [描述统计](/0948_Pandas_Stats_Describe)
+  - [x] [相关性 corr](/0949_Pandas_Stats_corr)
+  - [x] [SciPy stats](/0950_Tools_SciPy_stats)
 
 ## 7 可视化
 
@@ -206,6 +206,7 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/338)
   - [ ] SciPy
   - [ ] scikit-learn
   - [x] [PyTorch](https://junxnone.github.io/aiwiki/#/0168_Tools_Pytorch)
+
 
 
 
