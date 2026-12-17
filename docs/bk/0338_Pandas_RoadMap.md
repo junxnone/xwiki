@@ -3,7 +3,7 @@
 | Title     | Pandas RoadMap                                       |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-28T14:28:31Z`                               |
-| Updated @ | `2026-12-17T10:13:10Z`                               |
+| Updated @ | `2026-12-17T10:17:37Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/xwiki/issues/338) |
 
@@ -159,25 +159,25 @@
 
   - Pandas 绘图
       - [x] [Pandas 可视化](/0189_Pandas_Visualization)
-      - [ ] plot 折线 柱状 散点
+      - [x] [plot 折线 柱状 散点](/0951_Pandas_Visualization_plot)
   - Matplotlib
-      - [ ] Figure 与 Axes
-      - [ ] 常用图表
-      - [ ] 子图 subplots
-      - [ ] 样式与中文字体
-      - [ ] 保存图片
+      - [x] [Figure 与 Axes](/0952_Tools_Matplotlib_FigureAxes)
+      - [x] [常用图表](/0953_Tools_Matplotlib_Charts)
+      - [x] [子图 subplots](/0954_Tools_Matplotlib_Subplots)
+      - [x] [样式与中文字体](/0955_Tools_Matplotlib_StyleFont)
+      - [x] [保存图片](/0956_Tools_Matplotlib_SaveFig)
   - 统计与交互图表
-      - [ ] Seaborn
-      - [ ] Plotly
-      - [ ] Bokeh
+      - [x] [Seaborn](/0957_Tools_Seaborn)
+      - [x] [Plotly](/0958_Tools_Plotly)
+      - [x] [Bokeh](/0959_Tools_Bokeh)
   - 其他可视化
       - [x] [词云](/0233_X_WordCloud)
       - [x] [manim 动画](/0141_Tools_manim)
       - [x] [Geojson 地图](/0177_Tools_Github_Pages_GeojsonMap)
   - 数据应用
       - [x] [Streamlit](/0294_Programing_Python_Tools_Streamlit)
-      - [ ] Gradio
-      - [ ] Dash
+      - [x] [Gradio](/0960_Tools_Gradio)
+      - [x] [Dash](/0961_Tools_Dash)
 
 ## 8 数据获取与存储
 
