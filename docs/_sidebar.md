@@ -78,6 +78,22 @@
 - [Python](/0078_Programing_Python)
   - [[Python RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0333_Programing_Python_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](/0333_Programing_Python_RoadMap)
   - [数据科学常用包清单](/0886_Programing_Python_DataScience_Packages)
+  - NumPy
+    - [ndarray 与 dtype](/0894_Tools_Numpy_ndarray)
+    - [创建数组](/0895_Tools_Numpy_CreateArray)
+    - [shape 与 reshape](/0896_Tools_Numpy_Reshape)
+    - [索引与切片](/0897_Tools_Numpy_Indexing)
+    - [布尔索引与花式索引](/0898_Tools_Numpy_AdvancedIndexing)
+    - [广播](/0899_Tools_Numpy_Broadcasting)
+    - [通用函数 ufunc](/0900_Tools_Numpy_ufunc)
+    - [聚合与 axis](/0901_Tools_Numpy_Aggregation)
+    - [线性代数 linalg](/0902_Tools_Numpy_Linalg)
+    - [随机数 random](/0903_Tools_Numpy_Random)
+    - [视图与拷贝](/0904_Tools_Numpy_ViewCopy)
+    - [内存布局与 strides](/0905_Tools_Numpy_Strides)
+    - [向量化代替循环](/0906_Tools_Numpy_Vectorize)
+    - [结构化数组](/0907_Tools_Numpy_StructuredArray)
+    - [保存与加载 npy npz](/0908_Tools_Numpy_IO)
   - [格式化字符串](/0087_Programing_Python_FormatString)
   - [列表](/0085_Programing_Python_List)
   - [Python slice 切片 操作](/0086_Programing_Python_Slice)
@@ -953,4 +969,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1754311217</sub></kbd>
+<kbd><sub>@1758301217</sub></kbd>

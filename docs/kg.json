@@ -6319,6 +6319,141 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Tools Numpy ndarray",
+      "group": 3,
+      "title": "ndarray 与 dtype",
+      "url": "https://junxnone.github.io/xwiki/#/0894_Tools_Numpy_ndarray",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Numpy CreateArray",
+      "group": 3,
+      "title": "创建数组",
+      "url": "https://junxnone.github.io/xwiki/#/0895_Tools_Numpy_CreateArray",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Numpy Reshape",
+      "group": 3,
+      "title": "shape 与 reshape",
+      "url": "https://junxnone.github.io/xwiki/#/0896_Tools_Numpy_Reshape",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Numpy Indexing",
+      "group": 3,
+      "title": "索引与切片",
+      "url": "https://junxnone.github.io/xwiki/#/0897_Tools_Numpy_Indexing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Numpy AdvancedIndexing",
+      "group": 3,
+      "title": "布尔索引与花式索引",
+      "url": "https://junxnone.github.io/xwiki/#/0898_Tools_Numpy_AdvancedIndexing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Numpy Broadcasting",
+      "group": 3,
+      "title": "广播",
+      "url": "https://junxnone.github.io/xwiki/#/0899_Tools_Numpy_Broadcasting",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Numpy ufunc",
+      "group": 3,
+      "title": "通用函数 ufunc",
+      "url": "https://junxnone.github.io/xwiki/#/0900_Tools_Numpy_ufunc",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Numpy Aggregation",
+      "group": 3,
+      "title": "聚合与 axis",
+      "url": "https://junxnone.github.io/xwiki/#/0901_Tools_Numpy_Aggregation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Numpy Linalg",
+      "group": 3,
+      "title": "线性代数 linalg",
+      "url": "https://junxnone.github.io/xwiki/#/0902_Tools_Numpy_Linalg",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Numpy Random",
+      "group": 3,
+      "title": "随机数 random",
+      "url": "https://junxnone.github.io/xwiki/#/0903_Tools_Numpy_Random",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Numpy ViewCopy",
+      "group": 3,
+      "title": "视图与拷贝",
+      "url": "https://junxnone.github.io/xwiki/#/0904_Tools_Numpy_ViewCopy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Numpy Strides",
+      "group": 3,
+      "title": "内存布局与 strides",
+      "url": "https://junxnone.github.io/xwiki/#/0905_Tools_Numpy_Strides",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Numpy Vectorize",
+      "group": 3,
+      "title": "向量化代替循环",
+      "url": "https://junxnone.github.io/xwiki/#/0906_Tools_Numpy_Vectorize",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Numpy StructuredArray",
+      "group": 3,
+      "title": "结构化数组",
+      "url": "https://junxnone.github.io/xwiki/#/0907_Tools_Numpy_StructuredArray",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Numpy IO",
+      "group": 3,
+      "title": "保存与加载 npy npz",
+      "url": "https://junxnone.github.io/xwiki/#/0908_Tools_Numpy_IO",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
