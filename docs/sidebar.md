@@ -423,10 +423,20 @@ mode: tree
     - @0198  # 列操作
     - @0199  # 行操作
     - @0200  # 单元格操作
+    - @0917  # loc 与 iloc
     - @0202  # Index 操作
+      - @0919  # set_index 与 reset_index
+      - @0920  # MultiIndex
     - @0201  # 条件操作
+    - @0918  # query
     - @0204  # 字符串处理
+      - @0922  # str 向量化字符串
+    - @0921  # apply map applymap
+    - @0923  # 类型转换 astype
+    - @0924  # 分箱 cut qcut
     - @0186  # 排序
+      - @0925  # nlargest 与 nsmallest
+      - @0926  # rank
     - @0187  # 特殊值
     - @0203  # 抽样
     - @0205  # 合并
