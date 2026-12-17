@@ -542,6 +542,17 @@
     - [stack 与 unstack](/0935_Pandas_UseCase_stack_unstack)
     - [explode](/0936_Pandas_UseCase_explode)
   - [可视化](/0189_Pandas_Visualization)
+    - [plot 折线 柱状 散点](/0951_Pandas_Visualization_plot)
+    - Matplotlib
+      - [Figure 与 Axes](/0952_Tools_Matplotlib_FigureAxes)
+      - [常用图表](/0953_Tools_Matplotlib_Charts)
+      - [子图 subplots](/0954_Tools_Matplotlib_Subplots)
+      - [样式与中文字体](/0955_Tools_Matplotlib_StyleFont)
+      - [保存图片](/0956_Tools_Matplotlib_SaveFig)
+    - [Seaborn](/0957_Tools_Seaborn)
+    - [Bokeh](/0959_Tools_Bokeh)
+    - [Gradio](/0960_Tools_Gradio)
+    - [Dash](/0961_Tools_Dash)
   - [Pandas Issues](/0262_Pandas_Issues)
     - [SettingWithCopyWarning](/0185_Pandas_Issues_SettingWithCopyWarning)
     - [存储为 csv 再读入后, 单元格值 `list` 类型会变成 `str` 类型](/0213_Pandas_Issues_csvliststr)
@@ -1014,4 +1025,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1813441217</sub></kbd>
+<kbd><sub>@1817591217</sub></kbd>

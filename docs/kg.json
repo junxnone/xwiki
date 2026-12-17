@@ -1324,6 +1324,42 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Tools Seaborn",
+      "group": 2,
+      "title": "Seaborn",
+      "url": "https://junxnone.github.io/xwiki/#/0957_Tools_Seaborn",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Bokeh",
+      "group": 2,
+      "title": "Bokeh",
+      "url": "https://junxnone.github.io/xwiki/#/0959_Tools_Bokeh",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Gradio",
+      "group": 2,
+      "title": "Gradio",
+      "url": "https://junxnone.github.io/xwiki/#/0960_Tools_Gradio",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Dash",
+      "group": 2,
+      "title": "Dash",
+      "url": "https://junxnone.github.io/xwiki/#/0961_Tools_Dash",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Hardware CPU Intel",
       "group": 3,
       "title": "Intel CPU",
@@ -6688,6 +6724,60 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Pandas Visualization plot",
+      "group": 3,
+      "title": "plot 折线 柱状 散点",
+      "url": "https://junxnone.github.io/xwiki/#/0951_Pandas_Visualization_plot",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Matplotlib FigureAxes",
+      "group": 3,
+      "title": "Figure 与 Axes",
+      "url": "https://junxnone.github.io/xwiki/#/0952_Tools_Matplotlib_FigureAxes",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Matplotlib Charts",
+      "group": 3,
+      "title": "常用图表",
+      "url": "https://junxnone.github.io/xwiki/#/0953_Tools_Matplotlib_Charts",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Matplotlib Subplots",
+      "group": 3,
+      "title": "子图 subplots",
+      "url": "https://junxnone.github.io/xwiki/#/0954_Tools_Matplotlib_Subplots",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Matplotlib StyleFont",
+      "group": 3,
+      "title": "样式与中文字体",
+      "url": "https://junxnone.github.io/xwiki/#/0955_Tools_Matplotlib_StyleFont",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Matplotlib SaveFig",
+      "group": 3,
+      "title": "保存图片",
+      "url": "https://junxnone.github.io/xwiki/#/0956_Tools_Matplotlib_SaveFig",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -8634,6 +8724,34 @@
     {
       "source": "xwiki Tools",
       "target": "xwiki Tools clangd",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools",
+      "target": "xwiki Tools Seaborn",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools",
+      "target": "xwiki Tools Bokeh",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools",
+      "target": "xwiki Tools Gradio",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools",
+      "target": "xwiki Tools Dash",
       "value": 2,
       "visible": true,
       "expand": true
@@ -11042,6 +11160,13 @@
     {
       "source": "xwiki X BLAS",
       "target": "xwiki X BLAS oneMKL",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Pandas Visualization",
+      "target": "xwiki Pandas Visualization plot",
       "value": 3,
       "visible": true,
       "expand": true
