@@ -2,7 +2,7 @@
 Title | Pandas RoadMap
 -- | --
 Created @ | `2026-11-28T14:28:31Z`
-Updated @| `2026-12-17T10:17:37Z`
+Updated @| `2026-12-17T10:21:26Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/338)
 
@@ -177,18 +177,18 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/338)
 - 数据来源
   - [x] [json](/0292_Programing_Python_json)
   - [x] [表格识别工具](/0240_X_SheetOCRTools)
-  - [ ] 网页抓取 requests 与 BeautifulSoup
-  - [ ] API 数据获取
+  - [x] [网页抓取 requests 与 BeautifulSoup](/0962_Programing_Python_WebScraping)
+  - [x] [API 数据获取](/0963_Programing_Python_APIData)
 - 数据库
   - [x] [数据库概览](/0254_Programing_database)
   - [x] [InfluxDB 时序数据库](/0255_Programing_database_InfluxDB)
-  - [ ] SQL 基础
-  - [ ] SQLite
-  - [ ] DuckDB
+  - [x] [SQL 基础](/0964_Programing_database_SQL)
+  - [x] [SQLite](/0965_Programing_database_SQLite)
+  - [x] [DuckDB](/0966_Programing_database_DuckDB)
 - 文件格式
-  - [ ] CSV 与编码问题
-  - [ ] Parquet 与 Arrow
-  - [ ] HDF5
+  - [x] [CSV 与编码问题](/0967_Programing_Python_FileFormat_CSV)
+  - [x] [Parquet 与 Arrow](/0968_Programing_Python_FileFormat_ParquetArrow)
+  - [x] [HDF5](/0969_Programing_Python_FileFormat_HDF5)
 
 ## 9 性能与扩展
 
@@ -199,13 +199,14 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/338)
   - [ ] eval 与 query
 - 替代方案
   - [ ] Polars
-  - [ ] DuckDB
+  - [x] [DuckDB](/0966_Programing_database_DuckDB)
   - [ ] Dask
   - [ ] Modin
 - 下一步
   - [ ] SciPy
   - [ ] scikit-learn
   - [x] [PyTorch](https://junxnone.github.io/aiwiki/#/0168_Tools_Pytorch)
+
 
 
 
