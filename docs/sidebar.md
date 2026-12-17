@@ -456,6 +456,16 @@ mode: tree
       - @0931  # concat
       - @0932  # merge 与 join 类型
     - @0183  # list 保存为 csv
+  - 性能与扩展
+    - @0970  # 向量化与避免 iterrows
+    - @0971  # category 类型节省内存
+    - @0972  # 分块读取 chunksize
+    - @0973  # eval 与 query
+    - @0974  # Polars
+    - @0975  # Dask
+    - @0976  # Modin
+    - @0977  # SciPy
+    - @0978  # scikit-learn
   - 分组聚合
     - @0938  # groupby
     - @0939  # agg 多聚合
