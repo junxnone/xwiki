@@ -447,6 +447,22 @@ mode: tree
       - @0931  # concat
       - @0932  # merge 与 join 类型
     - @0183  # list 保存为 csv
+  - 分组聚合
+    - @0938  # groupby
+    - @0939  # agg 多聚合
+    - @0940  # transform 与 filter
+    - @0941  # crosstab
+  - 时间序列
+    - @0942  # datetime 解析 to_datetime
+    - @0943  # DatetimeIndex
+    - @0944  # resample
+    - @0945  # rolling 与 expanding
+    - @0946  # shift 与差分
+    - @0947  # 时区处理
+  - 统计
+    - @0948  # 描述统计
+    - @0949  # 相关性 corr
+    - @0950  # SciPy stats
   - 数据重塑
     - @0933  # pivot 与 pivot_table
     - @0934  # melt
