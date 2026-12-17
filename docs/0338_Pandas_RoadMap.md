@@ -2,7 +2,7 @@
 Title | Pandas RoadMap
 -- | --
 Created @ | `2026-11-28T14:28:31Z`
-Updated @| `2026-11-29T16:06:13Z`
+Updated @| `2026-12-17T09:52:56Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/xwiki/issues/338)
 
@@ -15,13 +15,13 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/338)
   - [x] [Conda](/0073_Tools_Conda)
   - [x] [Anaconda 迁移 Miniforge](/0309_Tools_Conda_anaconda2miniforge)
   - [x] [uv](/0315_Programing_Python_Tools_uv)
-  - [ ] 数据科学常用包清单
+  - [x] [数据科学常用包清单](/0886_Programing_Python_DataScience_Packages)
 - Jupyter 入门
   - [x] [Jupyter 概览](/0163_Tools_Jupyter)
   - [x] [JupyterLab](/0065_Tools_Jupyter_JupyterLab)
-  - [ ] Notebook 基本操作与快捷键
-  - [ ] 内核管理 ipykernel
-  - [ ] VS Code 中使用 Notebook
+  - [x] [Notebook 基本操作与快捷键](/0887_Tools_Jupyter_Notebook_Basics)
+  - [x] [内核管理 ipykernel](/0888_Tools_Jupyter_Kernel)
+  - [x] [VS Code 中使用 Notebook](/0889_Tools_Jupyter_VSCode)
 - Jupyter 进阶
   - [x] [Jupyter 架构与 Magics](/0069_Tools_Jupyter_Arch)
   - [x] [Jupyter 扩展](/0071_Tools_Jupyter_Extensions)
@@ -29,13 +29,13 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/338)
   - [x] [动态显示图片](/0072_Tools_Jupyter_ShowImageDynamic)
   - [x] [Jupyter C++ 内核](/0067_Tools_Jupyter_CPP)
   - [x] [Jupyter 问题](/0162_Tools_Jupyter_Issues)
-  - [ ] ipywidgets
-  - [ ] nbconvert 导出
-  - [ ] Notebook 版本管理 jupytext
+  - [x] [ipywidgets](/0890_Tools_Jupyter_ipywidgets)
+  - [x] [nbconvert 导出](/0891_Tools_Jupyter_nbconvert)
+  - [x] [Notebook 版本管理 jupytext](/0892_Tools_Jupyter_jupytext)
 - Jupyter 部署
   - [x] [JupyterHub](/0066_Tools_Jupyter_JupyterHub)
   - [x] [Jupyter Docker 镜像](/0070_Tools_Jupyter_DockerImage)
-  - [ ] 远程访问 Jupyter
+  - [x] [远程访问 Jupyter](/0893_Tools_Jupyter_RemoteAccess)
 
 ## 2 NumPy
 
@@ -206,5 +206,6 @@ Edit @| [here](https://github.com/junxnone/xwiki/issues/338)
   - [ ] SciPy
   - [ ] scikit-learn
   - [x] [PyTorch](https://junxnone.github.io/aiwiki/#/0168_Tools_Pytorch)
+
 
 
